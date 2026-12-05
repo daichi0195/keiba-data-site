@@ -1,6 +1,6 @@
 import Link from '@/components/HardLink';
 import { FrameIcon, FRAME_ICONS } from '@/components/layout/icons';
-import { WEEK_RACES, jaDateShort, weekRacesByDate, type WeekGrade, type WeekRace } from '@/lib/weekRaces';
+import { jaDateShort, weekRacesByDate, type WeekGrade, type WeekRace } from '@/lib/weekRaces';
 import BannerScroller from './BannerScroller';
 import { Gallop } from './Gallop';
 import w from './week.module.css';
@@ -15,9 +15,9 @@ export function GradeBadge({ grade }: { grade: WeekGrade }) {
 const meta = (r: WeekRace) => `${jaDateShort(r.date)} ${r.venue}${r.raceNo}R・${SURF[r.surface]}${r.distance}m・${r.condition}・${r.weightType}`;
 
 /** 今週の重賞のバナー（トップの一番上）。レース名と日時に、過去10年のデータ・コースデータの2つのボタン。右に馬と騎手の絵 */
-export function WeekBanners() {
+export function WeekBanners({ races: weekRaces }: { races: WeekRace[] }) {
   const order: Record<string, number> = { G1: 0, G2: 1, G3: 2 };
-  const races = WEEK_RACES.filter((r) => r.slug && r.grade in order).sort((a, b) => order[a.grade] - order[b.grade] || a.date.localeCompare(b.date));
+  const races = weekRaces.filter((r) => r.slug && r.grade in order).sort((a, b) => order[a.grade] - order[b.grade] || a.date.localeCompare(b.date));
   if (!races.length) return null;
   return (
     <BannerScroller>
@@ -48,10 +48,10 @@ export function WeekBanners() {
 }
 
 /** 今週のオープン以上のレース（日付ごと。過去10年データがあればそちらへ、なければコースデータへ） */
-export function WeekRaceList() {
+export function WeekRaceList({ races: weekRaces }: { races: WeekRace[] }) {
   return (
     <div className={w.wl}>
-      {weekRacesByDate().map(({ date, races }) => (
+      {weekRacesByDate(weekRaces).map(({ date, races }) => (
         <div key={date} className={w['wl-d']}>
           <h3>{jaDateShort(date)}</h3>
           <ul>

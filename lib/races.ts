@@ -1,5 +1,7 @@
 import fs from 'fs';
 import path from 'path';
+// 一覧は JSON import でバンドルする（/races は 60 秒ごとに再生成し、Cloudflare Workers 上では fs で読めないため）
+import raceIndex from '@/data/races/index.json';
 
 /**
  * レース別ページ（/races/[slug]、「〇〇 過去10年」）の一覧とデータ。
@@ -27,11 +29,7 @@ export interface RaceDef {
 }
 
 function loadIndex(): RaceDef[] {
-  try {
-    return JSON.parse(fs.readFileSync(path.join(DIR, 'index.json'), 'utf-8')) as RaceDef[];
-  } catch {
-    return [];
-  }
+  return raceIndex as RaceDef[];
 }
 
 /** 集計した回が5回未満のレースは、内容が薄いので検索に出さない（一覧には出す） */

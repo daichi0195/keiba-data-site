@@ -4,7 +4,7 @@ import TopChips from '@/components/v6/home/TopChips';
 import { AiCards, ColumnList, COURSE_TOTAL, Head, People, VENUES, VenueList, WeekVenues, type RaceSummary } from '@/components/v6/home/parts';
 import { WeekBanners, WeekRaceList } from '@/components/v6/race/WeekRaces';
 import wk from '@/components/v6/race/week.module.css';
-import { WEEK_RACES, weekSpan } from '@/lib/weekRaces';
+import { getWeekRaces, weekSpan } from '@/lib/weekRaces';
 import { cx } from '@/components/v6/home/cx';
 import { JOCKEY_GROUPS, SIRE_GROUPS, TRAINER_GROUPS } from '@/components/datapage/list/kana';
 import { getJockeyLeading, getTrainerLeading, getSireLeading, getLeadingYear } from '@/lib/getLeadingData';
@@ -14,7 +14,7 @@ import { ALL_JOCKEYS } from '@/lib/jockeys';
 import { ALL_SIRES } from '@/lib/sires';
 import { ALL_TRAINERS } from '@/lib/trainers';
 
-// AI予測（index.json）を反映するため60秒ごとに再生成。no-store だと毎リクエスト SSR になり表示が遅くなる
+// AI予測（index.json）と今週の重賞（week_races.json）を反映するため60秒ごとに再生成。no-store だと毎リクエスト SSR になり表示が遅くなる
 export const revalidate = 60;
 
 export const metadata: Metadata = {
@@ -47,13 +47,14 @@ async function fetchPredictions(): Promise<RaceSummary[]> {
 
 export default async function HomePage() {
   // サーバー側でリーディングデータ・記事・予測を読み込む
-  const [jockeyLeading, trainerLeading, sireLeading, year, predictions, thisWeekVenues] = await Promise.all([
+  const [jockeyLeading, trainerLeading, sireLeading, year, predictions, thisWeekVenues, WEEK_RACES] = await Promise.all([
     getJockeyLeading(),
     getTrainerLeading(),
     getSireLeading(),
     getLeadingYear(),
     fetchPredictions(),
     getThisWeekVenues(),
+    getWeekRaces(),
   ]);
   // コラムは新着順（冒頭と下の一覧の両方）
   const articles = getAllArticles().sort((a, b) => new Date(b.frontmatter.date).getTime() - new Date(a.frontmatter.date).getTime());
@@ -96,7 +97,7 @@ export default async function HomePage() {
         <h1 className={cx('vh')}>競馬データ.com｜コース・騎手・血統の競馬データ分析</h1>
         {/* 今週の重賞のバナー（見出しなしでページの一番上。その下にナビゲーションのチップ） */}
         <section className={`${cx('feat')} ${wk.top}`} id="top" aria-label="今週の重賞">
-          <WeekBanners />
+          <WeekBanners races={WEEK_RACES} />
         </section>
 
         <TopChips items={chips} />
@@ -112,7 +113,7 @@ export default async function HomePage() {
         {WEEK_RACES.length > 0 && (
           <section className={cx('sc')} id="races" style={predictions.length > 0 ? undefined : { paddingTop: 8 }}>
             <Head title="今週のピックアップレース" sub={`オープン・リステッド以上（${weekSpan(weekDates)}）`} more={{ href: '/races', label: 'もっとみる' }} />
-            <WeekRaceList />
+            <WeekRaceList races={WEEK_RACES} />
           </section>
         )}
 

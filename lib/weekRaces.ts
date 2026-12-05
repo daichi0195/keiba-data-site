@@ -1,7 +1,8 @@
 /**
  * 今週末のオープン以上（G1〜G3・リステッド・オープン特別）のレースと、トップで大きく見せる注目レース。
- * いまは手で更新する（2026-11-28・29 は JRA 公式と netkeiba の出馬表で確認）。
- * 将来は JRA-VAN の特別登録データから週次で自動生成する。
+ * JRA-VAN の出馬表段階のデータ（keibaai-v2 の ops.race）から gcs/v2/export_week_races.py が
+ * gs://umadata/site/week_races.json を作る（木曜夜の出走馬名表、土日月の朝の出馬表の取得のあと）。
+ * サイトは AI 予測と同じく 60 秒ごとに読み直すので、週が変わると再ビルドなしで切り替わる。
  */
 
 export type WeekGrade = 'G1' | 'G2' | 'G3' | 'L' | 'OP';
@@ -23,24 +24,38 @@ export interface WeekRace {
   course: string;
 }
 
-export const WEEK_RACES: WeekRace[] = [
-  { date: '2026-11-28', venue: '東京', venueId: 'tokyo', raceNo: 11, name: 'キャピタルステークス', grade: 'L', surface: 'turf', distance: 1600, condition: '3歳以上', weightType: '別定', slug: 'capital-stakes', course: '/courses/tokyo/turf/1600' },
-  { date: '2026-11-28', venue: '京都', venueId: 'kyoto', raceNo: 11, name: '京都2歳ステークス', grade: 'G3', surface: 'turf', distance: 2000, condition: '2歳', weightType: '馬齢', slug: 'kyoto-nisai-stakes', course: '/courses/kyoto/turf/2000' },
-  { date: '2026-11-29', venue: '東京', venueId: 'tokyo', raceNo: 9, name: 'カトレアステークス', grade: 'OP', surface: 'dirt', distance: 1600, condition: '2歳', weightType: '別定', slug: 'cattleya-stakes', course: '/courses/tokyo/dirt/1600' },
-  { date: '2026-11-29', venue: '東京', venueId: 'tokyo', raceNo: 12, name: 'ジャパンカップ', grade: 'G1', surface: 'turf', distance: 2400, condition: '3歳以上', weightType: '定量', slug: 'japan-cup', course: '/courses/tokyo/turf/2400' },
-  { date: '2026-11-29', venue: '京都', venueId: 'kyoto', raceNo: 11, name: 'オータムリーフステークス', grade: 'OP', surface: 'dirt', distance: 1400, condition: '3歳以上', weightType: '別定', slug: 'autumn-leaf-stakes', course: '/courses/kyoto/dirt/1400' },
-  { date: '2026-11-29', venue: '京都', venueId: 'kyoto', raceNo: 12, name: '京阪杯', grade: 'G3', surface: 'turf', distance: 1200, condition: '3歳以上', weightType: '別定', slug: 'keihan-hai', course: '/courses/kyoto/turf/1200' },
-];
+const WEEK_RACES_URL = 'https://storage.googleapis.com/umadata/site/week_races.json';
 
+/** 日本時間の今日（YYYY-MM-DD） */
+function todayJst() {
+  return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
+/**
+ * 今週のレース。開催が終わった週（最後のレース日が今日より前）のデータは出さない
+ * （次の週の出馬表が入るまで、トップの節ごと隠れる）。取得できないときも空
+ */
+export async function getWeekRaces(): Promise<WeekRace[]> {
+  try {
+    const res = await fetch(WEEK_RACES_URL, { next: { revalidate: 60 } });
+    if (!res.ok) return [];
+    const data = (await res.json()) as { races?: WeekRace[] };
+    const races = Array.isArray(data.races) ? data.races : [];
+    const last = races.reduce((m, r) => (r.date > m ? r.date : m), '');
+    return last >= todayJst() ? races : [];
+  } catch {
+    return [];
+  }
+}
 
 const GRADE_ORDER: Record<WeekGrade, number> = { G1: 0, G2: 1, G3: 2, L: 3, OP: 4 };
 
 /** 日付ごとに、格の高い順→レース番号順 */
-export function weekRacesByDate() {
-  const dates = [...new Set(WEEK_RACES.map((r) => r.date))].sort();
+export function weekRacesByDate(weekRaces: WeekRace[]) {
+  const dates = [...new Set(weekRaces.map((r) => r.date))].sort();
   return dates.map((date) => ({
     date,
-    races: WEEK_RACES.filter((r) => r.date === date).sort((a, b) => GRADE_ORDER[a.grade] - GRADE_ORDER[b.grade] || a.venue.localeCompare(b.venue) || a.raceNo - b.raceNo),
+    races: weekRaces.filter((r) => r.date === date).sort((a, b) => GRADE_ORDER[a.grade] - GRADE_ORDER[b.grade] || a.venue.localeCompare(b.venue) || a.raceNo - b.raceNo),
   }));
 }
 
