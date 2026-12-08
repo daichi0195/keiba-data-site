@@ -8,9 +8,10 @@ mkdir -p "$(dirname "$LOG")"
 {
   echo "=== $(date) ==="
   node scripts/indexing/pick.mjs || exit 1
-  claude -p --chrome \
-    --allowedTools "mcp__claude-in-chrome__*" "Bash(node scripts/indexing/record.mjs:*)" "Read" \
-    "$(cat scripts/indexing/request.md)"
+  # プロンプトは --allowedTools より前に置く（後ろに置くと許可ツールの値として読まれ、何もせず終わる）
+  claude -p "$(cat scripts/indexing/request.md)" --chrome \
+    --allowedTools "mcp__claude-in-chrome__*,Bash(node scripts/indexing/record.mjs:*),Read"
   echo "=== 終了 $(date) ==="
 } >> "$LOG" 2>&1
-osascript -e "display notification \"$(tail -3 "$LOG" | head -1 | cut -c1-120 | tr '\"' \"'\")\" with title \"競馬データ.com インデックス登録\"" 2>/dev/null
+MSG=$(tail -3 "$LOG" | head -1 | cut -c1-120 | tr -d '"\\')
+osascript -e "display notification \"$MSG\" with title \"競馬データ.com インデックス登録\"" 2>/dev/null

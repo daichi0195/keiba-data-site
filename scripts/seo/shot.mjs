@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // ページを指定の幅で上から下まで分割撮影し、横はみ出しと JS エラーを測る（確認・レビュー用）。
-// Playwright は ~/keibadata-seo/tools に入れてあり（run.sh が用意する）、インストール済みの Chrome を使う。
+// Playwright：クラウドではリポジトリに playwright-core を --no-save で入れ、chromium を入れて使う（cycle.md の準備）。
+// 手元の Mac では ~/keibadata-seo/tools の playwright-core と、インストール済みの Chrome を使う。
 // 使い方：node scripts/seo/shot.mjs <URL> <出力フォルダ> [--widths 390,1280] [--name sire]
 //   → <出力フォルダ>/<name>-<幅>-<連番>.png と、計測結果（JSON）を標準出力に
 import { createRequire } from 'node:module';
@@ -8,8 +9,17 @@ import { mkdirSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 
-const require = createRequire(join(homedir(), 'keibadata-seo', 'tools', 'package.json'));
-const { chromium } = require('playwright-core');
+let chromium;
+for (const base of [join(process.cwd(), 'package.json'), join(homedir(), 'keibadata-seo', 'tools', 'package.json')]) {
+  try {
+    ({ chromium } = createRequire(base)('playwright-core'));
+    break;
+  } catch {}
+}
+if (!chromium) {
+  console.error('playwright-core がありません：npm i --no-save playwright-core@1.56.1 && npx -y playwright@1.56.1 install --with-deps chromium');
+  process.exit(1);
+}
 
 const [url, outDir, ...rest] = process.argv.slice(2);
 if (!url || !outDir) {
@@ -22,7 +32,7 @@ const name = opt('name', 'page');
 const SLICE = 1600; // 1枚の高さ（これ以上長いと細部が読めない）
 mkdirSync(outDir, { recursive: true });
 
-const browser = await chromium.launch({ channel: 'chrome', headless: true });
+const browser = await chromium.launch(process.platform === 'darwin' ? { channel: 'chrome', headless: true } : { headless: true });
 const result = [];
 for (const w of widths) {
   const mobile = w < 700;

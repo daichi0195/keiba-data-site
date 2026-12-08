@@ -13,11 +13,11 @@ if (!acts.length) {
   console.log('効果測定：対象なし');
   process.exit(0);
 }
-const [{ maxd }] = bq(`SELECT CAST(MAX(data_date) AS STRING) maxd FROM ${TABLE}`);
+const [{ maxd }] = await bq(`SELECT CAST(MAX(data_date) AS STRING) maxd FROM ${TABLE}`);
 const minShip = acts.map((r) => r.shipped_at).sort()[0];
-const daily = bq(`
+const daily = (await bq(`
   SELECT CAST(data_date AS STRING) d, url, SUM(clicks) clicks, SUM(impressions) imp, SUM(sum_position) sp
-  FROM ${TABLE} WHERE data_date >= '${addDays(minShip, -14)}' AND search_type = 'WEB' GROUP BY 1, 2`).map((r) => {
+  FROM ${TABLE} WHERE data_date >= '${addDays(minShip, -14)}' AND search_type = 'WEB' GROUP BY 1, 2`)).map((r) => {
   const path = pathOf(r.url.split('#')[0]);
   return { d: r.d, path, type: typeOf(path), clicks: Number(r.clicks), imp: Number(r.imp), sp: Number(r.sp) };
 });

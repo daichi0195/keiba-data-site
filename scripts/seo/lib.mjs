@@ -34,8 +34,31 @@ export const today = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice
 export const addDays = (iso, n) => new Date(Date.parse(iso + 'T00:00:00Z') + n * 86400e3).toISOString().slice(0, 10);
 export const daysBetween = (a, b) => Math.round((Date.parse(b + 'T00:00:00Z') - Date.parse(a + 'T00:00:00Z')) / 86400e3);
 
-/** BigQuery（umadata、Search Console のエクスポート）。テーブルは小さいので課金はごくわずか */
-export function bq(sql) {
+/**
+ * BigQuery（umadata、Search Console のエクスポート）。テーブルは小さいので課金はごくわずか。
+ * クラウドの定期実行では環境変数 GCP_SA_KEY_B64（読み取り専用のサービスアカウントの鍵 JSON を base64 にしたもの）で REST を使う。
+ * 無ければ手元の bq コマンド（umadata.daichi@gmail.com）を使う。
+ */
+export async function bq(sql) {
+  if (process.env.GCP_SA_KEY_B64) {
+    const { GoogleAuth } = await import('google-auth-library');
+    const credentials = JSON.parse(Buffer.from(process.env.GCP_SA_KEY_B64, 'base64').toString('utf8'));
+    const client = await new GoogleAuth({ credentials, scopes: ['https://www.googleapis.com/auth/bigquery.readonly'] }).getClient();
+    const base = 'https://bigquery.googleapis.com/bigquery/v2/projects/umadata';
+    let { data } = await client.request({ url: `${base}/queries`, method: 'POST', data: { query: sql, useLegacySql: false, timeoutMs: 60000, maxResults: 100000 } });
+    const job = data.jobReference;
+    while (!data.jobComplete) {
+      ({ data } = await client.request({ url: `${base}/queries/${job.jobId}?location=${job.location}&timeoutMs=60000&maxResults=100000` }));
+    }
+    const fields = data.schema.fields.map((f) => f.name);
+    const rows = [...(data.rows ?? [])];
+    for (let token = data.pageToken; token; ) {
+      const { data: page } = await client.request({ url: `${base}/queries/${job.jobId}?location=${job.location}&pageToken=${encodeURIComponent(token)}&maxResults=100000` });
+      rows.push(...(page.rows ?? []));
+      token = page.pageToken;
+    }
+    return rows.map((r) => Object.fromEntries(fields.map((f, i) => [f, r.f[i].v])));
+  }
   const out = execFileSync('bq', ['query', '--project_id=umadata', '--use_legacy_sql=false', '--format=json', '--max_rows=200000', sql], {
     encoding: 'utf8',
     maxBuffer: 256 * 1024 * 1024,

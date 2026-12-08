@@ -23,16 +23,16 @@ const TODAY = today();
 // 掲載順位ごとの、おおよそのクリック率（伸びしろの見積もり用。3位まで上げたときに増えるクリックを概算する）
 const ctrAt = (pos) => (pos <= 1.5 ? 0.25 : pos <= 2.5 ? 0.14 : pos <= 3.5 ? 0.1 : pos <= 5 ? 0.06 : pos <= 10 ? 0.03 : pos <= 20 ? 0.01 : 0.003);
 
-const [{ maxd }] = bq(`SELECT CAST(MAX(data_date) AS STRING) maxd FROM ${TABLE}`);
+const [{ maxd }] = await bq(`SELECT CAST(MAX(data_date) AS STRING) maxd FROM ${TABLE}`);
 const from = addDays(maxd, -(DAYS - 1));
 const prevFrom = addDays(from, -DAYS);
 
-const pages = bq(`
+const pages = await bq(`
   SELECT url,
     SUM(IF(data_date >= '${from}', clicks, 0)) clicks, SUM(IF(data_date >= '${from}', impressions, 0)) imp, SUM(IF(data_date >= '${from}', sum_position, 0)) sp,
     SUM(IF(data_date < '${from}', clicks, 0)) p_clicks, SUM(IF(data_date < '${from}', impressions, 0)) p_imp, SUM(IF(data_date < '${from}', sum_position, 0)) p_sp
   FROM ${TABLE} WHERE data_date BETWEEN '${prevFrom}' AND '${maxd}' AND search_type = 'WEB' GROUP BY url`);
-const queries = bq(`
+const queries = await bq(`
   SELECT url, query, SUM(clicks) clicks, SUM(impressions) imp, SUM(sum_position) sp
   FROM ${TABLE} WHERE data_date BETWEEN '${from}' AND '${maxd}' AND search_type = 'WEB' AND NOT is_anonymized_query
   GROUP BY url, query HAVING imp >= 3`);

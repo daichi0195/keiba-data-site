@@ -5,7 +5,7 @@
 //   node scripts/seo/ledger.mjs list [--days 60] [--type sires] [--kind action|backlog|skip|run] [--status open] [--json]
 //   node scripts/seo/ledger.mjs add '<JSON>'        # 1件追加（JSON は下の形。- で標準入力から）
 //   node scripts/seo/ledger.mjs set <id> key=value… # 項目を書き換える（値は JSON として読めればその値、だめなら文字列）
-//   node scripts/seo/ledger.mjs ship                # 未反映（pending）の実施を「本番反映済み」にする（ship.sh が呼ぶ）
+//   node scripts/seo/ledger.mjs ship                # 未反映（pending）の実施のうち、commit が origin/main に入ったものを「本番反映済み」にする
 //
 // kind ごとの必須項目
 //   run     1回の実行。{ type, pages:[見本のパス], targets:[調べた検索語], research:"seo/runs/<日付>/serp-….md", note }
@@ -15,6 +15,7 @@
 //   skip    対応しないと決めた不足。{ type, gap, reason }（次回また提案しないため）
 // gap.kind   missing（ない）／unclear（あるが分かりにくい）／thin（あるが浅い）／ux（見せ方・使い勝手）
 // gap.source aio（AI による概要）／top5（上位サイト）／review（デザイン・内容のレビュー）
+import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { TYPES, readLedger, today, writeLedger } from './lib.mjs';
 
@@ -80,13 +81,22 @@ if (cmd === 'add') {
   writeLedger(rows);
   console.log(`更新：${id}`);
 } else if (cmd === 'ship') {
-  const pend = rows.filter((r) => r.kind === 'action' && r.status === 'pending');
-  for (const e of pend) {
+  // 反映日＝その commit を含む main の最初のコミットの日付（直接 push ならその commit 自身、PR ならマージの日）
+  const git = (...a) => execFileSync('git', a, { encoding: 'utf8' }).trim();
+  let n = 0;
+  for (const e of rows.filter((r) => r.kind === 'action' && r.status === 'pending' && r.commit)) {
+    try {
+      git('merge-base', '--is-ancestor', e.commit, 'origin/main');
+    } catch {
+      continue; // まだ main に入っていない
+    }
+    const after = git('log', 'origin/main', '--ancestry-path', '--format=%cs', `${e.commit}..origin/main`).split('\n').filter(Boolean);
     e.status = 'shipped';
-    e.shipped_at = TODAY;
+    e.shipped_at = after.length ? after[after.length - 1] : git('log', '-1', '--format=%cs', e.commit);
+    n++;
   }
   writeLedger(rows);
-  console.log(`本番反映済みにした実施：${pend.length}件`);
+  console.log(`本番反映済みにした実施：${n}件（未反映のまま：${rows.filter((r) => r.kind === 'action' && r.status === 'pending').length}件）`);
 } else if (cmd === 'list') {
   const days = Number(opt('days') ?? 90);
   const sel = rows.filter(
