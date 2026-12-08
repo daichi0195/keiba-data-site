@@ -1,0 +1,482 @@
+{
+ "q": "ルメール 特徴",
+ "fetched_at": "2026-12-08T18:06:36.440Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "クリストフ・ルメール騎手は、日本競馬界を代表するフランス出身のトップジョッキーで、無駄のない騎乗と高い安定感が最大の特徴です。",
+    "reference_indexes": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "騎乗スタイルの特徴"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "無駄がなく「燃費が良い」乗り方：道中で無理に追っ付けたり抑え込んだりせず、馬のスタミナや折り合いを上手に保ちながら直線で脚を伸ばします。"
+     },
+     {
+      "snippet": "進路取り・馬群捌きの巧みさ：直線で前が壁になって伸びきれないミスが少なく、スムーズに外へ持ち出すなどコース取りが的確です。"
+     },
+     {
+      "snippet": "ペース判断と状況対応力：スローペースを見越した仕掛けや、雨で馬場が悪化した状況でも大きく崩れにくい対応力があります。",
+      "reference_indexes": [
+       0,
+       1,
+       3,
+       5,
+       6,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "得意・狙い目の条件"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "芝・長距離・東京コース：ダートよりも芝に強く、長距離戦や直線の長い東京競馬場（東京芝2400mなど）で末脚を生かしやすい傾向があります。"
+     },
+     {
+      "snippet": "人気馬の信頼度：1番人気に支持された際の複勝率が高く、軸としての安定感があります。"
+     },
+     {
+      "snippet": "末脚・好位差しタイプ：道中で脚をためて直線で伸びる馬や、好位からスムーズに運べる馬と好相性です。",
+      "reference_indexes": [
+       1,
+       2,
+       3,
+       7,
+       8,
+       9,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "注意したい・苦手とされる傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "タフな馬場や直線が短いダート：高速馬場・良馬場の芝に比べて、重・不良馬場や小回り・直線が短いダート条件では成績が落ちるという指摘があります。"
+     },
+     {
+      "snippet": "オッズ面：人気を集めやすいため、単勝や複勝の回収率は条件によって伸び悩むことがあります。",
+      "reference_indexes": [
+       8,
+       9,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "詳しいデータ傾向は競馬データなどの分析ページでも確認できます。",
+    "snippet_links": [
+     {
+      "text": "競馬データ",
+      "link": "https://www.keibadata.com/jockeys/5339"
+     }
+    ],
+    "reference_indexes": [
+     10
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "特定の競馬場や距離・馬場状態での成績傾向、または今週末の騎乗予定馬について詳しく知りたい場合は、ご希望の条件を教えてください。"
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "【AJCC】状況問わず“無駄がない”ルメール騎手の騎乗の特徴",
+    "link": "https://news.sp.netkeiba.com/?cid=48194&pid=column_view",
+    "snippet": "今の時期は中山も中京も、芝・ダート共に重や不良になることが多く、特に先週のように雨が降って水分をたくさん含んだ状態というのは、一年の中で一番イヤだと感じるジョッキーがたくさんいるのではないでしょうか。 泥だらけになるというのもあるし、寒いというのもあるし、芝コースに関してはどこを通ればいいのか、考えなければいけないこと、気を...",
+    "source": "netkeiba",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://news.sp.netkeiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFE1A12NRGZxDrMr6pLV2TkO_Q7Oc4nWq-ezNtPL3HOYTcBnlovgYglNfC-fDmade-v07tdSLMvLfCZhbu-0EjXTbt19NtMqjwyEXs6AzjbvWBhBIQTl7N--vBcPkoKeBZ5Q0_jQRgodKvZR8prXv1Gdc"
+   },
+   {
+    "index": 1,
+    "title": "燃費良すぎの脚ため名人！ルメール騎手の絶対に覚えておきたい買い時 ...",
+    "link": "https://www.youtube.com/watch?v=5DglhZB69CU",
+    "snippet": "足が非常にたまってるわけですよここでこう無理をしていないからこそ。 直線最後の伸びにつながるというこれがね最大の特徴だと思います。 ちょうどね第3コーナーから第4コーナーのカーブ外2番手ですかね。 マイスタイルが逃げてその外非常にここら辺もねスムーズですよねここでこう結構ねこう。 ゴリゴリ押し上げていくタイプの機種っていうの...",
+    "source": "YouTube",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgY1CEA2odDWIBJcH_DLJynRd8qkjXqd9S-8yY9gfFNJ14MwUNnGobQjgR6yssXsi2iqE8B5IIcG0aLO1CZaIh99SrLiywVfuWFe7_v6G3OHVzT-jprYOlY5zEXCv9QxovwRy5iFqEhtsRwIiDyDR-asM"
+   },
+   {
+    "index": 2,
+    "title": "【競馬プロ予想家直伝】実はあの条件は苦手？ベタ買いで儲かる騎手「C ...",
+    "link": "https://www.youtube.com/watch?v=ZmYMi-USCqs",
+    "snippet": "本日のまとめ。 ですルメール機種の特徴。 データ集計は2022年1月5日から。 2024年12月28日となっており。 ます。 芝ダート芝の方が得意。 です。 性別ボン馬ともに大きな差はありませ。 ん。 距離適正芝は長距離が得意ですズば抜けた成績を納めています。 ダートは距離による大きなさはありませ。 ん。 中央ローカル適正ロ...",
+    "source": "YouTube",
+    "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTthjJyqo5vIV2djJgPthds3bwhe9GrGSSI55tWaNnFuXc4PmpDSb4lSsR7-KM-B5Vqg5o0ayMFfM50zmcYa0wov_b8GLriXAGw276LxKLZuIPRLD6Mhx8LuXLFT4R0XOHbceE3mePYA3um-1vl_aklqVY"
+   },
+   {
+    "index": 3,
+    "title": "【Cルメール】（騎手の特徴と狙い）安定した勝ち星を重ねていく彼の特徴は | 勝ち組在籍方法！",
+    "link": "https://www.hide-s.com/uma/c_lemaire/",
+    "snippet": "C.ルメール: フランス人騎手、日本トップの騎手、折り合いをつけて脚を伸ばさせる騎乗、ペースの読みや馬場選びもトップレベル。 適性・成績: 芝とダートで好成績だが芝がより良い、指数ランクA1馬との芝で勝率44％、東京コースと相性が良い、Sタイプや好位・伸び脚の良い馬に向く、ダート短距離や前半から追っ付け通しの馬はマイナス条件...",
+    "source": "勝ち組在籍方法！",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.hide-s.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMAnjF6IBeQhBsqn0Ml29xRtn1v4idlu3-TfOPRZUvPri2e8fPcUJokeYUkOFTctoQLfML2eZMnj9alcgmDAo24Qk9qbVbenFUgzikxmEhcs0Hhn45GbcA4QA-oH2AN_R5lUwzqjlc7fp0Qyf1ymUbcCg"
+   },
+   {
+    "index": 4,
+    "title": "【100の質問】C.ルメール騎手 前半戦【JRA-VAN】",
+    "link": "https://www.youtube.com/watch?v=XJUB-Bot9JQ",
+    "snippet": "クリストフ・ルメール騎手はフランス出身。趣味はゴルフとロードバイク。日本は第2の故郷で、住みやすく、安全で綺麗だと感じている。",
+    "source": "YouTube",
+    "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC0K-SqemjIAd5eNRDDbrAlkKZP5ridDEvXUY9TRYVfjUtwHS2sS6sac1_axCQY-5jkZCv2dF7vBgsWDRkvD8qSEMHez0IiuUUqNCGGypUhx8WVn_aSMjt3160P2P2Ns4VJhwDXUXqnSY7HbpUfEMuPFI"
+   },
+   {
+    "index": 5,
+    "title": "ルメール騎手が長距離で強い理由 ＝ 「燃費の良さ」（AI作成）｜TARO",
+    "link": "https://note.com/taro_company/n/n0e4af5ab728e",
+    "snippet": "ルメール騎手が長距離で強い理由 ＝ 「燃費の良さ」. ルメール騎手が長距離戦で安定して結果を出す理由はシンプルで、 騎乗の“燃費”が非常に良いからに尽きる。 長距離戦というのは、スピードや瞬発力の競馬ではない。 · 長距離戦の本質：トップスピードよりエネルギー効率. 距離が延びるほど重要になるのは、. ✓ 加速力✓ キレ味.",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtGXcC_BRFjWnhPZGVTV3Y-NR_xmDXgsWbTmDxNlBHpZ9mxjl9eKxeXkMLyl7a4fIgeqHFgdI63Zie7nQ8II4-zDCKpF61L9SoNVZ99RcddDjAv5lv1X3WFM91K3FJnLQCpLmjMCADAA5YZKnreqr38lI"
+   },
+   {
+    "index": 6,
+    "title": "ルメールってなんでこんなに他の騎手に比べてうまいんですか？ルメー... - Yahoo!知恵袋",
+    "link": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q12290849252",
+    "snippet": "ルメール騎手: 全てにおいて平均以上の能力; 馬群の捌き方や進路取りが上手で、直線で詰まって伸びきれないミスが少ない; 反射神経、身体能力、頭脳が優れている。 関連質問群: 競馬、カラオケ、トレーニング、ボクシング、飲食店などの多様な疑問を掲載。",
+    "source": "Yahoo!知恵袋",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://detail.chiebukuro.yahoo.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+   },
+   {
+    "index": 7,
+    "title": "まだ誰も知らない『ルメール騎手を最も買うべきタイミング』を紹介！",
+    "link": "https://www.youtube.com/watch?t=322&v=uUIfnsO-blI",
+    "snippet": "東京芝2400mは、ルメール騎手が特に得意とする条件の一つである。 過去3年の東京芝2100m、かつ単勝10倍以内のレースでの成績は、勝率41.9%、連対率64.5%、複勝率71%と非常に高い。 単勝回収率は121%、複勝回収率も99%と、回収率ベースで見ても優秀な成績を残している。 ルメール騎手の強みとして、馬の足をしっか...",
+    "source": "YouTube",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0tRweJGHe3ZXox6qlxce3Hhf3Vf6w-4dUY9NlGIAgHUGTkMCUcXJQIvIneVAWsNO3qszi86uY_H8Z3_Wmn5A2xaYEEhKKaifKU80IG75GO4ymrrc1_yjRXlAFJGrhFZZ5a5-1vkkpIjI6QRimsBCur3k"
+   },
+   {
+    "index": 8,
+    "title": "ルメール騎手の苦手条件知ってますか？【高速馬場のファンタジスタ】C.ルメール騎手の解説～一流騎手～｜覆面教師の授業【つみたてWIN５】",
+    "link": "https://note.com/jyuk_kankiten/n/n44d001aa69e0",
+    "snippet": "ルメール騎手: JRA重賞150勝・G1 51勝、近3年重賞勝率19%・複勝率47%、高速の末脚と長距離・菊花賞・天皇賞春に好成績、グランアレグリア・アーモンドアイ・イクイノックス等と実績 弱点・消し所: 高速馬場ではない時、芝の重馬場・不良馬場（重馬場G1はディアドラの秋華賞のみ）、直線の短いダート（重賞6勝中近10年以内...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiNSy_1LLXanwn9FYy-jYhF3q7WlEjDMm0WazxadWSVvl0G_UHqvzXJhLwDdSVZ_SbuMQ69kKI5hetWjr81pjjbDbNc2VB2WphHJIAZ-Q2AaH3vAzVWnRzpPWXO8M8kFkuwr3QYegS_3C2LiYp8-UsC28"
+   },
+   {
+    "index": 9,
+    "title": "C・ルメール騎手特徴 芝編 - 島んちゅの競馬ブログ",
+    "link": "https://shimancyukeiba.com/characteristics-of-jockey-c-lemaire-turf-edition/",
+    "snippet": "ルメール騎手特徴（芝編） ― 1番人気の複勝率67.6%、逃げ・先行と上がり上位で圧倒 ―. 対象データ：騎乗成績 2020年〜2024年（芝）. C.ルメール騎手の芝における騎乗データを、調教師・年齢・斤量・馬体重・馬番・脚質・人気・クラス・場所・距離・馬場状態・種牡馬・母父馬・前走乗り替わりの14項目から徹底分析。全体的...",
+    "source": "shimancyukeiba.com",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://shimancyukeiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlXNXtclt-0SztEcsRMHltQVVMX4mcROAqnRgO8xmkOJVOeGhaHxwsfoe2vpH1DMLzJCa8jMy90pFMcaW0-GnW4LRORxClwlNRqB3rIIOGrB7MemsvxygJAUPotE3J14iwjwX8BBelJC-oUChcwLaBkhw"
+   },
+   {
+    "index": 10,
+    "title": "C.ルメール騎手の傾向・特徴・データ｜得意コース・距離・乗り替わりと ...",
+    "link": "https://www.keibadata.com/jockeys/5339",
+    "snippet": "人気時の信頼度. C.ルメール騎手は1番人気での信頼度が高く、1番人気に支持されたときの複勝率72.6%は騎手全体の平均65.0%を7.6ポイント上回ります（対象117人中22位）。",
+    "source": "競馬データ.com",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.keibadata.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5q7H9ZOB4PlZEqcQjuoeXAZ0m3v4Pa_RR_K5KYrU-6qaElxO23vBeREVs2zsdiUDliXAq3_4yxhGBnR5HBMeNE6anOvOJdt37Zz4D8-Srl3I9NZibVJr4obaq0aTK8SBLCK7XIAq-gQ"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "【菊花賞・超ブル診断データ編】ルメール騎手を外すのはおろかなこと...山ほどある信頼できる要素! 反撃ある2頭は? | ニュース",
+   "link": "https://own.netkeiba.com/news/news_detail.html?id=346179",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://own.netkeiba.com/news/news_detail.html%3Fid%3D346179&sa=U&ved=2ahUKEwieuN-fs8SYAxX5MlkFHR4HLZgQFnoECCUQAQ&usg=AOvVaw3rNoBoccqQwm7_xhxAO-XI",
+   "displayed_link": "https://own.netkeiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEVeHBxdGhpZDg5TAABLAABRAABPAABaEhJcFxdOAAB5TU3Kvb3____49fXHublzRETc1NRvPj5JAAB-Vlbo4eFNAADk3d1GAAC8qqpqNTWpkpJVAABnLS3Vy8vu6emynZ2HY2MRzB89AAAAv0lEQVR4AcWSBQ7DQAwEj3HDzPn_J8sQlCrsij1mmxB6rj9DxoVUgusDaKzzAIIwUjtolEecpCLLERZmA20JX-lb7jRGXKyhDBEI80jBgZovoW6AtntaeA0Qs4BdDfTmCVn2dPxAmyMQT_bIO8gFFAHGgr5UAHnxKywWaeky7bYh7TYN6eQ7SjcBzCwgVR7Bc2tGBJg6uoRGjs_16SrEILaL5zHiKE37AbXYn6yYBwDwiTw8tixYtz32Qub_r3kFNrgNF_7-rHUAAAAASUVORK5CYII.png",
+   "date": "2026/10/20",
+   "snippet": "現在3連覇中で騎乗機会5連続連対。芝3000メートル以上で【13・4・7・13】、1〜4番人気なら【12・4・7・7】と信頼がおける。 今年騎乗のダノンヒストリーは ...",
+   "about_this_result": {
+    "source": {
+     "description": "現在3連覇中で騎乗機会5連続連対。芝3000メートル以上で【13・4・7・13】、1〜4番人気なら【12・4・7・7】と信頼がおける。 今年騎乗のダノンヒストリーは ...",
+     "source_info_link": "https://own.netkeiba.com/news/news_detail.html?id=346179",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEVeHBxdGhpZDg5TAABLAABRAABPAABaEhJcFxdOAAB5TU3Kvb3____49fXHublzRETc1NRvPj5JAAB-Vlbo4eFNAADk3d1GAAC8qqpqNTWpkpJVAABnLS3Vy8vu6emynZ2HY2MRzB89AAAAv0lEQVR4AcWSBQ7DQAwEj3HDzPn_J8sQlCrsij1mmxB6rj9DxoVUgusDaKzzAIIwUjtolEecpCLLERZmA20JX-lb7jRGXKyhDBEI80jBgZovoW6AtntaeA0Qs4BdDfTmCVn2dPxAmyMQT_bIO8gFFAHGgr5UAHnxKywWaeky7bYh7TYN6eQ7SjcBzCwgVR7Bc2tGBJg6uoRGjs_16SrEILaL5zHiKE37AbXYn6yYBwDwiTw8tixYtz32Qub_r3kFNrgNF_7-rHUAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL293bi5uZXRrZWliYS5jb20vbmV3cy9uZXdzX2RldGFpbC5odG1sP2lkPTM0NjE3ORIEGgIIABq1BBIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCRBAgIEAAYACAAKhMKDOODq-ODoeODvOODqxVyKSFAKg0KBueJueW-tBUAAAAAMjhodHRwczovL293bi5uZXRrZWliYS5jb20vbmV3cy9uZXdzX2RldGFpbC5odG1sP2lkPTM0NjE3OTrOAeOAkOiPiuiKseiznuODu-i2heODluODq-iouuaWreODh-ODvOOCv-e3qOOAkTxiPuODq-ODoeODvOODqzwvYj7pqI7miYvjgpLlpJbjgZnjga7jga_jgYrjgo3jgYvjgarjgZPjgaguLi7lsbHjgbvjganjgYLjgovkv6HpoLzjgafjgY3jgovopoHntKAhIOWPjeaSg-OBguOCizLpoK3jga8_IHwg44OL44Ol44O844K5IC0gbmV0a2VpYmEg44Kq44O844OK44O844K6QtcB54--5ZyoM-mAo-imh-S4reOBp-mojuS5l-apn-S8mjXpgKPntprpgKPlr77jgILoip0zMDAw44Oh44O844OI44Or5Lul5LiK44Gn44CQMTPjg7s044O7N-ODuzEz44CR44CBMeOAnDTnlarkurrmsJfjgarjgonjgJAxMuODuzTjg7s344O7N-OAkeOBqOS_oemgvOOBjOOBiuOBkeOCi-OAgiDku4rlubTpqI7kuZfjga7jg4Djg47jg7Pjg5Ljgrnjg4jjg6rjg7zjga8mbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjhodHRwczovL293bi5uZXRrZWliYS5jb20vbmV3cy9uZXdzX2RldGFpbC5odG1sP2lkPTM0NjE3ORIEGgIIABq1BBIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCRBAgIEAAYACAAKhMKDOODq-ODoeODvOODqxVyKSFAKg0KBueJueW-tBUAAAAAMjhodHRwczovL293bi5uZXRrZWliYS5jb20vbmV3cy9uZXdzX2RldGFpbC5odG1sP2lkPTM0NjE3OTrOAeOAkOiPiuiKseiznuODu-i2heODluODq-iouuaWreODh-ODvOOCv-e3qOOAkTxiPuODq-ODoeODvOODqzwvYj7pqI7miYvjgpLlpJbjgZnjga7jga_jgYrjgo3jgYvjgarjgZPjgaguLi7lsbHjgbvjganjgYLjgovkv6HpoLzjgafjgY3jgovopoHntKAhIOWPjeaSg-OBguOCizLpoK3jga8_IHwg44OL44Ol44O844K5IC0gbmV0a2VpYmEg44Kq44O844OK44O844K6QtcB54--5ZyoM-mAo-imh-S4reOBp-mojuS5l-apn-S8mjXpgKPntprpgKPlr77jgILoip0zMDAw44Oh44O844OI44Or5Lul5LiK44Gn44CQMTPjg7s044O7N-ODuzEz44CR44CBMeOAnDTnlarkurrmsJfjgarjgonjgJAxMuODuzTjg7s344O7N-OAkeOBqOS_oemgvOOBjOOBiuOBkeOCi-OAgiDku4rlubTpqI7kuZfjga7jg4Djg47jg7Pjg5Ljgrnjg4jjg6rjg7zjga8mbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "netkeiba オーナーズ"
+  },
+  {
+   "position": 2,
+   "title": "ルメール騎手の馬の選択の凄さと\"冷酷な恩返し\" 川田将雅騎手はその逆で...という話",
+   "link": "https://www.youtube.com/watch?v=9loBvZ43sJY",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.youtube.com/watch%3Fv%3D9loBvZ43sJY&sa=U&ved=2ahUKEwieuN-fs8SYAxX5MlkFHR4HLZgQtwJ6BAg2EAE&usg=AOvVaw3-B4KHycFb8nFmJ9ACxZnZ",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVrSN3eugchggSZ0WAdMUhz4vYmvK0oIWU2_yFAixFVCkrxlmQx-MOOA&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+   "duration": "10:20",
+   "snippet": "先日、騎乗機会６連勝をするなど爆発的な好調を続けているルメール騎手。 中央競馬の絶対王者として活躍するルメール騎手の「愛と裏切りの物語」 ...",
+   "about_this_result": {
+    "source": {
+     "description": "先日、騎乗機会６連勝をするなど爆発的な好調を続けているルメール騎手。 中央競馬の絶対王者として活躍するルメール騎手の「愛と裏切りの物語」 ...",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+    }
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTlsb0J2WjQzc0pZEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTlsb0J2WjQzc0pZEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+   "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSajf3Fq5wEBzWgsS771OuReHr3OwPIfYZkEA",
+   "source": "YouTube · 競馬本著者の\"馬券\"ch TAKE TUBE",
+   "key_moments": [
+    {
+     "time": "00:00",
+     "title": "茶番劇「ルメ様の恩返し」",
+     "link": "https://www.youtube.com/watch?v=9loBvZ43sJY&t=0"
+    },
+    {
+     "time": "02:47",
+     "title": "正直スマンかった",
+     "link": "https://www.youtube.com/watch?v=9loBvZ43sJY&t=167"
+    },
+    {
+     "time": "04:22",
+     "title": "ルメール騎手の目の正しさ",
+     "link": "https://www.youtube.com/watch?v=9loBvZ43sJY&t=262"
+    },
+    {
+     "time": "05:39",
+     "title": "川田将雅騎手は真逆",
+     "link": "https://www.youtube.com/watch?v=9loBvZ43sJY&t=339"
+    },
+    {
+     "time": "06:48",
+     "title": "新刊リリース！",
+     "link": "https://www.youtube.com/watch?v=9loBvZ43sJY&t=408"
+    },
+    {
+     "time": "07:20",
+     "title": "個人的には楽しんだなこれが",
+     "link": "https://www.youtube.com/watch?v=9loBvZ43sJY&t=440"
+    },
+    {
+     "time": "09:46",
+     "title": "チャンネル登録",
+     "link": "https://www.youtube.com/watch?v=9loBvZ43sJY&t=586"
+    }
+   ]
+  },
+  {
+   "position": 3,
+   "title": "ルメールの隠れた技術 | 松田幸春の辛口ジャッジ",
+   "link": "https://www.keibalab.jp/column/judge/527/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/column/judge/527/&sa=U&ved=2ahUKEwieuN-fs8SYAxX5MlkFHR4HLZgQFnoECFMQAQ&usg=AOvVaw0MFsmJgwANCOI6GxsQFP2o",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b18472b1ea4e95abac2baf1/images/0LscwXrmLE5x3ILj9y7jKOsEHf78nWW_j1GKhwVBV3k.png",
+   "date": "2021/05/18",
+   "snippet": "直線は前を行く馬を可愛がりながら、じっとタイミングだけを計る展開。前を行く馬達は、まだ来ないのか！？と逆に脚を使わされました。ここがまた匠な乗り ...",
+   "about_this_result": {
+    "source": {
+     "description": "直線は前を行く馬を可愛がりながら、じっとタイミングだけを計る展開。前を行く馬達は、まだ来ないのか！？と逆に脚を使わされました。ここがまた匠な乗り ...",
+     "source_info_link": "https://www.keibalab.jp/column/judge/527/",
+     "icon": "https://serpapi.com/searches/6b18472b1ea4e95abac2baf1/images/0LscwXrmLE5x3ILj9y7jKOC1AKV6F3SloDgvHofYAM9TNiQXBnUx5QOQhdaWySAy.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CilodHRwczovL3d3dy5rZWliYWxhYi5qcC9jb2x1bW4vanVkZ2UvNTI3LxIEGgIIABq5AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCVAwgIEAAYACAAKhMKDOODq-ODoeODvOODqxVcCyVAKg0KBueJueW-tBUAAAAAMilodHRwczovL3d3dy5rZWliYWxhYi5qcC9jb2x1bW4vanVkZ2UvNTI3LzpYPGI-44Or44Oh44O844OrPC9iPuOBrumaoOOCjOOBn-aKgOihkyB8IOadvueUsOW5uOaYpeOBrui-m-WPo-OCuOODo-ODg-OCuCAtIOertummrOODqeODnELhAeebtOe3muOBr-WJjeOCkuihjOOBj-mmrOOCkuWPr-aEm-OBjOOCiuOBquOBjOOCieOAgeOBmOOBo-OBqOOCv-OCpOODn-ODs-OCsOOBoOOBkeOCkuioiOOCi-WxlemWi-OAguWJjeOCkuihjOOBj-mmrOmBlOOBr-OAgeOBvuOBoOadpeOBquOBhOOBruOBi--8ge-8n-OBqOmAhuOBq-iEmuOCkuS9v-OCj-OBleOCjOOBvuOBl-OBn-OAguOBk-OBk-OBjOOBvuOBn-WMoOOBquS5l-OCiiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CilodHRwczovL3d3dy5rZWliYWxhYi5qcC9jb2x1bW4vanVkZ2UvNTI3LxIEGgIIABq5AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCVAwgIEAAYACAAKhMKDOODq-ODoeODvOODqxVcCyVAKg0KBueJueW-tBUAAAAAMilodHRwczovL3d3dy5rZWliYWxhYi5qcC9jb2x1bW4vanVkZ2UvNTI3LzpYPGI-44Or44Oh44O844OrPC9iPuOBrumaoOOCjOOBn-aKgOihkyB8IOadvueUsOW5uOaYpeOBrui-m-WPo-OCuOODo-ODg-OCuCAtIOertummrOODqeODnELhAeebtOe3muOBr-WJjeOCkuihjOOBj-mmrOOCkuWPr-aEm-OBjOOCiuOBquOBjOOCieOAgeOBmOOBo-OBqOOCv-OCpOODn-ODs-OCsOOBoOOBkeOCkuioiOOCi-WxlemWi-OAguWJjeOCkuihjOOBj-mmrOmBlOOBr-OAgeOBvuOBoOadpeOBquOBhOOBruOBi--8ge-8n-OBqOmAhuOBq-iEmuOCkuS9v-OCj-OBleOCjOOBvuOBl-OBn-OAguOBk-OBk-OBjOOBvuOBn-WMoOOBquS5l-OCiiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "競馬ラボ"
+  },
+  {
+   "position": 4,
+   "title": "（2／3）今やJRAを背負う名手ルメール。アマから始まり日本で成功の軌跡。 - 競馬",
+   "link": "https://number.bunshun.jp/articles/-/831762?page=2",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://number.bunshun.jp/articles/-/831762%3Fpage%3D2&sa=U&ved=2ahUKEwieuN-fs8SYAxX5MlkFHR4HLZgQFnoECE4QAQ&usg=AOvVaw14AVOKuwCiHD4QgAv27CJA",
+   "displayed_link": "https://number.bunshun.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEUAAAAhHQ4eGw0ZFgsUEgmfjEVUSiSLejxbUCdIQB84MRhiVys1LxeUgkCZh0KEdDloXC1zZTJ6azWBcTg_NxuOfT47NBpEPB1mWiwrJhMMCwWJeTuhjUYpJBIxKxUXFApzOdKOAAAAp0lEQVR4AeRNtUEAQRDc13N3779KNMEhZ5KVMfg_2AD243k5X6933HUDwvdNKCbs5uIduUsBShMwjFnifNBuj8ocxp7PpCDGWXYGlYwhDu23FdxmWV6doIRlNaiTYe4Q0CZufKvXzg6ls0uFtmcWW7CCGBtSgL-CwpkgAuznF-TYJoVI6Ubj-kRWPsd2D-4LRPgEX2rydU3-FckreODzeByPJDPDCAMAgVoJGrzrdHIAAAAASUVORK5CYII.png",
+   "snippet": "2015年にはついにJRAの通年免許を取得した。日本に居を構え3年目となった昨年は200勝に王手をかける199勝を挙げ、自身初となるリーディングの座についてみせた。これは外国 ...",
+   "about_this_result": {
+    "source": {
+     "description": "2015年にはついにJRAの通年免許を取得した。日本に居を構え3年目となった昨年は200勝に王手をかける199勝を挙げ、自身初となるリーディングの座についてみせた。これは外国 ...",
+     "source_info_link": "https://number.bunshun.jp/articles/-/831762?page=2",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEUAAAAhHQ4eGw0ZFgsUEgmfjEVUSiSLejxbUCdIQB84MRhiVys1LxeUgkCZh0KEdDloXC1zZTJ6azWBcTg_NxuOfT47NBpEPB1mWiwrJhMMCwWJeTuhjUYpJBIxKxUXFApzOdKOAAAAp0lEQVR4AeRNtUEAQRDc13N3779KNMEhZ5KVMfg_2AD243k5X6933HUDwvdNKCbs5uIduUsBShMwjFnifNBuj8ocxp7PpCDGWXYGlYwhDu23FdxmWV6doIRlNaiTYe4Q0CZufKvXzg6ls0uFtmcWW7CCGBtSgL-CwpkgAuznF-TYJoVI6Ubj-kRWPsd2D-4LRPgEX2rydU3-FckreODzeByPJDPDCAMAgVoJGrzrdHIAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjJodHRwczovL251bWJlci5idW5zaHVuLmpwL2FydGljbGVzLy0vODMxNzYyP3BhZ2U9MhIEGgIIABr-AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDaAwgIEAAYACAAKhMKDOODq-ODoeODvOODqxUxURtAKg0KBueJueW-tBUAAAAAMjJodHRwczovL251bWJlci5idW5zaHVuLmpwL2FydGljbGVzLy0vODMxNzYyP3BhZ2U9MjqCAe-8iDLvvI8z77yJ5LuK44KESlJB44KS6IOM6LKg44GG5ZCN5omLPGI-44Or44Oh44O844OrPC9iPuOAguOCouODnuOBi-OCieWni-OBvuOCiuaXpeacrOOBp-aIkOWKn-OBrui7jOi3oeOAgiAtIOertummrCAtIE51bWJlciBXZWJC8gEyMDE15bm044Gr44Gv44Gk44GE44GrSlJB44Gu6YCa5bm05YWN6Kix44KS5Y-W5b6X44GX44Gf44CC5pel5pys44Gr5bGF44KS5qeL44GIM-W5tOebruOBqOOBquOBo-OBn-aYqOW5tOOBrzIwMOWLneOBq-eOi-aJi-OCkuOBi-OBkeOCizE5OeWLneOCkuaMmeOBkuOAgeiHqui6q-WIneOBqOOBquOCi-ODquODvOODh-OCo-ODs-OCsOOBruW6p-OBq-OBpOOBhOOBpuOBv-OBm-OBn-OAguOBk-OCjOOBr-WkluWbvSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjJodHRwczovL251bWJlci5idW5zaHVuLmpwL2FydGljbGVzLy0vODMxNzYyP3BhZ2U9MhIEGgIIABr-AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDaAwgIEAAYACAAKhMKDOODq-ODoeODvOODqxUxURtAKg0KBueJueW-tBUAAAAAMjJodHRwczovL251bWJlci5idW5zaHVuLmpwL2FydGljbGVzLy0vODMxNzYyP3BhZ2U9MjqCAe-8iDLvvI8z77yJ5LuK44KESlJB44KS6IOM6LKg44GG5ZCN5omLPGI-44Or44Oh44O844OrPC9iPuOAguOCouODnuOBi-OCieWni-OBvuOCiuaXpeacrOOBp-aIkOWKn-OBrui7jOi3oeOAgiAtIOertummrCAtIE51bWJlciBXZWJC8gEyMDE15bm044Gr44Gv44Gk44GE44GrSlJB44Gu6YCa5bm05YWN6Kix44KS5Y-W5b6X44GX44Gf44CC5pel5pys44Gr5bGF44KS5qeL44GIM-W5tOebruOBqOOBquOBo-OBn-aYqOW5tOOBrzIwMOWLneOBq-eOi-aJi-OCkuOBi-OBkeOCizE5OeWLneOCkuaMmeOBkuOAgeiHqui6q-WIneOBqOOBquOCi-ODquODvOODh-OCo-ODs-OCsOOBruW6p-OBq-OBpOOBhOOBpuOBv-OBm-OBn-OAguOBk-OCjOOBr-WkluWbvSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "Number Web"
+  },
+  {
+   "position": 5,
+   "title": "“馬乗りの達人”四位洋文調教師が解説！ ルメール騎手は一体何がスゴい？（netkeiba）",
+   "link": "https://news.line.me/detail/oa-netkeiba/6h67sbg3jirx",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://news.line.me/detail/oa-netkeiba/6h67sbg3jirx&sa=U&ved=2ahUKEwieuN-fs8SYAxX5MlkFHR4HLZgQFnoECEEQAQ&usg=AOvVaw3zxhR8DYqhJk2N7h5Rm0QY",
+   "displayed_link": "https://news.line.me",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAsVBMVEX___-d4rAAwjje9eX1_fmA3qErz23I89pGz3MAxUOl5Laa6bsAxk2K4ahE0nnN9N5a04BN14MAylyv6MCi68EAxlKR5rO879DL7tNd2Y7e9-hz3JkAx1Gz7stR0Hhi1IRC1oG07Mnu7u7j4-Pb29v29vbGxsajo6MzMzPPz88uLi6QkJA-Pj5qampxcXERERGwsLBISEhUVFQeHh5_f3-rq6s8PDyDg4NcXFxRUVEnJyci1UV4AAAA6UlEQVR4AdwPwwEDQXDOxtrqv8jYfmdswH9BlhcAZVU3bVdC0_XD2HV5dkr24z45zcs6Ilgwoawa-PKUrPEk9sleyuIpiThWuySua9xfknonD0kwoyXUOq3Lc7Lza3C7pI-gUbcb68MqTskUUUTCGW0mgEUJoRCK6Zc_t93JQQKEIAgAQN4CIBpqmqbZ_x-2l_zEznWQAAiRmYWFEEnYkXypPsChFlOms1Szy7Ve3Zd3u3DoTKoQp0-P6VGMd-aco1pNCfoYqzmynsLOjsvrzKVAOXNvpN1V3TmF_G3vqCK-6IP8thXgr_wAo8YeUSGnzXQAAAAASUVORK5CYII.png",
+   "date": "2021/06/24",
+   "snippet": "とにかく彼は焦らないよね。ゴール前で接戦になっても上体が動かないし、残り1ハロンくらいで鞭をバチーンと打って、シュッとスマートに勝つ。馬も ...",
+   "about_this_result": {
+    "source": {
+     "description": "とにかく彼は焦らないよね。ゴール前で接戦になっても上体が動かないし、残り1ハロンくらいで鞭をバチーンと打って、シュッとスマートに勝つ。馬も ...",
+     "source_info_link": "https://news.line.me/detail/oa-netkeiba/6h67sbg3jirx",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAsVBMVEX___-d4rAAwjje9eX1_fmA3qErz23I89pGz3MAxUOl5Laa6bsAxk2K4ahE0nnN9N5a04BN14MAylyv6MCi68EAxlKR5rO879DL7tNd2Y7e9-hz3JkAx1Gz7stR0Hhi1IRC1oG07Mnu7u7j4-Pb29v29vbGxsajo6MzMzPPz88uLi6QkJA-Pj5qampxcXERERGwsLBISEhUVFQeHh5_f3-rq6s8PDyDg4NcXFxRUVEnJyci1UV4AAAA6UlEQVR4AdwPwwEDQXDOxtrqv8jYfmdswH9BlhcAZVU3bVdC0_XD2HV5dkr24z45zcs6Ilgwoawa-PKUrPEk9sleyuIpiThWuySua9xfknonD0kwoyXUOq3Lc7Lza3C7pI-gUbcb68MqTskUUUTCGW0mgEUJoRCK6Zc_t93JQQKEIAgAQN4CIBpqmqbZ_x-2l_zEznWQAAiRmYWFEEnYkXypPsChFlOms1Szy7Ve3Zd3u3DoTKoQp0-P6VGMd-aco1pNCfoYqzmynsLOjsvrzKVAOXNvpN1V3TmF_G3vqCK-6IP8thXgr_wAo8YeUSGnzXQAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL25ld3MubGluZS5tZS9kZXRhaWwvb2EtbmV0a2VpYmEvNmg2N3NiZzNqaXJ4EgQaAggAGt0DEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQLkDCAgQABgAIAAqEwoM44Or44Oh44O844OrFQjMSUAqDQoG54m55b60FV2mJD0yNGh0dHBzOi8vbmV3cy5saW5lLm1lL2RldGFpbC9vYS1uZXRrZWliYS82aDY3c2JnM2ppcng6fOKAnOmmrOS5l-OCiuOBrumBlOS6uuKAneWbm-S9jea0i-aWh-iqv-aVmeW4q-OBjOino-iqrO-8gSA8Yj7jg6vjg6Hjg7zjg6s8L2I-6aiO5omL44Gv5LiA5L2T5L2V44GM44K544K044GE77yf77yIbmV0a2VpYmHvvIlC1gHjgajjgavjgYvjgY_lvbzjga_nhKbjgonjgarjgYTjgojjga3jgILjgrTjg7zjg6vliY3jgafmjqXmiKbjgavjgarjgaPjgabjgoLkuIrkvZPjgYzli5XjgYvjgarjgYTjgZfjgIHmrovjgoox44OP44Ot44Oz44GP44KJ44GE44Gn6Z6t44KS44OQ44OB44O844Oz44Go5omT44Gj44Gm44CB44K344Ol44OD44Go44K544Oe44O844OI44Gr5Yud44Gk44CC6aas44KCJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjRodHRwczovL25ld3MubGluZS5tZS9kZXRhaWwvb2EtbmV0a2VpYmEvNmg2N3NiZzNqaXJ4EgQaAggAGt0DEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQLkDCAgQABgAIAAqEwoM44Or44Oh44O844OrFQjMSUAqDQoG54m55b60FV2mJD0yNGh0dHBzOi8vbmV3cy5saW5lLm1lL2RldGFpbC9vYS1uZXRrZWliYS82aDY3c2JnM2ppcng6fOKAnOmmrOS5l-OCiuOBrumBlOS6uuKAneWbm-S9jea0i-aWh-iqv-aVmeW4q-OBjOino-iqrO-8gSA8Yj7jg6vjg6Hjg7zjg6s8L2I-6aiO5omL44Gv5LiA5L2T5L2V44GM44K544K044GE77yf77yIbmV0a2VpYmHvvIlC1gHjgajjgavjgYvjgY_lvbzjga_nhKbjgonjgarjgYTjgojjga3jgILjgrTjg7zjg6vliY3jgafmjqXmiKbjgavjgarjgaPjgabjgoLkuIrkvZPjgYzli5XjgYvjgarjgYTjgZfjgIHmrovjgoox44OP44Ot44Oz44GP44KJ44GE44Gn6Z6t44KS44OQ44OB44O844Oz44Go5omT44Gj44Gm44CB44K344Ol44OD44Go44K544Oe44O844OI44Gr5Yud44Gk44CC6aas44KCJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "LINE NEWS"
+  },
+  {
+   "position": 6,
+   "title": "【競馬初心者向け】1番人気は本当に買えば当たるの？ルメール騎手で絞り込み攻略！",
+   "link": "https://note.com/taku___/n/nccf879310490",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://note.com/taku___/n/nccf879310490&sa=U&ved=2ahUKEwieuN-fs8SYAxX5MlkFHR4HLZgQFnoECEkQAQ&usg=AOvVaw3MjLl0N5QxLL--ETt-gVIy",
+   "displayed_link": "いいね 1 件",
+   "date": "1 年前",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+   "snippet": "ルメール騎手といえば、実は東京競馬場を最も得意としている騎手のひとりです。 広い直線での末脚勝負や、ペース判断が問われる東京コースは「騎手の腕が ...",
+   "about_this_result": {
+    "source": {
+     "description": "ルメール騎手といえば、実は東京競馬場を最も得意としている騎手のひとりです。 広い直線での末脚勝負や、ペース判断が問われる東京コースは「騎手の腕が ...",
+     "source_info_link": "https://note.com/taku___/n/nccf879310490",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CihodHRwczovL25vdGUuY29tL3Rha3VfX18vbi9uY2NmODc5MzEwNDkwEgQaAggAGuADEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQLwDCAgQABgAIAAqEwoM44Or44Oh44O844OrFcCt_D8qDQoG54m55b60FQAAAAAyKGh0dHBzOi8vbm90ZS5jb20vdGFrdV9fXy9uL25jY2Y4NzkzMTA0OTA6gQHjgJDnq7bppqzliJ3lv4PogIXlkJHjgZHjgJEx55Wq5Lq65rCX44Gv5pys5b2T44Gr6LK344GI44Gw5b2T44Gf44KL44Gu77yfPGI-44Or44Oh44O844OrPC9iPumojuaJi-OBp-e1nuOCiui-vOOBv-aUu-eVpe-8gSAtIG5vdGVC3wHjg6vjg6Hjg7zjg6vpqI7miYvjgajjgYTjgYjjgbDjgIHlrp_jga_mnbHkuqznq7bppqzloLTjgpLmnIDjgoLlvpfmhI_jgajjgZfjgabjgYTjgovpqI7miYvjga7jgbLjgajjgorjgafjgZnjgIIg5bqD44GE55u057ea44Gn44Gu5pyr6ISa5Yud6LKg44KE44CB44Oa44O844K55Yik5pat44GM5ZWP44KP44KM44KL5p2x5Lqs44Kz44O844K544Gv44CM6aiO5omL44Gu6IWV44GMJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CihodHRwczovL25vdGUuY29tL3Rha3VfX18vbi9uY2NmODc5MzEwNDkwEgQaAggAGuADEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQLwDCAgQABgAIAAqEwoM44Or44Oh44O844OrFcCt_D8qDQoG54m55b60FQAAAAAyKGh0dHBzOi8vbm90ZS5jb20vdGFrdV9fXy9uL25jY2Y4NzkzMTA0OTA6gQHjgJDnq7bppqzliJ3lv4PogIXlkJHjgZHjgJEx55Wq5Lq65rCX44Gv5pys5b2T44Gr6LK344GI44Gw5b2T44Gf44KL44Gu77yfPGI-44Or44Oh44O844OrPC9iPumojuaJi-OBp-e1nuOCiui-vOOBv-aUu-eVpe-8gSAtIG5vdGVC3wHjg6vjg6Hjg7zjg6vpqI7miYvjgajjgYTjgYjjgbDjgIHlrp_jga_mnbHkuqznq7bppqzloLTjgpLmnIDjgoLlvpfmhI_jgajjgZfjgabjgYTjgovpqI7miYvjga7jgbLjgajjgorjgafjgZnjgIIg5bqD44GE55u057ea44Gn44Gu5pyr6ISa5Yud6LKg44KE44CB44Oa44O844K55Yik5pat44GM5ZWP44KP44KM44KL5p2x5Lqs44Kz44O844K544Gv44CM6aiO5omL44Gu6IWV44GMJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "note · めろ"
+  },
+  {
+   "position": 7,
+   "title": "【かしわ記念】ゴールドドリームが連覇！ルメール騎手は勝利インタビューで「本当にごめんなさい」",
+   "link": "https://umatoku.hochi.co.jp/articles/20190506-OHT1T50141.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://umatoku.hochi.co.jp/articles/20190506-OHT1T50141.html&sa=U&ved=2ahUKEwieuN-fs8SYAxX5MlkFHR4HLZgQFnoECEIQAQ&usg=AOvVaw3fm16xd2p_yYXONAQmFOTb",
+   "displayed_link": "https://umatoku.hochi.co.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA9lBMVEX____V29QAAACLmoeuuKsAIgC8xLng5N_L0sno6-b2-PYALgBWcU8gSxEvVCQAHAAAMwAAJwBgeFqSoY4ANgAWRQAAOwDx9e8AIwA7XDEbSgZ7jnYAPwAAFgALQQCcqZnByb-DmIFMaER2inGksKD8_fwAOQBjel0AHwCMmol0lXje7uPz_fdwg2wrp1xgsnwbnU9yuoqf0LBxnn5Gq2lrbmKUwqBPrnJCqGe228NqeF95tIl_e3iavaJzqoTo5uYJmUaJspSHzaGDpYyRk4ujpqJXYlDTzM-2tbOguKjD0rzb5de6y7OhupdolFOUsIeFqHRTiDf1VY-MAAABWUlEQVR4AWKgKWBkYkbnIACAymlAYBiKob-2-7GtNu9_vSVDETtP1XRCDNO0MLEd99b0fNwIwii2IUg06boYqbiRUspwiovr6iOyofR8ZZSGOuSusI4ez2HeKphTwGoChTJXj2ZV1gDHaaS4oKzEN3p7NDsJ454Qv6CDigXLveAZPt4MKU3xZx2dTT2MJPRjBk0Tgiwdj6aR9TE4a2KMRQYM60pJDnp2WQVXlVmZXzaxQzWyzmYV-Mu6rv3WEyBl91tyob1-l0bXBgzEMAAAFYYFMoGa8DMzm96__zBhcp0ziEodT2dNNwDW-tk0LYRftuM6nnOa-oETRnECCldLNe-UnfOi1MwKFDst1928GPt1ZhYNqKIoyuKsXS3WnTpSrUFF6OMAQ8IpYSu-omxD4IlTSgXrQTIQKFH2EvrPkHBCGBWEDjCAIExwzhj5LBvwuTLER4F4-_9yBadOLDxiOdlBAAAAAElFTkSuQmCC.png",
+   "date": "2019/05/07",
+   "snippet": "通算20戦9勝（うち地方9戦3勝、海外1戦0勝）。総収得賞金は6億234万4000円（うち地方2億3632万円）。主な勝ち鞍はユニコーンS・G3 ...",
+   "about_this_result": {
+    "source": {
+     "description": "通算２０戦９勝（うち地方９戦３勝、海外１戦０勝）。総収得賞金は６億２３４万４０００円（うち地方２億３６３２万円）。主な勝ち鞍はユニコーンＳ・Ｇ３ ...",
+     "source_info_link": "https://umatoku.hochi.co.jp/articles/20190506-OHT1T50141.html",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA9lBMVEX____V29QAAACLmoeuuKsAIgC8xLng5N_L0sno6-b2-PYALgBWcU8gSxEvVCQAHAAAMwAAJwBgeFqSoY4ANgAWRQAAOwDx9e8AIwA7XDEbSgZ7jnYAPwAAFgALQQCcqZnByb-DmIFMaER2inGksKD8_fwAOQBjel0AHwCMmol0lXje7uPz_fdwg2wrp1xgsnwbnU9yuoqf0LBxnn5Gq2lrbmKUwqBPrnJCqGe228NqeF95tIl_e3iavaJzqoTo5uYJmUaJspSHzaGDpYyRk4ujpqJXYlDTzM-2tbOguKjD0rzb5de6y7OhupdolFOUsIeFqHRTiDf1VY-MAAABWUlEQVR4AWKgKWBkYkbnIACAymlAYBiKob-2-7GtNu9_vSVDETtP1XRCDNO0MLEd99b0fNwIwii2IUg06boYqbiRUspwiovr6iOyofR8ZZSGOuSusI4ez2HeKphTwGoChTJXj2ZV1gDHaaS4oKzEN3p7NDsJ454Qv6CDigXLveAZPt4MKU3xZx2dTT2MJPRjBk0Tgiwdj6aR9TE4a2KMRQYM60pJDnp2WQVXlVmZXzaxQzWyzmYV-Mu6rv3WEyBl91tyob1-l0bXBgzEMAAAFYYFMoGa8DMzm96__zBhcp0ziEodT2dNNwDW-tk0LYRftuM6nnOa-oETRnECCldLNe-UnfOi1MwKFDst1928GPt1ZhYNqKIoyuKsXS3WnTpSrUFF6OMAQ8IpYSu-omxD4IlTSgXrQTIQKFH2EvrPkHBCGBWEDjCAIExwzhj5LBvwuTLER4F4-_9yBadOLDxiOdlBAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Cj1odHRwczovL3VtYXRva3UuaG9jaGkuY28uanAvYXJ0aWNsZXMvMjAxOTA1MDYtT0hUMVQ1MDE0MS5odG1sEgQaAggAGocEEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOMDCAgQABgAIAAqEwoM44Or44Oh44O844OrFcCOKkAqDQoG54m55b60FQAAAAAyPWh0dHBzOi8vdW1hdG9rdS5ob2NoaS5jby5qcC9hcnRpY2xlcy8yMDE5MDUwNi1PSFQxVDUwMTQxLmh0bWw6kQHjgJDjgYvjgZfjgo_oqJjlv7XjgJHjgrTjg7zjg6vjg4njg4njg6rjg7zjg6DjgYzpgKPopofvvIE8Yj7jg6vjg6Hjg7zjg6s8L2I-6aiO5omL44Gv5Yud5Yip44Kk44Oz44K_44OT44Ol44O844Gn44CM5pys5b2T44Gr44GU44KB44KT44Gq44GV44GE44CNQuEB6YCa566X77yS77yQ5oim77yZ5Yud77yI44GG44Gh5Zyw5pa577yZ5oim77yT5Yud44CB5rW35aSW77yR5oim77yQ5Yud77yJ44CC57eP5Y-O5b6X6LOe6YeR44Gv77yW5YSE77yS77yT77yU5LiH77yU77yQ77yQ77yQ5YaG77yI44GG44Gh5Zyw5pa577yS5YSE77yT77yW77yT77yS5LiH5YaG77yJ44CC5Li744Gq5Yud44Gh6Z6N44Gv44Om44OL44Kz44O844Oz77yz44O777yn77yTJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Cj1odHRwczovL3VtYXRva3UuaG9jaGkuY28uanAvYXJ0aWNsZXMvMjAxOTA1MDYtT0hUMVQ1MDE0MS5odG1sEgQaAggAGocEEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOMDCAgQABgAIAAqEwoM44Or44Oh44O844OrFcCOKkAqDQoG54m55b60FQAAAAAyPWh0dHBzOi8vdW1hdG9rdS5ob2NoaS5jby5qcC9hcnRpY2xlcy8yMDE5MDUwNi1PSFQxVDUwMTQxLmh0bWw6kQHjgJDjgYvjgZfjgo_oqJjlv7XjgJHjgrTjg7zjg6vjg4njg4njg6rjg7zjg6DjgYzpgKPopofvvIE8Yj7jg6vjg6Hjg7zjg6s8L2I-6aiO5omL44Gv5Yud5Yip44Kk44Oz44K_44OT44Ol44O844Gn44CM5pys5b2T44Gr44GU44KB44KT44Gq44GV44GE44CNQuEB6YCa566X77yS77yQ5oim77yZ5Yud77yI44GG44Gh5Zyw5pa577yZ5oim77yT5Yud44CB5rW35aSW77yR5oim77yQ5Yud77yJ44CC57eP5Y-O5b6X6LOe6YeR44Gv77yW5YSE77yS77yT77yU5LiH77yU77yQ77yQ77yQ5YaG77yI44GG44Gh5Zyw5pa577yS5YSE77yT77yW77yT77yS5LiH5YaG77yJ44CC5Li744Gq5Yud44Gh6Z6N44Gv44Om44OL44Kz44O844Oz77yz44O777yn77yTJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "馬トク"
+  },
+  {
+   "position": 8,
+   "title": "【ルメール騎手の言葉】 2歳はラスト〇〇〇mが大事！！｜一口馬主マスターB",
+   "link": "https://note.com/onemouthmaster2/n/nf23733af66ba",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://note.com/onemouthmaster2/n/nf23733af66ba&sa=U&ved=2ahUKEwieuN-fs8SYAxX5MlkFHR4HLZgQFnoECE8QAQ&usg=AOvVaw1GFEkNbTCDz5pRQIxDozGX",
+   "displayed_link": "高評価 2 件",
+   "date": "6 年前",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQujUEZjwkb18nrQ7vHU9hvj0U7c4x3rzClZKrhhHXCxOIevN48iF85TC4&usqp=CAE&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+   "snippet": "よって、ルメール騎手の言葉から、2歳戦からしっかり走れる馬が将来性も高いと考えられるので、腰の構造がしっかりしている馬を選ぶべきということを ...",
+   "about_this_result": {
+    "source": {
+     "description": "よって、ルメール騎手の言葉から、2歳戦からしっかり走れる馬が将来性も高いと考えられるので、腰の構造がしっかりしている馬を選ぶべきということを ...",
+     "source_info_link": "https://note.com/onemouthmaster2/n/nf23733af66ba",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL25vdGUuY29tL29uZW1vdXRobWFzdGVyMi9uL25mMjM3MzNhZjY2YmESBBoCCAAa1wMSABoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCxAwgIEAAYACAAKhMKDOODq-ODoeODvOODqxXSFihAKg0KBueJueW-tBUAAAAAMjBodHRwczovL25vdGUuY29tL29uZW1vdXRobWFzdGVyMi9uL25mMjM3MzNhZjY2YmE6deOAkDxiPuODq-ODoeODvOODqzwvYj7pqI7miYvjga7oqIDokYnjgJEgMuats-OBr-ODqeOCueODiOOAh-OAh-OAh23jgYzlpKfkuovvvIHvvIHvvZzkuIDlj6PppqzkuLvjg57jgrnjgr_jg7xCIC0gbm90ZULZAeOCiOOBo-OBpuOAgeODq-ODoeODvOODq-mojuaJi-OBruiogOiRieOBi-OCieOAgTLmrbPmiKbjgYvjgonjgZfjgaPjgYvjgorotbDjgozjgovppqzjgYzlsIbmnaXmgKfjgoLpq5jjgYTjgajogIPjgYjjgonjgozjgovjga7jgafjgIHohbDjga7mp4vpgKDjgYzjgZfjgaPjgYvjgorjgZfjgabjgYTjgovppqzjgpLpgbjjgbbjgbnjgY3jgajjgYTjgYbjgZPjgajjgpImbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjBodHRwczovL25vdGUuY29tL29uZW1vdXRobWFzdGVyMi9uL25mMjM3MzNhZjY2YmESBBoCCAAa1wMSABoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCxAwgIEAAYACAAKhMKDOODq-ODoeODvOODqxXSFihAKg0KBueJueW-tBUAAAAAMjBodHRwczovL25vdGUuY29tL29uZW1vdXRobWFzdGVyMi9uL25mMjM3MzNhZjY2YmE6deOAkDxiPuODq-ODoeODvOODqzwvYj7pqI7miYvjga7oqIDokYnjgJEgMuats-OBr-ODqeOCueODiOOAh-OAh-OAh23jgYzlpKfkuovvvIHvvIHvvZzkuIDlj6PppqzkuLvjg57jgrnjgr_jg7xCIC0gbm90ZULZAeOCiOOBo-OBpuOAgeODq-ODoeODvOODq-mojuaJi-OBruiogOiRieOBi-OCieOAgTLmrbPmiKbjgYvjgonjgZfjgaPjgYvjgorotbDjgozjgovppqzjgYzlsIbmnaXmgKfjgoLpq5jjgYTjgajogIPjgYjjgonjgozjgovjga7jgafjgIHohbDjga7mp4vpgKDjgYzjgZfjgaPjgYvjgorjgZfjgabjgYTjgovppqzjgpLpgbjjgbbjgbnjgY3jgajjgYTjgYbjgZPjgajjgpImbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "note · 一口馬主マスターB"
+  }
+ ],
+ "related_questions": [
+  {
+   "question": "「ルメール」の読み方は?",
+   "type": "ai_overview",
+   "page_token": "Dp_fqXicHdBbToNAGEDhuAtX4ItJO1O8tUljxDIoSpEZZizzYmAGeuHnYqFO6aNr8cnFuABXY-MGTr6czy9YV8XviVx1XdNOhkNjzGBZ10vIBqoebJph0vaVGqoEIE1UMbm6vsK3uZo6rbHva2OHnDoxaHhdYy-2CI0EN0zcWZrAS4RWVYhwngHp1GvT8gP1Esz7yL00DM8bVfE9L1dSEz5KR_NNXMp7_kAbH8GBFQqFC-fimTejaOHRtID8aKDaoXkQqb0UGkcOftSWNqwch7JHlpz5nULGki5UvBQbUVK2QPs65Jd-IITng3hizrhP-Pg9WjiMoNbEGFbHXs_IeJfORJBie5ceYqMx2bprz2bOhaGRfggFzFOucUCAKOKBmoGRI9_SpZS8uEFyQ-2zXH1MrbP_Y9O3vOwmzbZefqttlnSZfku6n-LUPf8DmFKATw",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Dp_fqXicHdBbToNAGEDhuAtX4ItJO1O8tUljxDIoSpEZZizzYmAGeuHnYqFO6aNr8cnFuABXY-MGTr6czy9YV8XviVx1XdNOhkNjzGBZ10vIBqoebJph0vaVGqoEIE1UMbm6vsK3uZo6rbHva2OHnDoxaHhdYy-2CI0EN0zcWZrAS4RWVYhwngHp1GvT8gP1Esz7yL00DM8bVfE9L1dSEz5KR_NNXMp7_kAbH8GBFQqFC-fimTejaOHRtID8aKDaoXkQqb0UGkcOftSWNqwch7JHlpz5nULGki5UvBQbUVK2QPs65Jd-IITng3hizrhP-Pg9WjiMoNbEGFbHXs_IeJfORJBie5ceYqMx2bprz2bOhaGRfggFzFOucUCAKOKBmoGRI9_SpZS8uEFyQ-2zXH1MrbP_Y9O3vOwmzbZefqttlnSZfku6n-LUPf8DmFKATw",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlZsTXlhMjFLYTFKb1ZsUnZRekZRVkhJNFZEbDNhSFJOWVVOa1YySlNTR052TVVZdGJYQmlPR2hTVXpGbWR6TkRkMFpuYWw4ME9IRnVORUpIVFhKMlVIQjBPRk5LY0UxWWJUVXlWV1JDVVY4NFMxVjBjbTFwY1dFM1p4SVhTekJqV1dFNU56SklYMjVzTlU1dlVHNXZOakIzVVdzYUlrRklUakJGTjBWQ1pIRnJMVXMxYzJ0ZmRXaEpWa1ZhWmpkWmR6SXRXRGxYT0djIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUGpnNnZqZzZIamc3empnNnNnNTRtNTViNjBFQWg5WUpmR1BnIiwicXVlc3Rpb24iOiLjgIzjg6vjg6Hjg7zjg6vjgI3jga7oqq3jgb/mlrnjga8/IiwibGsiOiJHaGJqZzZ2amc2SGpnN3pqZzZzZzZLcXQ0NEdfNXBhNSIsImJzIjoiYzNXTzNRb0JVUkRIYzN1dVNFbDdkZkwxQUp0TDRVVzhnS2N3NTRnMlhDSjNLMEktZGd1UmZEM01IOHRiT090SUs3bVlhWnFaMzItRzVWa0NsU2JrRExJUGVmQ0xTZ3ZrM0tjTDBQblcyWUhjZ2hrM1lzRVZfcG15RXN0QzFpSHQxMFIxSjE4dWNpXzdKYWg1dDF4UUZUUUc5VUNOZ3BrMmtrR09mLWtWOHdLNnJNeUtFRnZJQWVRS3NnWXhnQmg2czgxak5MX2FhX1VueE1xSGhQclQ4YXpkOWJUMmJ4N2JnVk1aSV9YcjRGckNsWVZyanVWWVdqZVZTdWNfd3FnUmVkTi02S1Z3NkFrIiwiaWQiOiJmY19LMGNZYTk3Mkhfbmw1Tm9Qbm82MHdRa181In0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlZsTXlhMjFLYTFKb1ZsUnZRekZRVkhJNFZEbDNhSFJOWVVOa1YySlNTR052TVVZdGJYQmlPR2hTVXpGbWR6TkRkMFpuYWw4ME9IRnVORUpIVFhKMlVIQjBPRk5LY0UxWWJUVXlWV1JDVVY4NFMxVjBjbTFwY1dFM1p4SVhTekJqV1dFNU56SklYMjVzTlU1dlVHNXZOakIzVVdzYUlrRklUakJGTjBWQ1pIRnJMVXMxYzJ0ZmRXaEpWa1ZhWmpkWmR6SXRXRGxYT0djIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUGpnNnZqZzZIamc3empnNnNnNTRtNTViNjBFQWg5WUpmR1BnIiwicXVlc3Rpb24iOiLjgIzjg6vjg6Hjg7zjg6vjgI3jga7oqq3jgb%2Fmlrnjga8%2FIiwibGsiOiJHaGJqZzZ2amc2SGpnN3pqZzZzZzZLcXQ0NEdfNXBhNSIsImJzIjoiYzNXTzNRb0JVUkRIYzN1dVNFbDdkZkwxQUp0TDRVVzhnS2N3NTRnMlhDSjNLMEktZGd1UmZEM01IOHRiT090SUs3bVlhWnFaMzItRzVWa0NsU2JrRExJUGVmQ0xTZ3ZrM0tjTDBQblcyWUhjZ2hrM1lzRVZfcG15RXN0QzFpSHQxMFIxSjE4dWNpXzdKYWg1dDF4UUZUUUc5VUNOZ3BrMmtrR09mLWtWOHdLNnJNeUtFRnZJQWVRS3NnWXhnQmg2czgxak5MX2FhX1VueE1xSGhQclQ4YXpkOWJUMmJ4N2JnVk1aSV9YcjRGckNsWVZyanVWWVdqZVZTdWNfd3FnUmVkTi02S1Z3NkFrIiwiaWQiOiJmY19LMGNZYTk3Mkhfbmw1Tm9Qbm82MHdRa181In0%3D"
+  },
+  {
+   "question": "デムーロとルメールは仲が良いですか?",
+   "type": "ai_overview",
+   "page_token": "GPKXg3icHdBLjpswAABQ9RZzgtlUSsAo0yZSVImRDWSCEWDz8WZkbD6JzacZdyAse5auepg5QE_Tqgd4m_fzl74M6s-npTNmejtst_M8b9pxbHW9EePmOm35230QW8G1rrhQh6cvT_a3Rhzhj8B9_h64MU1gqaXOtTBlIZtztke4CGahJkAJRuGALEYR5wCuuUcBd1BeeQww5xSzXDbE292Exi-pR5col7tahaYmJxJ5GWLOZFWInXmBL4J0AQOt4TApksIdJTBBCJdTAllCkLxKJUGKOiodt-RoH8R2a2M7sXK4OKF2y1SPK87YmlOdZ9Y-qgBrqKeWf8ZLM5QLgPvI1z6D8VpTnMBOnkMPs5IoJ1RdU_WzTfp9XPVfQejLhC_jJaZdFELqJNfMD-FOpb4k5QDvEbVWOkA7tqCJ-4VQK7jT-LER70fn8f_n8bXpzWG6je1vcau5qeUrNx_qwfv8F6BgiNI",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=GPKXg3icHdBLjpswAABQ9RZzgtlUSsAo0yZSVImRDWSCEWDz8WZkbD6JzacZdyAse5auepg5QE_Tqgd4m_fzl74M6s-npTNmejtst_M8b9pxbHW9EePmOm35230QW8G1rrhQh6cvT_a3Rhzhj8B9_h64MU1gqaXOtTBlIZtztke4CGahJkAJRuGALEYR5wCuuUcBd1BeeQww5xSzXDbE292Exi-pR5col7tahaYmJxJ5GWLOZFWInXmBL4J0AQOt4TApksIdJTBBCJdTAllCkLxKJUGKOiodt-RoH8R2a2M7sXK4OKF2y1SPK87YmlOdZ9Y-qgBrqKeWf8ZLM5QLgPvI1z6D8VpTnMBOnkMPs5IoJ1RdU_WzTfp9XPVfQejLhC_jJaZdFELqJNfMD-FOpb4k5QDvEbVWOkA7tqCJ-4VQK7jT-LER70fn8f_n8bXpzWG6je1vcau5qeUrNx_qwfv8F6BgiNI",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlZsTXlhMjFLYTFKb1ZsUnZRekZRVkhJNFZEbDNhSFJOWVVOa1YySlNTR052TVVZdGJYQmlPR2hTVXpGbWR6TkRkMFpuYWw4ME9IRnVORUpIVFhKMlVIQjBPRk5LY0UxWWJUVXlWV1JDVVY4NFMxVjBjbTFwY1dFM1p4SVhTekJqV1dFNU56SklYMjVzTlU1dlVHNXZOakIzVVdzYUlrRklUakJGTjBWQ1pIRnJMVXMxYzJ0ZmRXaEpWa1ZhWmpkWmR6SXRXRGxYT0djIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUGpnNnZqZzZIamc3empnNnNnNTRtNTViNjBFQWg5WUpmR1BnIiwicXVlc3Rpb24iOiLjg4fjg6Djg7zjg63jgajjg6vjg6Hjg7zjg6vjga/ku7LjgYzoia/jgYTjgafjgZnjgYs/IiwibGsiOiJHaVBqZzRmamc2RGpnN3pqZzYwZzQ0T3I0NE9oNDRPODQ0T3JJT1M3c3VpSnItT0JsdyIsImJzIjoiYzNXTzNRb0JVUkRIYzN1dVNFbDdkZkwxQUp0TDRVVzhnS2N3NTRnMlhDSjNLMEktZGd1UmZEM01IOHRiT090SUs3bVlhWnFaMzItRzVWa0NsU2JrRExJUGVmQ0xTZ3ZrM0tjTDBQblcyWUhjZ2hrM1lzRVZfcG15RXN0QzFpSHQxMFIxSjE4dWNpXzdKYWg1dDF4UUZUUUc5VUNOZ3BrMmtrR09mLWtWOHdLNnJNeUtFRnZJQWVRS3NnWXhnQmg2czgxak5MX2FhX1VueE1xSGhQclQ4YXpkOWJUMmJ4N2JnVk1aSV9YcjRGckNsWVZyanVWWVdqZVZTdWNfd3FnUmVkTi02S1Z3NkFrIiwiaWQiOiJmY19LMGNZYTk3Mkhfbmw1Tm9Qbm82MHdRa181In0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlZsTXlhMjFLYTFKb1ZsUnZRekZRVkhJNFZEbDNhSFJOWVVOa1YySlNTR052TVVZdGJYQmlPR2hTVXpGbWR6TkRkMFpuYWw4ME9IRnVORUpIVFhKMlVIQjBPRk5LY0UxWWJUVXlWV1JDVVY4NFMxVjBjbTFwY1dFM1p4SVhTekJqV1dFNU56SklYMjVzTlU1dlVHNXZOakIzVVdzYUlrRklUakJGTjBWQ1pIRnJMVXMxYzJ0ZmRXaEpWa1ZhWmpkWmR6SXRXRGxYT0djIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUGpnNnZqZzZIamc3empnNnNnNTRtNTViNjBFQWg5WUpmR1BnIiwicXVlc3Rpb24iOiLjg4fjg6Djg7zjg63jgajjg6vjg6Hjg7zjg6vjga%2Fku7LjgYzoia%2FjgYTjgafjgZnjgYs%2FIiwibGsiOiJHaVBqZzRmamc2RGpnN3pqZzYwZzQ0T3I0NE9oNDRPODQ0T3JJT1M3c3VpSnItT0JsdyIsImJzIjoiYzNXTzNRb0JVUkRIYzN1dVNFbDdkZkwxQUp0TDRVVzhnS2N3NTRnMlhDSjNLMEktZGd1UmZEM01IOHRiT090SUs3bVlhWnFaMzItRzVWa0NsU2JrRExJUGVmQ0xTZ3ZrM0tjTDBQblcyWUhjZ2hrM1lzRVZfcG15RXN0QzFpSHQxMFIxSjE4dWNpXzdKYWg1dDF4UUZUUUc5VUNOZ3BrMmtrR09mLWtWOHdLNnJNeUtFRnZJQWVRS3NnWXhnQmg2czgxak5MX2FhX1VueE1xSGhQclQ4YXpkOWJUMmJ4N2JnVk1aSV9YcjRGckNsWVZyanVWWVdqZVZTdWNfd3FnUmVkTi02S1Z3NkFrIiwiaWQiOiJmY19LMGNZYTk3Mkhfbmw1Tm9Qbm82MHdRa181In0%3D"
+  },
+  {
+   "question": "シャンティイ競馬場のコースの特徴は何ですか?",
+   "type": "ai_overview",
+   "page_token": "3fqKa3icHdBdbpswHABw9RY7QV8mJQGUrokUTXP5CoodYWzAvFRgQ1z485GGhJTHnmVPO8wOsNNs2g1--n3-hLeu-fNw1-M4XLbL5TRNi1Pfn6BcyH5RD8v88tHJpcwBilw226dvT8b3Su6c6x69nPco5NQRoCAB9SIBRdjTjNrBLQJ0PjI6ECcbokZbmK87uYoFcbMLg8ClNcpw0q-ihgJpachMyEuXCOWHk4hRFYNjRT4V0gYhWHxgoKvM3IjUIFG40nbBiXlI3XNkEjNLtH9MyBnPwVF5pMYGMlQaBwyQEG2clHz9z6QrYuNZMTphCwFuHIvXjkHbcaZW0KZz4FPYf9AZ-VGMOkerA_ZIJlhj4UZXRTsZrN2ERftsYl_R_N6_hVwfscOtyNukBafTgd-vuefeSvuHSWu8zmC_LlaxlTHV8fCxkred9fj_c_dateN2eO9Pv-R7mY-les3H380X7-tfI7yJPw",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=3fqKa3icHdBdbpswHABw9RY7QV8mJQGUrokUTXP5CoodYWzAvFRgQ1z485GGhJTHnmVPO8wOsNNs2g1--n3-hLeu-fNw1-M4XLbL5TRNi1Pfn6BcyH5RD8v88tHJpcwBilw226dvT8b3Su6c6x69nPco5NQRoCAB9SIBRdjTjNrBLQJ0PjI6ECcbokZbmK87uYoFcbMLg8ClNcpw0q-ihgJpachMyEuXCOWHk4hRFYNjRT4V0gYhWHxgoKvM3IjUIFG40nbBiXlI3XNkEjNLtH9MyBnPwVF5pMYGMlQaBwyQEG2clHz9z6QrYuNZMTphCwFuHIvXjkHbcaZW0KZz4FPYf9AZ-VGMOkerA_ZIJlhj4UZXRTsZrN2ERftsYl_R_N6_hVwfscOtyNukBafTgd-vuefeSvuHSWu8zmC_LlaxlTHV8fCxkred9fj_c_dateN2eO9Pv-R7mY-les3H380X7-tfI7yJPw",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlZsTXlhMjFLYTFKb1ZsUnZRekZRVkhJNFZEbDNhSFJOWVVOa1YySlNTR052TVVZdGJYQmlPR2hTVXpGbWR6TkRkMFpuYWw4ME9IRnVORUpIVFhKMlVIQjBPRk5LY0UxWWJUVXlWV1JDVVY4NFMxVjBjbTFwY1dFM1p4SVhTekJqV1dFNU56SklYMjVzTlU1dlVHNXZOakIzVVdzYUlrRklUakJGTjBWQ1pIRnJMVXMxYzJ0ZmRXaEpWa1ZhWmpkWmR6SXRXRGxYT0djIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUGpnNnZqZzZIamc3empnNnNnNTRtNTViNjBFQWg5WUpmR1BnIiwicXVlc3Rpb24iOiLjgrfjg6Pjg7Pjg4bjgqPjgqTnq7bppqzloLTjga7jgrPjg7zjgrnjga7nibnlvrTjga/kvZXjgafjgZnjgYs/IiwibGsiOiJHaVRqZ3Jmamc2UGpnN1BqZzRiamdxUGpncVFnNTZ1MjZhYXNJT1dndENEbmlibmx2clEiLCJicyI6ImMzV08zUW9CVVJESGMzdXVTRWw3ZGZMMUFKdEw0VVc4Z0tjdzU0ZzJYQ0ozSzBJLWRndVJmRDNNSDh0Yk9PdElLN21ZYVpxWjMyLUc1VmtDbFNia0RMSVBlZkNMU2d2azNLY0wwUG5XMllIY2doazNZc0VWX3BteUVzdEMxaUh0MTBSMUoxOHVjaV83SmFoNXQxeFFGVFFHOVVDTmdwazJra0dPZi1rVjh3SzZyTXlLRUZ2SUFlUUtzZ1l4Z0JoNnM4MWpOTF9hYV9VbnhNcUhoUHJUOGF6ZDliVDJieDdiZ1ZNWklfWHI0RnJDbFlWcmp1VllXamVWU3VjX3dxZ1JlZE4tNktWdzZBayIsImlkIjoiZmNfSzBjWWE5NzJIX25sNU5vUG5vNjB3UWtfNSJ9",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlZsTXlhMjFLYTFKb1ZsUnZRekZRVkhJNFZEbDNhSFJOWVVOa1YySlNTR052TVVZdGJYQmlPR2hTVXpGbWR6TkRkMFpuYWw4ME9IRnVORUpIVFhKMlVIQjBPRk5LY0UxWWJUVXlWV1JDVVY4NFMxVjBjbTFwY1dFM1p4SVhTekJqV1dFNU56SklYMjVzTlU1dlVHNXZOakIzVVdzYUlrRklUakJGTjBWQ1pIRnJMVXMxYzJ0ZmRXaEpWa1ZhWmpkWmR6SXRXRGxYT0djIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUGpnNnZqZzZIamc3empnNnNnNTRtNTViNjBFQWg5WUpmR1BnIiwicXVlc3Rpb24iOiLjgrfjg6Pjg7Pjg4bjgqPjgqTnq7bppqzloLTjga7jgrPjg7zjgrnjga7nibnlvrTjga%2FkvZXjgafjgZnjgYs%2FIiwibGsiOiJHaVRqZ3Jmamc2UGpnN1BqZzRiamdxUGpncVFnNTZ1MjZhYXNJT1dndENEbmlibmx2clEiLCJicyI6ImMzV08zUW9CVVJESGMzdXVTRWw3ZGZMMUFKdEw0VVc4Z0tjdzU0ZzJYQ0ozSzBJLWRndVJmRDNNSDh0Yk9PdElLN21ZYVpxWjMyLUc1VmtDbFNia0RMSVBlZkNMU2d2azNLY0wwUG5XMllIY2doazNZc0VWX3BteUVzdEMxaUh0MTBSMUoxOHVjaV83SmFoNXQxeFFGVFFHOVVDTmdwazJra0dPZi1rVjh3SzZyTXlLRUZ2SUFlUUtzZ1l4Z0JoNnM4MWpOTF9hYV9VbnhNcUhoUHJUOGF6ZDliVDJieDdiZ1ZNWklfWHI0RnJDbFlWcmp1VllXamVWU3VjX3dxZ1JlZE4tNktWdzZBayIsImlkIjoiZmNfSzBjWWE5NzJIX25sNU5vUG5vNjB3UWtfNSJ9"
+  },
+  {
+   "question": "競馬の馬の特徴は何ですか?",
+   "type": "ai_overview",
+   "page_token": "E9BQ-XicHdBdboIwAADg7BY7gS9LVEBcZmIWK1TjBsRC-emLKS1aaQUiaMXHnWVPO8wOsNNs2cN3ge_jUx0r-fNARNc17Ww00loPD3V9UMWQ1cOyGdG2r9iIUaVyyuRs-jw1Xvds7rYaLGsNthi5meLqj_RM22LYRuSEADbQW34njVfxdFsKOy95HI6FyCJOI6wmyAEyNTfBVsaEr_3eV-Tsmcim1SYJ1rFTrOxp7k5sbMTXAjYewYL4SpgEd2N6akpyx32RQjuWbUcdckktEIUWcL1EW6Tktm-BK1qR0nMWN19tRFbx7D1aWKjiTeDCOlYyhONWZ4YSQcT6EL5ccicOcgNc8numuQHPq-MGhO5Eo4hDD99upAIJhtCksEkQFtPUfFkSyazIgMBPFBrs2XVuDf7H5rv9qZs15_rwxc4F7Qq-o923fFw9_QJVSH_N",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=E9BQ-XicHdBdboIwAADg7BY7gS9LVEBcZmIWK1TjBsRC-emLKS1aaQUiaMXHnWVPO8wOsNNs2cN3ge_jUx0r-fNARNc17Ww00loPD3V9UMWQ1cOyGdG2r9iIUaVyyuRs-jw1Xvds7rYaLGsNthi5meLqj_RM22LYRuSEADbQW34njVfxdFsKOy95HI6FyCJOI6wmyAEyNTfBVsaEr_3eV-Tsmcim1SYJ1rFTrOxp7k5sbMTXAjYewYL4SpgEd2N6akpyx32RQjuWbUcdckktEIUWcL1EW6Tktm-BK1qR0nMWN19tRFbx7D1aWKjiTeDCOlYyhONWZ4YSQcT6EL5ccicOcgNc8numuQHPq-MGhO5Eo4hDD99upAIJhtCksEkQFtPUfFkSyazIgMBPFBrs2XVuDf7H5rv9qZs15_rwxc4F7Qq-o923fFw9_QJVSH_N",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlZsTXlhMjFLYTFKb1ZsUnZRekZRVkhJNFZEbDNhSFJOWVVOa1YySlNTR052TVVZdGJYQmlPR2hTVXpGbWR6TkRkMFpuYWw4ME9IRnVORUpIVFhKMlVIQjBPRk5LY0UxWWJUVXlWV1JDVVY4NFMxVjBjbTFwY1dFM1p4SVhTekJqV1dFNU56SklYMjVzTlU1dlVHNXZOakIzVVdzYUlrRklUakJGTjBWQ1pIRnJMVXMxYzJ0ZmRXaEpWa1ZhWmpkWmR6SXRXRGxYT0djIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUGpnNnZqZzZIamc3empnNnNnNTRtNTViNjBFQWg5WUpmR1BnIiwicXVlc3Rpb24iOiLnq7bppqzjga7ppqzjga7nibnlvrTjga/kvZXjgafjgZnjgYs/IiwibGsiOiJHaEhucTdicHBxd2c2YWFzSU9lSnVlVy10QSIsImJzIjoiYzNXTzNRb0JVUkRIYzN1dVNFbDdkZkwxQUp0TDRVVzhnS2N3NTRnMlhDSjNLMEktZGd1UmZEM01IOHRiT090SUs3bVlhWnFaMzItRzVWa0NsU2JrRExJUGVmQ0xTZ3ZrM0tjTDBQblcyWUhjZ2hrM1lzRVZfcG15RXN0QzFpSHQxMFIxSjE4dWNpXzdKYWg1dDF4UUZUUUc5VUNOZ3BrMmtrR09mLWtWOHdLNnJNeUtFRnZJQWVRS3NnWXhnQmg2czgxak5MX2FhX1VueE1xSGhQclQ4YXpkOWJUMmJ4N2JnVk1aSV9YcjRGckNsWVZyanVWWVdqZVZTdWNfd3FnUmVkTi02S1Z3NkFrIiwiaWQiOiJmY19LMGNZYTk3Mkhfbmw1Tm9Qbm82MHdRa181In0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlZsTXlhMjFLYTFKb1ZsUnZRekZRVkhJNFZEbDNhSFJOWVVOa1YySlNTR052TVVZdGJYQmlPR2hTVXpGbWR6TkRkMFpuYWw4ME9IRnVORUpIVFhKMlVIQjBPRk5LY0UxWWJUVXlWV1JDVVY4NFMxVjBjbTFwY1dFM1p4SVhTekJqV1dFNU56SklYMjVzTlU1dlVHNXZOakIzVVdzYUlrRklUakJGTjBWQ1pIRnJMVXMxYzJ0ZmRXaEpWa1ZhWmpkWmR6SXRXRGxYT0djIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoUGpnNnZqZzZIamc3empnNnNnNTRtNTViNjBFQWg5WUpmR1BnIiwicXVlc3Rpb24iOiLnq7bppqzjga7ppqzjga7nibnlvrTjga%2FkvZXjgafjgZnjgYs%2FIiwibGsiOiJHaEhucTdicHBxd2c2YWFzSU9lSnVlVy10QSIsImJzIjoiYzNXTzNRb0JVUkRIYzN1dVNFbDdkZkwxQUp0TDRVVzhnS2N3NTRnMlhDSjNLMEktZGd1UmZEM01IOHRiT090SUs3bVlhWnFaMzItRzVWa0NsU2JrRExJUGVmQ0xTZ3ZrM0tjTDBQblcyWUhjZ2hrM1lzRVZfcG15RXN0QzFpSHQxMFIxSjE4dWNpXzdKYWg1dDF4UUZUUUc5VUNOZ3BrMmtrR09mLWtWOHdLNnJNeUtFRnZJQWVRS3NnWXhnQmg2czgxak5MX2FhX1VueE1xSGhQclQ4YXpkOWJUMmJ4N2JnVk1aSV9YcjRGckNsWVZyanVWWVdqZVZTdWNfd3FnUmVkTi02S1Z3NkFrIiwiaWQiOiJmY19LMGNZYTk3Mkhfbmw1Tm9Qbm82MHdRa181In0%3D"
+  }
+ ]
+}

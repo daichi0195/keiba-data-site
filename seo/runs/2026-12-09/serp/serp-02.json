@@ -1,0 +1,382 @@
+{
+ "q": "武豊 得意コース",
+ "fetched_at": "2026-12-08T18:06:44.739Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "武豊騎手は全体的な勝率・連対率が高いジョッキーですが、なかでも京都・阪神の芝中長距離や北海道の芝短距離・中距離などで特に強い傾向があります。",
+    "reference_indexes": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "主な得意コースの傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "京都・阪神の芝中長距離：ペース判断や馬場選びの巧さが活きやすく、重賞やクラシック戦線でも安定して好成績を残します。"
+     },
+     {
+      "snippet": "函館・札幌の芝短距離（1200mなど）：夏競馬の北海道シリーズでは、芝1200mなどのスプリント戦で高い勝率や回収率を記録するケースが目立ちます。"
+     },
+     {
+      "snippet": "函館芝2000m：北海道のなかでも函館の中距離芝は相性が良く、狙い目になりやすい条件です。"
+     },
+     {
+      "snippet": "京都ダート1200mなど：得意とするダート条件では、先行力やスタートの良さを活かして堅実に走ります。",
+      "reference_indexes": [
+       0,
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "馬券で狙うときのポイント"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "人気馬・先行馬の信頼度が高い：スタートが上手で前めのポジションを取れるため、上位人気馬や先行力のある馬に乗るときは軸として信頼しやすいです。"
+     },
+     {
+      "snippet": "差し・追込の脚質は展開次第：後方から差し切るケースもありますが、スローペースや直線だけの競馬になると届かないこともあるため、ペースや馬場状態との噛み合わせが重要です。"
+     },
+     {
+      "snippet": "コースごとの偏りに注意：同じ競馬場や同じ「北海道・ダート」といった括りでも、コースや距離によって成績差が出ることがあります。",
+      "reference_indexes": [
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "詳しいコース別の成績や回収率は パンダズ競馬 や UMA-FREE でも確認できます。",
+    "snippet_links": [
+     {
+      "text": "パンダズ競馬",
+      "link": "https://db-keiba.com/jockey-take/"
+     },
+     {
+      "text": "UMA-FREE",
+      "link": "https://uma-free.com/jockeys/yutaka-take"
+     }
+    ],
+    "reference_indexes": [
+     4,
+     5
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "特定の競馬場や距離（例：阪神の芝コース、京都のダートなど）で詳しく知りたい条件はありますか？重賞か平場かなども教えていただければ、狙いどころを絞りやすくなります。"
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "単勝回収率113%の武豊騎手が狙い目 札幌芝1200mのコース傾向を分析",
+    "link": "https://news.yahoo.co.jp/articles/b8cc787909fb22a562e60c978d57919920b2862f?page=2",
+    "snippet": "勝率13.5%/連対率24.2%/複勝率35.0%/単勝回収率102%/複勝回収率118% ・差し【41-43-39-478】 勝率6.8%/連対率14.0%/複勝率20.5%/単勝回収率57%/複勝回収率77% ・追込【6-11-9-477】 勝率1.2%/連対率3.4%/複勝率5.2%/単勝回収率9%/複勝回収率18% ...",
+    "source": "Yahoo!ニュース",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://news.yahoo.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVjuafxs4n3XiesyMJ32IbbiKAPAjtmn-TBmGGS4eR8JlezuLtKy61JE1QN3FjwO1u6_B28BxsU3Jh9LCO0zAYTCZ66FvdG15wF14E3_twpvUGdwDnR_wrl9LdpPtjKt-w6zN-2AWNDiipUdvX2hjVGmo"
+   },
+   {
+    "index": 1,
+    "title": "【回収率124%】武豊×函館競馬の完全攻略｜データで判明した狙い目 ...",
+    "link": "https://note.com/cesil_keiba/n/n89b10a317a9b",
+    "snippet": "【函館競馬】コース別・成績完全分析. ①函館ダート｜回収率58%で割高注意. 札幌のダートでは圧倒的な強さを見せる武豊騎手ですが、 同じ北海道でも函館では様子が異なります。 成績データ. 勝率：14.7% · 【函館競馬】コース別・成績完全分析. ①函館ダート｜回収率58%で割高注意. 札幌のダートでは圧倒的な強さを見せる武...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT40psJge1gXkNE2CzCNX71sZdNi12gQyiu4agG20k8xp227Z2_w9D54rsF_lJrgQJMVIfeML5mDHl8wb0hfDaU4ush8olxb5m6FEh1LBQX7ZqBIXKIdDtz4oks4xja-mY_QyHEK2z0iSkM3C9h29MkCUM"
+   },
+   {
+    "index": 2,
+    "title": "騎手 武豊 - うまコラ - はてなブログ",
+    "link": "https://yuujiikeiba.hatenablog.com/entry/2019/06/27/110417",
+    "snippet": "武豊 得意コース(30回以上騎乗). f:id:yuujiikeiba:20190625204549p:plain. 騎乗数は少なく、出走頭数が少なくなりがちながらも京都芝2400、阪神芝2200での強さはかなりのもの。 京都ダート1200ではかなりの好成績。単に騎乗馬のレベルが高いだけでないことは複勝回収率が物語っています...",
+    "source": "はてなブログ",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://yuujiikeiba.hatenablog.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAIlvek5flst_XmLUtuvbnM5uSk4Ux4yvomTJCXvVr0xqib8ASzm_Gw8Si2ptMjxgu49WMUA-kWGk2aJJksaPGj_M9oPopkFeTICqVC8SzsBzB29pch5_0R1T7IaSeAL2URX5DCsIBcPE"
+   },
+   {
+    "index": 3,
+    "title": "【武 豊】（騎手の特徴と狙い）彼の狙いポイントをしっかりと押さえていますか？ | 勝ち組在籍方法！",
+    "link": "https://www.hide-s.com/uma/take_y/",
+    "snippet": "武豊: 逃げから追い込みまでこなす戦法; スタートが抜群に上手い; しなやかな追い方; ズブい馬や我慢して脚を余すケースに注意; 関西ダートで安定し単騎逃げや高指数先行馬が狙い目; 芝の馬場選びが一級品; 中距離以上のペース判断力が高い; GCタイプにも対応; 1人気や指数A1馬; 追い込み馬は直線を待って仕掛け届かず不発に...",
+    "source": "勝ち組在籍方法！",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.hide-s.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGgGq-XwUmn_8W_gMAsfDiJzb03V3OMCH95l8w17MzXiAbKFM2LF7lCIDKiB_Jbqy0LmPIQ-yL8bF7u_pF1kwKjKyYI9LfcjE_sZ9d5D9D5d74qbbdY53_rFJk_M10aWG_1--TmaVmme0"
+   },
+   {
+    "index": 4,
+    "title": "武豊騎手の条件別成績・回収率まとめ！【毎週更新】 - パンダズ競馬",
+    "link": "https://db-keiba.com/jockey-take/",
+    "snippet": "武豊騎手の傾向と特徴です。人気・クラス・コース・枠順・競馬場・距離・馬主・調教師・血統（種牡馬）別にまとめています。競馬の予想に是非お役立てください。",
+    "source": "パンダズ競馬",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://db-keiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkABCEwNJhjF7eCUAPUq3x8CATfdmcMga9_clDibvDlkQJzxvo1RZcU2ZMdCk6bxgt10Jcxa1xAUmrQLdrBAtnveCavC7Kv09JRoZTLLi3PRHdMFufferZx6EqRa3hBhkhFTrPNIrEk32ydluoR-rzA4s"
+   },
+   {
+    "index": 5,
+    "title": "武豊の得意コースと評価材料 - UMA-FREE",
+    "link": "https://uma-free.com/jockeys/yutaka-take",
+    "snippet": "武豊騎手の得意コースを、芝中距離、京都、東京、差し脚質との相性から整理。人気時に信頼する条件と評価を下げる場面をまとめます。",
+    "source": "UMA-FREE",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://uma-free.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "武豊騎手傾向 | Victory Road",
+   "link": "https://ittai.net/RK/jockey_index.php?id=666",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://ittai.net/RK/jockey_index.php%3Fid%3D666%26type%3D3%26race%3DJRA&sa=U&ved=2ahUKEwipxNyjs8SYAxV8I0QIHeKfByEQFnoECCMQAQ&usg=AOvVaw2yNQ7HbNqiys4DKpa4uG_y",
+   "displayed_link": "https://ittai.net",
+   "favicon": "https://serpapi.com/searches/6b18472c2f42f26af6ee102d/images/JuG0Ykacno-SinVJ4zRxrqZfGTPSJIgvX8Dwj0koGyo.png",
+   "snippet": "武豊騎手の坂別・コーナー数別・競馬場別・枠番別・斤量別・馬場状態別・ペース別・クラス別着度数です。",
+   "about_this_result": {
+    "source": {
+     "description": "武豊騎手の坂別・コーナー数別・競馬場別・枠番別・斤量別・馬場状態別・ペース別・クラス別着度数です。",
+     "source_info_link": "https://ittai.net/RK/jockey_index.php?id=666&type=3&race=JRA",
+     "icon": "https://serpapi.com/searches/6b18472c2f42f26af6ee102d/images/JuG0Ykacno-SinVJ4zRxrvN209mbp6I0wVSZsft0nby9tupuM2DR5qq8_J9gf8f5.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjxodHRwczovL2l0dGFpLm5ldC9SSy9qb2NrZXlfaW5kZXgucGhwP2lkPTY2NiZ0eXBlPTMmcmFjZT1KUkESBBoCCAAa5AISAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC-AggIEAAYACAAKg0KBuatpuixihWFgNI_KhUKBuW-l-aEjxUAAAAAGgboi6bmiYsqEAoJ44Kz44O844K5FbHXFz4yPGh0dHBzOi8vaXR0YWkubmV0L1JLL2pvY2tleV9pbmRleC5waHA_aWQ9NjY2JnR5cGU9MyZyYWNlPUpSQTooPGI-5q2m6LGKPC9iPumojuaJi-WCvuWQkSB8IFZpY3RvcnkgUm9hZEKTAeatpuixiumojuaJi-OBruWdguWIpeODu-OCs-ODvOODiuODvOaVsOWIpeODu-ertummrOWgtOWIpeODu-aeoOeVquWIpeODu-aWpOmHj-WIpeODu-mmrOWgtOeKtuaFi-WIpeODu-ODmuODvOOCueWIpeODu-OCr-ODqeOCueWIpeedgOW6puaVsOOBp-OBmeOAgiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjxodHRwczovL2l0dGFpLm5ldC9SSy9qb2NrZXlfaW5kZXgucGhwP2lkPTY2NiZ0eXBlPTMmcmFjZT1KUkESBBoCCAAa5AISAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC-AggIEAAYACAAKg0KBuatpuixihWFgNI_KhUKBuW-l-aEjxUAAAAAGgboi6bmiYsqEAoJ44Kz44O844K5FbHXFz4yPGh0dHBzOi8vaXR0YWkubmV0L1JLL2pvY2tleV9pbmRleC5waHA_aWQ9NjY2JnR5cGU9MyZyYWNlPUpSQTooPGI-5q2m6LGKPC9iPumojuaJi-WCvuWQkSB8IFZpY3RvcnkgUm9hZEKTAeatpuixiumojuaJi-OBruWdguWIpeODu-OCs-ODvOODiuODvOaVsOWIpeODu-ertummrOWgtOWIpeODu-aeoOeVquWIpeODu-aWpOmHj-WIpeODu-mmrOWgtOeKtuaFi-WIpeODu-ODmuODvOOCueWIpeODu-OCr-ODqeOCueWIpeedgOW6puaVsOOBp-OBmeOAgiICEAFIAFgAaAA",
+   "source": "ittai.net"
+  },
+  {
+   "position": 2,
+   "title": "武豊騎手の条件別成績・回収率まとめ！【毎週更新】",
+   "link": "https://db-keiba.com/jockey-take/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://db-keiba.com/jockey-take/&sa=U&ved=2ahUKEwipxNyjs8SYAxV8I0QIHeKfByEQFnoECCEQAQ&usg=AOvVaw1LtLtWsUaqevDmsCcNkMiy",
+   "displayed_link": "https://db-keiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA21BMVEX____m4-S8trf49_fSzc6jnZ1wZ2dbVVNgWlhYUE6yra6KgYJkX1xpZGKZkZKNhoZTTEyOena9q6WFc3BqYWGTi4zQvbfp1c7_7-X_9uy6o5t3dHNJQD-9vr724trT09PHoJHMta2wnpvNu7XYxb18bW3_49XTpqHQrafkvKrnyr91ZGHi3-DAlpL_hX7WlpClj4uukIm5m5S0iY61foTUfojgiZLBcXnFfYXQe4O-dHvCgojKysqgZmvBwcGTZGlmW1xtVFiaVV3EuKWypJOomoqMf3adj4OOeGvOL7tmAAABNElEQVR4AWIgAQDqIosECWEgACa4jbu7u-IaWPb_L9qwN-iZOqbSjjHDflEcL4iSrHx0qqaVKFIZQbCsSZJEvcxBWamKtXqjIWpSE8qW1O50u72-OBjCpkb9LqUzFkUgu93JdDZfLBfjlTxERdlDs_V8s53t9gceyO7xOD6dz5f1oYUAyx3G19vtXsMI0ulwj-eVf731CXD4en2836rxNt5PIBnMmK-X9abSPBYlr_xjv9_WmwGRkwyHpnZfj6L0nIxJ6-36sOjEy3B4d47qQLKKNxqNPOW6nvG5SR0FsUzQDMKWIATViMv1QuKVqjWbi2QwGDSbUu4mMSFN-vZDyGowkIP8lJMkWTVF3iPxYRB4qICSxAcVoTRNhSpblByJf2kyh5C0igBpymTTJNmfb2Aun_QPxoAnXKYuRO8AAAAASUVORK5CYII.png",
+   "date": "2026/05/25",
+   "snippet": "武豊騎手の傾向と特徴です。人気・クラス・コース・枠順・競馬場・距離・馬主・調教師・血統（種牡馬）別にまとめています。競馬の予想に是非お役立て ...",
+   "about_this_result": {
+    "source": {
+     "description": "武豊騎手の傾向と特徴です。人気・クラス・コース・枠順・競馬場・距離・馬主・調教師・血統（種牡馬）別にまとめています。競馬の予想に是非お役立て ...",
+     "source_info_link": "https://db-keiba.com/jockey-take/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA21BMVEX____m4-S8trf49_fSzc6jnZ1wZ2dbVVNgWlhYUE6yra6KgYJkX1xpZGKZkZKNhoZTTEyOena9q6WFc3BqYWGTi4zQvbfp1c7_7-X_9uy6o5t3dHNJQD-9vr724trT09PHoJHMta2wnpvNu7XYxb18bW3_49XTpqHQrafkvKrnyr91ZGHi3-DAlpL_hX7WlpClj4uukIm5m5S0iY61foTUfojgiZLBcXnFfYXQe4O-dHvCgojKysqgZmvBwcGTZGlmW1xtVFiaVV3EuKWypJOomoqMf3adj4OOeGvOL7tmAAABNElEQVR4AWIgAQDqIosECWEgACa4jbu7u-IaWPb_L9qwN-iZOqbSjjHDflEcL4iSrHx0qqaVKFIZQbCsSZJEvcxBWamKtXqjIWpSE8qW1O50u72-OBjCpkb9LqUzFkUgu93JdDZfLBfjlTxERdlDs_V8s53t9gceyO7xOD6dz5f1oYUAyx3G19vtXsMI0ulwj-eVf731CXD4en2836rxNt5PIBnMmK-X9abSPBYlr_xjv9_WmwGRkwyHpnZfj6L0nIxJ6-36sOjEy3B4d47qQLKKNxqNPOW6nvG5SR0FsUzQDMKWIATViMv1QuKVqjWbi2QwGDSbUu4mMSFN-vZDyGowkIP8lJMkWTVF3iPxYRB4qICSxAcVoTRNhSpblByJf2kyh5C0igBpymTTJNmfb2Aun_QPxoAnXKYuRO8AAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CiFodHRwczovL2RiLWtlaWJhLmNvbS9qb2NrZXktdGFrZS8SBBoCCAAaywMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJApwMICBAAGAAgACoNCgbmrabosYoVdf5CQCoVCgblvpfmhI8VAAAAABoG6Ium5omLKhAKCeOCs-ODvOOCuRWqNy0_MiFodHRwczovL2RiLWtlaWJhLmNvbS9qb2NrZXktdGFrZS86ZDxiPuatpuixijwvYj7pqI7miYvjga7mnaHku7bliKXmiJDnuL7jg7vlm57lj47njofjgb7jgajjgoHvvIHjgJDmr47pgLHmm7TmlrDjgJEgLSDjg5Hjg7Pjg4Djgrrnq7bppqxC2wHmrabosYrpqI7miYvjga7lgr7lkJHjgajnibnlvrTjgafjgZnjgILkurrmsJfjg7vjgq_jg6njgrnjg7vjgrPjg7zjgrnjg7vmnqDpoIbjg7vnq7bppqzloLTjg7vot53pm6Ljg7vppqzkuLvjg7voqr_mlZnluKvjg7vooYDntbHvvIjnqK7niaHppqzvvInliKXjgavjgb7jgajjgoHjgabjgYTjgb7jgZnjgILnq7bppqzjga7kuojmg7PjgavmmK_pnZ7jgYrlvbnnq4vjgaYmbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CiFodHRwczovL2RiLWtlaWJhLmNvbS9qb2NrZXktdGFrZS8SBBoCCAAaywMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJApwMICBAAGAAgACoNCgbmrabosYoVdf5CQCoVCgblvpfmhI8VAAAAABoG6Ium5omLKhAKCeOCs-ODvOOCuRWqNy0_MiFodHRwczovL2RiLWtlaWJhLmNvbS9qb2NrZXktdGFrZS86ZDxiPuatpuixijwvYj7pqI7miYvjga7mnaHku7bliKXmiJDnuL7jg7vlm57lj47njofjgb7jgajjgoHvvIHjgJDmr47pgLHmm7TmlrDjgJEgLSDjg5Hjg7Pjg4Djgrrnq7bppqxC2wHmrabosYrpqI7miYvjga7lgr7lkJHjgajnibnlvrTjgafjgZnjgILkurrmsJfjg7vjgq_jg6njgrnjg7vjgrPjg7zjgrnjg7vmnqDpoIbjg7vnq7bppqzloLTjg7vot53pm6Ljg7vppqzkuLvjg7voqr_mlZnluKvjg7vooYDntbHvvIjnqK7niaHppqzvvInliKXjgavjgb7jgajjgoHjgabjgYTjgb7jgZnjgILnq7bppqzjga7kuojmg7PjgavmmK_pnZ7jgYrlvbnnq4vjgaYmbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "パンダズ競馬"
+  },
+  {
+   "position": 3,
+   "title": "武豊騎手の傾向・特徴・データ｜得意コース・距離・乗り替わりと回収率【毎週更新】",
+   "link": "https://www.keibadata.com/jockeys/666",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibadata.com/jockeys/666&sa=U&ved=2ahUKEwipxNyjs8SYAxV8I0QIHeKfByEQFnoECFEQAQ&usg=AOvVaw3Hn_GlwgZ3aajmmfXXhwPM",
+   "displayed_link": "https://www.keibadata.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEwHk0EDlUICm0MDl0IGlUMBokYDlkMMiD4BnUQDmEMBnUQBoEUAoEUDmEMApkcDmETYoZQqAAAAEXRSTlMADCKJVRXeQAWedq_G-2X_LgtnixUAAAEuSURBVHgBlZJFgiAxCEU_khAgwv1PO1U13t5vhyu-BxHehUXR3ouTriZ4g0HsEtkT4z-1Z-acvS_d58R_xgE9Z53TNRB59otIWev0Ddql4L7xF9J-1hICSrUAmkK_TebrsqUWw8SAZsN_x7boa51UNjXPMovTTP4MIGv1UkLTk2alOdgLP7G-jgxlUMgdYYYRMnDD86qIYTWiyAegDLDbUzLPXbGx7QKJApsAqDcAccUt5u3dGkOm1h4AhitA_QrsBM5pniNVPPcdVNmeyONgNYvcnCA28QL4NrZcS3mrhxsqn-G2AxLjmaRrmO9waZT8WHNmFm6kxyjZO0UgiptWjfAg9yTTMzfHqy8oVck-cwY0pL3xIBY-XStm4S2otogvf_f3Suc7oRcDXANf4gdHiwyTAqEGOgAAAABJRU5ErkJggg.png",
+   "date": "2026/11/24",
+   "snippet": "武豊騎手（栗東所属・1987年デビュー）は、データ上「やや逃げ・先行が得意」「人気時の信頼度がやや低い」「ダートが得意」「やや長距離が得意」という ...",
+   "about_this_result": {
+    "source": {
+     "description": "武豊騎手（栗東所属・1987年デビュー）は、データ上「やや逃げ・先行が得意」「人気時の信頼度がやや低い」「ダートが得意」「やや長距離が得意」という ...",
+     "source_info_link": "https://www.keibadata.com/jockeys/666",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEwHk0EDlUICm0MDl0IGlUMBokYDlkMMiD4BnUQDmEMBnUQBoEUAoEUDmEMApkcDmETYoZQqAAAAEXRSTlMADCKJVRXeQAWedq_G-2X_LgtnixUAAAEuSURBVHgBlZJFgiAxCEU_khAgwv1PO1U13t5vhyu-BxHehUXR3ouTriZ4g0HsEtkT4z-1Z-acvS_d58R_xgE9Z53TNRB59otIWev0Ddql4L7xF9J-1hICSrUAmkK_TebrsqUWw8SAZsN_x7boa51UNjXPMovTTP4MIGv1UkLTk2alOdgLP7G-jgxlUMgdYYYRMnDD86qIYTWiyAegDLDbUzLPXbGx7QKJApsAqDcAccUt5u3dGkOm1h4AhitA_QrsBM5pniNVPPcdVNmeyONgNYvcnCA28QL4NrZcS3mrhxsqn-G2AxLjmaRrmO9waZT8WHNmFm6kxyjZO0UgiptWjfAg9yTTMzfHqy8oVck-cwY0pL3xIBY-XStm4S2otogvf_f3Suc7oRcDXANf4gdHiwyTAqEGOgAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CiVodHRwczovL3d3dy5rZWliYWRhdGEuY29tL2pvY2tleXMvNjY2EgQaAggAGvADEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMwDCAgQABgAIAAqDQoG5q2m6LGKFYEgjkAqFQoG5b6X5oSPFflIgEAaBuiLpuaJiyoQCgnjgrPjg7zjgrkVdLlrQDIlaHR0cHM6Ly93d3cua2VpYmFkYXRhLmNvbS9qb2NrZXlzLzY2NjqDATxiPuatpuixijwvYj7pqI7miYvjga7lgr7lkJHjg7vnibnlvrTjg7vjg4fjg7zjgr_vvZw8Yj7lvpfmhI_jgrPjg7zjgrk8L2I-44O76Led6Zui44O75LmX44KK5pu_44KP44KK44Go5Zue5Y-O546H44CQ5q-O6YCx5pu05paw44CRQtwB5q2m6LGK6aiO5omL77yI5qCX5p2x5omA5bGe44O7MTk4N-W5tOODh-ODk-ODpeODvO-8ieOBr-OAgeODh-ODvOOCv-S4iuOAjOOChOOChOmAg-OBkuODu-WFiOihjOOBjOW-l-aEj-OAjeOAjOS6uuawl-aZguOBruS_oemgvOW6puOBjOOChOOChOS9juOBhOOAjeOAjOODgOODvOODiOOBjOW-l-aEj-OAjeOAjOOChOOChOmVt-i3nembouOBjOW-l-aEj-OAjeOBqOOBhOOBhiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CiVodHRwczovL3d3dy5rZWliYWRhdGEuY29tL2pvY2tleXMvNjY2EgQaAggAGvADEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMwDCAgQABgAIAAqDQoG5q2m6LGKFYEgjkAqFQoG5b6X5oSPFflIgEAaBuiLpuaJiyoQCgnjgrPjg7zjgrkVdLlrQDIlaHR0cHM6Ly93d3cua2VpYmFkYXRhLmNvbS9qb2NrZXlzLzY2NjqDATxiPuatpuixijwvYj7pqI7miYvjga7lgr7lkJHjg7vnibnlvrTjg7vjg4fjg7zjgr_vvZw8Yj7lvpfmhI_jgrPjg7zjgrk8L2I-44O76Led6Zui44O75LmX44KK5pu_44KP44KK44Go5Zue5Y-O546H44CQ5q-O6YCx5pu05paw44CRQtwB5q2m6LGK6aiO5omL77yI5qCX5p2x5omA5bGe44O7MTk4N-W5tOODh-ODk-ODpeODvO-8ieOBr-OAgeODh-ODvOOCv-S4iuOAjOOChOOChOmAg-OBkuODu-WFiOihjOOBjOW-l-aEj-OAjeOAjOS6uuawl-aZguOBruS_oemgvOW6puOBjOOChOOChOS9juOBhOOAjeOAjOODgOODvOODiOOBjOW-l-aEj-OAjeOAjOOChOOChOmVt-i3nembouOBjOW-l-aEj-OAjeOBqOOBhOOBhiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "競馬データ.com"
+  },
+  {
+   "position": 4,
+   "title": "武豊の得意コースと評価材料",
+   "link": "https://uma-free.com/jockeys/yutaka-take",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://uma-free.com/jockeys/yutaka-take&sa=U&ved=2ahUKEwipxNyjs8SYAxV8I0QIHeKfByEQFnoECE4QAQ&usg=AOvVaw2psNZS1zTYR2NelnQvsACr",
+   "displayed_link": "https://uma-free.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAwFBMVEX____s7P_c3f_Bwf94ev87Pv85O__Cw_9ISv8-QP9FR_o-Qt9OUP9MTv9_gP9KTP8mL6YSIXgqMbUYI6AIGnNER_Bsbv9BRP9NT_8AF3g4QIg0OdING5CmqcVbYZo9QeOEhf_S0-MAAHywss5AR4wAAHSKjbjp6vEACoLb3Ol8gLEAE34mLbduc6QUIobz9PijpcZRV5N0dv8wOI6Ul74AAIc4QJHAwtgAEpEqMcTn5_8aI64OG6EgKolma6BDR-s21n_AAAABdElEQVR4AY2RBXbDMBAFv0mWG204scLoOGQs8_1v1U2jMs7Tw9Ey_o1l29b3xnE94fFznS_Kl8FJRREpkoH0P7qqqKl6o6mo1e5QTVTfu25IpHvoD4aj8UQThV28MmWnBmPM5vPFsqOJ7fS1FcGuGa0Qrzfb3V4TIxwjwxqpVhKnyHIAyVCxrEkTGJDaj5EkOFIMNNvgGFpK6kRYnOLA2QybuWIrSxwQHJhjHuMAV8bonCV5YCxBep7NLvAKzs5ZCguA7enJEjlHXL7a1ZUmzz7K6zOc5UAUv9pkr5_ljVC3C6zOOHI-O6o4ys4Vp2WEvrvEZgO26X2vf5YBm5ilGYWlIep09r0YKK5laZYweICh_6jVIHrg-5glQNJLMeR7RVpPOqomXxc_4VSmFWI0kfBfTx1WIlM2udbEhNX3x348Hz_rLNJkjv3KVNDgKiqSpGgMdE1M8QE_DGp6MqlMajIIfXzGKYUXBJ4oHXzLjW3f4L88ARwuJC9TyG-iAAAAAElFTkSuQmCC.png",
+   "snippet": "武豊騎手の得意コースを、芝中距離、京都、東京、差し脚質との相性から整理。人気時に信頼する条件と評価を下げる場面をまとめます。",
+   "about_this_result": {
+    "source": {
+     "description": "武豊騎手の得意コースを、芝中距離、京都、東京、差し脚質との相性から整理。人気時に信頼する条件と評価を下げる場面をまとめます。",
+     "source_info_link": "https://uma-free.com/jockeys/yutaka-take",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAwFBMVEX____s7P_c3f_Bwf94ev87Pv85O__Cw_9ISv8-QP9FR_o-Qt9OUP9MTv9_gP9KTP8mL6YSIXgqMbUYI6AIGnNER_Bsbv9BRP9NT_8AF3g4QIg0OdING5CmqcVbYZo9QeOEhf_S0-MAAHywss5AR4wAAHSKjbjp6vEACoLb3Ol8gLEAE34mLbduc6QUIobz9PijpcZRV5N0dv8wOI6Ul74AAIc4QJHAwtgAEpEqMcTn5_8aI64OG6EgKolma6BDR-s21n_AAAABdElEQVR4AY2RBXbDMBAFv0mWG204scLoOGQs8_1v1U2jMs7Tw9Ey_o1l29b3xnE94fFznS_Kl8FJRREpkoH0P7qqqKl6o6mo1e5QTVTfu25IpHvoD4aj8UQThV28MmWnBmPM5vPFsqOJ7fS1FcGuGa0Qrzfb3V4TIxwjwxqpVhKnyHIAyVCxrEkTGJDaj5EkOFIMNNvgGFpK6kRYnOLA2QybuWIrSxwQHJhjHuMAV8bonCV5YCxBep7NLvAKzs5ZCguA7enJEjlHXL7a1ZUmzz7K6zOc5UAUv9pkr5_ljVC3C6zOOHI-O6o4ys4Vp2WEvrvEZgO26X2vf5YBm5ilGYWlIep09r0YKK5laZYweICh_6jVIHrg-5glQNJLMeR7RVpPOqomXxc_4VSmFWI0kfBfTx1WIlM2udbEhNX3x348Hz_rLNJkjv3KVNDgKiqSpGgMdE1M8QE_DGp6MqlMajIIfXzGKYUXBJ4oHXzLjW3f4L88ARwuJC9TyG-iAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CihodHRwczovL3VtYS1mcmVlLmNvbS9qb2NrZXlzL3l1dGFrYS10YWtlEgQaAggAGo0DEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOkCCAgQABgAIAAqDQoG5q2m6LGKFYgflEAqFQoG5b6X5oSPFd1lhEAaBuiLpuaJiyoQCgnjgrPjg7zjgrkVp4eOQDIoaHR0cHM6Ly91bWEtZnJlZS5jb20vam9ja2V5cy95dXRha2EtdGFrZTpAPGI-5q2m6LGKPC9iPuOBrjxiPuW-l-aEj-OCs-ODvOOCuTwvYj7jgajoqZXkvqHmnZDmlpkgLSBVTUEtRlJFRUK6AeatpuixiumojuaJi-OBruW-l-aEj-OCs-ODvOOCueOCkuOAgeiKneS4rei3nembouOAgeS6rOmDveOAgeadseS6rOOAgeW3ruOBl-iEmuizquOBqOOBruebuOaAp-OBi-OCieaVtOeQhuOAguS6uuawl-aZguOBq-S_oemgvOOBmeOCi-adoeS7tuOBqOipleS-oeOCkuS4i-OBkuOCi-WgtOmdouOCkuOBvuOBqOOCgeOBvuOBmeOAgiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CihodHRwczovL3VtYS1mcmVlLmNvbS9qb2NrZXlzL3l1dGFrYS10YWtlEgQaAggAGo0DEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOkCCAgQABgAIAAqDQoG5q2m6LGKFYgflEAqFQoG5b6X5oSPFd1lhEAaBuiLpuaJiyoQCgnjgrPjg7zjgrkVp4eOQDIoaHR0cHM6Ly91bWEtZnJlZS5jb20vam9ja2V5cy95dXRha2EtdGFrZTpAPGI-5q2m6LGKPC9iPuOBrjxiPuW-l-aEj-OCs-ODvOOCuTwvYj7jgajoqZXkvqHmnZDmlpkgLSBVTUEtRlJFRUK6AeatpuixiumojuaJi-OBruW-l-aEj-OCs-ODvOOCueOCkuOAgeiKneS4rei3nembouOAgeS6rOmDveOAgeadseS6rOOAgeW3ruOBl-iEmuizquOBqOOBruebuOaAp-OBi-OCieaVtOeQhuOAguS6uuawl-aZguOBq-S_oemgvOOBmeOCi-adoeS7tuOBqOipleS-oeOCkuS4i-OBkuOCi-WgtOmdouOCkuOBvuOBqOOCgeOBvuOBmeOAgiICEAFIAFgAaAA",
+   "source": "UMA-FREE"
+  },
+  {
+   "position": 5,
+   "title": "【回収率124%】武豊×函館競馬の完全攻略｜データで判明した狙い目コースと避けるべき罠",
+   "link": "https://note.com/cesil_keiba/n/n89b10a317a9b",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://note.com/cesil_keiba/n/n89b10a317a9b&sa=U&ved=2ahUKEwipxNyjs8SYAxV8I0QIHeKfByEQFnoECGIQAQ&usg=AOvVaw0Bm_jYhlSjXGcrVEVnsUab",
+   "displayed_link": "1 年前",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR-8w5QLlghTWodH19KTfsG4PlGkIzbVKv-LphKDEl&usqp=CAE&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+   "snippet": "【函館競馬】コース別・成績完全分析 · ①函館ダート｜回収率58%で割高注意 · ②函館芝1200m｜回収率124%の狙い目コース · ③函館芝2000m｜回収率132%の激 ...",
+   "about_this_result": {
+    "source": {
+     "description": "【函館競馬】コース別・成績完全分析 · ①函館ダート｜回収率58%で割高注意 · ②函館芝1200m｜回収率124%の狙い目コース · ③函館芝2000m｜回収率132%の激 ...",
+     "source_info_link": "https://note.com/cesil_keiba/n/n89b10a317a9b",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CixodHRwczovL25vdGUuY29tL2Nlc2lsX2tlaWJhL24vbjg5YjEwYTMxN2E5YhIEGgIIABqOBBIAGgIIASIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOgDCAgQABgAIAAqDQoG5q2m6LGKFaf_fEAqFQoG5b6X5oSPFRaS-z4aBuiLpuaJiyoQCgnjgrPjg7zjgrkVUnnCPzIsaHR0cHM6Ly9ub3RlLmNvbS9jZXNpbF9rZWliYS9uL244OWIxMGEzMTdhOWI6jQHjgJDlm57lj47njocxMjQl44CRPGI-5q2m6LGKPC9iPsOX5Ye96aSo56u26aas44Gu5a6M5YWo5pS755Wl772c44OH44O844K_44Gn5Yik5piO44GX44Gf54uZ44GE55uuPGI-44Kz44O844K5PC9iPuOBqOmBv-OBkeOCi-OBueOBjee9oCAtIG5vdGVC5wHjgJDlh73ppKjnq7bppqzjgJHjgrPjg7zjgrnliKXjg7vmiJDnuL7lrozlhajliIbmnpAgJm1pZGRvdDsg4pGg5Ye96aSo44OA44O844OI772c5Zue5Y-O546HNTgl44Gn5Ymy6auY5rOo5oSPICZtaWRkb3Q7IOKRoeWHvemkqOiKnTEyMDBt772c5Zue5Y-O546HMTI0JeOBrueLmeOBhOebruOCs-ODvOOCuSAmbWlkZG90OyDikaLlh73ppKjoip0yMDAwbe-9nOWbnuWPjueOhzEzMiXjga7mv4AmbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CixodHRwczovL25vdGUuY29tL2Nlc2lsX2tlaWJhL24vbjg5YjEwYTMxN2E5YhIEGgIIABqOBBIAGgIIASIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOgDCAgQABgAIAAqDQoG5q2m6LGKFaf_fEAqFQoG5b6X5oSPFRaS-z4aBuiLpuaJiyoQCgnjgrPjg7zjgrkVUnnCPzIsaHR0cHM6Ly9ub3RlLmNvbS9jZXNpbF9rZWliYS9uL244OWIxMGEzMTdhOWI6jQHjgJDlm57lj47njocxMjQl44CRPGI-5q2m6LGKPC9iPsOX5Ye96aSo56u26aas44Gu5a6M5YWo5pS755Wl772c44OH44O844K_44Gn5Yik5piO44GX44Gf54uZ44GE55uuPGI-44Kz44O844K5PC9iPuOBqOmBv-OBkeOCi-OBueOBjee9oCAtIG5vdGVC5wHjgJDlh73ppKjnq7bppqzjgJHjgrPjg7zjgrnliKXjg7vmiJDnuL7lrozlhajliIbmnpAgJm1pZGRvdDsg4pGg5Ye96aSo44OA44O844OI772c5Zue5Y-O546HNTgl44Gn5Ymy6auY5rOo5oSPICZtaWRkb3Q7IOKRoeWHvemkqOiKnTEyMDBt772c5Zue5Y-O546HMTI0JeOBrueLmeOBhOebruOCs-ODvOOCuSAmbWlkZG90OyDikaLlh73ppKjoip0yMDAwbe-9nOWbnuWPjueOhzEzMiXjga7mv4AmbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "note · セシル@競馬中穴単勝派"
+  },
+  {
+   "position": 6,
+   "title": "騎手 武豊 - うまコラ - はてなブログ",
+   "link": "https://yuujiikeiba.hatenablog.com/entry/2019/06/27/110417",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://yuujiikeiba.hatenablog.com/entry/2019/06/27/110417&sa=U&ved=2ahUKEwipxNyjs8SYAxV8I0QIHeKfByEQFnoECFQQAQ&usg=AOvVaw0uy7l8jsSxE2HHSoo8fPr2",
+   "displayed_link": "https://yuujiikeiba.hatenablog.com",
+   "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3NTc3Nzc1Kzc3NzUtNzc1NTcrLSstNSs3Kys1NTUtLTUrKys1OCs3Ky0rKysrKys3K__AABEIABwAHAMBIgACEQEDEQH_xAAZAAEBAAMBAAAAAAAAAAAAAAAGBQMEBwL_xAApEAACAQIEBQMFAAAAAAAAAAABAgMEEQAFIUEGEjFRgRMiYRRCkaHB_8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIDAP_EABkRAAMBAQEAAAAAAAAAAAAAAAABAhExIf_aAAwDAQACEQMRAD8AzTcMzZiA-YV1RUybg2WO3YINBtr1064nVMOa5XBJQ1c_rUb2ETPqym40v2t3x0IzU9LHeVgPjc-MEeKK1MzeERo0cCMyiUWYF7XsfAONSSEnusguxFO6-5QunKV3J7313wooZpYKSGJZXQIi6KSNr_3A6Z5ecRSNorWAx6m4izGlnmiNIsiiRuQ3t7b6frASbGusQwyyf62mDSe7mFzfXEuqyPMIpJHhkjqIy5dY3PJyn57_AJHXocaXBlRKYWQsbIdMJq2d44CwIJtvgFcVIKU2UTQ1dFA3MfWkCsGIJX502sDhlVZFTTTFygBO1saeSALw_XZyQGrBFKVZhcJy3tYeMT8v4nzCOlVHEUxH3yglvJB1xScXSFe8P__Z.jpg",
+   "date": "2019/06/27",
+   "snippet": "武豊 得意コース(30回以上騎乗) ... 騎乗数は少なく、出走頭数が少なくなりがちながらも京都芝2400、阪神芝2200での強さはかなりのもの。 京都ダート1200 ...",
+   "about_this_result": {
+    "source": {
+     "description": "武豊 得意コース(30回以上騎乗) ...",
+     "source_info_link": "https://yuujiikeiba.hatenablog.com/entry/2019/06/27/110417",
+     "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3NTc3Nzc1Kzc3NzUtNzc1NTcrLSstNSs3Kys1NTUtLTUrKys1OCs3Ky0rKysrKys3K__AABEIABwAHAMBIgACEQEDEQH_xAAZAAEBAAMBAAAAAAAAAAAAAAAGBQMEBwL_xAApEAACAQIEBQMFAAAAAAAAAAABAgMEEQAFIUEGEjFRgRMiYRRCkaHB_8QAFwEAAwEAAAAAAAAAAAAAAAAAAQIDAP_EABkRAAMBAQEAAAAAAAAAAAAAAAABAhExIf_aAAwDAQACEQMRAD8AzTcMzZiA-YV1RUybg2WO3YINBtr1064nVMOa5XBJQ1c_rUb2ETPqym40v2t3x0IzU9LHeVgPjc-MEeKK1MzeERo0cCMyiUWYF7XsfAONSSEnusguxFO6-5QunKV3J7313wooZpYKSGJZXQIi6KSNr_3A6Z5ecRSNorWAx6m4izGlnmiNIsiiRuQ3t7b6frASbGusQwyyf62mDSe7mFzfXEuqyPMIpJHhkjqIy5dY3PJyn57_AJHXocaXBlRKYWQsbIdMJq2d44CwIJtvgFcVIKU2UTQ1dFA3MfWkCsGIJX502sDhlVZFTTTFygBO1saeSALw_XZyQGrBFKVZhcJy3tYeMT8v4nzCOlVHEUxH3yglvJB1xScXSFe8P__Z.jpg"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjpodHRwczovL3l1dWppaWtlaWJhLmhhdGVuYWJsb2cuY29tL2VudHJ5LzIwMTkvMDYvMjcvMTEwNDE3EgQaAggAGrEDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQI0DCAgQABgAIAAqDQoG5q2m6LGKFcVvkEAqFQoG5b6X5oSPFTw9pD8aBuiLpuaJiyoQCgnjgrPjg7zjgrkV6EVrPzI6aHR0cHM6Ly95dXVqaWlrZWliYS5oYXRlbmFibG9nLmNvbS9lbnRyeS8yMDE5LzA2LzI3LzExMDQxNzo46aiO5omLIDxiPuatpuixijwvYj4gLSDjgYbjgb7jgrPjg6kgLSDjga_jgabjgarjg5bjg63jgrBC1AHmrabosYog5b6X5oSP44Kz44O844K5KDMw5Zue5Lul5LiK6aiO5LmXKSAuLi4g6aiO5LmX5pWw44Gv5bCR44Gq44GP44CB5Ye66LWw6aCt5pWw44GM5bCR44Gq44GP44Gq44KK44GM44Gh44Gq44GM44KJ44KC5Lqs6YO96IqdMjQwMOOAgemYquelnuiKnTIyMDDjgafjga7lvLfjgZXjga_jgYvjgarjgorjga7jgoLjga7jgIIg5Lqs6YO944OA44O844OIMTIwMCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjpodHRwczovL3l1dWppaWtlaWJhLmhhdGVuYWJsb2cuY29tL2VudHJ5LzIwMTkvMDYvMjcvMTEwNDE3EgQaAggAGrEDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQI0DCAgQABgAIAAqDQoG5q2m6LGKFcVvkEAqFQoG5b6X5oSPFTw9pD8aBuiLpuaJiyoQCgnjgrPjg7zjgrkV6EVrPzI6aHR0cHM6Ly95dXVqaWlrZWliYS5oYXRlbmFibG9nLmNvbS9lbnRyeS8yMDE5LzA2LzI3LzExMDQxNzo46aiO5omLIDxiPuatpuixijwvYj4gLSDjgYbjgb7jgrPjg6kgLSDjga_jgabjgarjg5bjg63jgrBC1AHmrabosYog5b6X5oSP44Kz44O844K5KDMw5Zue5Lul5LiK6aiO5LmXKSAuLi4g6aiO5LmX5pWw44Gv5bCR44Gq44GP44CB5Ye66LWw6aCt5pWw44GM5bCR44Gq44GP44Gq44KK44GM44Gh44Gq44GM44KJ44KC5Lqs6YO96IqdMjQwMOOAgemYquelnuiKnTIyMDDjgafjga7lvLfjgZXjga_jgYvjgarjgorjga7jgoLjga7jgIIg5Lqs6YO944OA44O844OIMTIwMCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "はてなブログ"
+  },
+  {
+   "position": 7,
+   "title": "武 豊の騎手情報",
+   "link": "https://www.keibalab.jp/db/jockey/00666/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/jockey/00666/&sa=U&ved=2ahUKEwipxNyjs8SYAxV8I0QIHeKfByEQFnoECE8QAQ&usg=AOvVaw352aXrdp4WStiDuGzTF-q1",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b18472c2f42f26af6ee102d/images/JuG0Ykacno-SinVJ4zRxrr5MOVOaFiXgd5TbCAx2R9Y.png",
+   "snippet": "武豊 たけ ゆたか · 阪神ダ1800m · 函館芝1200m · 阪神ダ1400m · 軽斤量◎ · 小型馬◎ · 少頭数◎ ...",
+   "about_this_result": {
+    "source": {
+     "description": "武豊 たけ ゆたか · 阪神ダ1800m · 函館芝1200m · 阪神ダ1400m · 軽斤量◎ · 小型馬◎ · 少頭数◎ ...",
+     "source_info_link": "https://www.keibalab.jp/db/jockey/00666/",
+     "icon": "https://serpapi.com/searches/6b18472c2f42f26af6ee102d/images/JuG0Ykacno-SinVJ4zRxrkJyCNZBWi9riVBQoSWsdtDq-f3njqjTJ9xf49GhtL2V.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CihodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9qb2NrZXkvMDA2NjYvEgQaAggAGusCEgIIARoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAxQIICBAAGAAgACoNCgbmrabosYoVGS0ePyoVCgblvpfmhI8VHUUCPxoG6Ium5omLKhAKCeOCs-ODvOOCuRUgfs89MihodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9qb2NrZXkvMDA2NjYvOiXmraYg6LGK44Gu6aiO5omL5oOF5aCxIC0g56u26aas44Op44OcQrEB5q2m6LGKIOOBn-OBkSDjgobjgZ_jgYsgJm1pZGRvdDsgPGI-6Ziq56We44OAMTgwMG08L2I-ICZtaWRkb3Q7IOWHvemkqOiKnTEyMDBtICZtaWRkb3Q7IOmYquelnuODgDE0MDBtICZtaWRkb3Q7IOi7veaWpOmHj-KXjiAmbWlkZG90OyDlsI_lnovppqzil44gJm1pZGRvdDsg5bCR6aCt5pWw4peOJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CihodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9qb2NrZXkvMDA2NjYvEgQaAggAGusCEgIIARoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAxQIICBAAGAAgACoNCgbmrabosYoVGS0ePyoVCgblvpfmhI8VHUUCPxoG6Ium5omLKhAKCeOCs-ODvOOCuRUgfs89MihodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9qb2NrZXkvMDA2NjYvOiXmraYg6LGK44Gu6aiO5omL5oOF5aCxIC0g56u26aas44Op44OcQrEB5q2m6LGKIOOBn-OBkSDjgobjgZ_jgYsgJm1pZGRvdDsgPGI-6Ziq56We44OAMTgwMG08L2I-ICZtaWRkb3Q7IOWHvemkqOiKnTEyMDBtICZtaWRkb3Q7IOmYquelnuODgDE0MDBtICZtaWRkb3Q7IOi7veaWpOmHj-KXjiAmbWlkZG90OyDlsI_lnovppqzil44gJm1pZGRvdDsg5bCR6aCt5pWw4peOJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "競馬ラボ"
+  },
+  {
+   "position": 8,
+   "title": "【武 豊】（騎手の特徴と狙い）",
+   "link": "https://www.hide-s.com/uma/take_y/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.hide-s.com/uma/take_y/&sa=U&ved=2ahUKEwipxNyjs8SYAxV8I0QIHeKfByEQFnoECFAQAQ&usg=AOvVaw3a0iiBxuGCh_GLSLZe8mdP",
+   "displayed_link": "https://www.hide-s.com",
+   "snippet": "特に逃げの手に出たときは他の騎手が競る事はまずないので、自分のペースで逃げることが出来る（豊の逃げ）のが狙い目の特徴の一つ。元々逃げ馬に乗ったときはもちろん、他 ...",
+   "about_this_result": {
+    "source": {
+     "description": "特に逃げの手に出たときは他の騎手が競る事はまずないので、自分のペースで逃げることが出来る（豊の逃げ）のが狙い目の特徴の一つ。元々逃げ馬に乗ったときはもちろん、他 ...",
+     "source_info_link": "https://www.hide-s.com/uma/take_y/"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CiJodHRwczovL3d3dy5oaWRlLXMuY29tL3VtYS90YWtlX3kvEgQaAggAGswDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQKgDCAgQABgAIAAqDQoG5q2m6LGKFR_JaT4qFQoG5b6X5oSPFUdx5jwaBuiLpuaJiyoQCgnjgrPjg7zjgrkVt3SoPjIiaHR0cHM6Ly93d3cuaGlkZS1zLmNvbS91bWEvdGFrZV95LzpG44CQ5q2mIOixiuOAke-8iOmojuaJi-OBrueJueW-tOOBqOeLmeOBhO-8iSAtIOWLneOBoee1hOWcqOexjeaWueazle-8gUL5AeeJueOBq-mAg-OBkuOBruaJi-OBq-WHuuOBn-OBqOOBjeOBr-S7luOBrumojuaJi-OBjOertuOCi-S6i-OBr-OBvuOBmuOBquOBhOOBruOBp-OAgeiHquWIhuOBruODmuODvOOCueOBp-mAg-OBkuOCi-OBk-OBqOOBjOWHuuadpeOCi--8iOixiuOBrumAg-OBku-8ieOBruOBjOeLmeOBhOebruOBrueJueW-tOOBruS4gOOBpOOAguWFg-OAhemAg-OBkummrOOBq-S5l-OBo-OBn-OBqOOBjeOBr-OCguOBoeOCjeOCk-OAgeS7liZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CiJodHRwczovL3d3dy5oaWRlLXMuY29tL3VtYS90YWtlX3kvEgQaAggAGswDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQKgDCAgQABgAIAAqDQoG5q2m6LGKFR_JaT4qFQoG5b6X5oSPFUdx5jwaBuiLpuaJiyoQCgnjgrPjg7zjgrkVt3SoPjIiaHR0cHM6Ly93d3cuaGlkZS1zLmNvbS91bWEvdGFrZV95LzpG44CQ5q2mIOixiuOAke-8iOmojuaJi-OBrueJueW-tOOBqOeLmeOBhO-8iSAtIOWLneOBoee1hOWcqOexjeaWueazle-8gUL5AeeJueOBq-mAg-OBkuOBruaJi-OBq-WHuuOBn-OBqOOBjeOBr-S7luOBrumojuaJi-OBjOertuOCi-S6i-OBr-OBvuOBmuOBquOBhOOBruOBp-OAgeiHquWIhuOBruODmuODvOOCueOBp-mAg-OBkuOCi-OBk-OBqOOBjOWHuuadpeOCi--8iOixiuOBrumAg-OBku-8ieOBruOBjOeLmeOBhOebruOBrueJueW-tOOBruS4gOOBpOOAguWFg-OAhemAg-OBkummrOOBq-S5l-OBo-OBn-OBqOOBjeOBr-OCguOBoeOCjeOCk-OAgeS7liZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "勝ち組在籍方法！"
+  }
+ ],
+ "related_questions": [
+  {
+   "question": "武豊の得意競馬場はどこですか?",
+   "type": "ai_overview",
+   "page_token": "IlC-3HicHdBdboIwAADg7BY7wZ4WpSgsMzGLOMAxfrS0VPpiSkGRFiFABHncWfa0w-wAO82W3eDL9_Epzxfxc0fzrqvbxXTa9_3kVFUnmU14NSnqKWtvFz7lTMqEcbHQn3TwcuRLs-2NddUbOwzNWKYyLuuGl90GqY5LR1kR6WMMpOebeRyN6W2v-pAS8-aNNICjceUk1hIxBwzTc4as1gc5jRVQRbaj0zHfhqMcEmUIkALXvtm9xXs4y4QyJqLW0xIa5BIRLCj1IuqyAsIMpXbyKiO_cBA0hy2xzRsp0ibYWy2x2_lO0a4Y-yojlpuRAXOwCi1F6WMgc5doEklDh2q3C6OVws9AMmw59tkxQnPeQ5RaSAUh3tRHD4uB7C2NCF-LkOEG2Hn_c4878Awfjvy6nD38jy0Px7Jb1E11-uJNxrosPbDuW9zbj79CSn-n",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=IlC-3HicHdBdboIwAADg7BY7wZ4WpSgsMzGLOMAxfrS0VPpiSkGRFiFABHncWfa0w-wAO82W3eDL9_Epzxfxc0fzrqvbxXTa9_3kVFUnmU14NSnqKWtvFz7lTMqEcbHQn3TwcuRLs-2NddUbOwzNWKYyLuuGl90GqY5LR1kR6WMMpOebeRyN6W2v-pAS8-aNNICjceUk1hIxBwzTc4as1gc5jRVQRbaj0zHfhqMcEmUIkALXvtm9xXs4y4QyJqLW0xIa5BIRLCj1IuqyAsIMpXbyKiO_cBA0hy2xzRsp0ibYWy2x2_lO0a4Y-yojlpuRAXOwCi1F6WMgc5doEklDh2q3C6OVws9AMmw59tkxQnPeQ5RaSAUh3tRHD4uB7C2NCF-LkOEG2Hn_c4878Awfjvy6nD38jy0Px7Jb1E11-uJNxrosPbDuW9zbj79CSn-n",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdrWkxZUzFTZEcxNGJsVXhOMEoxWW5WNVltcDFiakJGT1U1clVHUlVaSGxMYldsNU9WRjZOazlNVXpVMk5HUnJWazFITjI5UVEwWnpablZaTmxCSFJIWlZRbVl0YmpCdVNWTm1kMDQ1VDA5eWNUVkJaMFUzUzBKamR4SVhUVEJqV1dFdGJtVk9VSHBIYTFCSlVEUnlMV1ZwUVVrYUlrRklUakJGTjBWYVp6TnZTVkozYTBnMFYyeHJWMUZDVHpjMU5tdHdaV1JvYzBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZm1yYWJvc1lvZzViNlg1b1NQSU9PQ3MtT0R2T09DdVJBSWZYcnJaajQiLCJxdWVzdGlvbiI6IuatpuixiuOBruW+l+aEj+ertummrOWgtOOBr+OBqeOBk+OBp+OBmeOBiz8iLCJsayI6Ikdoam1yYWJvc1lvZzViNlg1b1NQSU9lcnR1bW1yQ0Rsb0xRIiwiYnMiOiJjMTNQendzQlFSVEE4VnpuNUNCcHBDYTVPZkVQN0ZsdWJ2NmJmZE02c09JZ3lVRnhzRmlfVWhKcF9UTnZkdkJmZUhtck5yYzN6YWZ2bXhFTlViWDc0SFhxSVJ6aXg4UjZ3LWYyOGc1MjhmeU1jRVRZSUl3UVZnaFRCTi1wUzFsZ3JoZ3Ixb3E0YUlrYW44anpMVUw0WGc5czE2ZTRuUzNNX1VKTkU0MVR3WklzSmdtV3Z5NXowUlkxM3ZmcjlNM1ZmWTVENjg0UXZMaXpSTjJuT0lKRzdYOVhINTE2UlphVFI2YVpJcWNZS3BLaS1aOC0wR0J1RTVyamFQVDl2SWN3Uk4xTlBUY3ZjMG1hc1dLZHpYd0EiLCJpZCI6ImZjX00wY1lhLW5lTlB6R2tQSVA0ci1laUFJXzUifQ==",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdrWkxZUzFTZEcxNGJsVXhOMEoxWW5WNVltcDFiakJGT1U1clVHUlVaSGxMYldsNU9WRjZOazlNVXpVMk5HUnJWazFITjI5UVEwWnpablZaTmxCSFJIWlZRbVl0YmpCdVNWTm1kMDQ1VDA5eWNUVkJaMFUzUzBKamR4SVhUVEJqV1dFdGJtVk9VSHBIYTFCSlVEUnlMV1ZwUVVrYUlrRklUakJGTjBWYVp6TnZTVkozYTBnMFYyeHJWMUZDVHpjMU5tdHdaV1JvYzBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZm1yYWJvc1lvZzViNlg1b1NQSU9PQ3MtT0R2T09DdVJBSWZYcnJaajQiLCJxdWVzdGlvbiI6IuatpuixiuOBruW%2Bl%2BaEj%2BertummrOWgtOOBr%2BOBqeOBk%2BOBp%2BOBmeOBiz8iLCJsayI6Ikdoam1yYWJvc1lvZzViNlg1b1NQSU9lcnR1bW1yQ0Rsb0xRIiwiYnMiOiJjMTNQendzQlFSVEE4VnpuNUNCcHBDYTVPZkVQN0ZsdWJ2NmJmZE02c09JZ3lVRnhzRmlfVWhKcF9UTnZkdkJmZUhtck5yYzN6YWZ2bXhFTlViWDc0SFhxSVJ6aXg4UjZ3LWYyOGc1MjhmeU1jRVRZSUl3UVZnaFRCTi1wUzFsZ3JoZ3Ixb3E0YUlrYW44anpMVUw0WGc5czE2ZTRuUzNNX1VKTkU0MVR3WklzSmdtV3Z5NXowUlkxM3ZmcjlNM1ZmWTVENjg0UXZMaXpSTjJuT0lKRzdYOVhINTE2UlphVFI2YVpJcWNZS3BLaS1aOC0wR0J1RTVyamFQVDl2SWN3Uk4xTlBUY3ZjMG1hc1dLZHpYd0EiLCJpZCI6ImZjX00wY1lhLW5lTlB6R2tQSVA0ci1laUFJXzUifQ%3D%3D"
+  },
+  {
+   "question": "競馬で得意な騎手の条件は何ですか?",
+   "type": "ai_overview",
+   "page_token": "UFWzVnicHdBLboJAGADg9BY9gatGXmKjiWlEBpQWKgPMABszDC_Lj5BKHGXZs3TVw_QAPU2bHuH7Pj7heGp-7tJ6GPrzUpKEENOq6yooprybvvUSO99OXOIMIGO8Wc4f58pTyVfoLIxNJww_wiiBHGijyJldd4TgPRsBhaZjeipxYwXPXRunGNa61zoejh3TpdcjUwF5ZhpkMq7TqJplYzNy4qt0mw7-CetsNFg8kn2u5cgj9SWhJM7IAhEEKh-r0SXRjTWLINFwGW2dtjArpaBAWVvTUEVXrOyUJK6fM9N7xW0eebZl0kbIjJ5FZOubECWBJcsiUaB-oTqEYMyxOvgBWcv8qACLLMc-OkaAZgKHuZWH6yFqdJeD0aYyjH9eg7WA3JiQXNvpHunxpOSXlTb5H1sdynZY9u9d9cXfCzYU-YEN3829_fALqrl-6w",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=UFWzVnicHdBLboJAGADg9BY9gatGXmKjiWlEBpQWKgPMABszDC_Lj5BKHGXZs3TVw_QAPU2bHuH7Pj7heGp-7tJ6GPrzUpKEENOq6yooprybvvUSO99OXOIMIGO8Wc4f58pTyVfoLIxNJww_wiiBHGijyJldd4TgPRsBhaZjeipxYwXPXRunGNa61zoejh3TpdcjUwF5ZhpkMq7TqJplYzNy4qt0mw7-CetsNFg8kn2u5cgj9SWhJM7IAhEEKh-r0SXRjTWLINFwGW2dtjArpaBAWVvTUEVXrOyUJK6fM9N7xW0eebZl0kbIjJ5FZOubECWBJcsiUaB-oTqEYMyxOvgBWcv8qACLLMc-OkaAZgKHuZWH6yFqdJeD0aYyjH9eg7WA3JiQXNvpHunxpOSXlTb5H1sdynZY9u9d9cXfCzYU-YEN3829_fALqrl-6w",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdrWkxZUzFTZEcxNGJsVXhOMEoxWW5WNVltcDFiakJGT1U1clVHUlVaSGxMYldsNU9WRjZOazlNVXpVMk5HUnJWazFITjI5UVEwWnpablZaTmxCSFJIWlZRbVl0YmpCdVNWTm1kMDQ1VDA5eWNUVkJaMFUzUzBKamR4SVhUVEJqV1dFdGJtVk9VSHBIYTFCSlVEUnlMV1ZwUVVrYUlrRklUakJGTjBWYVp6TnZTVkozYTBnMFYyeHJWMUZDVHpjMU5tdHdaV1JvYzBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZm1yYWJvc1lvZzViNlg1b1NQSU9PQ3MtT0R2T09DdVJBSWZYcnJaajQiLCJxdWVzdGlvbiI6IuertummrOOBp+W+l+aEj+OBqumojuaJi+OBruadoeS7tuOBr+S9leOBp+OBmeOBiz8iLCJsayI6Ikdodm5xN2JwcHF3ZzZhaU81b21MSU9XLWwtYUVqeURtbmFIa3U3WSIsImJzIjoiYzEzUHp3c0JRUlRBOFZ6bjVDQnBwQ2E1T2ZFUDdGbHVidjZiZmRNNnNPSWd5VUZ4c0ZpX1VoSnBfVE52ZHZCZmVIbXJOcmMzemFmdm14RU5VYlg3NEhYcUlSeml4OFI2dy1mMjhnNTI4ZnlNY0VUWUlJd1FWZ2hUQk4tcFMxbGdyaGdyMW9xNGFJa2FuOGp6TFVMNFhnOXMxNmU0blMzTV9VSk5FNDFUd1pJc0pnbVd2eTV6MFJZMTN2ZnI5TTNWZlk1RDY4NFF2TGl6Uk4ybk9JSkc3WDlYSDUxNlJaYVRSNmFaSXFjWUtwS2ktWjgtMEdCdUU1cmphUFQ5dkljd1JOMU5QVGN2YzBtYXNXS2R6WHdBIiwiaWQiOiJmY19NMGNZYS1uZU5QekdrUElQNHItZWlBSV81In0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdrWkxZUzFTZEcxNGJsVXhOMEoxWW5WNVltcDFiakJGT1U1clVHUlVaSGxMYldsNU9WRjZOazlNVXpVMk5HUnJWazFITjI5UVEwWnpablZaTmxCSFJIWlZRbVl0YmpCdVNWTm1kMDQ1VDA5eWNUVkJaMFUzUzBKamR4SVhUVEJqV1dFdGJtVk9VSHBIYTFCSlVEUnlMV1ZwUVVrYUlrRklUakJGTjBWYVp6TnZTVkozYTBnMFYyeHJWMUZDVHpjMU5tdHdaV1JvYzBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZm1yYWJvc1lvZzViNlg1b1NQSU9PQ3MtT0R2T09DdVJBSWZYcnJaajQiLCJxdWVzdGlvbiI6IuertummrOOBp%2BW%2Bl%2BaEj%2BOBqumojuaJi%2BOBruadoeS7tuOBr%2BS9leOBp%2BOBmeOBiz8iLCJsayI6Ikdodm5xN2JwcHF3ZzZhaU81b21MSU9XLWwtYUVqeURtbmFIa3U3WSIsImJzIjoiYzEzUHp3c0JRUlRBOFZ6bjVDQnBwQ2E1T2ZFUDdGbHVidjZiZmRNNnNPSWd5VUZ4c0ZpX1VoSnBfVE52ZHZCZmVIbXJOcmMzemFmdm14RU5VYlg3NEhYcUlSeml4OFI2dy1mMjhnNTI4ZnlNY0VUWUlJd1FWZ2hUQk4tcFMxbGdyaGdyMW9xNGFJa2FuOGp6TFVMNFhnOXMxNmU0blMzTV9VSk5FNDFUd1pJc0pnbVd2eTV6MFJZMTN2ZnI5TTNWZlk1RDY4NFF2TGl6Uk4ybk9JSkc3WDlYSDUxNlJaYVRSNmFaSXFjWUtwS2ktWjgtMEdCdUU1cmphUFQ5dkljd1JOMU5QVGN2YzBtYXNXS2R6WHdBIiwiaWQiOiJmY19NMGNZYS1uZU5QekdrUElQNHItZWlBSV81In0%3D"
+  },
+  {
+   "question": "武豊騎手が一番思い入れのある馬は?",
+   "type": "ai_overview",
+   "page_token": "ul5jc3icHZBNctowGECnt-gJsuqAfwJJmGE6cS05mNrUP5KxNhkhGQT6_BOj1IZlz9JVD9MD9DRlsn7z3uL9-g3HRv_7NCpjuvNiOh2GYXJo2wNUE9FOTt2Uny-NmAoOsONCL-YPc_vrXizR-8r79rbyEpKiEiSUW-ptfHyf-vSH3Ko-spQlXLbmhLY76t2YdBL6eM0Be5EDI2_0pahtTmo1UE3z0hpD5rImewmBOOAINFylNmtBn3KZq1EUyX0JCjI3ptzH6xTTnEA4J_bzrEBmk22VLjS2RD0YqjFOHWXt3DhPNLnsHHsWO7NA1uY7t0aogq6jlr5kJ7opHdrmJ6_nfnjO4XGIG8nYTUdKxlEQszKz3xmZJZWWPUGQxC8rwwrwsrQ9JkRtIkTcLMC3RhrIox2U19BECCMeQBFhzOJgrCOfjiS524ufS_fu4-fydV-bRde3hz-ir7ip5Cs3f_Xn4Mt_fuyKFg",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ul5jc3icHZBNctowGECnt-gJsuqAfwJJmGE6cS05mNrUP5KxNhkhGQT6_BOj1IZlz9JVD9MD9DRlsn7z3uL9-g3HRv_7NCpjuvNiOh2GYXJo2wNUE9FOTt2Uny-NmAoOsONCL-YPc_vrXizR-8r79rbyEpKiEiSUW-ptfHyf-vSH3Ko-spQlXLbmhLY76t2YdBL6eM0Be5EDI2_0pahtTmo1UE3z0hpD5rImewmBOOAINFylNmtBn3KZq1EUyX0JCjI3ptzH6xTTnEA4J_bzrEBmk22VLjS2RD0YqjFOHWXt3DhPNLnsHHsWO7NA1uY7t0aogq6jlr5kJ7opHdrmJ6_nfnjO4XGIG8nYTUdKxlEQszKz3xmZJZWWPUGQxC8rwwrwsrQ9JkRtIkTcLMC3RhrIox2U19BECCMeQBFhzOJgrCOfjiS524ufS_fu4-fydV-bRde3hz-ir7ip5Cs3f_Xn4Mt_fuyKFg",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdrWkxZUzFTZEcxNGJsVXhOMEoxWW5WNVltcDFiakJGT1U1clVHUlVaSGxMYldsNU9WRjZOazlNVXpVMk5HUnJWazFITjI5UVEwWnpablZaTmxCSFJIWlZRbVl0YmpCdVNWTm1kMDQ1VDA5eWNUVkJaMFUzUzBKamR4SVhUVEJqV1dFdGJtVk9VSHBIYTFCSlVEUnlMV1ZwUVVrYUlrRklUakJGTjBWYVp6TnZTVkozYTBnMFYyeHJWMUZDVHpjMU5tdHdaV1JvYzBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZm1yYWJvc1lvZzViNlg1b1NQSU9PQ3MtT0R2T09DdVJBSWZYcnJaajQiLCJxdWVzdGlvbiI6IuatpuixiumojuaJi+OBjOS4gOeVquaAneOBhOWFpeOCjOOBruOBguOCi+mmrOOBrz8iLCJsayI6IkdpTG1yYWJvc1lvZzVvQ2Q0NEdFNVlXbDQ0S01JT09CcmlEamdZTGpnb3NnNmFhcyIsImJzIjoiYzEzUHp3c0JRUlRBOFZ6bjVDQnBwQ2E1T2ZFUDdGbHVidjZiZmRNNnNPSWd5VUZ4c0ZpX1VoSnBfVE52ZHZCZmVIbXJOcmMzemFmdm14RU5VYlg3NEhYcUlSeml4OFI2dy1mMjhnNTI4ZnlNY0VUWUlJd1FWZ2hUQk4tcFMxbGdyaGdyMW9xNGFJa2FuOGp6TFVMNFhnOXMxNmU0blMzTV9VSk5FNDFUd1pJc0pnbVd2eTV6MFJZMTN2ZnI5TTNWZlk1RDY4NFF2TGl6Uk4ybk9JSkc3WDlYSDUxNlJaYVRSNmFaSXFjWUtwS2ktWjgtMEdCdUU1cmphUFQ5dkljd1JOMU5QVGN2YzBtYXNXS2R6WHdBIiwiaWQiOiJmY19NMGNZYS1uZU5QekdrUElQNHItZWlBSV81In0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdrWkxZUzFTZEcxNGJsVXhOMEoxWW5WNVltcDFiakJGT1U1clVHUlVaSGxMYldsNU9WRjZOazlNVXpVMk5HUnJWazFITjI5UVEwWnpablZaTmxCSFJIWlZRbVl0YmpCdVNWTm1kMDQ1VDA5eWNUVkJaMFUzUzBKamR4SVhUVEJqV1dFdGJtVk9VSHBIYTFCSlVEUnlMV1ZwUVVrYUlrRklUakJGTjBWYVp6TnZTVkozYTBnMFYyeHJWMUZDVHpjMU5tdHdaV1JvYzBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZm1yYWJvc1lvZzViNlg1b1NQSU9PQ3MtT0R2T09DdVJBSWZYcnJaajQiLCJxdWVzdGlvbiI6IuatpuixiumojuaJi%2BOBjOS4gOeVquaAneOBhOWFpeOCjOOBruOBguOCi%2BmmrOOBrz8iLCJsayI6IkdpTG1yYWJvc1lvZzVvQ2Q0NEdFNVlXbDQ0S01JT09CcmlEamdZTGpnb3NnNmFhcyIsImJzIjoiYzEzUHp3c0JRUlRBOFZ6bjVDQnBwQ2E1T2ZFUDdGbHVidjZiZmRNNnNPSWd5VUZ4c0ZpX1VoSnBfVE52ZHZCZmVIbXJOcmMzemFmdm14RU5VYlg3NEhYcUlSeml4OFI2dy1mMjhnNTI4ZnlNY0VUWUlJd1FWZ2hUQk4tcFMxbGdyaGdyMW9xNGFJa2FuOGp6TFVMNFhnOXMxNmU0blMzTV9VSk5FNDFUd1pJc0pnbVd2eTV6MFJZMTN2ZnI5TTNWZlk1RDY4NFF2TGl6Uk4ybk9JSkc3WDlYSDUxNlJaYVRSNmFaSXFjWUtwS2ktWjgtMEdCdUU1cmphUFQ5dkljd1JOMU5QVGN2YzBtYXNXS2R6WHdBIiwiaWQiOiJmY19NMGNZYS1uZU5QekdrUElQNHItZWlBSV81In0%3D"
+  },
+  {
+   "question": "武豊騎手の騎乗手当はいくらですか?",
+   "type": "ai_overview",
+   "page_token": "ODrk7HicHdDNTsIwAADg-BY-AScDLX8KCTEO6MyE4jrasl5IaTc66NjCihsefRZPPowP4NNovH7H7-PTZqfjz40wzpXVuNOp67q9L4q9TdqqaB_KjqyuJ9VR0tqdVMfx8H4IH1M1mVe1Ny1qL6RkHlttYx7gJQvKCIglZ3qw-zOWV0AD9y5z1UiLGwHMNQLMi5neRNS4hJtY2AegkYE0H-GQjpbiWF13fuMIG8EVDV6XSFxpV_UY8i54LYIFFWnIxWUD0Yr5ZEi7tkgYWVE7ivkUZoJDvIHaKEpm_MROBJpUPuOM-fjC5vjAUQligKcCPEQIgDqG1iz4wK6tNyRdF0bsCagMWklR4GeBF837NVlrXwMEGGi6BFmP9so-5YMm5vBlNQvMYo3zKBdeK1Vvk17rf2yyTXM3Ls_F_kudE-kSvZXu-3jr3_0C7o998g",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ODrk7HicHdDNTsIwAADg-BY-AScDLX8KCTEO6MyE4jrasl5IaTc66NjCihsefRZPPowP4NNovH7H7-PTZqfjz40wzpXVuNOp67q9L4q9TdqqaB_KjqyuJ9VR0tqdVMfx8H4IH1M1mVe1Ny1qL6RkHlttYx7gJQvKCIglZ3qw-zOWV0AD9y5z1UiLGwHMNQLMi5neRNS4hJtY2AegkYE0H-GQjpbiWF13fuMIG8EVDV6XSFxpV_UY8i54LYIFFWnIxWUD0Yr5ZEi7tkgYWVE7ivkUZoJDvIHaKEpm_MROBJpUPuOM-fjC5vjAUQligKcCPEQIgDqG1iz4wK6tNyRdF0bsCagMWklR4GeBF837NVlrXwMEGGi6BFmP9so-5YMm5vBlNQvMYo3zKBdeK1Vvk17rf2yyTXM3Ls_F_kudE-kSvZXu-3jr3_0C7o998g",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdrWkxZUzFTZEcxNGJsVXhOMEoxWW5WNVltcDFiakJGT1U1clVHUlVaSGxMYldsNU9WRjZOazlNVXpVMk5HUnJWazFITjI5UVEwWnpablZaTmxCSFJIWlZRbVl0YmpCdVNWTm1kMDQ1VDA5eWNUVkJaMFUzUzBKamR4SVhUVEJqV1dFdGJtVk9VSHBIYTFCSlVEUnlMV1ZwUVVrYUlrRklUakJGTjBWYVp6TnZTVkozYTBnMFYyeHJWMUZDVHpjMU5tdHdaV1JvYzBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZm1yYWJvc1lvZzViNlg1b1NQSU9PQ3MtT0R2T09DdVJBSWZYcnJaajQiLCJxdWVzdGlvbiI6IuatpuixiumojuaJi+OBrumojuS5l+aJi+W9k+OBr+OBhOOBj+OCieOBp+OBmeOBiz8iLCJsayI6IkdoVG1yYWJvc1lvZzZhaU81TG1YSU9hSmktVzlrdyIsImJzIjoiYzEzUHp3c0JRUlRBOFZ6bjVDQnBwQ2E1T2ZFUDdGbHVidjZiZmRNNnNPSWd5VUZ4c0ZpX1VoSnBfVE52ZHZCZmVIbXJOcmMzemFmdm14RU5VYlg3NEhYcUlSeml4OFI2dy1mMjhnNTI4ZnlNY0VUWUlJd1FWZ2hUQk4tcFMxbGdyaGdyMW9xNGFJa2FuOGp6TFVMNFhnOXMxNmU0blMzTV9VSk5FNDFUd1pJc0pnbVd2eTV6MFJZMTN2ZnI5TTNWZlk1RDY4NFF2TGl6Uk4ybk9JSkc3WDlYSDUxNlJaYVRSNmFaSXFjWUtwS2ktWjgtMEdCdUU1cmphUFQ5dkljd1JOMU5QVGN2YzBtYXNXS2R6WHdBIiwiaWQiOiJmY19NMGNZYS1uZU5QekdrUElQNHItZWlBSV81In0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdrWkxZUzFTZEcxNGJsVXhOMEoxWW5WNVltcDFiakJGT1U1clVHUlVaSGxMYldsNU9WRjZOazlNVXpVMk5HUnJWazFITjI5UVEwWnpablZaTmxCSFJIWlZRbVl0YmpCdVNWTm1kMDQ1VDA5eWNUVkJaMFUzUzBKamR4SVhUVEJqV1dFdGJtVk9VSHBIYTFCSlVEUnlMV1ZwUVVrYUlrRklUakJGTjBWYVp6TnZTVkozYTBnMFYyeHJWMUZDVHpjMU5tdHdaV1JvYzBFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZm1yYWJvc1lvZzViNlg1b1NQSU9PQ3MtT0R2T09DdVJBSWZYcnJaajQiLCJxdWVzdGlvbiI6IuatpuixiumojuaJi%2BOBrumojuS5l%2BaJi%2BW9k%2BOBr%2BOBhOOBj%2BOCieOBp%2BOBmeOBiz8iLCJsayI6IkdoVG1yYWJvc1lvZzZhaU81TG1YSU9hSmktVzlrdyIsImJzIjoiYzEzUHp3c0JRUlRBOFZ6bjVDQnBwQ2E1T2ZFUDdGbHVidjZiZmRNNnNPSWd5VUZ4c0ZpX1VoSnBfVE52ZHZCZmVIbXJOcmMzemFmdm14RU5VYlg3NEhYcUlSeml4OFI2dy1mMjhnNTI4ZnlNY0VUWUlJd1FWZ2hUQk4tcFMxbGdyaGdyMW9xNGFJa2FuOGp6TFVMNFhnOXMxNmU0blMzTV9VSk5FNDFUd1pJc0pnbVd2eTV6MFJZMTN2ZnI5TTNWZlk1RDY4NFF2TGl6Uk4ybk9JSkc3WDlYSDUxNlJaYVRSNmFaSXFjWUtwS2ktWjgtMEdCdUU1cmphUFQ5dkljd1JOMU5QVGN2YzBtYXNXS2R6WHdBIiwiaWQiOiJmY19NMGNZYS1uZU5QekdrUElQNHItZWlBSV81In0%3D"
+  }
+ ]
+}
