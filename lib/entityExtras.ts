@@ -608,3 +608,103 @@ export function buildTrainerCropAnswer(name: string, crops: CropStat[] | undefin
   const cmp = t.allRate === null ? '' : `（全出走馬の平均${t.allRate.toFixed(1)}%）`;
   return `${t.from}〜${t.to}年生まれで${name}厩舎からデビューした${t.starters.toLocaleString()}頭のうち${t.winners.toLocaleString()}頭が勝ち上がり、勝ち上がり率は**${t.rate.toFixed(1)}%**${cmp}です。\n※JRAで1勝以上した割合。3歳の年が終わった世代が対象です。`;
 }
+
+/* ---------- 騎手：コース別成績を足し合わせて作る切り口（芝・ダート×距離、右回り・左回り） ---------- */
+// 集計は変えず、JSON のコース別成績（course_stats）の着度数を足すだけ。平地（芝・ダート）のみ。
+export type CourseStatLike = { racecourse: string; surface_en: string; distance: number; races: number; wins: number; places_2: number; places_3: number };
+type Pooled = { label: string; races: number; rate: number };
+
+/** 比較に使う最低の騎乗数。ページの条件別データの「出走30以上で…」と同じ */
+const CROSS_MIN = 30;
+// 距離区分は距離別データと同じ（/about/data の「距離区分の定義」、gcs/v2/generate_jockeys.py の get_distance_stats）
+const DIST_BANDS = ['短距離', 'マイル', '中距離', '長距離'] as const;
+const distBandOf = (m: number) => (m <= 1400 ? '短距離' : m <= 1800 ? 'マイル' : m <= 2100 ? '中距離' : '長距離');
+const pool = (label: string, rows: CourseStatLike[]): Pooled => {
+  const races = rows.reduce((n, r) => n + r.races, 0);
+  const top3 = rows.reduce((n, r) => n + r.wins + r.places_2 + r.places_3, 0);
+  return { label, races, rate: races ? (top3 / races) * 100 : 0 };
+};
+const maxRate = (rows: Pooled[]) => rows.reduce((a, b) => (b.rate > a.rate ? b : a));
+const n0 = (v: number) => v.toLocaleString('ja-JP');
+
+/**
+ * 芝・ダートそれぞれの距離区分別（30走以上の区分が2つ以上ある方だけ）。
+ * flat＝最も高い区分と最も低い区分の複勝率の差が2ポイント未満（特徴判定の「差分なし」と同じ幅）。このときは「最も高い」と言わず「差は小さめ」とする。
+ */
+export function surfaceDistanceBands(courses: CourseStatLike[] | undefined) {
+  return ([['芝', 'turf'], ['ダート', 'dirt']] as const)
+    .map(([surface, en]) => ({
+      surface,
+      bands: DIST_BANDS.map((b) => pool(b, (courses ?? []).filter((c) => c.surface_en === en && distBandOf(c.distance) === b))).filter((b) => b.races >= CROSS_MIN),
+    }))
+    .filter((x) => x.bands.length >= 2)
+    .map((x) => {
+      const best = maxRate(x.bands);
+      const low = Math.min(...x.bands.map((b) => b.rate));
+      return { ...x, best, low, flat: best.rate - low < 2 };
+    });
+}
+type SurfaceBands = ReturnType<typeof surfaceDistanceBands>[number];
+const bandRange = (x: SurfaceBands) => `${x.low.toFixed(1)}%〜${x.best.rate.toFixed(1)}%`;
+
+/** データ概要「芝・ダート・距離」に足す1文 */
+export function buildSurfaceDistanceSentence(courses: CourseStatLike[] | undefined): string | null {
+  const sd = surfaceDistanceBands(courses);
+  if (!sd.length) return null;
+  const item = (x: SurfaceBands) => `${x.best.label}（${n0(x.best.races)}戦・複勝率${x.best.rate.toFixed(1)}%）`;
+  if (sd.length === 1) {
+    return sd[0].flat
+      ? `${sd[0].surface}の距離別の複勝率は${bandRange(sd[0])}で、距離による差は小さめです。`
+      : `${sd[0].surface}の距離別では、${sd[0].best.label}（${n0(sd[0].best.races)}戦）の複勝率${sd[0].best.rate.toFixed(1)}%が最も高くなっています。`;
+  }
+  if (sd.every((x) => x.flat)) return `芝・ダート別に見ても、複勝率は芝が${bandRange(sd[0])}、ダートが${bandRange(sd[1])}で、距離による差は小さめです。`;
+  if (sd.every((x) => !x.flat)) return `芝・ダート別に見ると、複勝率が最も高い距離は芝が${item(sd[0])}、ダートが${item(sd[1])}です。`;
+  const [peak, even] = sd[0].flat ? [sd[1], sd[0]] : [sd[0], sd[1]];
+  return `芝・ダート別に見ると、${peak.surface}は${item(peak)}が最も高く、${even.surface}は${bandRange(even)}で距離による差は小さめです。`;
+}
+
+/** Q&A「芝・ダート別の得意な距離は？」 */
+export function buildSurfaceDistanceAnswer(courses: CourseStatLike[] | undefined): string | null {
+  const sd = surfaceDistanceBands(courses);
+  if (!sd.length) return null;
+  let head: string;
+  if (sd.length === 1) {
+    head = sd[0].flat ? `${sd[0].surface}は距離による複勝率の差が小さめです。` : `${sd[0].surface}で複勝率が最も高い距離は${sd[0].best.label}です。`;
+  } else if (sd.every((x) => x.flat)) {
+    head = '芝・ダートとも、距離による複勝率の差は小さめです。';
+  } else if (sd.every((x) => !x.flat)) {
+    head = `複勝率が最も高い距離は、芝が${sd[0].best.label}、ダートが${sd[1].best.label}です。`;
+  } else {
+    const [peak, even] = sd[0].flat ? [sd[1], sd[0]] : [sd[0], sd[1]];
+    head = `${peak.surface}は${peak.best.label}の複勝率が最も高く、${even.surface}は距離による差が小さめです。`;
+  }
+  const lines = sd.map((x) => `${x.surface}の複勝率は、${x.bands.map((b) => `${b.label}${b === x.best && !x.flat ? `**${b.rate.toFixed(1)}%**` : `${b.rate.toFixed(1)}%`}（${n0(b.races)}戦）`).join('、')}です。`);
+  return [head, ...lines, `※直近3年間で${CROSS_MIN}走以上の区分が対象です。短距離は1400m以下、マイルは1401〜1800m、中距離は1801〜2100m、長距離は2101m以上。`].join('\n');
+}
+
+// 左回りの競馬場（そのほかの7場は右回り）。新潟の芝1000mは直線だけのコースなので、どちらにも入れない
+const LEFT_VENUES = ['東京', '中京', '新潟'];
+const RIGHT_VENUES = ['札幌', '函館', '福島', '中山', '京都', '阪神', '小倉'];
+
+/**
+ * Q&A「右回りと左回りどちらが得意？」
+ * 結論は複勝率の差で分ける：5ポイント以上＝高い、2ポイント以上＝やや高い、それ未満＝差は小さい
+ * （芝・ダート、距離、脚質の特徴判定と同じ幅）。人気の偏りは補正していないので「得意」とは言い切らない。
+ */
+export function buildTurnAnswer(courses: CourseStatLike[] | undefined): string | null {
+  const flat = (courses ?? []).filter((c) => (c.surface_en === 'turf' || c.surface_en === 'dirt') && !(c.racecourse.startsWith('新潟') && c.surface_en === 'turf' && c.distance === 1000));
+  const venue = (c: CourseStatLike) => c.racecourse.replace('競馬場', '');
+  const right = pool('右回り', flat.filter((c) => RIGHT_VENUES.includes(venue(c))));
+  const left = pool('左回り', flat.filter((c) => LEFT_VENUES.includes(venue(c))));
+  if (right.races < CROSS_MIN || left.races < CROSS_MIN) return null;
+  const diff = left.rate - right.rate;
+  const better = diff > 0 ? '左回り' : '右回り';
+  const head = Math.abs(diff) >= 5 ? `${better}の方が複勝率が高い傾向です。`
+    : Math.abs(diff) >= 2 ? `${better}の方が複勝率がやや高い傾向です。`
+      : '右回りと左回りで複勝率の差は小さめです。';
+  return [
+    head,
+    `右回り（${RIGHT_VENUES.join('・')}）の複勝率は**${right.rate.toFixed(1)}%**（${n0(right.races)}戦）、左回り（${LEFT_VENUES.join('・')}）は**${left.rate.toFixed(1)}%**（${n0(left.races)}戦）です。`,
+    '※平地（芝・ダート）が対象で、新潟の直線芝1000mは除いています。複勝率をそのまま比べた値で、乗った馬の人気の偏りは補正していません。',
+  ].join('\n');
+}

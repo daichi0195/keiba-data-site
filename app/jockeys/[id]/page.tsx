@@ -11,7 +11,7 @@ import { MIN_RACES_FOR_TRENDS, hasEnoughRaces, THIN_PAGE_ROBOTS } from '@/lib/da
 import { buildJockeySummaryBlocks } from '@/lib/jockeySummaryBlocks';
 import { jockeyDescription } from '@/lib/metaDescriptions';
 import {
-  ageAt, buildAimAnswer, buildG1Answer, buildGradedAnswer, buildJockeyLead, buildLocalAnswer, buildLongshotAnswer, buildRideChangeAnswer, buildWetAnswer,
+  ageAt, buildAimAnswer, buildG1Answer, buildGradedAnswer, buildJockeyLead, buildLocalAnswer, buildLongshotAnswer, buildRideChangeAnswer, buildSurfaceDistanceAnswer, buildSurfaceDistanceSentence, buildTurnAnswer, buildWetAnswer,
   formatTitles, gradedTotals, jaDate, pickAim, thisYearOf,
   type AimRow, type G1Win, type GradedWin, type JockeyTrend, type JockeyTrends, type PersonProfile, type RideChangeRow,
 } from '@/lib/entityExtras';
@@ -856,13 +856,13 @@ export default async function JockeyPage({
     if (!turfStat && !dirtStat) return '対象となるデータが存在しません。';
     if (!turfStat) return `ダートの成績のみあります。ダートの複勝率は**${dirtStat!.place_rate.toFixed(1)}%**です。`;
     if (!dirtStat) return `芝の成績のみあります。芝の複勝率は**${turfStat.place_rate.toFixed(1)}%**です。`;
-    const diff = turfStat.place_rate - dirtStat.place_rate;
     const detail = `芝の複勝率は**${turfStat.place_rate.toFixed(1)}%**、ダートは**${dirtStat.place_rate.toFixed(1)}%**です。`;
-    if (diff >= 5) return `芝の方が得意な傾向があります。\n${detail}`;
-    if (diff >= 3) return `やや芝の方が得意な傾向があります。\n${detail}`;
-    if (diff <= -5) return `ダートの方が得意な傾向があります。\n${detail}`;
-    if (diff <= -3) return `ややダートの方が得意な傾向があります。\n${detail}`;
-    return `芝とダートで差はありません。\n${detail}`;
+    // 結論は「特徴」の判定（characteristics の位置。複勝率の差が5ポイント以上＝得意、2ポイント以上＝やや得意）に揃える
+    const conclusion = [
+      'ダートの方が得意な傾向があります。', 'ややダートの方が得意な傾向があります。', '芝とダートで差はありません。',
+      'やや芝の方が得意な傾向があります。', '芝の方が得意な傾向があります。',
+    ][surfaceTrendPosition - 1] ?? '芝とダートで差はありません。';
+    return `${conclusion}\n${detail}`;
   })();
 
   // 得意な距離は？
@@ -871,15 +871,12 @@ export default async function JockeyPage({
   const distanceFaqAnswer = (() => {
     const groups = mergedDistanceStats as any[];
     if (groups.length === 0) return '対象となるデータが存在しません。';
-    const best = [...groups].sort((a, b) => b.place_rate - a.place_rate)[0];
-    const other = groups.find(g => g.category !== best.category);
-    const diff = other ? best.place_rate - other.place_rate : 0;
     const detail = groups.map(g => `${distanceCategoryFullName(g.category)}の複勝率は**${g.place_rate.toFixed(1)}%**`).join('、');
-    const conclusion = diff >= 5
-      ? `${distanceCategoryFullName(best.category)}が得意な傾向があります。`
-      : diff >= 3
-      ? `やや${distanceCategoryFullName(best.category)}が得意な傾向があります。`
-      : '距離帯で差はありません。';
+    // 結論は「特徴」の判定（5ポイント以上＝得意、2ポイント以上＝やや得意）に揃える
+    const conclusion = [
+      '短距離〜マイルが得意な傾向があります。', 'やや短距離〜マイルが得意な傾向があります。', '距離帯で差はありません。',
+      'やや中距離〜長距離が得意な傾向があります。', '中距離〜長距離が得意な傾向があります。',
+    ][distanceTrendPosition - 1] ?? '距離帯で差はありません。';
     return [conclusion, `${detail}です。`].join('\n');
   })();
 
@@ -889,17 +886,18 @@ export default async function JockeyPage({
   const runningStyleFaqAnswer = (() => {
     const groups = mergedRunningStyleStats as any[];
     if (groups.length === 0) return '対象となるデータが存在しません。';
-    const best = [...groups].sort((a, b) => b.place_rate - a.place_rate)[0];
-    const other = groups.find(g => g.style_label !== best.style_label);
-    const diff = other ? best.place_rate - other.place_rate : 0;
     const detail = groups.map(g => `${runningStyleCategoryFullName(g.style_label)}の複勝率は**${g.place_rate.toFixed(1)}%**`).join('、');
-    const conclusion = diff >= 5
-      ? `${runningStyleCategoryFullName(best.style_label)}が得意な傾向があります。`
-      : diff >= 3
-      ? `やや${runningStyleCategoryFullName(best.style_label)}が得意な傾向があります。`
-      : '脚質で差はありません。';
+    // 結論は「特徴」の判定（5ポイント以上＝得意、2ポイント以上＝やや得意）に揃える
+    const conclusion = [
+      '逃げ・先行が得意な傾向があります。', 'やや逃げ・先行が得意な傾向があります。', '脚質で差はありません。',
+      'やや差し・追込が得意な傾向があります。', '差し・追込が得意な傾向があります。',
+    ][runningStyleTrendPosition - 1] ?? '脚質で差はありません。';
     return [conclusion, `${detail}です。`].join('\n');
   })();
+
+  // 芝・ダート別の得意な距離は？／右回りと左回りどちらが得意？（コース別成績を足し合わせる。lib/entityExtras.ts）
+  const surfaceDistanceAnswer = buildSurfaceDistanceAnswer(jockey.course_stats as any);
+  const turnAnswer = buildTurnAnswer(jockey.course_stats as any);
 
   // 人気時の信頼度は？
   const popularityFaqAnswer = (() => {
@@ -990,12 +988,14 @@ export default async function JockeyPage({
       { question: `${jockey.name}騎手の得意なコースは？`, answer: goodCourseAnswer },
       { question: `${jockey.name}騎手は芝とダートどちらが得意？`, answer: surfaceFaqAnswer },
       { question: `${jockey.name}騎手の得意な距離は？`, answer: distanceFaqAnswer },
+      ...(surfaceDistanceAnswer ? [{ question: `${jockey.name}騎手の芝・ダート別の得意な距離は？`, answer: surfaceDistanceAnswer }] : []),
       { question: `${jockey.name}騎手の得意な脚質は？`, answer: runningStyleFaqAnswer },
       { question: `${jockey.name}騎手の人気時の信頼度は？`, answer: popularityFaqAnswer },
       ...(rideChangeAnswer ? [{ question: `${jockey.name}騎手の乗り替わりの成績は？`, answer: rideChangeAnswer }] : []),
       ...(wetAnswer ? [{ question: `${jockey.name}騎手は道悪（重馬場）が得意？`, answer: wetAnswer }] : []),
       ...(longshotAnswer ? [{ question: `${jockey.name}騎手は人気薄でも走る？`, answer: longshotAnswer }] : []),
       ...(localAnswer ? [{ question: `${jockey.name}騎手は中央とローカルどちらが得意？`, answer: localAnswer }] : []),
+      ...(turnAnswer ? [{ question: `${jockey.name}騎手は右回りと左回りどちらが得意？`, answer: turnAnswer }] : []),
       ...(aimAnswer ? [{ question: `${jockey.name}騎手の狙い目の条件は？`, answer: aimAnswer }] : []),
       { question: `${jockey.name}騎手の重賞成績は？`, answer: gradedAnswer },
       ...(g1Answer ? [{ question: `${jockey.name}騎手のG1の勝ち鞍は？`, answer: g1Answer }] : []),
@@ -1089,6 +1089,10 @@ export default async function JockeyPage({
 
   // データ概要（先頭に結論の1文。コース名・調教師名は詳細ページへリンク）
   const summaryBlocks = buildJockeySummaryBlocks(jockey as any);
+  // 「芝・ダート・距離」の段落に、芝・ダートそれぞれで複勝率が最も高い距離を1文足す
+  const surfaceDistanceSentence = enoughRaces ? buildSurfaceDistanceSentence(jockey.course_stats as any) : null;
+  const surfaceBlock = summaryBlocks.find((b) => b.key === 'surface');
+  if (surfaceBlock && surfaceDistanceSentence) surfaceBlock.text += surfaceDistanceSentence;
   if (enoughRaces) {
     summaryBlocks.unshift({
       key: 'lead',
@@ -1237,12 +1241,14 @@ export default async function JockeyPage({
     { q: `${jockey.name}騎手の得意なコースは？`, a: goodCourseAnswer },
     { q: `${jockey.name}騎手は芝とダートどちらが得意？`, a: surfaceFaqAnswer, lead: true },
     { q: `${jockey.name}騎手の得意な距離は？`, a: distanceFaqAnswer, lead: true },
+    ...(surfaceDistanceAnswer ? [{ q: `${jockey.name}騎手の芝・ダート別の得意な距離は？`, a: surfaceDistanceAnswer, lead: true }] : []),
     { q: `${jockey.name}騎手の得意な脚質は？`, a: runningStyleFaqAnswer, lead: true },
     { q: `${jockey.name}騎手の人気時の信頼度は？`, a: popularityFaqAnswer },
     ...(rideChangeAnswer ? [{ q: `${jockey.name}騎手の乗り替わりの成績は？`, a: rideChangeAnswer, lead: true }] : []),
     ...(wetAnswer ? [{ q: `${jockey.name}騎手は道悪（重馬場）が得意？`, a: wetAnswer, lead: true }] : []),
     ...(longshotAnswer ? [{ q: `${jockey.name}騎手は人気薄でも走る？`, a: longshotAnswer, lead: true }] : []),
     ...(localAnswer ? [{ q: `${jockey.name}騎手は中央とローカルどちらが得意？`, a: localAnswer, lead: true }] : []),
+    ...(turnAnswer ? [{ q: `${jockey.name}騎手は右回りと左回りどちらが得意？`, a: turnAnswer, lead: true }] : []),
     ...(aimAnswer ? [{ q: `${jockey.name}騎手の狙い目の条件は？`, a: aimAnswer }] : []),
     { q: `${jockey.name}騎手の重賞成績は？`, a: gradedAnswer },
     ...(g1Answer ? [{ q: `${jockey.name}騎手のG1の勝ち鞍は？`, a: g1Answer }] : []),
