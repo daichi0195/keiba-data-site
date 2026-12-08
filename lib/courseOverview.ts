@@ -275,14 +275,19 @@ export function buildRunningStyleWinText(rows: { style_label?: string; races?: n
 /**
  * Q&A「馬体重の重い馬と軽い馬どちらが有利？」
  * 20kg刻みの集計を 460kg以下／461〜500kg／501kg以上 の3つにまとめて複勝率を比べる。
- * - 501kg以上・460kg以下のどちらかが30走未満なら出さない
- * - 501kg以上 と 460kg以下 の差が2ポイント未満は「差は小さめ」（距離短縮・延長の判定と同じしきい値）
- * - 差が2ポイント以上でも、中間（461〜500kg）が最も高いときは「重い（軽い）馬ほど良い」とは言えないので、
- *   「軽い（重い）馬は成績が落ちる」とだけ書く。3区分が順に並ぶときだけ「重い（軽い）馬ほど」と書く
+ * - 3区分のどれかが100走未満なら出さない（少ない区分の複勝率はぶれが大きく、言い切れないため）
+ * - 「差がある」とみなすのは複勝率2ポイント以上（距離短縮・延長の判定と同じしきい値）
+ * - 言い方は3区分の並びで決める。数字と合わない言い切りを避けるため、言えることだけを書く
+ *     軽い＜中間＜重い（どちらも2ポイント以上の差） → 重い馬ほど成績が良い
+ *     重いだけが高い（中間より2ポイント以上）        → 501kg以上の重い馬の成績が良い
+ *     軽いだけが低い（中間と重いの差は2ポイント未満）→ 460kg以下の軽い馬は成績が落ちる
+ *     逆向きも同じ。上のどれにも当たらなければ「差は小さめ」
+ *     中間が軽い・重いの両方より2ポイント以上高いときは、先に「461〜500kgの馬の成績が良い」と書く
+ * - 20kg刻みの最高の区分はここでは書かない（結論と逆向きに読めることがあるため。馬体重別データの表にある）
  */
 export function buildHorseWeightAnswer(
   courseName: string,
-  rows: { weight_category?: string; races?: number; wins?: number; places_2?: number; places_3?: number; place_rate?: number }[] | undefined,
+  rows: { weight_category?: string; races?: number; wins?: number; places_2?: number; places_3?: number }[] | undefined,
 ): string | null {
   const groups = { light: { races: 0, places: 0 }, mid: { races: 0, places: 0 }, heavy: { races: 0, places: 0 } };
   for (const r of rows ?? []) {
@@ -294,25 +299,41 @@ export function buildHorseWeightAnswer(
     g.races += r.races;
     g.places += (r.wins ?? 0) + (r.places_2 ?? 0) + (r.places_3 ?? 0);
   }
-  if (groups.light.races < 30 || groups.heavy.races < 30) return null;
+  const MIN = 100;
+  if (groups.light.races < MIN || groups.mid.races < MIN || groups.heavy.races < MIN) return null;
   const rate = (g: { races: number; places: number }) => (g.places / g.races) * 100;
   const light = rate(groups.light);
+  const mid = rate(groups.mid);
   const heavy = rate(groups.heavy);
-  const mid = groups.mid.races >= 30 ? rate(groups.mid) : null;
-  const diff = heavy - light;
-  const head = Math.abs(diff) < 2
-    ? '馬体重の重い馬と軽い馬で、成績の差は小さめです。'
-    : diff > 0
-      ? (mid === null || heavy >= mid ? '馬体重が**重い馬ほど**成績が良い傾向です。' : '460kg以下の**軽い馬**は成績が落ちる傾向です。')
-      : (mid === null || light >= mid ? '馬体重が**軽い馬ほど**成績が良い傾向です。' : '501kg以上の**重い馬**は成績が落ちる傾向です。');
+  const GAP = 2;
+  const verdict = (lo: number, hi: number): 'step' | 'top' | 'bottom' | null => {
+    // lo → mid → hi の順に高くなっているかを見る（hi 側が有利かどうか）
+    if (hi - lo < GAP) return null;
+    if (mid - lo >= GAP && hi - mid >= GAP) return 'step';
+    if (hi - mid >= GAP) return 'top';
+    if (mid - lo >= GAP) return 'bottom';
+    return null;
+  };
+  const up = verdict(light, heavy); // 重い側が有利
+  const down = verdict(heavy, light); // 軽い側が有利
+  const midPeak = mid - light >= GAP && mid - heavy >= GAP;
+  const head = midPeak
+    ? (Math.abs(heavy - light) < GAP
+      ? '**461〜500kg**の馬の成績が良く、重い馬と軽い馬の差は小さめです。'
+      : heavy > light
+        ? '**461〜500kg**の馬の成績が最も良く、460kg以下の軽い馬は成績が落ちる傾向です。'
+        : '**461〜500kg**の馬の成績が最も良く、501kg以上の重い馬は成績が落ちる傾向です。')
+    : up === 'step' ? '馬体重が**重い馬ほど**成績が良い傾向です。'
+    : up === 'top' ? '501kg以上の**重い馬**の成績が良い傾向です。'
+    : up === 'bottom' ? '460kg以下の**軽い馬**は成績が落ちる傾向です。'
+    : down === 'step' ? '馬体重が**軽い馬ほど**成績が良い傾向です。'
+    : down === 'top' ? '460kg以下の**軽い馬**の成績が良い傾向です。'
+    : down === 'bottom' ? '501kg以上の**重い馬**は成績が落ちる傾向です。'
+    : '馬体重の重い馬と軽い馬で、成績の差は小さめです。';
   const fmt = (label: string, v: number, g: { races: number }) => `${label}${v.toFixed(1)}%（${g.races.toLocaleString()}走）`;
-  const parts = [fmt('460kg以下が', light, groups.light), mid !== null ? fmt('461〜500kgが', mid, groups.mid) : null, fmt('501kg以上が', heavy, groups.heavy)].filter(Boolean).join('、');
-  const best = [...(rows ?? [])].filter((r) => (r.races ?? 0) >= 30 && typeof r.place_rate === 'number').sort((a, b) => (b.place_rate as number) - (a.place_rate as number))[0];
-  const bestLabel = best ? String(best.weight_category).replace('-', '〜') : ''; // 「521〜540kg」「541kg以上」
   return [
     head,
-    `複勝率は${parts}です。`,
-    best ? `20kg刻みの区分（30走以上）では、${bestLabel}の${(best.place_rate as number).toFixed(1)}%（${(best.races as number).toLocaleString()}走）が最も高くなっています。` : '',
-    '※レース当日の馬体重で集計しています。',
-  ].filter(Boolean).join('\n');
+    `複勝率は${fmt('460kg以下が', light, groups.light)}、${fmt('461〜500kgが', mid, groups.mid)}、${fmt('501kg以上が', heavy, groups.heavy)}です。`,
+    '※レース当日の馬体重で集計しています。3つの区分がそれぞれ100走以上あるコースが対象です。',
+  ].join('\n');
 }
