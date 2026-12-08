@@ -59,13 +59,16 @@ for (const e of ledger) if (e.kind === 'run' && age(e) < 10) recentRuns[e.type] 
 
 // レース：昨年の開催日から今年の開催日を見積もる（開催の 5〜28 日前を優先）
 const raceIndex = JSON.parse(readFileSync(join(ROOT, 'data', 'races', 'index.json'), 'utf8'));
+// 開催が終わったばかり（45日以内）のレースは、検索需要が来年まで戻らないので後回しにする
 const upcoming = new Map();
+const justRun = new Set();
 for (const r of raceIndex) {
   if (r.count < 5) continue;
   let next = r.last_date;
   while (next < TODAY) next = addDays(next, 364);
   const d = daysBetween(TODAY, next);
   if (d >= 5 && d <= 28) upcoming.set(`/races/${r.slug}`, { name: r.name, grade: r.grade, est_date: next, in_days: d });
+  if (daysBetween(addDays(next, -364), TODAY) <= 45) justRun.add(`/races/${r.slug}`);
 }
 for (const p of upcoming.keys()) if (!byPath.has(p)) byPath.set(p, { path: p, clicks: 0, imp: 0, sp: 0, p_clicks: 0, p_imp: 0, p_sp: 0, queries: [] });
 
@@ -77,9 +80,11 @@ const rows = [...byPath.values()]
     let potential = m.imp && m.pos > 3 ? m.imp * (ctrAt(3) - ctrAt(m.pos)) : 0;
     const up = upcoming.get(a.path);
     if (up) potential = Math.max(potential, 8) * 3; // 開催前に直さないと間に合わない
+    if (justRun.has(a.path)) potential *= 0.1;
     return {
       path: a.path, type, ...m, prev, potential: Math.round(potential * 10) / 10,
       ...(up ? { upcoming: up } : {}),
+      ...(justRun.has(a.path) ? { just_run: true } : {}),
       recently_touched: touched.has(a.path),
       queries: a.queries.sort((x, y) => y.imp - x.imp).slice(0, 12),
     };
