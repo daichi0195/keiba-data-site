@@ -60,16 +60,15 @@ export function buildCourseOverview(args: {
 
   const items: OverviewItem[] = [];
   if (direction) items.push({ label: '回り', value: [direction, variant].filter(Boolean).join('・') });
-  // ダートは全10場の中での順位を添える（例：「ダート10場で2番目の長さ」）
+  // ダートは全10場の中での順位を添える。長い順か短い順かが分かるよう、上位半分は「◯番目に長い」、下位半分は「◯番目に短い」と書く
   const sRank = surface === 'dirt' && facts?.straight ? dirtStraightRank(venue) : null;
-  const straightRankText = sRank
-    ? sRank.rank === 1 ? `ダート${sRank.total}場で最も長い` : sRank.rank === sRank.total ? `ダート${sRank.total}場で最も短い` : `ダート${sRank.total}場で${sRank.rank}番目の長さ`
+  const rankWord = sRank
+    ? sRank.rank === 1 ? '最も長い' : sRank.rank === sRank.total ? '最も短い'
+      : sRank.rank <= sRank.total / 2 ? `${sRank.rank}番目に長い` : `${sRank.total - sRank.rank + 1}番目に短い`
     : null;
-  // 概要の枠はスマホで1行に収めるため短い書き方にする（「10場中2番目」）
-  const straightRankShort = sRank
-    ? sRank.rank === 1 ? `${sRank.total}場で最長` : sRank.rank === sRank.total ? `${sRank.total}場で最短` : `${sRank.total}場中${sRank.rank}番目`
-    : null;
-  if (facts?.straight) items.push({ label: '直線の長さ', value: `${facts.straight.toLocaleString()}m`, sub: straightCourse ? undefined : [straightLabel(facts.straight), straightRankShort].filter(Boolean).join('・') || undefined });
+  const straightRankText = sRank ? `ダート${sRank.total}場で${rankWord}` : null; // Q&A 用
+  // 概要の枠の補足には足さない（2列組みの幅で補足が途中で折れるため）。順位はデータ概要の冒頭の文と Q&A に出す
+  if (facts?.straight) items.push({ label: '直線の長さ', value: `${facts.straight.toLocaleString()}m`, sub: straightCourse ? undefined : straightLabel(facts.straight) ?? undefined });
   if (facts?.lap && !straightCourse) items.push({ label: '1周の距離', value: `${facts.lap.toLocaleString()}m` });
   if (facts?.elevation) items.push({ label: '高低差', value: `${facts.elevation}m` });
   if (facts?.slope) items.push({ label: '坂', value: facts.slope });
@@ -127,7 +126,9 @@ export function buildCourseLeadText(args: {
   };
   const vol = labels.volatility ? volatilityPhrase[labels.volatility] : null;
   const second = vol ? `直近${periodYears}年のデータでは${trendText}${vol}` : trendText ? `直近${periodYears}年のデータでは${trendText.replace(/で、$/, 'です。')}` : null;
-  const text = [first, second].filter(Boolean).join('');
+  // ダートは直線の長さの順位を1文で添える（例：「JRAのダート10場の中では2番目に長い直線です。」）
+  const rank = first && overview?.straightRankText ? `JRAの${overview.straightRankText.replace('場で', '場の中では')}直線です。` : null;
+  const text = [first, rank, second].filter(Boolean).join('');
   return text || null;
 }
 
