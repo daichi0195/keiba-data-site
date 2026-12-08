@@ -82,7 +82,7 @@ if (cmd === 'add') {
   console.log(`更新：${id}`);
 } else if (cmd === 'ship') {
   // 反映日＝その commit を含む main の最初のコミットの日付（直接 push ならその commit 自身、PR ならマージの日）
-  const git = (...a) => execFileSync('git', a, { encoding: 'utf8' }).trim();
+  const git = (...a) => execFileSync('git', a, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
   let n = 0;
   for (const e of rows.filter((r) => r.kind === 'action' && r.status === 'pending' && r.commit)) {
     try {

@@ -7,7 +7,8 @@
 |---|---|
 | `seo/PLAYBOOK.md` | 型（対象の選び方・差分の分類・やってはいけないこと・見た目と文章のルール・学び） |
 | `scripts/seo/cycle.md` | 1回の実行手順（クラウドのエージェントへの指示） |
-| `scripts/seo/review.md` | 別のエージェントによるレビューの指示 |
+| `scripts/seo/review-seo.md` | SEO コンサルタントの審査の指示 |
+| `scripts/seo/review-design.md` | UI/UX デザイナーの審査の指示（2者とも ok でリリース） |
 | `scripts/seo/pick.mjs` | Search Console（BigQuery）から伸びしろの大きい種別と見本ページを選ぶ |
 | `scripts/seo/serp.mjs` | SerpApi で検索結果と AI による概要を取る |
 | `scripts/seo/shot.mjs` | 幅ごとに分割撮影し、横はみ出し・JS エラーを測る |
