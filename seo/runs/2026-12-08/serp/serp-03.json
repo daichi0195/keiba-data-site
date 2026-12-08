@@ -1,0 +1,393 @@
+{
+ "q": "東京ダート1600m 傾向",
+ "fetched_at": "2026-12-08T04:53:12.394Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "東京ダート1600mは芝スタート（約150m前後）で直線約501.6mのワンターンコースであり、外枠有利・差し馬の台頭が目立つのが特徴です。",
+    "reference_indexes": [
+     0,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "コースの特徴"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "芝スタート：芝コース2コーナー奥からスタートし、外枠ほど芝を走る距離が長く（約30m差）スピードに乗りやすい。"
+     },
+     {
+      "snippet": "長い直線と坂：最後の直線は約501.6m（日本ダート最長）で、高低差約2.4mの上り坂がある。"
+     },
+     {
+      "snippet": "ペース：3コーナーまでの距離が長く流れに乗りやすいため、極端なスローになりにくく持久力と末脚が問われる。",
+      "reference_indexes": [
+       0,
+       1,
+       2,
+       3,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "枠順・脚質の傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "枠順：8枠や大外付近の成績が良く、1枠など内枠は砂を被りやすく苦戦しがち。ただし、道悪（重・不良）になると内目の好走も増え、良馬場ほど外一辺倒ではなくなる。"
+     },
+     {
+      "snippet": "脚質：直線の長さと坂の影響で、他のダートコースより逃げ馬が粘りにくく、先行〜差し（特に直線で脚を使えるタイプ）が中心。",
+      "reference_indexes": [
+       0,
+       1,
+       4,
+       5,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "血統・人気・騎手"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "血統：芝スタートやスピード持続力が生きる血統（ヘニーヒューズ、ロードカナロアなどのキングカメハメハ系、ナダルなど）が有力。"
+     },
+     {
+      "snippet": "人気：1〜3番人気の上位人気馬は比較的信頼度が高め。"
+     },
+     {
+      "snippet": "騎手：C.ルメール騎手をはじめとする関東上位騎手や短期免許の有力騎手が安定している。",
+      "reference_indexes": [
+       0,
+       1,
+       3,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "狙っている具体的なレース（重賞やクラス戦）や、気になっている馬の脚質・枠順があれば教えてください。条件に合わせてさらに絞り込んだ見方をまとめます。"
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "東京ダート1600mのコース傾向とデータ分析｜競馬サプリ - ウマニティ",
+    "link": "https://umanity.jp/keibasapuri/view.php?id=46",
+    "snippet": "Table_title: 東京ダート1600mのコース傾向とデータ分析｜競馬サプリ｜競馬予想のウマニティ Table_content: | Ｕストア | | | 馬計簿 | | --- | --- | --- | | WIN5 | | | No.1予想 | | 香港競馬 | | | クチコミ | * ニュース * 版 * 版...",
+    "source": "競馬予想のウマニティ",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://umanity.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrU_JPOpkhLHwgLobO2W1DzgzKRpgLb_osayK3EZ0k3mFS9wyd6cvJGgSd93Kca8T5I90aP_wTYgz8uoOMoKy2iXGD5XS7R2mcWErKSaajDfM5OOhZtV_qif2FIdvkUrdfW9x_8sXY27MX1M5gViAvrfQ"
+   },
+   {
+    "index": 1,
+    "title": "東京ダ1600mのコース解析【2026年10月24日東京10R】 | 競馬ラボ",
+    "link": "https://www.keibalab.jp/db/race/202610240510/course.html",
+    "snippet": "コース解析 * 10/17(土) 10/18(日) 10/24(土) 10/25(日) 10/31(土) 11/1(日) 11/21(土) 11/22(日) 11/23(月) 11/28(土) 11/29(日) 11/30(月) 12/6(日) * 東京10R. ...",
+    "source": "競馬ラボ",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.keibalab.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNORzOueQQzIY6Kcm2v1nB7V-POCEm7SclBUym8Ivn1GMjbzQCQOylMUA_Q7yV4kirkvkZl4EE290Am_XbM83jH8hM1Z3JR8nHvAM1N-8mydwXr_Xp47vbK9h9AxxPB97U6k4TBJ_2Mic5omAr-oRD_yk"
+   },
+   {
+    "index": 2,
+    "title": "東京競馬場 ダート1600mの特徴と攻略情報まとめ - うましる",
+    "link": "https://umasiru.com/archives/1074",
+    "snippet": "基本的にスタートとコーナーの距離が長いほど先行争いが起きないのでペースは落ち着きますが、東京のダート1,600mは前傾姿勢になりがちです。 なぜなら、スタートからしばらく平たんもしくは緩やかな下り坂を駆け下りるため、ペースが速くなりやすいからです。 また、マイルという距離の関係上、前半からペースを上げても最後まで残れる可能性...",
+    "source": "うましる",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://umasiru.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIQJaz0UGMSRkdamcAXQy2ZwsIbYF5d-sIroLs6lx3EdzjVXKq6IMsx_Fzn_nEPvSxpyw-KAosaN0M2YMm21ABLwH7junPSiIRkNWPOb3CXuIDEk7xzTV95HE-Fl1Wer-0N8sYJs1Pu1e-R2KdEWGYyzY"
+   },
+   {
+    "index": 3,
+    "title": "コースを学ぼう！-part22-【東京ダート1600m】｜碧馬らいむ@競馬はRPG",
+    "link": "https://note.com/limekeiba/n/n48843a6dc985",
+    "snippet": "東京ダート1600m: 芝スタート、ワンターン、直線501.6m（高低差2.4m上り坂）。外枠有利・内枠不利、差し有利（ペース次第で前残りも）、持続力と東京巧者が重要。 注目種牡馬: ヘニーヒューズ、キングカメハメハ系（ロードカナロア、ドゥラメンテ、ホッコータルマエ）、ゴールドアリュール系（コパノリッキー、エスポワールシチー...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPIeC2IAV8kPDFBeRyH1oKC_rBfj4eu-YqofJfl0uWuriF6BeJ44UqzkAxxJx5M8t7fhL-NBtmE8bwxl0r42iA-mlHcttWk900zbKdLmJhjSZ2C73MqCkDwE_JD9EQgOf1UiBvOS3palmBs0WblIr0XGQ"
+   },
+   {
+    "index": 4,
+    "title": "【東京・ダート1600mのコース解説】特徴と傾向は？ 脚質・馬番・種牡馬 ...",
+    "link": "https://keibachannel.jp/column/37911/",
+    "snippet": "東京ダ1600mで特徴的なのが馬番の成績。1番は1172戦57勝で勝率4.9％、複勝率14.8％とかなり低い。一方、大外16番は762戦68勝、勝率8.9％、複勝率26.1％。大外馬全体の別集計でも勝率9.3％、複勝率26.7％となっており、外目の馬番が好成績を残している。 これは芝スタートという特殊なレイアウトと無関係では...",
+    "source": "競馬チャンネル",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://keibachannel.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9YWmLHzBoeObJUHAcI1QY-wcDlLe4HGHLDHl72Rsj66UORnnLHE4jWMRcvFaImxHIagz10tij8XUaDTQC96id6Og8nY-YKjFs7o3A-qh4I34Oo4zt5BvKAhzpR0hwo60wr1XnWHAI0KR_97RVtdtWBC0"
+   },
+   {
+    "index": 5,
+    "title": "東京ダート1600mの特徴とデータ傾向(脚質・枠順・血統・種牡馬 ...",
+    "link": "https://keiba-course.com/course/tokyo-dirt-1600/",
+    "snippet": "東京ダート1600mは左回りで、高低差2.4mの急坂を含む約500mの長い直線があります。 その為、本来は逃げ・先行が有利なダート戦にもかかわらず、直線の末脚勝負に徹する馬が多めです。 最初のコーナーまでの距離が長く、3コーナーに下り坂がありスピードが落ちにくいスパイラルカーブになっているので、前に行く馬が脚を貯める事が難し...",
+    "source": "競馬場特徴ナビ",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://keiba-course.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEhvoogyzDoTQ34sJ0oASGEfFyeVRu_nBo3KXCLtlEDrbiC8pmNXacmj2xyCuE0lwz4vxDU1ysFqUp9m6zpa6_3CikoNYlC9ZfGE08ySLLZ8t5nx62dIZfzUEx2RJGD8yrIRGrLOogbCmlu2c_8tX5HT0"
+   },
+   {
+    "index": 6,
+    "title": "東京ダート1600mの傾向と特徴｜血統や枠順別のデータ分析 - 重賞ナビ",
+    "link": "https://navi-keiba.com/coursedata/tokyo/d1600",
+    "snippet": "道悪では良馬場ほど外枠優勢ではなく、内の1～2枠でも複勝率は20％前後と良馬場に比べフラットな馬場です。牡馬は良馬場と同じく8枠の成績が最も良く全体的に外枠優勢ですが、1～2枠は健闘しており成績がやや落ち込むのは3～4枠です。 牝馬は成績が安定しているのは真ん中前後の4～5枠。1～3枠・6～8枠は複勝率ではそれほど差はありま...",
+    "source": "重賞ナビ",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://navi-keiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6tYbXs_qtnV26opn-090EmWjB1-Bujf7ws0RdJ6bOET_0tycf-rl6mQxrolCvLvYQRs3jJMOwHIm-U5AbmBIfNfJawuZa6kunEu3dboC41OCiTxAJEZ2R68lv7HoYls_BHt5mT5OGKcq_nti7l37Zip8"
+   },
+   {
+    "index": 7,
+    "title": "東京ダート1600m特徴と傾向・強い血統 得意騎手 枠有利 脚質 重馬場",
+    "link": "https://www.umameshi.com/info/keibajou/tokyo-d1600.html",
+    "snippet": "東京ダート1600m 騎手傾向. 2023年1回開催以降、東京競馬場のダート1600メートルコースの騎手別成績データを見てみると… C.ルメール騎手の成績は54-36-24-74で、1~4番人気での成績は54-36-23-58で、5番人気以下の人気薄での騎乗成績は0-0-1-16で · 長浜 鴻緒騎手の成績は4-5-6-85...",
+    "source": "うまめし.com 競馬必勝法",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.umameshi.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhoOBHg7GTk0maaQeRPfCmPaHFE0rf79EdkP8rPuJ4E25pZRvlgkzZpPHJoZxsxnMcAg4yepTwfa5MoFR-RkzWEUZlm5bstTbAZXaO1_hMPpVpFqAg17Izl9ezikdVBrgpsJXpqbdnqdMi4ALtlWrNYlo"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "とうけいば on X: \"【競馬コラム vol.99】 東京ダート1600mの特徴と枠順傾向 ≪ ...",
+   "link": "https://x.com/to_keiba/status/1892408162809974955",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://x.com/to_keiba/status/1892408162809974955&sa=U&ved=2ahUKEwiansT0gcOYAxXmk4kEHQuWFoIQFnoECA8QAQ&usg=AOvVaw3lEF4C3s2kwshKTdhSKbJW",
+   "displayed_link": "20 件以上の高評価",
+   "date": "1 年前",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png",
+   "snippet": "【競馬コラム vol.99】 東京ダート1600mの特徴と枠順傾向≪目次≫ ☆東京ダート1600mの特徴☆枠順傾向（加重平均） ☆8枠のポイント☆おまけ.",
+   "about_this_result": {
+    "source": {
+     "description": "【競馬コラム vol.99】 東京ダート1600mの特徴と枠順傾向≪目次≫ ☆東京ダート1600mの特徴☆枠順傾向（加重平均） ☆８枠のポイント☆おまけ.",
+     "source_info_link": "https://x.com/to_keiba/status/1892408162809974955",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjFodHRwczovL3guY29tL3RvX2tlaWJhL3N0YXR1cy8xODkyNDA4MTYyODA5OTc0OTU1EgQaAggAGvsEEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQNcECAgQABgAIAAqDQoG5p2x5LqsFRT6rkAqEAoJ44OA44O844OIFRT6rkAqEgoFMTYwMG0VFPquQBoEMTYwMCoVCgblgr7lkJEVpxx0QBoG54m55b60MjFodHRwczovL3guY29tL3RvX2tlaWJhL3N0YXR1cy8xODkyNDA4MTYyODA5OTc0OTU1Oo0C44Go44GG44GR44GE44GwIG9uIFg6ICZxdW90O-OAkOertummrOOCs-ODqeODoCB2b2wuOTnjgJEgPGI-5p2x5Lqs44OA44O844OIMTYwMG08L2I-44Gu54m55b6044Go5p6g6aCGPGI-5YK-5ZCRPC9iPiDiiarnm67mrKHiiasgPGI-5p2x5Lqs44OA44O844OIMTYwMG08L2I-44Gu54m55b60IOaeoOmghjxiPuWCvuWQkTwvYj7vvIjliqDph43lubPlnYfvvIkg77yY5p6g44Gu44Od44Kk44Oz44OIIOOBiuOBvuOBkSBodHRwczovL3QuY28vUWdYVzc5b0ZFVSZxdW90OyAvIFhCvQHjgJDnq7bppqzjgrPjg6njg6Agdm9sLjk544CRIOadseS6rOODgOODvOODiDE2MDBt44Gu54m55b6044Go5p6g6aCG5YK-5ZCR4omq55uu5qyh4omrIOKYhuadseS6rOODgOODvOODiDE2MDBt44Gu54m55b604piG5p6g6aCG5YK-5ZCR77yI5Yqg6YeN5bmz5Z2H77yJIOKYhu-8mOaeoOOBruODneOCpOODs-ODiOKYhuOBiuOBvuOBkS4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjFodHRwczovL3guY29tL3RvX2tlaWJhL3N0YXR1cy8xODkyNDA4MTYyODA5OTc0OTU1EgQaAggAGvsEEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQNcECAgQABgAIAAqDQoG5p2x5LqsFRT6rkAqEAoJ44OA44O844OIFRT6rkAqEgoFMTYwMG0VFPquQBoEMTYwMCoVCgblgr7lkJEVpxx0QBoG54m55b60MjFodHRwczovL3guY29tL3RvX2tlaWJhL3N0YXR1cy8xODkyNDA4MTYyODA5OTc0OTU1Oo0C44Go44GG44GR44GE44GwIG9uIFg6ICZxdW90O-OAkOertummrOOCs-ODqeODoCB2b2wuOTnjgJEgPGI-5p2x5Lqs44OA44O844OIMTYwMG08L2I-44Gu54m55b6044Go5p6g6aCGPGI-5YK-5ZCRPC9iPiDiiarnm67mrKHiiasgPGI-5p2x5Lqs44OA44O844OIMTYwMG08L2I-44Gu54m55b60IOaeoOmghjxiPuWCvuWQkTwvYj7vvIjliqDph43lubPlnYfvvIkg77yY5p6g44Gu44Od44Kk44Oz44OIIOOBiuOBvuOBkSBodHRwczovL3QuY28vUWdYVzc5b0ZFVSZxdW90OyAvIFhCvQHjgJDnq7bppqzjgrPjg6njg6Agdm9sLjk544CRIOadseS6rOODgOODvOODiDE2MDBt44Gu54m55b6044Go5p6g6aCG5YK-5ZCR4omq55uu5qyh4omrIOKYhuadseS6rOODgOODvOODiDE2MDBt44Gu54m55b604piG5p6g6aCG5YK-5ZCR77yI5Yqg6YeN5bmz5Z2H77yJIOKYhu-8mOaeoOOBruODneOCpOODs-ODiOKYhuOBiuOBvuOBkS4iAhABSABYAGgA",
+   "source": "X · to_keiba"
+  },
+  {
+   "position": 2,
+   "title": "東京ダ1600m",
+   "link": "http://otokono.sonnabakana.com/course/data/course_tok_d1600.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=http://otokono.sonnabakana.com/course/data/course_tok_d1600.html&sa=U&ved=2ahUKEwiansT0gcOYAxXmk4kEHQuWFoIQFnoECCMQAQ&usg=AOvVaw3Kk6Il5CGTpb29tD7iPlUF",
+   "displayed_link": "http://otokono.sonnabakana.com",
+   "snippet": "東京ダート1600m · 日本のダートコースで直線が最も長い。 · 短距離寄りの逃げ馬には厳しいタフなコース、中距離適性が要求される。 · 東京千6は馬力に寄る。 · ある程度の ...",
+   "about_this_result": {
+    "source": {
+     "description": "東京ダート1600m · 日本のダートコースで直線が最も長い。 · 短距離寄りの逃げ馬には厳しいタフなコース、中距離適性が要求される。 · 東京千６は馬力に寄る。 · ある程度の ...",
+     "source_info_link": "http://otokono.sonnabakana.com/course/data/course_tok_d1600.html"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CkBodHRwOi8vb3Rva29uby5zb25uYWJha2FuYS5jb20vY291cnNlL2RhdGEvY291cnNlX3Rva19kMTYwMC5odG1sEgQaAggAGukDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMUDCAgQABgAIAAqDQoG5p2x5LqsFbwXrkAqEAoJ44OA44O844OIFVxsQ0AqEgoFMTYwMG0V3QuVQBoEMTYwMCoVCgblgr7lkJEVauZ9PxoG54m55b60MkBodHRwOi8vb3Rva29uby5zb25uYWJha2FuYS5jb20vY291cnNlL2RhdGEvY291cnNlX3Rva19kMTYwMC5odG1sOhw8Yj7mnbHkuqw8L2I-44OAPGI-MTYwMG08L2I-Qo4C5p2x5Lqs44OA44O844OIMTYwMG0gJm1pZGRvdDsg5pel5pys44Gu44OA44O844OI44Kz44O844K544Gn55u057ea44GM5pyA44KC6ZW344GE44CCICZtaWRkb3Q7IOefrei3nembouWvhOOCiuOBrumAg-OBkummrOOBq-OBr-WOs-OBl-OBhOOCv-ODleOBquOCs-ODvOOCueOAgeS4rei3nemboumBqeaAp-OBjOimgeaxguOBleOCjOOCi-OAgiAmbWlkZG90OyDmnbHkuqzljYPvvJbjga_ppqzlipvjgavlr4TjgovjgIIgJm1pZGRvdDsg44GC44KL56iL5bqm44GuJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CkBodHRwOi8vb3Rva29uby5zb25uYWJha2FuYS5jb20vY291cnNlL2RhdGEvY291cnNlX3Rva19kMTYwMC5odG1sEgQaAggAGukDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMUDCAgQABgAIAAqDQoG5p2x5LqsFbwXrkAqEAoJ44OA44O844OIFVxsQ0AqEgoFMTYwMG0V3QuVQBoEMTYwMCoVCgblgr7lkJEVauZ9PxoG54m55b60MkBodHRwOi8vb3Rva29uby5zb25uYWJha2FuYS5jb20vY291cnNlL2RhdGEvY291cnNlX3Rva19kMTYwMC5odG1sOhw8Yj7mnbHkuqw8L2I-44OAPGI-MTYwMG08L2I-Qo4C5p2x5Lqs44OA44O844OIMTYwMG0gJm1pZGRvdDsg5pel5pys44Gu44OA44O844OI44Kz44O844K544Gn55u057ea44GM5pyA44KC6ZW344GE44CCICZtaWRkb3Q7IOefrei3nembouWvhOOCiuOBrumAg-OBkummrOOBq-OBr-WOs-OBl-OBhOOCv-ODleOBquOCs-ODvOOCueOAgeS4rei3nemboumBqeaAp-OBjOimgeaxguOBleOCjOOCi-OAgiAmbWlkZG90OyDmnbHkuqzljYPvvJbjga_ppqzlipvjgavlr4TjgovjgIIgJm1pZGRvdDsg44GC44KL56iL5bqm44GuJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "otokono.sonnabakana.com"
+  },
+  {
+   "position": 3,
+   "title": "東京ダート1600m血統傾向分析2023年最新版！好成績種牡馬と産駒の買い時ポイント徹底分析！",
+   "link": "https://keibamemo.hateblo.jp/entry/2023/01/25/145512",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://keibamemo.hateblo.jp/entry/2023/01/25/145512&sa=U&ved=2ahUKEwiansT0gcOYAxXmk4kEHQuWFoIQFnoECEQQAQ&usg=AOvVaw1PfXZbgXCqwyxDyOnqSXZK",
+   "displayed_link": "https://keibamemo.hateblo.jp",
+   "favicon": "https://serpapi.com/searches/6b178d37b77a0a7e8fbabf89/images/F0pKKezkVLPcrwaFA9SOG0ieanofgmdMleOP5n7nuLA.png",
+   "date": "2023/01/25",
+   "snippet": "芝スタートで左回り、長い直線と特徴的なコースで好き嫌いがはっきり分かれるイメージがありますので、ぜひ血統傾向を把握して予想に役立ててください！",
+   "about_this_result": {
+    "source": {
+     "description": "芝スタートで左回り、長い直線と特徴的なコースで好き嫌いがはっきり分かれるイメージがありますので、ぜひ血統傾向を把握して予想に役立ててください！",
+     "source_info_link": "https://keibamemo.hateblo.jp/entry/2023/01/25/145512",
+     "icon": "https://serpapi.com/searches/6b178d37b77a0a7e8fbabf89/images/F0pKKezkVLPcrwaFA9SOG6bzcNIRpXdIdppv7wE2kA0Ov9A75__fEUqRBZ3hyuAo.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL2tlaWJhbWVtby5oYXRlYmxvLmpwL2VudHJ5LzIwMjMvMDEvMjUvMTQ1NTEyEgQaAggAGpkEEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQPUDCAgQABgAIAAqDQoG5p2x5LqsFeGkt0AqEAoJ44OA44O844OIFbIsuUAqEgoFMTYwMG0VCkKvQBoEMTYwMCoVCgblgr7lkJEVPJWUQBoG54m55b60MjRodHRwczovL2tlaWJhbWVtby5oYXRlYmxvLmpwL2VudHJ5LzIwMjMvMDEvMjUvMTQ1NTEyOokBPGI-5p2x5Lqs44OA44O844OIMTYwMG08L2I-6KGA57WxPGI-5YK-5ZCRPC9iPuWIhuaekDIwMjPlubTmnIDmlrDniYjvvIHlpb3miJDnuL7nqK7niaHppqzjgajnlKPpp5Ljga7osrfjgYTmmYLjg53jgqTjg7Pjg4jlvrnlupXliIbmnpDvvIFC3AE8Yj7oip3jgrnjgr_jg7zjg4jjgaflt6blm57jgorjgIHplbfjgYTnm7Tnt5rjgajnibnlvrTnmoTjgarjgrPjg7zjgrnjgaflpb3jgY3lq4zjgYTjgYzjga_jgaPjgY3jgorliIbjgYvjgozjgovjgqTjg6Hjg7zjgrg8L2I-44GM44GC44KK44G-44GZ44Gu44Gn44CB44Gc44Gy6KGA57Wx5YK-5ZCR44KS5oqK5o-h44GX44Gm5LqI5oOz44Gr5b2556uL44Gm44Gm44GP44Gg44GV44GE77yBIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjRodHRwczovL2tlaWJhbWVtby5oYXRlYmxvLmpwL2VudHJ5LzIwMjMvMDEvMjUvMTQ1NTEyEgQaAggAGpkEEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQPUDCAgQABgAIAAqDQoG5p2x5LqsFeGkt0AqEAoJ44OA44O844OIFbIsuUAqEgoFMTYwMG0VCkKvQBoEMTYwMCoVCgblgr7lkJEVPJWUQBoG54m55b60MjRodHRwczovL2tlaWJhbWVtby5oYXRlYmxvLmpwL2VudHJ5LzIwMjMvMDEvMjUvMTQ1NTEyOokBPGI-5p2x5Lqs44OA44O844OIMTYwMG08L2I-6KGA57WxPGI-5YK-5ZCRPC9iPuWIhuaekDIwMjPlubTmnIDmlrDniYjvvIHlpb3miJDnuL7nqK7niaHppqzjgajnlKPpp5Ljga7osrfjgYTmmYLjg53jgqTjg7Pjg4jlvrnlupXliIbmnpDvvIFC3AE8Yj7oip3jgrnjgr_jg7zjg4jjgaflt6blm57jgorjgIHplbfjgYTnm7Tnt5rjgajnibnlvrTnmoTjgarjgrPjg7zjgrnjgaflpb3jgY3lq4zjgYTjgYzjga_jgaPjgY3jgorliIbjgYvjgozjgovjgqTjg6Hjg7zjgrg8L2I-44GM44GC44KK44G-44GZ44Gu44Gn44CB44Gc44Gy6KGA57Wx5YK-5ZCR44KS5oqK5o-h44GX44Gm5LqI5oOz44Gr5b2556uL44Gm44Gm44GP44Gg44GV44GE77yBIgIQAUgAWABoAA",
+   "source": "血統データ備忘録"
+  },
+  {
+   "position": 4,
+   "title": "東京競馬場ダート1600mコース攻略！外枠有利は本当？知っておきたいポイントは３つ！",
+   "link": "https://www.youtube.com/watch?v=13giFOtBHE8",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.youtube.com/watch%3Fv%3D13giFOtBHE8&sa=U&ved=2ahUKEwiansT0gcOYAxXmk4kEHQuWFoIQtwJ6BAg4EAE&usg=AOvVaw04sUVXe_BOCyhSwS-l-zx7",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzHgkhv1yrmXtzJS6UCOF4gJ3ZtnBl6t3DxysX-DkS_wjjBT2MD_NaSQ&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+   "duration": "16:32",
+   "snippet": "東京競馬場ダート1600mのコースガイドです！ コースの特徴、そして傾向をデータ、コース条件からお話しています。 フェブラリーステークスの条件。",
+   "about_this_result": {
+    "source": {
+     "description": "東京競馬場ダート1600mのコースガイドです！ コースの特徴、そして傾向をデータ、コース条件からお話しています。 フェブラリーステークスの条件。",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+    }
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTEzZ2lGT3RCSEU4EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTEzZ2lGT3RCSEU4EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+   "source": "YouTube · 夢色グラス 競馬チャンネル"
+  },
+  {
+   "position": 5,
+   "title": "【フェブラリーS予想】東京ダート1600mという特殊コース - 競馬ニュース - netkeiba",
+   "link": "https://news.sp.netkeiba.com/?pid=column_view",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://news.sp.netkeiba.com/%3Fpid%3Dcolumn_view%26cid%3D50664&sa=U&ved=2ahUKEwiansT0gcOYAxXmk4kEHQuWFoIQFnoECEIQAQ&usg=AOvVaw1liMTmtrVXxrYocITdZPbB",
+   "displayed_link": "https://news.sp.netkeiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____6-v2Ml8_O0uotSbLo6vUaPK8qRrJDWbiuttza3e-Vn9MhQLBic8H09fpIXbkzTbRpeMM5UbXCyOXv8Phaa74NNq0dPq97iMm7weIAHqgAL6yao9SosNr41dX87u7rg4PsiorjNzff4vH76Ojxq6vwo6P0wcHpcnLnZmb-9_fKz-hufsWlrdn3zs7mU1OEks8R8dpgAAAAsElEQVR4AWIYpgDQ3TgkMBBDATROObZt3f90tb3tS74F0esaJoS-qiHGZ2z-tLSYcbaEq9VaeKxRKkoLIEuKxNW7kqYb233qSlK2mNZNzd5mV2u4kIiyg0iLqzmHbOGGDSxG9q6LLlV16W1Z4q3nHVj64AcCsD9Fta25EEZxGMdBEiI_9Tyc6kvNX8JjMcuLsqqbCBhqizobL7Hay_RSHKocjOE04UlVF-sJd5YA_ooN7lAMmuWg664AAAAASUVORK5CYII.png",
+   "date": "2022/02/17",
+   "snippet": "コアファンには通説ではありますが、GIコラムで今回だけ見られる方も多いと思いますので、中京ダート1800mが内枠有利、東京ダート1600mが外枠有利という話 ...",
+   "about_this_result": {
+    "source": {
+     "description": "コアファンには通説ではありますが、GIコラムで今回だけ見られる方も多いと思いますので、中京ダート1800mが内枠有利、東京ダート1600mが外枠有利という話 ...",
+     "source_info_link": "https://news.sp.netkeiba.com/?pid=column_view&cid=50664",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____6-v2Ml8_O0uotSbLo6vUaPK8qRrJDWbiuttza3e-Vn9MhQLBic8H09fpIXbkzTbRpeMM5UbXCyOXv8Phaa74NNq0dPq97iMm7weIAHqgAL6yao9SosNr41dX87u7rg4PsiorjNzff4vH76Ojxq6vwo6P0wcHpcnLnZmb-9_fKz-hufsWlrdn3zs7mU1OEks8R8dpgAAAAsElEQVR4AWIYpgDQ3TgkMBBDATROObZt3f90tb3tS74F0esaJoS-qiHGZ2z-tLSYcbaEq9VaeKxRKkoLIEuKxNW7kqYb233qSlK2mNZNzd5mV2u4kIiyg0iLqzmHbOGGDSxG9q6LLlV16W1Z4q3nHVj64AcCsD9Fta25EEZxGMdBEiI_9Tyc6kvNX8JjMcuLsqqbCBhqizobL7Hay_RSHKocjOE04UlVF-sJd5YA_ooN7lAMmuWg664AAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL25ld3Muc3AubmV0a2VpYmEuY29tLz9waWQ9Y29sdW1uX3ZpZXcmY2lkPTUwNjY0EgQaAggAGoMEEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQN8DCAgQABgAIAAqDQoG5p2x5LqsFb_LQEAqEAoJ44OA44O844OIFcnIZ0AqEgoFMTYwMG0VjW0fQBoEMTYwMCoVCgblgr7lkJEVAAAAABoG54m55b60MjdodHRwczovL25ld3Muc3AubmV0a2VpYmEuY29tLz9waWQ9Y29sdW1uX3ZpZXcmY2lkPTUwNjY0OnLjgJDjg5Xjgqfjg5bjg6njg6rjg7xT5LqI5oOz44CRPGI-5p2x5Lqs44OA44O844OIMTYwMG08L2I-44Go44GE44GG54m55q6K44Kz44O844K5IC0g56u26aas44OL44Ol44O844K5IC0gbmV0a2VpYmFC2wHjgrPjgqLjg5XjgqHjg7Pjgavjga_pgJroqqzjgafjga_jgYLjgorjgb7jgZnjgYzjgIFHSeOCs-ODqeODoOOBp-S7iuWbnuOBoOOBkeimi-OCieOCjOOCi-aWueOCguWkmuOBhOOBqOaAneOBhOOBvuOBmeOBruOBp-OAgeS4reS6rOODgOODvOODiDE4MDBt44GM5YaF5p6g5pyJ5Yip44CB5p2x5Lqs44OA44O844OIMTYwMG3jgYzlpJbmnqDmnInliKnjgajjgYTjgYboqbEmbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjdodHRwczovL25ld3Muc3AubmV0a2VpYmEuY29tLz9waWQ9Y29sdW1uX3ZpZXcmY2lkPTUwNjY0EgQaAggAGoMEEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQN8DCAgQABgAIAAqDQoG5p2x5LqsFb_LQEAqEAoJ44OA44O844OIFcnIZ0AqEgoFMTYwMG0VjW0fQBoEMTYwMCoVCgblgr7lkJEVAAAAABoG54m55b60MjdodHRwczovL25ld3Muc3AubmV0a2VpYmEuY29tLz9waWQ9Y29sdW1uX3ZpZXcmY2lkPTUwNjY0OnLjgJDjg5Xjgqfjg5bjg6njg6rjg7xT5LqI5oOz44CRPGI-5p2x5Lqs44OA44O844OIMTYwMG08L2I-44Go44GE44GG54m55q6K44Kz44O844K5IC0g56u26aas44OL44Ol44O844K5IC0gbmV0a2VpYmFC2wHjgrPjgqLjg5XjgqHjg7Pjgavjga_pgJroqqzjgafjga_jgYLjgorjgb7jgZnjgYzjgIFHSeOCs-ODqeODoOOBp-S7iuWbnuOBoOOBkeimi-OCieOCjOOCi-aWueOCguWkmuOBhOOBqOaAneOBhOOBvuOBmeOBruOBp-OAgeS4reS6rOODgOODvOODiDE4MDBt44GM5YaF5p6g5pyJ5Yip44CB5p2x5Lqs44OA44O844OIMTYwMG3jgYzlpJbmnqDmnInliKnjgajjgYTjgYboqbEmbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "netkeiba"
+  },
+  {
+   "position": 6,
+   "title": "東京ダ1600mのコース解析【2025年5月17日東京2R】",
+   "link": "https://www.keibalab.jp/db/race/202505170502/course.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/race/202505170502/course.html&sa=U&ved=2ahUKEwiansT0gcOYAxXmk4kEHQuWFoIQFnoECEcQAQ&usg=AOvVaw2tNFgMNzDkbay9dLAs7msx",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b178d37b77a0a7e8fbabf89/images/F0pKKezkVLPcrwaFA9SOG-SLRsDUYNcJIcjjSf8oCP8.png",
+   "date": "2025/05/17",
+   "snippet": "条件クラスでは前半のラップはさほど変わらないが、クラスが上がるほど中盤～ラストの流れが厳しくなり、スピードとタフさが要求される。 基本的には逃げ ...",
+   "about_this_result": {
+    "source": {
+     "description": "条件クラスでは前半のラップはさほど変わらないが、クラスが上がるほど中盤～ラストの流れが厳しくなり、スピードとタフさが要求される。 基本的には逃げ ...",
+     "source_info_link": "https://www.keibalab.jp/db/race/202505170502/course.html",
+     "icon": "https://serpapi.com/searches/6b178d37b77a0a7e8fbabf89/images/F0pKKezkVLPcrwaFA9SOG83pGK4WEVVgZGdRy_hnTn3Xu-YPeMdbXYgpt50NZduV.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUwNTE3MDUwMi9jb3Vyc2UuaHRtbBIEGgIIABr4AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDUAwgIEAAYACAAKg0KBuadseS6rBWwCINAKhAKCeODgOODvOODiBX_kYo_KhIKBTE2MDBtFawGO0AaBDE2MDAqFQoG5YK-5ZCRFdp_zT4aBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDI1MDUxNzA1MDIvY291cnNlLmh0bWw6YjxiPuadseS6rDwvYj7jg4A8Yj4xNjAwbTwvYj7jga7jgrPjg7zjgrnop6PmnpDjgJAyMDI15bm0NeaciDE35pelPGI-5p2x5LqsPC9iPjJS44CRIC0g56u26aas44Op44OcQt8B5p2h5Lu244Kv44Op44K544Gn44Gv5YmN5Y2K44Gu44Op44OD44OX44Gv44GV44G744Gp5aSJ44KP44KJ44Gq44GE44GM44CB44Kv44Op44K544GM5LiK44GM44KL44G744Gp5Lit55uk772e44Op44K544OI44Gu5rWB44KM44GM5Y6z44GX44GP44Gq44KK44CB44K544OU44O844OJ44Go44K_44OV44GV44GM6KaB5rGC44GV44KM44KL44CCIOWfuuacrOeahOOBq-OBr-mAg-OBkiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUwNTE3MDUwMi9jb3Vyc2UuaHRtbBIEGgIIABr4AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDUAwgIEAAYACAAKg0KBuadseS6rBWwCINAKhAKCeODgOODvOODiBX_kYo_KhIKBTE2MDBtFawGO0AaBDE2MDAqFQoG5YK-5ZCRFdp_zT4aBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDI1MDUxNzA1MDIvY291cnNlLmh0bWw6YjxiPuadseS6rDwvYj7jg4A8Yj4xNjAwbTwvYj7jga7jgrPjg7zjgrnop6PmnpDjgJAyMDI15bm0NeaciDE35pelPGI-5p2x5LqsPC9iPjJS44CRIC0g56u26aas44Op44OcQt8B5p2h5Lu244Kv44Op44K544Gn44Gv5YmN5Y2K44Gu44Op44OD44OX44Gv44GV44G744Gp5aSJ44KP44KJ44Gq44GE44GM44CB44Kv44Op44K544GM5LiK44GM44KL44G744Gp5Lit55uk772e44Op44K544OI44Gu5rWB44KM44GM5Y6z44GX44GP44Gq44KK44CB44K544OU44O844OJ44Go44K_44OV44GV44GM6KaB5rGC44GV44KM44KL44CCIOWfuuacrOeahOOBq-OBr-mAg-OBkiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "競馬ラボ"
+  },
+  {
+   "position": 7,
+   "title": "東京ダート1600m血統傾向分析2021秋最新版！東京ダート1600mのスペシャリスト種牡馬とその産駒の狙い目を徹底解説！",
+   "link": "https://keibamemo.hateblo.jp/entry/2021/10/04/220856",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://keibamemo.hateblo.jp/entry/2021/10/04/220856&sa=U&ved=2ahUKEwiansT0gcOYAxXmk4kEHQuWFoIQFnoECEMQAQ&usg=AOvVaw1UimtoT8dIe8tAX5XOUasc",
+   "displayed_link": "https://keibamemo.hateblo.jp",
+   "favicon": "https://serpapi.com/searches/6b178d37b77a0a7e8fbabf89/images/F0pKKezkVLPcrwaFA9SOG5hkrfQc_hr8EyrR8VbcKZo.png",
+   "date": "2021/10/04",
+   "snippet": "東京ダート1600mは芝スタートで、外枠の方が芝を走れる区間が長いので、基本的には外枠有利と言われています。 では実際の成績データ ...",
+   "about_this_result": {
+    "source": {
+     "description": "東京ダート1600mは芝スタートで、外枠の方が芝を走れる区間が長いので、基本的には外枠有利と言われています。 では実際の成績データ ...",
+     "source_info_link": "https://keibamemo.hateblo.jp/entry/2021/10/04/220856",
+     "icon": "https://serpapi.com/searches/6b178d37b77a0a7e8fbabf89/images/F0pKKezkVLPcrwaFA9SOGwHLYdJF_EtO5rgZdW9Pr7vm5UkwK6Zit2bTnYV--wEO.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL2tlaWJhbWVtby5oYXRlYmxvLmpwL2VudHJ5LzIwMjEvMTAvMDQvMjIwODU2EgQaAggAGqYEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAgAQICBAAGAAgACoNCgbmnbHkuqwV1KSzQCoQCgnjg4Djg7zjg4gVJsa1QCoSCgUxNjAwbRVV5rJAGgQxNjAwKhUKBuWCvuWQkRU9p45AGgbnibnlvrQyNGh0dHBzOi8va2VpYmFtZW1vLmhhdGVibG8uanAvZW50cnkvMjAyMS8xMC8wNC8yMjA4NTY6sAE8Yj7mnbHkuqzjg4Djg7zjg4gxNjAwbTwvYj7ooYDntbE8Yj7lgr7lkJE8L2I-5YiG5p6QMjAyMeeni-acgOaWsOeJiO-8gTxiPuadseS6rOODgOODvOODiDE2MDBtPC9iPuOBruOCueODmuOCt-ODo-ODquOCueODiOeorueJoemmrOOBqOOBneOBrueUo-mnkuOBrueLmeOBhOebruOCkuW-ueW6leino-iqrO-8gULAAeadseS6rOODgOODvOODiDE2MDBt44Gv6Iqd44K544K_44O844OI44Gn44CB5aSW5p6g44Gu5pa544GM6Iqd44KS6LWw44KM44KL5Yy66ZaT44GM6ZW344GE44Gu44Gn44CB5Z-65pys55qE44Gr44Gv5aSW5p6g5pyJ5Yip44Go6KiA44KP44KM44Gm44GE44G-44GZ44CCIOOBp-OBr-Wun-mam-OBruaIkOe4vuODh-ODvOOCvyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjRodHRwczovL2tlaWJhbWVtby5oYXRlYmxvLmpwL2VudHJ5LzIwMjEvMTAvMDQvMjIwODU2EgQaAggAGqYEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAgAQICBAAGAAgACoNCgbmnbHkuqwV1KSzQCoQCgnjg4Djg7zjg4gVJsa1QCoSCgUxNjAwbRVV5rJAGgQxNjAwKhUKBuWCvuWQkRU9p45AGgbnibnlvrQyNGh0dHBzOi8va2VpYmFtZW1vLmhhdGVibG8uanAvZW50cnkvMjAyMS8xMC8wNC8yMjA4NTY6sAE8Yj7mnbHkuqzjg4Djg7zjg4gxNjAwbTwvYj7ooYDntbE8Yj7lgr7lkJE8L2I-5YiG5p6QMjAyMeeni-acgOaWsOeJiO-8gTxiPuadseS6rOODgOODvOODiDE2MDBtPC9iPuOBruOCueODmuOCt-ODo-ODquOCueODiOeorueJoemmrOOBqOOBneOBrueUo-mnkuOBrueLmeOBhOebruOCkuW-ueW6leino-iqrO-8gULAAeadseS6rOODgOODvOODiDE2MDBt44Gv6Iqd44K544K_44O844OI44Gn44CB5aSW5p6g44Gu5pa544GM6Iqd44KS6LWw44KM44KL5Yy66ZaT44GM6ZW344GE44Gu44Gn44CB5Z-65pys55qE44Gr44Gv5aSW5p6g5pyJ5Yip44Go6KiA44KP44KM44Gm44GE44G-44GZ44CCIOOBp-OBr-Wun-mam-OBruaIkOe4vuODh-ODvOOCvyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "血統データ備忘録"
+  },
+  {
+   "position": 8,
+   "title": "【血統】東京ダート1600m血統傾向分析2024年最新版！好成績注目種牡馬と産駒の買い時ポイント徹底考察！#競馬",
+   "link": "https://www.youtube.com/watch?v=1__dQcbiCAk",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.youtube.com/watch%3Fv%3D1__dQcbiCAk&sa=U&ved=2ahUKEwiansT0gcOYAxXmk4kEHQuWFoIQFnoECGcQAQ&usg=AOvVaw18FO2R__ZLmuHFmcDwUkOQ",
+   "displayed_link": "視聴回数: 6240 回以上",
+   "date": "2 年前",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+   "snippet": "... 東京ダート1600m血統傾向分析2024年最新版！ 東京ダート1600mを得意としている好成績注目種牡馬のピックアップと、その産駒が高い好走率をマークする ...",
+   "about_this_result": {
+    "source": {
+     "description": "...",
+     "source_info_link": "https://www.youtube.com/watch?v=1__dQcbiCAk",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTFfX2RRY2JpQ0FrEgQaAggAGq8EEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAiQQICBAAGAAgACoNCgbmnbHkuqwVYkS3QCoQCgnjg4Djg7zjg4gVbCyeQCoSCgUxNjAwbRX5UK9AGgQxNjAwKhUKBuWCvuWQkRWdmG5AGgbnibnlvrQyK2h0dHBzOi8vd3d3LnlvdXR1YmUuY29tL3dhdGNoP3Y9MV9fZFFjYmlDQWs6rAHjgJDooYDntbHjgJE8Yj7mnbHkuqzjg4Djg7zjg4gxNjAwbTwvYj7ooYDntbE8Yj7lgr7lkJE8L2I-5YiG5p6QMjAyNOW5tOacgOaWsOeJiO-8geWlveaIkOe4vuazqOebrueorueJoemmrOOBqOeUo-mnkuOBruiyt-OBhOaZguODneOCpOODs-ODiOW-ueW6leiAg-Wvn--8gSPnq7bppqwgLSBZb3VUdWJlQtYBLi4uIOadseS6rOODgOODvOODiDE2MDBt6KGA57Wx5YK-5ZCR5YiG5p6QMjAyNOW5tOacgOaWsOeJiO-8gSDmnbHkuqzjg4Djg7zjg4gxNjAwbeOCkuW-l-aEj-OBqOOBl-OBpuOBhOOCi-WlveaIkOe4vuazqOebrueorueJoemmrOOBruODlOODg-OCr-OCouODg-ODl-OBqOOAgeOBneOBrueUo-mnkuOBjOmrmOOBhOWlvei1sOeOh-OCkuODnuODvOOCr-OBmeOCiyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTFfX2RRY2JpQ0FrEgQaAggAGq8EEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAiQQICBAAGAAgACoNCgbmnbHkuqwVYkS3QCoQCgnjg4Djg7zjg4gVbCyeQCoSCgUxNjAwbRX5UK9AGgQxNjAwKhUKBuWCvuWQkRWdmG5AGgbnibnlvrQyK2h0dHBzOi8vd3d3LnlvdXR1YmUuY29tL3dhdGNoP3Y9MV9fZFFjYmlDQWs6rAHjgJDooYDntbHjgJE8Yj7mnbHkuqzjg4Djg7zjg4gxNjAwbTwvYj7ooYDntbE8Yj7lgr7lkJE8L2I-5YiG5p6QMjAyNOW5tOacgOaWsOeJiO-8geWlveaIkOe4vuazqOebrueorueJoemmrOOBqOeUo-mnkuOBruiyt-OBhOaZguODneOCpOODs-ODiOW-ueW6leiAg-Wvn--8gSPnq7bppqwgLSBZb3VUdWJlQtYBLi4uIOadseS6rOODgOODvOODiDE2MDBt6KGA57Wx5YK-5ZCR5YiG5p6QMjAyNOW5tOacgOaWsOeJiO-8gSDmnbHkuqzjg4Djg7zjg4gxNjAwbeOCkuW-l-aEj-OBqOOBl-OBpuOBhOOCi-WlveaIkOe4vuazqOebrueorueJoemmrOOBruODlOODg-OCr-OCouODg-ODl-OBqOOAgeOBneOBrueUo-mnkuOBjOmrmOOBhOWlvei1sOeOh-OCkuODnuODvOOCr-OBmeOCiyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "YouTube · 血統データ備忘録"
+  },
+  {
+   "position": 9,
+   "title": "東京ダ1600mのコース解析【2026年2月10日東京3R】",
+   "link": "https://www.keibalab.jp/db/race/202602100503/course.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/race/202602100503/course.html&sa=U&ved=2ahUKEwiansT0gcOYAxXmk4kEHQuWFoIQFnoECEgQAQ&usg=AOvVaw3dVIkWU4NcN6aYFhxAs5eL",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b178d37b77a0a7e8fbabf89/images/F0pKKezkVLPcrwaFA9SOG4oTjXumt6NxXYOK24eVr1k.png",
+   "date": "2026/02/10",
+   "snippet": "条件クラスでは前半のラップはさほど変わらないが、クラスが上がるほど中盤～ラストの流れが厳しくなり、スピードとタフさが要求される。 基本的には逃げ ...",
+   "about_this_result": {
+    "source": {
+     "description": "条件クラスでは前半のラップはさほど変わらないが、クラスが上がるほど中盤～ラストの流れが厳しくなり、スピードとタフさが要求される。 基本的には逃げ ...",
+     "source_info_link": "https://www.keibalab.jp/db/race/202602100503/course.html",
+     "icon": "https://serpapi.com/searches/6b178d37b77a0a7e8fbabf89/images/F0pKKezkVLPcrwaFA9SOGxgE9FyUn0y0T2RRmVb6Q0b_TE1LRJR0HqdvQKt56RqI.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjYwMjEwMDUwMy9jb3Vyc2UuaHRtbBIEGgIIABr4AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDUAwgIEAAYACAAKg0KBuadseS6rBXqzYNAKhAKCeODgOODvOODiBWwjIo_KhIKBTE2MDBtFUxaP0AaBDE2MDAqFQoG5YK-5ZCRFYUvlj4aBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDI2MDIxMDA1MDMvY291cnNlLmh0bWw6YjxiPuadseS6rDwvYj7jg4A8Yj4xNjAwbTwvYj7jga7jgrPjg7zjgrnop6PmnpDjgJAyMDI25bm0MuaciDEw5pelPGI-5p2x5LqsPC9iPjNS44CRIC0g56u26aas44Op44OcQt8B5p2h5Lu244Kv44Op44K544Gn44Gv5YmN5Y2K44Gu44Op44OD44OX44Gv44GV44G744Gp5aSJ44KP44KJ44Gq44GE44GM44CB44Kv44Op44K544GM5LiK44GM44KL44G744Gp5Lit55uk772e44Op44K544OI44Gu5rWB44KM44GM5Y6z44GX44GP44Gq44KK44CB44K544OU44O844OJ44Go44K_44OV44GV44GM6KaB5rGC44GV44KM44KL44CCIOWfuuacrOeahOOBq-OBr-mAg-OBkiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjYwMjEwMDUwMy9jb3Vyc2UuaHRtbBIEGgIIABr4AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDUAwgIEAAYACAAKg0KBuadseS6rBXqzYNAKhAKCeODgOODvOODiBWwjIo_KhIKBTE2MDBtFUxaP0AaBDE2MDAqFQoG5YK-5ZCRFYUvlj4aBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDI2MDIxMDA1MDMvY291cnNlLmh0bWw6YjxiPuadseS6rDwvYj7jg4A8Yj4xNjAwbTwvYj7jga7jgrPjg7zjgrnop6PmnpDjgJAyMDI25bm0MuaciDEw5pelPGI-5p2x5LqsPC9iPjNS44CRIC0g56u26aas44Op44OcQt8B5p2h5Lu244Kv44Op44K544Gn44Gv5YmN5Y2K44Gu44Op44OD44OX44Gv44GV44G744Gp5aSJ44KP44KJ44Gq44GE44GM44CB44Kv44Op44K544GM5LiK44GM44KL44G744Gp5Lit55uk772e44Op44K544OI44Gu5rWB44KM44GM5Y6z44GX44GP44Gq44KK44CB44K544OU44O844OJ44Go44K_44OV44GV44GM6KaB5rGC44GV44KM44KL44CCIOWfuuacrOeahOOBq-OBr-mAg-OBkiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "競馬ラボ"
+  }
+ ]
+}

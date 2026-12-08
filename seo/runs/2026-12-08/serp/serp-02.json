@@ -1,0 +1,452 @@
+{
+ "q": "阪神ダート1200m 傾向",
+ "fetched_at": "2026-12-08T04:53:11.130Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "阪神ダート1200mは、向正面からスタートし、最後の直線に急坂があるパワーとスピードの持続力が問われるコースです。直線以外は緩やかな下り坂が続くためペースが速くなりやすく、逃げ・先行馬を中心に差し馬も届きやすいのが特徴です。",
+    "reference_indexes": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "コースの特徴"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "コース形態：右回り、3コーナーまでは約340〜350m、最後の直線は約352〜353m（残り200m付近から急坂）。"
+     },
+     {
+      "snippet": "展開：スタートから下り坂で流れに乗りやすく、短距離戦らしくハイペースになりがち。直線半ばの急坂で脚が上がる馬も多く、最後まで踏ん張れるパワーが必要です。",
+      "reference_indexes": [
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "脚質・枠順の傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "脚質：逃げ・先行が軸になりやすいです。前がやり合ってペースが速くなると、好位〜中団から外を回して伸びる差し馬の出番も増えます。クラスが上がるほど逃げ馬の勝率は下がり、先行力や差し脚の精度が重要になります。"
+     },
+     {
+      "snippet": "枠順：内枠はロスなく立ち回れる一方、砂を被るリスクもあります。外枠はスタートダッシュや砂被りを避けやすい反面、距離ロスが出やすいため、機動力や先行力が求められます。",
+      "reference_indexes": [
+       0,
+       4,
+       5,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "血統・騎手・馬体重のポイント"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "血統：ヘニーヒューズ、ロードカナロア、モーリスなどのダート短距離〜マイルでスピードとパワーを伝える系統が狙い目です。"
+     },
+     {
+      "snippet": "馬体重：急坂をこなすパワーが求められるため、極端な小柄よりも馬格がある馬（440kg以上など）が安定しやすい傾向があります。"
+     },
+     {
+      "snippet": "騎手：短距離のペース判断と仕掛けどころが重要なため、関西のリーディング上位騎手（松山弘平騎手、岩田望来騎手など）の成績が安定しています。",
+      "reference_indexes": [
+       3,
+       4,
+       5,
+       7,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "詳しいデータは 重賞ナビの阪神ダート1200mデータ や 競馬場特徴ナビの阪神ダート1200m解説 でも確認できます。",
+    "snippet_links": [
+     {
+      "text": "重賞ナビの阪神ダート1200mデータ",
+      "link": "https://navi-keiba.com/coursedata/hanshin/d1200"
+     },
+     {
+      "text": "競馬場特徴ナビの阪神ダート1200m解説",
+      "link": "https://keiba-course.com/course/hanshin-dirt-1200/"
+     }
+    ],
+    "reference_indexes": [
+     3,
+     4
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "狙っているクラス（未勝利・昇級戦・オープンなど）や馬場状態があれば教えてください。より絞った狙い目を一緒に整理しましょう。"
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "阪神ダ1200mのコース解析【2025年3月2日阪神12R】 | 競馬ラボ",
+    "link": "https://www.keibalab.jp/db/race/202503020912/course.html",
+    "snippet": "阪神ダート1200mコース解説: 2コーナー出口から3コーナーまで342m、スタート後200m平坦、緩い下り坂とゴール前急坂、最後の直線352m。先行勢が有利。 買いの法則: 川田将雅（勝率50.0%）、浜田多実雄（勝率20.0%）、3枠（勝率10.2%）、ヘニーヒューズ（勝率14.1%）。 脚質傾向: 先行（勝率11.0%",
+    "source": "競馬ラボ",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.keibalab.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTj44giN9MdUXfRZrbdKxs70aKhQ56srVVYlIg6tVjcfR3ig1wpjfRuUZvbblXxjVZun9QYBPZWuNO3SdpUlqnXsA-jWaS42bTlfmwkGLAJBpC-gCCzN87KvrFmw-RlUD0n2rf4uv5nj4NabYVCwfHCRhg"
+   },
+   {
+    "index": 1,
+    "title": "阪神ダート1200mのコース傾向とデータ分析｜競馬サプリ - ウマニティ",
+    "link": "https://umanity.jp/keibasapuri/view.php?id=22",
+    "snippet": "阪神ダート1200ｍは2コーナーから向正面に入ってすぐ、足元がダートからのスタートとなる。3コーナーまでは342mで、少し手前から4コーナーまで緩い下り坂が続く。4コーナーからゴール板までは352.5m、残り200mのハロン棒付近から急な上り坂が待ち構える。この坂が勝負の明暗を分けるポイントと考えていい。高低差は1.6m。重...",
+    "source": "競馬予想のウマニティ",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://umanity.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1IiY4UdLzCWCG0BpzGMIHmxwfy0lJysHXVLbJs7L2JqCmFmdyaOvQM-2CT7i3wKFScnVFdAa1XDu0W4kQ7i_NNG3Lc0D3xAppM-kyxKGHSItdLDUtk2iSBm1CRhEbsbgL9Rze13_Z_QCS6OiZX6kh1nk"
+   },
+   {
+    "index": 2,
+    "title": "【阪神ダート1200ｍ】JRA全コース傾向分析 - ラップTIMES",
+    "link": "https://keiba-rap.com/race-course/hanshin/hanshind1200/",
+    "snippet": "【阪神ダート1200ｍ】JRA全コース傾向分析. 2021/10/11 2026/8/26. 短距離型4角耐久型. 向正面からスタートし、3コーナーまで約350m。コーナーから直線にかけてスピードを維持しながら、最後の坂まで踏ん張る力が問われやすいダート1200mです。 データ更新：2025年終了時点. 阪神ダート1200m...",
+    "source": "ラップTIMES",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://keiba-rap.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVFS3zNKqRcahMFP982xDAIErlBptFjn_KeJ-FLeCmbdvCd8-IFPzd_BK2yP7qXdVFCP-BPYdlnErLyQmtZ7buMEBH1N_Pi7197IRzpcQB9ddKh4dHX9MLDy3IYR3ZMCxTPThU_Buj2wCJRjc4Cxz5yyQ"
+   },
+   {
+    "index": 3,
+    "title": "阪神ダート1200mのデータ(脚質・枠順・血統・種牡馬等) - 競馬場特徴ナビ",
+    "link": "https://keiba-course.com/course/hanshin-dirt-1200/",
+    "snippet": "阪神ダート1200mは右回り。最後の直線は約353mで、ダートコースとしては長め。途中に高低差1.8mの急坂がありパワーを要するコースです。 ただ、直線以外はほぼ緩やかな下り坂。ペースが速くなる傾向にあります。",
+    "source": "競馬場特徴ナビ",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://keiba-course.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0TX0R0S-SgVBB1QEJRAGuDU99urfT-Fux4KVg_Ggi2i6sh4_PxGOkSQW3NQgw_sUVmDF8S6xHc8_nAXvRhxzwJeVgWmMZs_flMYOJ1KCZf9WuewR-uFavi7sq9PCETOu_51usMeXnUu3MJim2Rgs_HVI"
+   },
+   {
+    "index": 4,
+    "title": "阪神ダート1200mの傾向と特徴｜血統や枠順別のデータ分析 - 重賞ナビ",
+    "link": "https://navi-keiba.com/coursedata/hanshin/d1200",
+    "snippet": "阪神ダート1200m 脚質データ ...",
+    "source": "重賞ナビ",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://navi-keiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqDyLdXeRIXnjS7PTbedH0o5V5KgC4WZWIyhxFkCQcTczvWG8Xg3AlLpRTIRdR2kuBk54OFgdzMoz9N6zIaSW7bAhOM0OWSNRh9ftDY40u9iMEp8FiQCcKx7MPqr6EJs50bif3bQZ7SjBlz9G1isEB2Wc"
+   },
+   {
+    "index": 5,
+    "title": "【阪神ダート1200m】馬券買う前に見とき！｜浪速の馬券おじさん",
+    "link": "https://note.com/eager_pika8591/n/nf99ff3b200b5",
+    "snippet": "阪神ダート1200m: 約100mの芝スタート、コーナーまで約400m、直線約352mと約2.4%の急坂; 逃げ・先行と差し馬が台頭 枠順・狙い目: 7枠8枠など外枠やや有利、ダッシュ力重視; 芝→ダート替わりや1400mからの距離短縮が狙い目 血統・騎手: サウスヴィグラス、ヘニーヒューズ、パイロ、マジェスティックウォリア...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtND6wwSR7E2nc3VLXd0p-lkGrk-wjvSvaudS1uVG8tWXMr2ZLiLcWVRX1aHFWnBh2bvIOAV0NdIPVBkulTIJzwvSYYExZJ7EYFxHA-kckl2FWen5n8DSo2LVGDg0KV3bbAQNp8Ze4GkLFsxHUf3xTkxo"
+   },
+   {
+    "index": 6,
+    "title": "阪神ダート1200mの傾向｜枠順・脚質・馬場別データで読むハイペース ...",
+    "link": "https://keiba-wiki.com/hanshin-dirt-1200-trend/",
+    "snippet": "枠順の傾向｜内〜中枠が安定. 1〜6枠が安定。最初のコーナーまでが短く、内を立ち回る方がロスが少なく済みます。外枠からの好走は、スタートダッシュに長けた馬や砂を被らない外目追走の差し馬に限られ · 外枠からの好走は、スタートダッシュに長けた馬や砂を被らない外目追走の差し馬に限られます。 1〜3枠：内をスムーズに通れれば最も有...",
+    "source": "かよちんの外厩情報-競馬wiki",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://keiba-wiki.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGyFD4GIJpWT7JEscYSk8DcETPfjgOt_GreRmoD0DIM3MDvI0fAJ_S-C9zk5aNorT0S85oNz-Pt0hYMyLPWLVQWKe_wMFG8XtEyPdMqrgi9Pz2HSS9i32xdStfhX-2qs4_gmLU3E5alwioH3G3FqXjmTk"
+   },
+   {
+    "index": 7,
+    "title": "阪神ダート1200mの傾向｜枠順・血統・騎手・平均タイム",
+    "link": "https://keiba.love/archives/18061",
+    "snippet": "阪神ダート1200mをひとことで言うと. 7枠がいちばん良い 複勝率22.7%（2枠は17.6%）; 逃げが有利 複勝率50.0%（全体は20.3%）; 父モーリスが好成績 複勝率30.8%（出走数65）; 1番人気の複勝率 · 阪神ダート1200mをひとことで言うと. 7枠がいちばん良い 複勝率22.7%（2枠は17.6%",
+    "source": "黒の馬券師",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://keiba.love&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeTPr-FpOK114foDaAX-m9wTcca5ADHMvmsT-ULC_8b5aY-kc_Clv4JFBS35wN04ttWbJ-J_m30lQnzzCVq6UHwPYkXLd5fZ79wY_vlYGdh4E7k4DY5bE15UWnw85mDJvIAWBTayWgvJY"
+   },
+   {
+    "index": 8,
+    "title": "阪神ダート1200m特徴と傾向・強い血統 得意騎手 枠有利 脚質 重馬場",
+    "link": "https://www.umameshi.com/info/keibajou/hanshin-d1200.html",
+    "snippet": "阪神ダート1200m 騎手傾向. 2023年1回開催以降、阪神競馬場のダート1200メートルコースの騎手別成績データを見てみると…",
+    "source": "うまめし.com 競馬必勝法",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.umameshi.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5PdKdIdl3eH2Q3xgypmqsQMlWI849QGqhzg_AebHbP61Ko3JIDfQaWumxf6c70aTpUSRc_qZKvTMhWAYe-XFmIQ6quG20_x4oPVf5LY5N0HxUHPFoUx7HPbdmBkgB3LNLgStlW2TNGkNcbAHIprCI3xU"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "阪神ダート1200mの傾向と特徴｜血統や枠順別のデータ分析",
+   "link": "https://navi-keiba.com/coursedata/hanshin/d1200",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://navi-keiba.com/coursedata/hanshin/d1200&sa=U&ved=2ahUKEwjA9ffzgcOYAxXVlisGHSDHH68QFnoECBAQAQ&usg=AOvVaw3N9DLWY0Q8fZWrx4A2qEmG",
+   "displayed_link": "https://navi-keiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACttl6nAAAADnRSTlMAzJcr1sFfdeQSPvesTWL_T4oAAACfSURBVCiRzZFLDgMhDEMhCX_G9z9ugQKiMNNlVW-C9BTHCUr9g8wXlmEfWQT0I0wA3B2whglVdGeYA946QmlA-Q7hN0iIDlMpfEBj1PBsk-MkTBpKuiXrVue-5X1ZbBo0YZiu6tBDmYO1yCES7HU2cmWlympK1KK1K3J1z9sotnFEdbw2rtu7Mjlto8b6xT_QwmS9mogLoqfkOv7rp3oBV4kNXOywbmAAAAAASUVORK5CYII.png",
+   "snippet": "岩田望騎手も1番人気での勝率は38.5％ですが、複勝率では川田騎手には劣ります。また500kg以上だと(2-5-3-24)と勝率が低く460～499kgでの成績が良いのが特徴。",
+   "about_this_result": {
+    "source": {
+     "description": "岩田望騎手も1番人気での勝率は38.5％ですが、複勝率では川田騎手には劣ります。また500kg以上だと(2-5-3-24)と勝率が低く460～499kgでの成績が良いのが特徴。",
+     "source_info_link": "https://navi-keiba.com/coursedata/hanshin/d1200",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACttl6nAAAADnRSTlMAzJcr1sFfdeQSPvesTWL_T4oAAACfSURBVCiRzZFLDgMhDEMhCX_G9z9ugQKiMNNlVW-C9BTHCUr9g8wXlmEfWQT0I0wA3B2whglVdGeYA946QmlA-Q7hN0iIDlMpfEBj1PBsk-MkTBpKuiXrVue-5X1ZbBo0YZiu6tBDmYO1yCES7HU2cmWlympK1KK1K3J1z9sotnFEdbw2rtu7Mjlto8b6xT_QwmS9mogLoqfkOv7rp3oBV4kNXOywbmAAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL25hdmkta2VpYmEuY29tL2NvdXJzZWRhdGEvaGFuc2hpbi9kMTIwMBIEGgIIABrwAxICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMoDCAgQABgAIAAqDQoG6Ziq56WeFdId1EAqEAoJ44OA44O844OIFZpSzEAqEgoFMTIwMG0VsFTMQBoEMTIwMCobCgblgr7lkJEV62elQBoEMTIwMBoG54m55b60Mi9odHRwczovL25hdmkta2VpYmEuY29tL2NvdXJzZWRhdGEvaGFuc2hpbi9kMTIwMDpqPGI-6Ziq56We44OA44O844OIMTIwMG08L2I-44GuPGI-5YK-5ZCRPC9iPuOBqOeJueW-tO-9nOihgOe1seOChOaeoOmghuWIpeOBruODh-ODvOOCv-WIhuaekCAtIOmHjeiznuODiuODk0LQAeWyqeeUsOacm-mojuaJi-OCgjHnlarkurrmsJfjgafjga7li53njofjga8zOC4177yF44Gn44GZ44GM44CB6KSH5Yud546H44Gn44Gv5bed55Sw6aiO5omL44Gr44Gv5Yqj44KK44G-44GZ44CC44G-44GfNTAwa2fku6XkuIrjgaDjgagoMi01LTMtMjQp44Go5Yud546H44GM5L2O44GPNDYw772eNDk5a2fjgafjga7miJDnuL7jgYzoia_jgYTjga7jgYznibnlvrTjgIIiAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Ci9odHRwczovL25hdmkta2VpYmEuY29tL2NvdXJzZWRhdGEvaGFuc2hpbi9kMTIwMBIEGgIIABrwAxICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMoDCAgQABgAIAAqDQoG6Ziq56WeFdId1EAqEAoJ44OA44O844OIFZpSzEAqEgoFMTIwMG0VsFTMQBoEMTIwMCobCgblgr7lkJEV62elQBoEMTIwMBoG54m55b60Mi9odHRwczovL25hdmkta2VpYmEuY29tL2NvdXJzZWRhdGEvaGFuc2hpbi9kMTIwMDpqPGI-6Ziq56We44OA44O844OIMTIwMG08L2I-44GuPGI-5YK-5ZCRPC9iPuOBqOeJueW-tO-9nOihgOe1seOChOaeoOmghuWIpeOBruODh-ODvOOCv-WIhuaekCAtIOmHjeiznuODiuODk0LQAeWyqeeUsOacm-mojuaJi-OCgjHnlarkurrmsJfjgafjga7li53njofjga8zOC4177yF44Gn44GZ44GM44CB6KSH5Yud546H44Gn44Gv5bed55Sw6aiO5omL44Gr44Gv5Yqj44KK44G-44GZ44CC44G-44GfNTAwa2fku6XkuIrjgaDjgagoMi01LTMtMjQp44Go5Yud546H44GM5L2O44GPNDYw772eNDk5a2fjgafjga7miJDnuL7jgYzoia_jgYTjga7jgYznibnlvrTjgIIiAhABSABYAGgA",
+   "source": "重賞ナビ"
+  },
+  {
+   "position": 2,
+   "title": "阪神ダート1200mのコース傾向とデータ分析｜競馬サプリ",
+   "link": "https://umanity.jp/sp/keibasapuri/view.php?id=22",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://umanity.jp/sp/keibasapuri/view.php%3Fid%3D22&sa=U&ved=2ahUKEwjA9ffzgcOYAxXVlisGHSDHH68QFnoECDIQAQ&usg=AOvVaw1mBvKb9iaFhQcLtt7u763-",
+   "displayed_link": "https://umanity.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAaVBMVEX8_vzM3tTc6uSMtpwEmiQEjiREoly80sRUpmwUijR0viyswiwEriSsxrwEpiQUkjRUriysuiwEkiTs9vRkriw0mkwEtixEsix0toR8poz8yjREuixUtiyMspxkqnRkonQEoiScwqy8viwE-tAcAAAAn0lEQVR4AUWOBQLCQBADUwhX37p7__9IGnRO1gUXHj7c3uLOh_MvdxDyDhFEcZICqcVRAJHlRVkBFYs6k-0xsUZKYwnVzm-7pJejt671AQzdOA2QMo2zlIGTAkqd-Ha0tsixWEs50jaeVzm2OW5TrVcWXekBXtkVvCnirCW3oNxbcxA-mVg3W0L6gDj2xM7TbD_wwXclWToffyrfr97aE11cCNaTj1UZAAAAAElFTkSuQmCC.png",
+   "snippet": "種牡馬別の傾向も他のダートコースとあまり大きく変わらず、ヘニーヒューズやドレフォンの産駒が上位となっており、各数値も大きく変動することはない。ただし、出走頭数は ...",
+   "about_this_result": {
+    "source": {
+     "description": "種牡馬別の傾向も他のダートコースとあまり大きく変わらず、ヘニーヒューズやドレフォンの産駒が上位となっており、各数値も大きく変動することはない。ただし、出走頭数は ...",
+     "source_info_link": "https://umanity.jp/sp/keibasapuri/view.php?id=22",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAaVBMVEX8_vzM3tTc6uSMtpwEmiQEjiREoly80sRUpmwUijR0viyswiwEriSsxrwEpiQUkjRUriysuiwEkiTs9vRkriw0mkwEtixEsix0toR8poz8yjREuixUtiyMspxkqnRkonQEoiScwqy8viwE-tAcAAAAn0lEQVR4AUWOBQLCQBADUwhX37p7__9IGnRO1gUXHj7c3uLOh_MvdxDyDhFEcZICqcVRAJHlRVkBFYs6k-0xsUZKYwnVzm-7pJejt671AQzdOA2QMo2zlIGTAkqd-Ha0tsixWEs50jaeVzm2OW5TrVcWXekBXtkVvCnirCW3oNxbcxA-mVg3W0L6gDj2xM7TbD_wwXclWToffyrfr97aE11cCNaTj1UZAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL3VtYW5pdHkuanAvc3Ava2VpYmFzYXB1cmkvdmlldy5waHA_aWQ9MjISBBoCCAAamAQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA9AMICBAAGAAgACoNCgbpmKrnpZ4V87ykQCoQCgnjg4Djg7zjg4gVj8aZQCoSCgUxMjAwbRVoKJJAGgQxMjAwKhsKBuWCvuWQkRVwnJhAGgQxMjAwGgbnibnlvrQyMGh0dHBzOi8vdW1hbml0eS5qcC9zcC9rZWliYXNhcHVyaS92aWV3LnBocD9pZD0yMjpqPGI-6Ziq56We44OA44O844OIMTIwMG08L2I-44Gu44Kz44O844K5PGI-5YK-5ZCRPC9iPuOBqOODh-ODvOOCv-WIhuaekO-9nOertummrOOCteODl-ODqiAtIOOCpuODnuODi-ODhuOCo0L5AeeorueJoemmrOWIpeOBruWCvuWQkeOCguS7luOBruODgOODvOODiOOCs-ODvOOCueOBqOOBguOBvuOCiuWkp-OBjeOBj-WkieOCj-OCieOBmuOAgeODmOODi-ODvOODkuODpeODvOOCuuOChOODieODrOODleOCqeODs-OBrueUo-mnkuOBjOS4iuS9jeOBqOOBquOBo-OBpuOBiuOCiuOAgeWQhOaVsOWApOOCguWkp-OBjeOBj-WkieWLleOBmeOCi-OBk-OBqOOBr-OBquOBhOOAguOBn-OBoOOBl-OAgeWHuui1sOmgreaVsOOBryZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjBodHRwczovL3VtYW5pdHkuanAvc3Ava2VpYmFzYXB1cmkvdmlldy5waHA_aWQ9MjISBBoCCAAamAQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA9AMICBAAGAAgACoNCgbpmKrnpZ4V87ykQCoQCgnjg4Djg7zjg4gVj8aZQCoSCgUxMjAwbRVoKJJAGgQxMjAwKhsKBuWCvuWQkRVwnJhAGgQxMjAwGgbnibnlvrQyMGh0dHBzOi8vdW1hbml0eS5qcC9zcC9rZWliYXNhcHVyaS92aWV3LnBocD9pZD0yMjpqPGI-6Ziq56We44OA44O844OIMTIwMG08L2I-44Gu44Kz44O844K5PGI-5YK-5ZCRPC9iPuOBqOODh-ODvOOCv-WIhuaekO-9nOertummrOOCteODl-ODqiAtIOOCpuODnuODi-ODhuOCo0L5AeeorueJoemmrOWIpeOBruWCvuWQkeOCguS7luOBruODgOODvOODiOOCs-ODvOOCueOBqOOBguOBvuOCiuWkp-OBjeOBj-WkieOCj-OCieOBmuOAgeODmOODi-ODvOODkuODpeODvOOCuuOChOODieODrOODleOCqeODs-OBrueUo-mnkuOBjOS4iuS9jeOBqOOBquOBo-OBpuOBiuOCiuOAgeWQhOaVsOWApOOCguWkp-OBjeOBj-WkieWLleOBmeOCi-OBk-OBqOOBr-OBquOBhOOAguOBn-OBoOOBl-OAgeWHuui1sOmgreaVsOOBryZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "競馬予想のウマニティ"
+  },
+  {
+   "position": 3,
+   "title": "阪神ダ1200mのコース解析【2025年3月2日阪神12R】",
+   "link": "https://www.keibalab.jp/db/race/202503020912/course.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/race/202503020912/course.html&sa=U&ved=2ahUKEwjA9ffzgcOYAxXVlisGHSDHH68QFnoECC0QAQ&usg=AOvVaw0PwM0wZFuTzCn1qTjCxOD_",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b178d3169ae7a0d8fbec2da/images/wCaL9-9joqkzERWf9Yv4k3JEL8eCiHSLhL77LZ8QTh4.png",
+   "date": "2025/03/02",
+   "snippet": "スタート後200mは平坦で、その後は緩い下り坂が続き、ゴール前に急坂が待っている。最後の直線は352m。 先行勢が有利。ダートの短距離ゆえに前傾ラップと ...",
+   "about_this_result": {
+    "source": {
+     "description": "スタート後200mは平坦で、その後は緩い下り坂が続き、ゴール前に急坂が待っている。最後の直線は352m。 先行勢が有利。ダートの短距離ゆえに前傾ラップと ...",
+     "source_info_link": "https://www.keibalab.jp/db/race/202503020912/course.html",
+     "icon": "https://serpapi.com/searches/6b178d3169ae7a0d8fbec2da/images/wCaL9-9joqkzERWf9Yv4k5Z1jDecV6WvLhXJ7O2oKT6r-Xo5dHmsZyao_aqnVTLP.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUwMzAyMDkxMi9jb3Vyc2UuaHRtbBIEGgIIABqBBBIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDdAwgIEAAYACAAKg0KBumYquelnhWfi4FAKhAKCeODgOODvOODiBV5lKo_KhIKBTEyMDBtFfdLQ0AaBDEyMDAqGwoG5YK-5ZCRFX4hAj8aBDEyMDAaBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDI1MDMwMjA5MTIvY291cnNlLmh0bWw6YjxiPumYquelnjwvYj7jg4A8Yj4xMjAwbTwvYj7jga7jgrPjg7zjgrnop6PmnpDjgJAyMDI15bm0M-aciDLml6U8Yj7pmKrnpZ48L2I-MTJS44CRIC0g56u26aas44Op44OcQuIBPGI-44K544K_44O844OI5b6MMjAwbeOBr-W5s-WdpuOBp-OAgeOBneOBruW-jOOBr-e3qeOBhOS4i-OCiuWdguOBjOe2muOBjeOAgeOCtOODvOODq-WJjeOBq-aApeWdguOBjOW-heOBo-OBpuOBhOOCizwvYj7jgILmnIDlvozjga7nm7Tnt5rjga8zNTJt44CCIOWFiOihjOWLouOBjOacieWIqeOAguODgOODvOODiOOBruefrei3nembouOChuOBiOOBq-WJjeWCvuODqeODg-ODl-OBqCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUwMzAyMDkxMi9jb3Vyc2UuaHRtbBIEGgIIABqBBBIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDdAwgIEAAYACAAKg0KBumYquelnhWfi4FAKhAKCeODgOODvOODiBV5lKo_KhIKBTEyMDBtFfdLQ0AaBDEyMDAqGwoG5YK-5ZCRFX4hAj8aBDEyMDAaBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDI1MDMwMjA5MTIvY291cnNlLmh0bWw6YjxiPumYquelnjwvYj7jg4A8Yj4xMjAwbTwvYj7jga7jgrPjg7zjgrnop6PmnpDjgJAyMDI15bm0M-aciDLml6U8Yj7pmKrnpZ48L2I-MTJS44CRIC0g56u26aas44Op44OcQuIBPGI-44K544K_44O844OI5b6MMjAwbeOBr-W5s-WdpuOBp-OAgeOBneOBruW-jOOBr-e3qeOBhOS4i-OCiuWdguOBjOe2muOBjeOAgeOCtOODvOODq-WJjeOBq-aApeWdguOBjOW-heOBo-OBpuOBhOOCizwvYj7jgILmnIDlvozjga7nm7Tnt5rjga8zNTJt44CCIOWFiOihjOWLouOBjOacieWIqeOAguODgOODvOODiOOBruefrei3nembouOChuOBiOOBq-WJjeWCvuODqeODg-ODl-OBqCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "競馬ラボ"
+  },
+  {
+   "position": 4,
+   "title": "阪神ダート1200m特徴と傾向・強い血統 得意騎手 枠有利 脚質 重馬場",
+   "link": "https://www.umameshi.com/info/keibajou/hanshin-d1200.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.umameshi.com/info/keibajou/hanshin-d1200.html&sa=U&ved=2ahUKEwjA9ffzgcOYAxXVlisGHSDHH68QFnoECC4QAQ&usg=AOvVaw1YVwl4X2xbwdTB2kGj3wbe",
+   "displayed_link": "https://www.umameshi.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEUAAACUWgFzRgIXDgBPMAFcNwGZ2paFAAAAAXRSTlMAQObYZgAAAF1JREFUeAE1yNENgCAMhOESHcDiAuaEd6UMAMD-M1lKvNzDl590h13nyV0GEf6RxHBmyDND9bg1bffbNWlhTrLgEdGJnGJM1IZYMWjPGYUVrrVAjEAOYYHQisGm-AA78A0HL9YmxgAAAABJRU5ErkJggg.png",
+   "date": "7 日前",
+   "snippet": "田山 旺佑騎手の成績は1-2-1-29で、1~4番人気での成績は1-1-1-2で、5番人気以下の人気薄での騎乗成績は0-1-0-27でした。 池添 謙一騎手の成績は1-7-3-24で ...",
+   "about_this_result": {
+    "source": {
+     "description": "田山 旺佑騎手の成績は1-2-1-29で、1~4番人気での成績は1-1-1-2で、5番人気以下の人気薄での騎乗成績は0-1-0-27でした。 池添 謙一騎手の成績は1-7-3-24で ...",
+     "source_info_link": "https://www.umameshi.com/info/keibajou/hanshin-d1200.html",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEUAAACUWgFzRgIXDgBPMAFcNwGZ2paFAAAAAXRSTlMAQObYZgAAAF1JREFUeAE1yNENgCAMhOESHcDiAuaEd6UMAMD-M1lKvNzDl590h13nyV0GEf6RxHBmyDND9bg1bffbNWlhTrLgEdGJnGJM1IZYMWjPGYUVrrVAjEAOYYHQisGm-AA78A0HL9YmxgAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjlodHRwczovL3d3dy51bWFtZXNoaS5jb20vaW5mby9rZWliYWpvdS9oYW5zaGluLWQxMjAwLmh0bWwSBBoCCAAa9gMSABoAIgIIASoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDQAwgIEAAYACAAKg0KBumYquelnhVciZ5AKhAKCeODgOODvOODiBWRhplAKhIKBTEyMDBtFS39jUAaBDEyMDAqGwoG5YK-5ZCRFdgMpEAaBDEyMDAaBueJueW-tDI5aHR0cHM6Ly93d3cudW1hbWVzaGkuY29tL2luZm8va2VpYmFqb3UvaGFuc2hpbi1kMTIwMC5odG1sOmg8Yj7pmKrnpZ7jg4Djg7zjg4gxMjAwbTwvYj7nibnlvrTjgag8Yj7lgr7lkJE8L2I-44O75by344GE6KGA57WxIOW-l-aEj-mojuaJiyDmnqDmnInliKkg6ISa6LOqIOmHjemmrOWgtELOAeeUsOWxsSDml7rkvZHpqI7miYvjga7miJDnuL7jga8xLTItMS0yOeOBp-OAgTF-NOeVquS6uuawl-OBp-OBruaIkOe4vuOBrzEtMS0xLTLjgafjgIE155Wq5Lq65rCX5Lul5LiL44Gu5Lq65rCX6JaE44Gn44Gu6aiO5LmX5oiQ57i-44GvMC0xLTAtMjfjgafjgZfjgZ_jgIIg5rGg5re7IOismeS4gOmojuaJi-OBruaIkOe4vuOBrzEtNy0zLTI044GnJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjlodHRwczovL3d3dy51bWFtZXNoaS5jb20vaW5mby9rZWliYWpvdS9oYW5zaGluLWQxMjAwLmh0bWwSBBoCCAAa9gMSABoAIgIIASoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDQAwgIEAAYACAAKg0KBumYquelnhVciZ5AKhAKCeODgOODvOODiBWRhplAKhIKBTEyMDBtFS39jUAaBDEyMDAqGwoG5YK-5ZCRFdgMpEAaBDEyMDAaBueJueW-tDI5aHR0cHM6Ly93d3cudW1hbWVzaGkuY29tL2luZm8va2VpYmFqb3UvaGFuc2hpbi1kMTIwMC5odG1sOmg8Yj7pmKrnpZ7jg4Djg7zjg4gxMjAwbTwvYj7nibnlvrTjgag8Yj7lgr7lkJE8L2I-44O75by344GE6KGA57WxIOW-l-aEj-mojuaJiyDmnqDmnInliKkg6ISa6LOqIOmHjemmrOWgtELOAeeUsOWxsSDml7rkvZHpqI7miYvjga7miJDnuL7jga8xLTItMS0yOeOBp-OAgTF-NOeVquS6uuawl-OBp-OBruaIkOe4vuOBrzEtMS0xLTLjgafjgIE155Wq5Lq65rCX5Lul5LiL44Gu5Lq65rCX6JaE44Gn44Gu6aiO5LmX5oiQ57i-44GvMC0xLTAtMjfjgafjgZfjgZ_jgIIg5rGg5re7IOismeS4gOmojuaJi-OBruaIkOe4vuOBrzEtNy0zLTI044GnJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "うまめし.com 競馬必勝法"
+  },
+  {
+   "position": 5,
+   "title": "【阪神ダート1200m】馬券買う前に見とき！",
+   "link": "https://note.com/eager_pika8591/n/nf99ff3b200b5",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://note.com/eager_pika8591/n/nf99ff3b200b5&sa=U&ved=2ahUKEwjA9ffzgcOYAxXVlisGHSDHH68QFnoECGQQAQ&usg=AOvVaw0_Z_TSlbIW3RFlTbiox_3f",
+   "displayed_link": "高評価 4 件",
+   "date": "1 年前",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUoY3QDwltfArgRcAfxNICk0pEUy3MV0UluE9FM6QjKMUySWIzbhYZuLY&usqp=CAE&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+   "snippet": "テンの3Fで置かれんことが大前提。 ... 芝→ダート替わりでスピードある馬の一変には要注意。 ... 「1400で甘くなった馬の距離短縮」も狙いどころやな。 特に“ ...",
+   "about_this_result": {
+    "source": {
+     "description": "テンの3Fで置かれんことが大前提。 ...",
+     "source_info_link": "https://note.com/eager_pika8591/n/nf99ff3b200b5",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL25vdGUuY29tL2VhZ2VyX3Bpa2E4NTkxL24vbmY5OWZmM2IyMDBiNRIEGgIIABrcAxIAGgIIASIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQLYDCAgQABgAIAAqDQoG6Ziq56WeFe4-nkAqEAoJ44OA44O844OIFVBKr0AqEgoFMTIwMG0VDM6TQBoEMTIwMCobCgblgr7lkJEVo7nkPxoEMTIwMBoG54m55b60Mi9odHRwczovL25vdGUuY29tL2VhZ2VyX3Bpa2E4NTkxL24vbmY5OWZmM2IyMDBiNTpG44CQPGI-6Ziq56We44OA44O844OIMTIwMG08L2I-44CR6aas5Yi46LK344GG5YmN44Gr6KaL44Go44GN77yBIC0gbm90ZULgAeODhuODs-OBrjNG44Gn572u44GL44KM44KT44GT44Go44GM5aSn5YmN5o-Q44CCIC4uLiDoip3ihpLjg4Djg7zjg4jmm7_jgo_jgorjgafjgrnjg5Tjg7zjg4njgYLjgovppqzjga7kuIDlpInjgavjga_opoHms6jmhI_jgIIgLi4uIOOAjDE0MDDjgafnlJjjgY_jgarjgaPjgZ_ppqzjga7ot53pm6Lnn63nuK7jgI3jgoLni5njgYTjganjgZPjgo3jgoTjgarjgIIg54m544Gr4oCcJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Ci9odHRwczovL25vdGUuY29tL2VhZ2VyX3Bpa2E4NTkxL24vbmY5OWZmM2IyMDBiNRIEGgIIABrcAxIAGgIIASIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQLYDCAgQABgAIAAqDQoG6Ziq56WeFe4-nkAqEAoJ44OA44O844OIFVBKr0AqEgoFMTIwMG0VDM6TQBoEMTIwMCobCgblgr7lkJEVo7nkPxoEMTIwMBoG54m55b60Mi9odHRwczovL25vdGUuY29tL2VhZ2VyX3Bpa2E4NTkxL24vbmY5OWZmM2IyMDBiNTpG44CQPGI-6Ziq56We44OA44O844OIMTIwMG08L2I-44CR6aas5Yi46LK344GG5YmN44Gr6KaL44Go44GN77yBIC0gbm90ZULgAeODhuODs-OBrjNG44Gn572u44GL44KM44KT44GT44Go44GM5aSn5YmN5o-Q44CCIC4uLiDoip3ihpLjg4Djg7zjg4jmm7_jgo_jgorjgafjgrnjg5Tjg7zjg4njgYLjgovppqzjga7kuIDlpInjgavjga_opoHms6jmhI_jgIIgLi4uIOOAjDE0MDDjgafnlJjjgY_jgarjgaPjgZ_ppqzjga7ot53pm6Lnn63nuK7jgI3jgoLni5njgYTjganjgZPjgo3jgoTjgarjgIIg54m544Gr4oCcJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "note · 浪速の馬券おじさん"
+  },
+  {
+   "position": 6,
+   "title": "阪神ダート1200mの傾向と特徴を16の切り口から徹底データ分析【毎週更新】",
+   "link": "https://db-keiba.com/hanshin-dirt-1200/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://db-keiba.com/hanshin-dirt-1200/&sa=U&ved=2ahUKEwjA9ffzgcOYAxXVlisGHSDHH68QFnoECFEQAQ&usg=AOvVaw1Ue0UvlzeUDQSdXiDbCqPJ",
+   "displayed_link": "https://db-keiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA21BMVEX____m4-S8trf49_fSzc6jnZ1wZ2dbVVNgWlhYUE6yra6KgYJkX1xpZGKZkZKNhoZTTEyOena9q6WFc3BqYWGTi4zQvbfp1c7_7-X_9uy6o5t3dHNJQD-9vr724trT09PHoJHMta2wnpvNu7XYxb18bW3_49XTpqHQrafkvKrnyr91ZGHi3-DAlpL_hX7WlpClj4uukIm5m5S0iY61foTUfojgiZLBcXnFfYXQe4O-dHvCgojKysqgZmvBwcGTZGlmW1xtVFiaVV3EuKWypJOomoqMf3adj4OOeGvOL7tmAAABNElEQVR4AWIgAQDqIosECWEgACa4jbu7u-IaWPb_L9qwN-iZOqbSjjHDflEcL4iSrHx0qqaVKFIZQbCsSZJEvcxBWamKtXqjIWpSE8qW1O50u72-OBjCpkb9LqUzFkUgu93JdDZfLBfjlTxERdlDs_V8s53t9gceyO7xOD6dz5f1oYUAyx3G19vtXsMI0ulwj-eVf731CXD4en2836rxNt5PIBnMmK-X9abSPBYlr_xjv9_WmwGRkwyHpnZfj6L0nIxJ6-36sOjEy3B4d47qQLKKNxqNPOW6nvG5SR0FsUzQDMKWIATViMv1QuKVqjWbi2QwGDSbUu4mMSFN-vZDyGowkIP8lJMkWTVF3iPxYRB4qICSxAcVoTRNhSpblByJf2kyh5C0igBpymTTJNmfb2Aun_QPxoAnXKYuRO8AAAAASUVORK5CYII.png",
+   "date": "2026/05/25",
+   "snippet": "阪神ダート1200mの特徴. 阪神ダ1200mは前半の追走力が重要ですが、速そうに見える馬ほど単勝で買われすぎることがあります。2021-2025年の単回でまず ...",
+   "about_this_result": {
+    "source": {
+     "description": "阪神ダート1200mの特徴. 阪神ダ1200mは前半の追走力が重要ですが、速そうに見える馬ほど単勝で買われすぎることがあります。2021-2025年の単回でまず ...",
+     "source_info_link": "https://db-keiba.com/hanshin-dirt-1200/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA21BMVEX____m4-S8trf49_fSzc6jnZ1wZ2dbVVNgWlhYUE6yra6KgYJkX1xpZGKZkZKNhoZTTEyOena9q6WFc3BqYWGTi4zQvbfp1c7_7-X_9uy6o5t3dHNJQD-9vr724trT09PHoJHMta2wnpvNu7XYxb18bW3_49XTpqHQrafkvKrnyr91ZGHi3-DAlpL_hX7WlpClj4uukIm5m5S0iY61foTUfojgiZLBcXnFfYXQe4O-dHvCgojKysqgZmvBwcGTZGlmW1xtVFiaVV3EuKWypJOomoqMf3adj4OOeGvOL7tmAAABNElEQVR4AWIgAQDqIosECWEgACa4jbu7u-IaWPb_L9qwN-iZOqbSjjHDflEcL4iSrHx0qqaVKFIZQbCsSZJEvcxBWamKtXqjIWpSE8qW1O50u72-OBjCpkb9LqUzFkUgu93JdDZfLBfjlTxERdlDs_V8s53t9gceyO7xOD6dz5f1oYUAyx3G19vtXsMI0ulwj-eVf731CXD4en2836rxNt5PIBnMmK-X9abSPBYlr_xjv9_WmwGRkwyHpnZfj6L0nIxJ6-36sOjEy3B4d47qQLKKNxqNPOW6nvG5SR0FsUzQDMKWIATViMv1QuKVqjWbi2QwGDSbUu4mMSFN-vZDyGowkIP8lJMkWTVF3iPxYRB4qICSxAcVoTRNhSpblByJf2kyh5C0igBpymTTJNmfb2Aun_QPxoAnXKYuRO8AAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CidodHRwczovL2RiLWtlaWJhLmNvbS9oYW5zaGluLWRpcnQtMTIwMC8SBBoCCAAagwQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA3wMICBAAGAAgACoNCgbpmKrnpZ4VfFOmQCoQCgnjg4Djg7zjg4gVDH-PQCoSCgUxMjAwbRVTZY9AGgQxMjAwKhsKBuWCvuWQkRW6yoxAGgQxMjAwGgbnibnlvrQyJ2h0dHBzOi8vZGIta2VpYmEuY29tL2hhbnNoaW4tZGlydC0xMjAwLzqHATxiPumYquelnuODgOODvOODiDEyMDBtPC9iPuOBrjxiPuWCvuWQkTwvYj7jgajnibnlvrTjgpIxNuOBruWIh-OCiuWPo-OBi-OCieW-ueW6leODh-ODvOOCv-WIhuaekOOAkOavjumAseabtOaWsOOAkSAtIOODkeODs-ODgOOCuuertummrELPAemYquelnuODgOODvOODiDEyMDBt44Gu54m55b60LiDpmKrnpZ7jg4AxMjAwbeOBr-WJjeWNiuOBrui_vei1sOWKm-OBjOmHjeimgeOBp-OBmeOBjOOAgemAn-OBneOBhuOBq-imi-OBiOOCi-mmrOOBu-OBqeWNmOWLneOBp-iyt-OCj-OCjOOBmeOBjuOCi-OBk-OBqOOBjOOBguOCiuOBvuOBmeOAgjIwMjEtMjAyNeW5tOOBruWNmOWbnuOBp-OBvuOBmiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CidodHRwczovL2RiLWtlaWJhLmNvbS9oYW5zaGluLWRpcnQtMTIwMC8SBBoCCAAagwQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA3wMICBAAGAAgACoNCgbpmKrnpZ4VfFOmQCoQCgnjg4Djg7zjg4gVDH-PQCoSCgUxMjAwbRVTZY9AGgQxMjAwKhsKBuWCvuWQkRW6yoxAGgQxMjAwGgbnibnlvrQyJ2h0dHBzOi8vZGIta2VpYmEuY29tL2hhbnNoaW4tZGlydC0xMjAwLzqHATxiPumYquelnuODgOODvOODiDEyMDBtPC9iPuOBrjxiPuWCvuWQkTwvYj7jgajnibnlvrTjgpIxNuOBruWIh-OCiuWPo-OBi-OCieW-ueW6leODh-ODvOOCv-WIhuaekOOAkOavjumAseabtOaWsOOAkSAtIOODkeODs-ODgOOCuuertummrELPAemYquelnuODgOODvOODiDEyMDBt44Gu54m55b60LiDpmKrnpZ7jg4AxMjAwbeOBr-WJjeWNiuOBrui_vei1sOWKm-OBjOmHjeimgeOBp-OBmeOBjOOAgemAn-OBneOBhuOBq-imi-OBiOOCi-mmrOOBu-OBqeWNmOWLneOBp-iyt-OCj-OCjOOBmeOBjuOCi-OBk-OBqOOBjOOBguOCiuOBvuOBmeOAgjIwMjEtMjAyNeW5tOOBruWNmOWbnuOBp-OBvuOBmiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "パンダズ競馬"
+  },
+  {
+   "position": 7,
+   "title": "阪神ダート1200mのデータ(脚質・枠順・血統・種牡馬等)",
+   "link": "https://keiba-course.com/course/hanshin-dirt-1200/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://keiba-course.com/course/hanshin-dirt-1200/&sa=U&ved=2ahUKEwjA9ffzgcOYAxXVlisGHSDHH68QFnoECGUQAQ&usg=AOvVaw3TQVWy1qyNeolRNYpIu5J7",
+   "displayed_link": "https://keiba-course.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAclBMVEX____-_v6uubPm6ef7-_vh5eKerqXQ2NSrtrDY3drj5-XQ1dLHzsre4uDZ3dtUcGF5jIHEzciImpCMoJZgeWtyh3uBk4lGZVRMZldogHO8xMCTopozWESks6uYqJ_w8PCsrKy8u7vS0tKQkJDGxsaDg4OAQTx1AAAAg0lEQVR4Ae2PgxXAQAxAc65tc_8Raz61A9w_xgn8QIKWfbFI23OByWWF9btsyk4bFwpTNVXXDdOyiWNilZruYXRUzw-80BZhFIehEwVJGkbZYcxToxBRhMHJohLr2KtcrurwoK5JXdeUAKV0Ea-W6Co3bdP1QzdaZkc3zlGu3l-KbyQzhegGNXovejIAAAAASUVORK5CYII.png",
+   "date": "2026/01/02",
+   "snippet": "阪神ダート1200m｜騎手別成績. 騎手は、リーディングタイ。・2位の松山弘平・川田将雅が高い好走率を誇ります。続く、岩田望来・高杉吏麒や、団野大成・ ...",
+   "about_this_result": {
+    "source": {
+     "description": "阪神ダート1200m｜騎手別成績. 騎手は、リーディングタイ。・2位の松山弘平・川田将雅が高い好走率を誇ります。続く、岩田望来・高杉吏麒や、団野大成・ ...",
+     "source_info_link": "https://keiba-course.com/course/hanshin-dirt-1200/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAclBMVEX____-_v6uubPm6ef7-_vh5eKerqXQ2NSrtrDY3drj5-XQ1dLHzsre4uDZ3dtUcGF5jIHEzciImpCMoJZgeWtyh3uBk4lGZVRMZldogHO8xMCTopozWESks6uYqJ_w8PCsrKy8u7vS0tKQkJDGxsaDg4OAQTx1AAAAg0lEQVR4Ae2PgxXAQAxAc65tc_8Raz61A9w_xgn8QIKWfbFI23OByWWF9btsyk4bFwpTNVXXDdOyiWNilZruYXRUzw-80BZhFIehEwVJGkbZYcxToxBRhMHJohLr2KtcrurwoK5JXdeUAKV0Ea-W6Co3bdP1QzdaZkc3zlGu3l-KbyQzhegGNXovejIAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjJodHRwczovL2tlaWJhLWNvdXJzZS5jb20vY291cnNlL2hhbnNoaW4tZGlydC0xMjAwLxIEGgIIABr5AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDVAwgIEAAYACAAKg0KBumYquelnhU3odJAKhAKCeODgOODvOODiBUhRsFAKhIKBTEyMDBtFdsQwUAaBDEyMDAqGwoG5YK-5ZCRFWkWGT8aBDEyMDAaBueJueW-tDIyaHR0cHM6Ly9rZWliYS1jb3Vyc2UuY29tL2NvdXJzZS9oYW5zaGluLWRpcnQtMTIwMC86aDxiPumYquelnuODgOODvOODiDEyMDBtPC9iPuOBruODh-ODvOOCvyjohJros6rjg7vmnqDpoIbjg7vooYDntbHjg7vnqK7niaHppqznrYkpIC0g56u26aas5aC054m55b6044OK44OTQtoB6Ziq56We44OA44O844OIMTIwMG3vvZzpqI7miYvliKXmiJDnuL4uIOmojuaJi-OBr-OAgeODquODvOODh-OCo-ODs-OCsOOCv-OCpOOAguODuzLkvY3jga7mnb7lsbHlvJjlubPjg7vlt53nlLDlsIbpm4XjgYzpq5jjgYTlpb3otbDnjofjgpLoqofjgorjgb7jgZnjgILntprjgY_jgIHlsqnnlLDmnJvmnaXjg7vpq5jmnYnlkI_pupLjgoTjgIHlm6Pph47lpKfmiJDjg7smbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjJodHRwczovL2tlaWJhLWNvdXJzZS5jb20vY291cnNlL2hhbnNoaW4tZGlydC0xMjAwLxIEGgIIABr5AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDVAwgIEAAYACAAKg0KBumYquelnhU3odJAKhAKCeODgOODvOODiBUhRsFAKhIKBTEyMDBtFdsQwUAaBDEyMDAqGwoG5YK-5ZCRFWkWGT8aBDEyMDAaBueJueW-tDIyaHR0cHM6Ly9rZWliYS1jb3Vyc2UuY29tL2NvdXJzZS9oYW5zaGluLWRpcnQtMTIwMC86aDxiPumYquelnuODgOODvOODiDEyMDBtPC9iPuOBruODh-ODvOOCvyjohJros6rjg7vmnqDpoIbjg7vooYDntbHjg7vnqK7niaHppqznrYkpIC0g56u26aas5aC054m55b6044OK44OTQtoB6Ziq56We44OA44O844OIMTIwMG3vvZzpqI7miYvliKXmiJDnuL4uIOmojuaJi-OBr-OAgeODquODvOODh-OCo-ODs-OCsOOCv-OCpOOAguODuzLkvY3jga7mnb7lsbHlvJjlubPjg7vlt53nlLDlsIbpm4XjgYzpq5jjgYTlpb3otbDnjofjgpLoqofjgorjgb7jgZnjgILntprjgY_jgIHlsqnnlLDmnJvmnaXjg7vpq5jmnYnlkI_pupLjgoTjgIHlm6Pph47lpKfmiJDjg7smbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "競馬場特徴ナビ"
+  },
+  {
+   "position": 8,
+   "title": "阪神ダート1200mの傾向｜枠順・脚質・馬場別データで読むハイペース短距離戦の真実",
+   "link": "https://keiba-wiki.com/hanshin-dirt-1200-trend/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://keiba-wiki.com/hanshin-dirt-1200-trend/&sa=U&ved=2ahUKEwjA9ffzgcOYAxXVlisGHSDHH68QFnoECFIQAQ&usg=AOvVaw1Z5S9l6oMYJod_NRXLnGkC",
+   "displayed_link": "https://keiba-wiki.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAe1BMVEVHcEz7drHzWp36dK_1YaL1Y6P7drDtR5D0X6DwUpj-g7nuSpLyVZvyWJz5bqvzXJ7-f7f_hrz-grj9gLf2Z6bxVJr1Y6P3aaj7dq7_hrv_h7z8e7T_hLruS5P8fLXwUJb3aKf7ebL6dbDyVpvzW57tSJH9gLf4bqv5ca32cmGmAAAAHHRSTlMA4XfB_kZeuzCZEWMS0ZElcKCJ7OP2wfcJO7bjQ9YYYQAAASRJREFUKJFtkAmSgyAQRVtpDCTuW1YTw2iG-59w7EaNZPKqpPj_IaAAK-e8uFyK_Az_2Be3lWLvu_LmUW7UqXoRN35ofFXry3uKUfmaKSMaF1vdJwDuM25WOSe4ul4XOc8EOfn8zl1OMjBGGPM0Jsiz0ynLp2y4CgCUMSlEU4yW-7mQGqMgtTaQwlr1_jJlrZCBtSmIXyaCDZHrBBx7ovZ_WM3lcZahL0Mu-0m2ad8rX577Pm1JYgw1fkiFNcSIkGCrEaUvJaJuMQE9DDgMn2dSiRrkQCS-TLictmt-iHjrYq4a2oJneis1V3xU8yC2v4-LZjN_ZIvLHu_VWZhw6DSfm2mXkpBW627sHAeShzmMo2bZfZOdk-OCk2skKXcLfAW1Rgl_-yQvwLauVBwAAAAASUVORK5CYII.png",
+   "date": "2026/04/10",
+   "snippet": "阪神ダート1200mの傾向【結論だけ先に】 · 枠順：内〜中枠が優勢。スタート後すぐにコーナーへ入るため、外枠は距離ロスを受けやすい。 · 脚質：先行＞ ...",
+   "sitelinks": {
+    "inline": [
+     {
+      "title": "阪神ダート1200mの傾向【結論...",
+      "link": "https://keiba-wiki.com/hanshin-dirt-1200-trend/#index_id0"
+     },
+     {
+      "title": "阪神ダート1200mとは？コース...",
+      "link": "https://keiba-wiki.com/hanshin-dirt-1200-trend/#index_id1"
+     },
+     {
+      "title": "枠順の傾向｜内〜中枠が安定",
+      "link": "https://keiba-wiki.com/hanshin-dirt-1200-trend/#index_id2"
+     },
+     {
+      "title": "脚質の傾向｜先行力が命、差し...",
+      "link": "https://keiba-wiki.com/hanshin-dirt-1200-trend/#index_id3"
+     },
+     {
+      "title": "買い材料チェックリスト｜阪神ダ...",
+      "link": "https://keiba-wiki.com/hanshin-dirt-1200-trend/#index_id5"
+     },
+     {
+      "title": "よくある疑問Q&A｜阪神ダート...",
+      "link": "https://keiba-wiki.com/hanshin-dirt-1200-trend/#index_id6"
+     }
+    ]
+   },
+   "about_this_result": {
+    "source": {
+     "description": "阪神ダート1200mの傾向【結論だけ先に】 · 枠順：内〜中枠が優勢。スタート後すぐにコーナーへ入るため、外枠は距離ロスを受けやすい。 · 脚質：先行＞ ...",
+     "source_info_link": "https://keiba-wiki.com/hanshin-dirt-1200-trend/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAe1BMVEVHcEz7drHzWp36dK_1YaL1Y6P7drDtR5D0X6DwUpj-g7nuSpLyVZvyWJz5bqvzXJ7-f7f_hrz-grj9gLf2Z6bxVJr1Y6P3aaj7dq7_hrv_h7z8e7T_hLruS5P8fLXwUJb3aKf7ebL6dbDyVpvzW57tSJH9gLf4bqv5ca32cmGmAAAAHHRSTlMA4XfB_kZeuzCZEWMS0ZElcKCJ7OP2wfcJO7bjQ9YYYQAAASRJREFUKJFtkAmSgyAQRVtpDCTuW1YTw2iG-59w7EaNZPKqpPj_IaAAK-e8uFyK_Az_2Be3lWLvu_LmUW7UqXoRN35ofFXry3uKUfmaKSMaF1vdJwDuM25WOSe4ul4XOc8EOfn8zl1OMjBGGPM0Jsiz0ynLp2y4CgCUMSlEU4yW-7mQGqMgtTaQwlr1_jJlrZCBtSmIXyaCDZHrBBx7ovZ_WM3lcZahL0Mu-0m2ad8rX577Pm1JYgw1fkiFNcSIkGCrEaUvJaJuMQE9DDgMn2dSiRrkQCS-TLictmt-iHjrYq4a2oJneis1V3xU8yC2v4-LZjN_ZIvLHu_VWZhw6DSfm2mXkpBW627sHAeShzmMo2bZfZOdk-OCk2skKXcLfAW1Rgl_-yQvwLauVBwAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL2tlaWJhLXdpa2kuY29tL2hhbnNoaW4tZGlydC0xMjAwLXRyZW5kLxIEGgIIABqaBBICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQPQDCAgQABgAIAAqDQoG6Ziq56WeFf1ftkAqEAoJ44OA44O844OIFXNMrkAqEgoFMTIwMG0VcsKmQBoEMTIwMCobCgblgr7lkJEVb9m4QBoEMTIwMBoG54m55b60Mi9odHRwczovL2tlaWJhLXdpa2kuY29tL2hhbnNoaW4tZGlydC0xMjAwLXRyZW5kLzp_PGI-6Ziq56We44OA44O844OIMTIwMG08L2I-44GuPGI-5YK-5ZCRPC9iPu-9nOaeoOmghuODu-iEmuizquODu-mmrOWgtOWIpeODh-ODvOOCv-OBp-iqreOCgOODj-OCpOODmuODvOOCueefrei3nembouaIpuOBruecn-Wun0LlAemYquelnuODgOODvOODiDEyMDBt44Gu5YK-5ZCR44CQ57WQ6KuW44Gg44GR5YWI44Gr44CRICZtaWRkb3Q7IOaeoOmghu-8muWGheOAnOS4reaeoOOBjOWEquWLouOAguOCueOCv-ODvOODiOW-jOOBmeOBkOOBq-OCs-ODvOODiuODvOOBuOWFpeOCi-OBn-OCgeOAgeWkluaeoOOBr-i3nembouODreOCueOCkuWPl-OBkeOChOOBmeOBhOOAgiAmbWlkZG90OyDohJros6rvvJrlhYjooYzvvJ4mbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Ci9odHRwczovL2tlaWJhLXdpa2kuY29tL2hhbnNoaW4tZGlydC0xMjAwLXRyZW5kLxIEGgIIABqaBBICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQPQDCAgQABgAIAAqDQoG6Ziq56WeFf1ftkAqEAoJ44OA44O844OIFXNMrkAqEgoFMTIwMG0VcsKmQBoEMTIwMCobCgblgr7lkJEVb9m4QBoEMTIwMBoG54m55b60Mi9odHRwczovL2tlaWJhLXdpa2kuY29tL2hhbnNoaW4tZGlydC0xMjAwLXRyZW5kLzp_PGI-6Ziq56We44OA44O844OIMTIwMG08L2I-44GuPGI-5YK-5ZCRPC9iPu-9nOaeoOmghuODu-iEmuizquODu-mmrOWgtOWIpeODh-ODvOOCv-OBp-iqreOCgOODj-OCpOODmuODvOOCueefrei3nembouaIpuOBruecn-Wun0LlAemYquelnuODgOODvOODiDEyMDBt44Gu5YK-5ZCR44CQ57WQ6KuW44Gg44GR5YWI44Gr44CRICZtaWRkb3Q7IOaeoOmghu-8muWGheOAnOS4reaeoOOBjOWEquWLouOAguOCueOCv-ODvOODiOW-jOOBmeOBkOOBq-OCs-ODvOODiuODvOOBuOWFpeOCi-OBn-OCgeOAgeWkluaeoOOBr-i3nembouODreOCueOCkuWPl-OBkeOChOOBmeOBhOOAgiAmbWlkZG90OyDohJros6rvvJrlhYjooYzvvJ4mbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "かよちんの外厩情報-競馬wiki"
+  },
+  {
+   "position": 9,
+   "title": "阪神ダ1200mのコース解析【2026年12月6日阪神11R】",
+   "link": "https://www.keibalab.jp/db/race/202612060911/course.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/race/202612060911/course.html&sa=U&ved=2ahUKEwjA9ffzgcOYAxXVlisGHSDHH68QFnoECHUQAQ&usg=AOvVaw3Ua9_q4QAO9zV-GdJGBje7",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b178d3169ae7a0d8fbec2da/images/wCaL9-9joqkzERWf9Yv4k9I8R3W7vCP2uvPJLBxBctE.png",
+   "date": "2 日前",
+   "snippet": "スタート後200mは平坦で、その後は緩い下り坂が続き、ゴール前に急坂が待っている。最後の直線は352m。 先行勢が有利。ダートの短距離ゆえに前傾ラップと ...",
+   "about_this_result": {
+    "source": {
+     "description": "スタート後200mは平坦で、その後は緩い下り坂が続き、ゴール前に急坂が待っている。最後の直線は352m。 先行勢が有利。ダートの短距離ゆえに前傾ラップと ...",
+     "source_info_link": "https://www.keibalab.jp/db/race/202612060911/course.html",
+     "icon": "https://serpapi.com/searches/6b178d3169ae7a0d8fbec2da/images/wCaL9-9joqkzERWf9Yv4k_KseVb4FtZjyc-zinc7MDt5Wrb8xXueEicN_YdH6Kuu.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjYxMjA2MDkxMS9jb3Vyc2UuaHRtbBIEGgIIABqEBBIAGgAiAggBKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQN4DCAgQABgAIAAqDQoG6Ziq56WeFdE6hEAqEAoJ44OA44O844OIFU-Zpz8qEgoFMTIwMG0VMoxDQBoEMTIwMCobCgblgr7lkJEVtk0iPxoEMTIwMBoG54m55b60MjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjYxMjA2MDkxMS9jb3Vyc2UuaHRtbDpjPGI-6Ziq56WePC9iPuODgDxiPjEyMDBtPC9iPuOBruOCs-ODvOOCueino-aekOOAkDIwMjblubQxMuaciDbml6U8Yj7pmKrnpZ48L2I-MTFS44CRIC0g56u26aas44Op44OcQuIBPGI-44K544K_44O844OI5b6MMjAwbeOBr-W5s-WdpuOBp-OAgeOBneOBruW-jOOBr-e3qeOBhOS4i-OCiuWdguOBjOe2muOBjeOAgeOCtOODvOODq-WJjeOBq-aApeWdguOBjOW-heOBo-OBpuOBhOOCizwvYj7jgILmnIDlvozjga7nm7Tnt5rjga8zNTJt44CCIOWFiOihjOWLouOBjOacieWIqeOAguODgOODvOODiOOBruefrei3nembouOChuOBiOOBq-WJjeWCvuODqeODg-ODl-OBqCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjYxMjA2MDkxMS9jb3Vyc2UuaHRtbBIEGgIIABqEBBIAGgAiAggBKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQN4DCAgQABgAIAAqDQoG6Ziq56WeFdE6hEAqEAoJ44OA44O844OIFU-Zpz8qEgoFMTIwMG0VMoxDQBoEMTIwMCobCgblgr7lkJEVtk0iPxoEMTIwMBoG54m55b60MjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjYxMjA2MDkxMS9jb3Vyc2UuaHRtbDpjPGI-6Ziq56WePC9iPuODgDxiPjEyMDBtPC9iPuOBruOCs-ODvOOCueino-aekOOAkDIwMjblubQxMuaciDbml6U8Yj7pmKrnpZ48L2I-MTFS44CRIC0g56u26aas44Op44OcQuIBPGI-44K544K_44O844OI5b6MMjAwbeOBr-W5s-WdpuOBp-OAgeOBneOBruW-jOOBr-e3qeOBhOS4i-OCiuWdguOBjOe2muOBjeOAgeOCtOODvOODq-WJjeOBq-aApeWdguOBjOW-heOBo-OBpuOBhOOCizwvYj7jgILmnIDlvozjga7nm7Tnt5rjga8zNTJt44CCIOWFiOihjOWLouOBjOacieWIqeOAguODgOODvOODiOOBruefrei3nembouOChuOBiOOBq-WJjeWCvuODqeODg-ODl-OBqCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "競馬ラボ"
+  }
+ ]
+}

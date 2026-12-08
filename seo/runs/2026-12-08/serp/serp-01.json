@@ -1,0 +1,316 @@
+{
+ "q": "中京ダート1800m 傾向",
+ "fetched_at": "2026-12-08T04:53:04.975Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "中京ダート1800mは、スタンド前の上り坂途中からスタートし、直線410.7mに高低差1.8mの急坂が待つ先行力とスタミナ・パワーが問われるタフなコースです。",
+    "reference_indexes": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "コースの特徴"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "起伏が激しい：スタート直後や向正面半ばまで上り坂があり、3〜4コーナーは下り坂、直線入口に急坂があります。"
+     },
+     {
+      "snippet": "1コーナーまでが短め：約290〜300mと短く、序盤から位置取り争いが起きやすいです。"
+     },
+     {
+      "snippet": "直線が長い：約410.7mあり、坂を上った後もゴールまで脚を持続させる底力が必要です。",
+      "reference_indexes": [
+       0,
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "傾向のポイント"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "脚質：逃げ・先行馬が軸になりやすいです。道中で息を入れやすく、急坂をこなせるパワーがあれば粘り込みやすい傾向にあります。"
+     },
+     {
+      "snippet": "枠順：1コーナーまでの距離や3〜4コーナーのロスを考えると外が不利に見えますが、近年のデータでは中枠〜外枠（5〜8枠）も好走しており、極端に外を嫌う必要はありません。"
+     },
+     {
+      "snippet": "人気：上位人気の信頼度が比較的高く、順当に決まりやすい傾向があります。",
+      "reference_indexes": [
+       0,
+       1,
+       2,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "狙っているレースの条件（クラスや重賞など）や、気になっている馬の脚質・枠順があれば教えてください。より具体的な見方を一緒に整理しましょう。"
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "逃げ馬は複勝回収率215% 中京ダート1800mコースを徹底分析 ...",
+    "link": "https://news.yahoo.co.jp/articles/659e4b25095f45651af7afbf043fa8bcd1056515",
+    "snippet": "逃げ馬は複勝回収率215% 中京ダート1800mコースを徹底分析（SPAIA競馬） - Yahoo! ニュース ...",
+    "source": "Yahoo!ニュース",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://news.yahoo.co.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDqU2KN-aX2ow0-wlXWaXOntUenc0VldDy5ixZEmEwk9GW4EoyAt8-KiG9wBi96HAEKJ47HkkfQ4zq_rowBJO4YaE4nDZ9hPzIz0IwS72CFXA_Z2zbA_6XU0AYKtuUy78ZFuex7otlpA"
+   },
+   {
+    "index": 1,
+    "title": "中京ダート1800mのコース傾向とデータ分析｜競馬サプリ｜競馬予想のウマニティ",
+    "link": "https://umanity.jp/keibasapuri/view.php?id=69",
+    "snippet": "中京ダート1800m: 正面スタンド前坂途中ゲート、直線410.7m、高低差1.8m急坂、レコード1分47秒6（スマハマ）、チャンピオンズカップ舞台（集計2021-01-01～2025-12-31）。 傾向: 上位人気馬の信頼性が高い、逃げ・先行馬有利、枠順差小（8枠・中枠勝率高、7枠やや低）。 注目血統・騎手・調教師: キ...",
+    "source": "競馬予想のウマニティ",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://umanity.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5WyNNHvgpRF7etb0aV3Lv1MIZtmcfBjr4j-58ZS3c0-OJ3azyTlYJHcL6hh7vVjLCVr3NUlqTBt9KOBmFEZLWB2MMNqwBXu73JAMDqdKPAW3Nc1HWdB-DYQ6fy_B0-5jyaBxW7MPmECDbNQQlMR1Je1g"
+   },
+   {
+    "index": 2,
+    "title": "中京競馬場 ダート1800mの特徴と攻略情報まとめ - うましる",
+    "link": "https://umasiru.com/archives/680",
+    "snippet": "直線は約410mですが、直線の入りに急な上り傾斜(高低差1.8m)が待ち構えています。 この傾斜は全競馬場で最も大きい中山に次いで傾斜がきついです。 さらに、坂をのぼり切った後も緩やかな坂が続くのでタフなコースとなっています。 中京のダート1,800mは 大きな上り坂を駆け上がった後に長い下り坂をおり、再び上り坂を超えた先に...",
+    "source": "うましる",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://umasiru.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKCwdqoRBllhd5e27Ayj7c8vH78UsKPoLr-kPaPaib-15MbrkTlK5YFNp3z2Yl9KOpAC0VvtH20hLOCUiJIbKSpLQsY7GCewHPNqcN0X-OsHLSxew6xQAf4TYOgg8scejWpqNSe4pnhBwsLIIJBYilwtk"
+   },
+   {
+    "index": 3,
+    "title": "【中京・ダート1800mのコース解説】特徴と傾向は？ 脚質 ...",
+    "link": "https://keibachannel.jp/column/38545/",
+    "snippet": "コース形態. スタート地点はスタンド前の直線にある急坂の途中で、1コーナーまでの距離は291.8m。各馬は坂を上りながら加速していくことになる。 2コーナーを回ると向正面の半ばまで緩やかな上りが続き、そこから最後の直線入口にかけて下っていく。 最後の直線は410.7mと、JRAのダートコースでは東京競馬場に次いで長い。スター...",
+    "source": "競馬チャンネル",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://keibachannel.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_HDCsGVQsEGi0_wIYVrxN1WcFEAz_Mmy9vXRBRC9ieq-65AtD9ZsPwhMa45qSNIjdpqzDZpqTe0wDFPuNxVNUqb4Ho2bYQs1iKL4SWu9ciCTdhAALe_BgWBVlpcl6KH9QOLJRI_VIPjRHcfIqLsjv_KE"
+   },
+   {
+    "index": 4,
+    "title": "中京ダート1800mの傾向と特徴｜血統や枠順別のデータ分析",
+    "link": "https://navi-keiba.com/coursedata/chukyo/d1800",
+    "snippet": "中京ダート1800m 傾向. 中京ダート1800m 人気データ ... 1番人気は勝率35.7％・複勝率68.3％と中京ダートコースの中では最も安定しています。上位人気から下位人気まで回収値も大きなブレはなく順当に決まりやすいコースでチャンピオンズCやプロキオンS(旧東海S)でも人気馬は堅実です。 性別で見ると牡馬の1番人気...",
+    "source": "重賞ナビ",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://navi-keiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgPFSIgiQhB2AgFigof-9a7DUcS51Td0gbjS-Hsr9PJGHoHOjTzGKmp56dDdnQTsrCCH9wCg6b1bIkSgDkCzz7w0pxnIL7kJXu6auYHT6Xme6woN6zN0nQaRkbaerM88LzMPd67RP8Vnd8PehnYrXEBP4"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "【チャンピオンズＣ】中京ダート1800ｍは〇〇or〇〇が必須？（コース解説）",
+   "link": "https://www.youtube.com/watch?v=9r2_OrhtP5c",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.youtube.com/watch%3Fv%3D9r2_OrhtP5c&sa=U&ved=2ahUKEwi3uYCJgcOYAxXTGlkFHRY_K90QtwJ6BAgYEAE&usg=AOvVaw3Ml_K1Pz16a7viL6lmzem7",
+   "thumbnail": "https://serpapi.com/searches/6b178c56607e1d6367f7fea7/images/ons_4BlZlYYwcWzd2j0BNj2orN8DAJqb0Q-BJW4pp00.webp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+   "duration": "12:08",
+   "snippet": "... 傾向）に反して善戦した馬がターゲット。 ・Twitter：https://twitter.com/keiba_kochan ※お仕事のご依頼はこちら（keibaotaku.as@gmail.com）に ...",
+   "about_this_result": {
+    "source": {
+     "description": "...",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+    }
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTlyMl9Pcmh0UDVjEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTlyMl9Pcmh0UDVjEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+   "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRmDdWaGwn7Cf3Avkn5tEKU_FqUpftdGlciPA",
+   "source": "YouTube · 競馬オタクYouTubeチャンネル"
+  },
+  {
+   "position": 2,
+   "title": "中京ダ1800mの血統分析【2025年12月7日中京11R】",
+   "link": "https://www.keibalab.jp/db/race/202512070711/blood.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/race/202512070711/blood.html&sa=U&ved=2ahUKEwi3uYCJgcOYAxXTGlkFHRY_K90QFnoECB8QAQ&usg=AOvVaw3c6sRWpePHo0C4gFt2Fhkj",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b178c56607e1d6367f7fea7/images/ons_4BlZlYYwcWzd2j0BNkUnaS06uZOwFEaFeySaFFQ.png",
+   "date": "2025/12/07",
+   "snippet": "当該コース 直近の血統傾向(近5戦) ; 8/31(日) 7R晴良, 1勝クラス · デクラレ · ゴールド · モズアス ; 8/31(日) 2R晴良, 未 · パイロ · アルアイ ...",
+   "about_this_result": {
+    "source": {
+     "description": "当該コース 直近の血統傾向(近5戦) ; 8/31(日) 7R晴良, 1勝クラス · デクラレ · ゴールド · モズアス ; 8/31(日) 2R晴良, 未 · パイロ · アルアイ ...",
+     "source_info_link": "https://www.keibalab.jp/db/race/202512070711/blood.html",
+     "icon": "https://serpapi.com/searches/6b178c56607e1d6367f7fea7/images/ons_4BlZlYYwcWzd2j0BNnYKzo_vNa-XzF3TJM80KysMqsNMY-9xYZBS5yh4zyFu.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUxMjA3MDcxMS9ibG9vZC5odG1sEgQaAggAGvADEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMwDCAgQABgAIAAqDQoG5Lit5LqsFcJKPkAqEAoJ44OA44O844OIFXst7j0qDAoFMTgwMG0Vc-QSQCoVCgblgr7lkJEVTff9PhoG54m55b60MjdodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUxMjA3MDcxMS9ibG9vZC5odG1sOmA8Yj7kuK3kuqw8L2I-44OAPGI-MTgwMG08L2I-44Gu6KGA57Wx5YiG5p6Q44CQMjAyNeW5tDEy5pyIN-aXpTxiPuS4reS6rDwvYj4xMVLjgJEgLSDnq7bppqzjg6njg5xC4AHlvZPoqbLjgrPjg7zjgrkg55u06L-R44Gu6KGA57Wx5YK-5ZCRKOi_kTXmiKYpIDsgOC8zMSjml6UpIDdS5pm06ImvLCAx5Yud44Kv44Op44K5ICZtaWRkb3Q7IOODh-OCr-ODqeODrCAmbWlkZG90OyDjgrTjg7zjg6vjg4kgJm1pZGRvdDsg44Oi44K644Ki44K5IDsgOC8zMSjml6UpIDJS5pm06ImvLCDmnKogJm1pZGRvdDsg44OR44Kk44OtICZtaWRkb3Q7IOOCouODq-OCouOCpCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjdodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUxMjA3MDcxMS9ibG9vZC5odG1sEgQaAggAGvADEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMwDCAgQABgAIAAqDQoG5Lit5LqsFcJKPkAqEAoJ44OA44O844OIFXst7j0qDAoFMTgwMG0Vc-QSQCoVCgblgr7lkJEVTff9PhoG54m55b60MjdodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUxMjA3MDcxMS9ibG9vZC5odG1sOmA8Yj7kuK3kuqw8L2I-44OAPGI-MTgwMG08L2I-44Gu6KGA57Wx5YiG5p6Q44CQMjAyNeW5tDEy5pyIN-aXpTxiPuS4reS6rDwvYj4xMVLjgJEgLSDnq7bppqzjg6njg5xC4AHlvZPoqbLjgrPjg7zjgrkg55u06L-R44Gu6KGA57Wx5YK-5ZCRKOi_kTXmiKYpIDsgOC8zMSjml6UpIDdS5pm06ImvLCAx5Yud44Kv44Op44K5ICZtaWRkb3Q7IOODh-OCr-ODqeODrCAmbWlkZG90OyDjgrTjg7zjg6vjg4kgJm1pZGRvdDsg44Oi44K644Ki44K5IDsgOC8zMSjml6UpIDJS5pm06ImvLCDmnKogJm1pZGRvdDsg44OR44Kk44OtICZtaWRkb3Q7IOOCouODq-OCouOCpCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "競馬ラボ"
+  },
+  {
+   "position": 3,
+   "title": "中京ダート1800mコース分析！主なレース【チャンピオンズカップ】 | 神競馬マガジン",
+   "link": "http://kamikeiba.com/2016/07/01/32911192/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=http://kamikeiba.com/2016/07/01/32911192/&sa=U&ved=2ahUKEwi3uYCJgcOYAxXTGlkFHRY_K90QFnoECCAQAQ&usg=AOvVaw1vgPeESQZHR7mItiV8H_TE",
+   "displayed_link": "http://kamikeiba.com",
+   "date": "2016/07/01",
+   "snippet": "全体平均的には前3Fの方が若干速いペースとなっているが、古馬OPでは激しい先行争いが行われるため前3Fの方がかなり速い、非常に厳しいペースになる。",
+   "about_this_result": {
+    "source": {
+     "description": "全体平均的には前3Fの方が若干速いペースとなっているが、古馬OPでは激しい先行争いが行われるため前3Fの方がかなり速い、非常に厳しいペースになる。",
+     "source_info_link": "http://kamikeiba.com/2016/07/01/32911192/"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CilodHRwOi8va2FtaWtlaWJhLmNvbS8yMDE2LzA3LzAxLzMyOTExMTkyLxIEGgIIABrpAxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDFAwgIEAAYACAAKg0KBuS4reS6rBXSAppAKhAKCeODgOODvOODiBW5SoVAKgwKBTE4MDBtFW_Ug0AqFQoG5YK-5ZCRFTZMlT4aBueJueW-tDIpaHR0cDovL2thbWlrZWliYS5jb20vMjAxNi8wNy8wMS8zMjkxMTE5Mi86eDxiPuS4reS6rOODgOODvOODiDE4MDBtPC9iPuOCs-ODvOOCueWIhuaekO-8geS4u-OBquODrOODvOOCueOAkOODgeODo-ODs-ODlOOCquODs-OCuuOCq-ODg-ODl-OAkSB8IOelnuertummrOODnuOCrOOCuOODs0LPAeWFqOS9k-W5s-Wdh-eahOOBq-OBr-WJjTNG44Gu5pa544GM6Iul5bmy6YCf44GE44Oa44O844K544Go44Gq44Gj44Gm44GE44KL44GM44CB5Y-k6aasT1Djgafjga_mv4DjgZfjgYTlhYjooYzkuonjgYTjgYzooYzjgo_jgozjgovjgZ_jgoHliY0zRuOBruaWueOBjOOBi-OBquOCiumAn-OBhOOAgemdnuW4uOOBq-WOs-OBl-OBhOODmuODvOOCueOBq-OBquOCi-OAgiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CilodHRwOi8va2FtaWtlaWJhLmNvbS8yMDE2LzA3LzAxLzMyOTExMTkyLxIEGgIIABrpAxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDFAwgIEAAYACAAKg0KBuS4reS6rBXSAppAKhAKCeODgOODvOODiBW5SoVAKgwKBTE4MDBtFW_Ug0AqFQoG5YK-5ZCRFTZMlT4aBueJueW-tDIpaHR0cDovL2thbWlrZWliYS5jb20vMjAxNi8wNy8wMS8zMjkxMTE5Mi86eDxiPuS4reS6rOODgOODvOODiDE4MDBtPC9iPuOCs-ODvOOCueWIhuaekO-8geS4u-OBquODrOODvOOCueOAkOODgeODo-ODs-ODlOOCquODs-OCuuOCq-ODg-ODl-OAkSB8IOelnuertummrOODnuOCrOOCuOODs0LPAeWFqOS9k-W5s-Wdh-eahOOBq-OBr-WJjTNG44Gu5pa544GM6Iul5bmy6YCf44GE44Oa44O844K544Go44Gq44Gj44Gm44GE44KL44GM44CB5Y-k6aasT1Djgafjga_mv4DjgZfjgYTlhYjooYzkuonjgYTjgYzooYzjgo_jgozjgovjgZ_jgoHliY0zRuOBruaWueOBjOOBi-OBquOCiumAn-OBhOOAgemdnuW4uOOBq-WOs-OBl-OBhOODmuODvOOCueOBq-OBquOCi-OAgiICEAFIAFgAaAA",
+   "source": "kamikeiba.com"
+  },
+  {
+   "position": 4,
+   "title": "【中京ダート1800m徹底分析】内枠×人気薄のリアルな可能性とは？",
+   "link": "https://note.com/mikan1219/n/nda677a9ca62e",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://note.com/mikan1219/n/nda677a9ca62e&sa=U&ved=2ahUKEwi3uYCJgcOYAxXTGlkFHRY_K90QFnoECDsQAQ&usg=AOvVaw3r6doufRIBeRuXWlpibbo1",
+   "displayed_link": "高評価 4 件",
+   "date": "1 年前",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7n11egCkyl_bkRo28iP1pl2awd6NpPUUdk7gXzhY9M3zf_ID6_efTqCU&usqp=CAE&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+   "snippet": "脚質：差し〜先行. 4角5〜8番手からの持続力型が理想 · 枠順：2〜4枠. 内すぎず外すぎず、ロスなく立ち回れる中枠が好走傾向 · 血統：米国型スピード×日本型 ...",
+   "about_this_result": {
+    "source": {
+     "description": "脚質：差し〜先行. 4角5〜8番手からの持続力型が理想 · 枠順：2〜4枠. 内すぎず外すぎず、ロスなく立ち回れる中枠が好走傾向 · 血統：米国型スピード×日本型 ...",
+     "source_info_link": "https://note.com/mikan1219/n/nda677a9ca62e",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CipodHRwczovL25vdGUuY29tL21pa2FuMTIxOS9uL25kYTY3N2E5Y2E2MmUSBBoCCAAa9gMSABoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDQAwgIEAAYACAAKg0KBuS4reS6rBVnnHdAKhAKCeODgOODvOODiBVz1XFAKgwKBTE4MDBtFZmqa0AqFQoG5YK-5ZCRFT9prD4aBueJueW-tDIqaHR0cHM6Ly9ub3RlLmNvbS9taWthbjEyMTkvbi9uZGE2NzdhOWNhNjJlOmbjgJA8Yj7kuK3kuqzjg4Djg7zjg4gxODAwbTwvYj7lvrnlupXliIbmnpDjgJHlhoXmnqDDl-S6uuawl-iWhOOBruODquOCouODq-OBquWPr-iDveaAp-OBqOOBr--8nyAtIG5vdGVC6wHohJros6rvvJrlt67jgZfjgJzlhYjooYwuIDTop5I144CcOOeVquaJi-OBi-OCieOBruaMgee2muWKm-Wei-OBjOeQhuaDsyAmbWlkZG90OyDmnqDpoIbvvJoy44CcNOaeoC4g5YaF44GZ44GO44Ga5aSW44GZ44GO44Ga44CB44Ot44K544Gq44GP56uL44Gh5Zue44KM44KL5Lit5p6g44GM5aW96LWw5YK-5ZCRICZtaWRkb3Q7IOihgOe1se-8muexs-WbveWei-OCueODlOODvOODicOX5pel5pys5Z6LJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CipodHRwczovL25vdGUuY29tL21pa2FuMTIxOS9uL25kYTY3N2E5Y2E2MmUSBBoCCAAa9gMSABoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDQAwgIEAAYACAAKg0KBuS4reS6rBVnnHdAKhAKCeODgOODvOODiBVz1XFAKgwKBTE4MDBtFZmqa0AqFQoG5YK-5ZCRFT9prD4aBueJueW-tDIqaHR0cHM6Ly9ub3RlLmNvbS9taWthbjEyMTkvbi9uZGE2NzdhOWNhNjJlOmbjgJA8Yj7kuK3kuqzjg4Djg7zjg4gxODAwbTwvYj7lvrnlupXliIbmnpDjgJHlhoXmnqDDl-S6uuawl-iWhOOBruODquOCouODq-OBquWPr-iDveaAp-OBqOOBr--8nyAtIG5vdGVC6wHohJros6rvvJrlt67jgZfjgJzlhYjooYwuIDTop5I144CcOOeVquaJi-OBi-OCieOBruaMgee2muWKm-Wei-OBjOeQhuaDsyAmbWlkZG90OyDmnqDpoIbvvJoy44CcNOaeoC4g5YaF44GZ44GO44Ga5aSW44GZ44GO44Ga44CB44Ot44K544Gq44GP56uL44Gh5Zue44KM44KL5Lit5p6g44GM5aW96LWw5YK-5ZCRICZtaWRkb3Q7IOihgOe1se-8muexs-WbveWei-OCueODlOODvOODicOX5pel5pys5Z6LJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "note · みかん"
+  },
+  {
+   "position": 5,
+   "title": "中京ダート1800m血統傾向分析！～中京ダートの最重要コースを攻略せよ！ - 血統データ備忘録",
+   "link": "https://keibamemo.hateblo.jp/entry/2021/09/04/225649",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://keibamemo.hateblo.jp/entry/2021/09/04/225649&sa=U&ved=2ahUKEwi3uYCJgcOYAxXTGlkFHRY_K90QFnoECEAQAQ&usg=AOvVaw14rqF5Oqs_Ewbo30FsMAj7",
+   "displayed_link": "https://keibamemo.hateblo.jp",
+   "favicon": "https://serpapi.com/searches/6b178c56607e1d6367f7fea7/images/ons_4BlZlYYwcWzd2j0BNkuyo73uHS75ffxBpePZRDE.png",
+   "date": "2021/09/04",
+   "snippet": "今回は中京ダート1800mで使える簡単血統データをご紹介します！ 中京競馬場開催のレースの中でもダート1800mはレース施行数の多いコースですので、 ...",
+   "about_this_result": {
+    "source": {
+     "description": "今回は中京ダート1800mで使える簡単血統データをご紹介します！ 中京競馬場開催のレースの中でもダート1800mはレース施行数の多いコースですので、 ...",
+     "source_info_link": "https://keibamemo.hateblo.jp/entry/2021/09/04/225649",
+     "icon": "https://serpapi.com/searches/6b178c56607e1d6367f7fea7/images/ons_4BlZlYYwcWzd2j0BNqAvBNh5E_i8uS0virhIHR08T0d-FTvwbUhJ5db18xmU.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL2tlaWJhbWVtby5oYXRlYmxvLmpwL2VudHJ5LzIwMjEvMDkvMDQvMjI1NjQ5EgQaAggAGowEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA5gMICBAAGAAgACoNCgbkuK3kuqwVyDbHQCoQCgnjg4Djg7zjg4gVrHLCQCoMCgUxODAwbRVCmKlAKhUKBuWCvuWQkRWhIJxAGgbnibnlvrQyNGh0dHBzOi8va2VpYmFtZW1vLmhhdGVibG8uanAvZW50cnkvMjAyMS8wOS8wNC8yMjU2NDk6iwE8Yj7kuK3kuqzjg4Djg7zjg4gxODAwbTwvYj7ooYDntbE8Yj7lgr7lkJE8L2I-5YiG5p6Q77yB772e5Lit5Lqs44OA44O844OI44Gu5pyA6YeN6KaB44Kz44O844K544KS5pS755Wl44Gb44KI77yBIC0g6KGA57Wx44OH44O844K_5YKZ5b-Y6YyyQtEB5LuK5Zue44Gv5Lit5Lqs44OA44O844OIMTgwMG3jgafkvb_jgYjjgovnsKHljZjooYDntbHjg4fjg7zjgr_jgpLjgZTntLnku4vjgZfjgb7jgZnvvIEg5Lit5Lqs56u26aas5aC06ZaL5YKs44Gu44Os44O844K544Gu5Lit44Gn44KC44OA44O844OIMTgwMG3jga_jg6zjg7zjgrnmlr3ooYzmlbDjga7lpJrjgYTjgrPjg7zjgrnjgafjgZnjga7jgafjgIEmbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjRodHRwczovL2tlaWJhbWVtby5oYXRlYmxvLmpwL2VudHJ5LzIwMjEvMDkvMDQvMjI1NjQ5EgQaAggAGowEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA5gMICBAAGAAgACoNCgbkuK3kuqwVyDbHQCoQCgnjg4Djg7zjg4gVrHLCQCoMCgUxODAwbRVCmKlAKhUKBuWCvuWQkRWhIJxAGgbnibnlvrQyNGh0dHBzOi8va2VpYmFtZW1vLmhhdGVibG8uanAvZW50cnkvMjAyMS8wOS8wNC8yMjU2NDk6iwE8Yj7kuK3kuqzjg4Djg7zjg4gxODAwbTwvYj7ooYDntbE8Yj7lgr7lkJE8L2I-5YiG5p6Q77yB772e5Lit5Lqs44OA44O844OI44Gu5pyA6YeN6KaB44Kz44O844K544KS5pS755Wl44Gb44KI77yBIC0g6KGA57Wx44OH44O844K_5YKZ5b-Y6YyyQtEB5LuK5Zue44Gv5Lit5Lqs44OA44O844OIMTgwMG3jgafkvb_jgYjjgovnsKHljZjooYDntbHjg4fjg7zjgr_jgpLjgZTntLnku4vjgZfjgb7jgZnvvIEg5Lit5Lqs56u26aas5aC06ZaL5YKs44Gu44Os44O844K544Gu5Lit44Gn44KC44OA44O844OIMTgwMG3jga_jg6zjg7zjgrnmlr3ooYzmlbDjga7lpJrjgYTjgrPjg7zjgrnjgafjgZnjga7jgafjgIEmbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "血統データ備忘録"
+  },
+  {
+   "position": 6,
+   "title": "【中京競馬場】全距離・全コース（コースデータ・傾向・攻略）",
+   "link": "https://www.hide-s.com/uma/chukyo/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.hide-s.com/uma/chukyo/&sa=U&ved=2ahUKEwi3uYCJgcOYAxXTGlkFHRY_K90QFnoECEMQAQ&usg=AOvVaw1gMd7I7sEHAKRZeP6mck1E",
+   "displayed_link": "https://www.hide-s.com",
+   "date": "2024/08/09",
+   "snippet": "中京競馬場の各コースの特徴と傾向、その攻略方法を解説。コースにはそれぞれスタート位置や坂の位置、最初のコーナーまでの距離などで有利不利の傾向 ...",
+   "about_this_result": {
+    "source": {
+     "description": "中京競馬場の各コースの特徴と傾向、その攻略方法を解説。コースにはそれぞれスタート位置や坂の位置、最初のコーナーまでの距離などで有利不利の傾向 ...",
+     "source_info_link": "https://www.hide-s.com/uma/chukyo/"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CiJodHRwczovL3d3dy5oaWRlLXMuY29tL3VtYS9jaHVreW8vEgQaAggAGtsDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQLcDCAgQABgAIAAqDQoG5Lit5LqsFdLwX0AqEAoJ44OA44O844OIFfD-DEAqDAoFMTgwMG0VFVxKPyoVCgblgr7lkJEVb5EkQBoG54m55b60MiJodHRwczovL3d3dy5oaWRlLXMuY29tL3VtYS9jaHVreW8vOmXjgJA8Yj7kuK3kuqw8L2I-56u26aas5aC044CR5YWo6Led6Zui44O75YWo44Kz44O844K577yI44Kz44O844K544OH44O844K_44O7PGI-5YK-5ZCRPC9iPuODu-aUu-eVpe-8iULbAeS4reS6rOertummrOWgtOOBruWQhOOCs-ODvOOCueOBrueJueW-tOOBqOWCvuWQkeOAgeOBneOBruaUu-eVpeaWueazleOCkuino-iqrOOAguOCs-ODvOOCueOBq-OBr-OBneOCjOOBnuOCjOOCueOCv-ODvOODiOS9jee9ruOChOWdguOBruS9jee9ruOAgeacgOWIneOBruOCs-ODvOODiuODvOOBvuOBp-OBrui3nembouOBquOBqeOBp-acieWIqeS4jeWIqeOBruWCvuWQkSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CiJodHRwczovL3d3dy5oaWRlLXMuY29tL3VtYS9jaHVreW8vEgQaAggAGtsDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQLcDCAgQABgAIAAqDQoG5Lit5LqsFdLwX0AqEAoJ44OA44O844OIFfD-DEAqDAoFMTgwMG0VFVxKPyoVCgblgr7lkJEVb5EkQBoG54m55b60MiJodHRwczovL3d3dy5oaWRlLXMuY29tL3VtYS9jaHVreW8vOmXjgJA8Yj7kuK3kuqw8L2I-56u26aas5aC044CR5YWo6Led6Zui44O75YWo44Kz44O844K577yI44Kz44O844K544OH44O844K_44O7PGI-5YK-5ZCRPC9iPuODu-aUu-eVpe-8iULbAeS4reS6rOertummrOWgtOOBruWQhOOCs-ODvOOCueOBrueJueW-tOOBqOWCvuWQkeOAgeOBneOBruaUu-eVpeaWueazleOCkuino-iqrOOAguOCs-ODvOOCueOBq-OBr-OBneOCjOOBnuOCjOOCueOCv-ODvOODiOS9jee9ruOChOWdguOBruS9jee9ruOAgeacgOWIneOBruOCs-ODvOODiuODvOOBvuOBp-OBrui3nembouOBquOBqeOBp-acieWIqeS4jeWIqeOBruWCvuWQkSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "勝ち組在籍方法！"
+  },
+  {
+   "position": 7,
+   "title": "中京ダート1800m、ダート1900m血統傾向分析2022最新版！特定の条件で産駒の好走率が爆上げする種牡馬を大公開！ - 血統データ備忘録",
+   "link": "https://keibamemo.hateblo.jp/entry/2022/05/23/221640",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://keibamemo.hateblo.jp/entry/2022/05/23/221640&sa=U&ved=2ahUKEwi3uYCJgcOYAxXTGlkFHRY_K90QFnoECEIQAQ&usg=AOvVaw393kvZtrQ2UhV-hAxPovJZ",
+   "displayed_link": "https://keibamemo.hateblo.jp",
+   "favicon": "https://serpapi.com/searches/6b178c56607e1d6367f7fea7/images/ons_4BlZlYYwcWzd2j0BNike3Nhi7nhjwxbcgI6j-iY.png",
+   "date": "2022/05/23",
+   "snippet": "中京ダート1800m、ダート1900m血統傾向分析2022最新版！特定の条件で産駒の好走率が爆上げする種牡馬を大公開！ · 比較的マイナーな種牡馬の産駒でも条件 ...",
+   "about_this_result": {
+    "source": {
+     "description": "中京ダート1800m、ダート1900m血統傾向分析2022最新版！特定の条件で産駒の好走率が爆上げする種牡馬を大公開！ · 比較的マイナーな種牡馬の産駒でも条件 ...",
+     "source_info_link": "https://keibamemo.hateblo.jp/entry/2022/05/23/221640",
+     "icon": "https://serpapi.com/searches/6b178c56607e1d6367f7fea7/images/ons_4BlZlYYwcWzd2j0BNmCFesvRNFWFKgRlhT8E_qn-ucU6kLDiAbV06gvPK3JP.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL2tlaWJhbWVtby5oYXRlYmxvLmpwL2VudHJ5LzIwMjIvMDUvMjMvMjIxNjQwEgQaAggAGswEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJApgQICBAAGAAgACoNCgbkuK3kuqwVyfKsQCoQCgnjg4Djg7zjg4gVOdu9QCoMCgUxODAwbRXL4KFAKhUKBuWCvuWQkRVCDZVAGgbnibnlvrQyNGh0dHBzOi8va2VpYmFtZW1vLmhhdGVibG8uanAvZW50cnkvMjAyMi8wNS8yMy8yMjE2NDA6vgE8Yj7kuK3kuqzjg4Djg7zjg4gxODAwbTwvYj7jgIHjg4Djg7zjg4gxOTAwbeihgOe1sTxiPuWCvuWQkTwvYj7liIbmnpAyMDIy5pyA5paw54mI77yB54m55a6a44Gu5p2h5Lu244Gn55Sj6aeS44Gu5aW96LWw546H44GM54iG5LiK44GS44GZ44KL56iu54mh6aas44KS5aSn5YWs6ZaL77yBIC0g6KGA57Wx44OH44O844K_5YKZ5b-Y6YyyQt4B5Lit5Lqs44OA44O844OIMTgwMG3jgIHjg4Djg7zjg4gxOTAwbeihgOe1seWCvuWQkeWIhuaekDIwMjLmnIDmlrDniYjvvIHnibnlrprjga7mnaHku7bjgafnlKPpp5Ljga7lpb3otbDnjofjgYzniIbkuIrjgZLjgZnjgovnqK7niaHppqzjgpLlpKflhazplovvvIEgJm1pZGRvdDsg5q-U6LyD55qE44Oe44Kk44OK44O844Gq56iu54mh6aas44Gu55Sj6aeS44Gn44KC5p2h5Lu2Jm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjRodHRwczovL2tlaWJhbWVtby5oYXRlYmxvLmpwL2VudHJ5LzIwMjIvMDUvMjMvMjIxNjQwEgQaAggAGswEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJApgQICBAAGAAgACoNCgbkuK3kuqwVyfKsQCoQCgnjg4Djg7zjg4gVOdu9QCoMCgUxODAwbRXL4KFAKhUKBuWCvuWQkRVCDZVAGgbnibnlvrQyNGh0dHBzOi8va2VpYmFtZW1vLmhhdGVibG8uanAvZW50cnkvMjAyMi8wNS8yMy8yMjE2NDA6vgE8Yj7kuK3kuqzjg4Djg7zjg4gxODAwbTwvYj7jgIHjg4Djg7zjg4gxOTAwbeihgOe1sTxiPuWCvuWQkTwvYj7liIbmnpAyMDIy5pyA5paw54mI77yB54m55a6a44Gu5p2h5Lu244Gn55Sj6aeS44Gu5aW96LWw546H44GM54iG5LiK44GS44GZ44KL56iu54mh6aas44KS5aSn5YWs6ZaL77yBIC0g6KGA57Wx44OH44O844K_5YKZ5b-Y6YyyQt4B5Lit5Lqs44OA44O844OIMTgwMG3jgIHjg4Djg7zjg4gxOTAwbeihgOe1seWCvuWQkeWIhuaekDIwMjLmnIDmlrDniYjvvIHnibnlrprjga7mnaHku7bjgafnlKPpp5Ljga7lpb3otbDnjofjgYzniIbkuIrjgZLjgZnjgovnqK7niaHppqzjgpLlpKflhazplovvvIEgJm1pZGRvdDsg5q-U6LyD55qE44Oe44Kk44OK44O844Gq56iu54mh6aas44Gu55Sj6aeS44Gn44KC5p2h5Lu2Jm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "血統データ備忘録"
+  },
+  {
+   "position": 8,
+   "title": "中京ダ1800mのコース解析【2019年12月1日中京11R】",
+   "link": "https://www.keibalab.jp/db/race/201912010711/course.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/race/201912010711/course.html&sa=U&ved=2ahUKEwi3uYCJgcOYAxXTGlkFHRY_K90QFnoECEEQAQ&usg=AOvVaw3fZnZPOXtnLZ-ViFJYTvut",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b178c56607e1d6367f7fea7/images/ons_4BlZlYYwcWzd2j0BNtZr0gGN6wIXMu0XNckhaoc.png",
+   "date": "2019/12/01",
+   "snippet": "ホームストレッチの上り坂途中からスタート。前半は他のコースに比べてクラスごとの平均ラップに差がない。向正面は下りで最後の直線に再び上り坂と ...",
+   "about_this_result": {
+    "source": {
+     "description": "ホームストレッチの上り坂途中からスタート。前半は他のコースに比べてクラスごとの平均ラップに差がない。向正面は下りで最後の直線に再び上り坂と ...",
+     "source_info_link": "https://www.keibalab.jp/db/race/201912010711/course.html",
+     "icon": "https://serpapi.com/searches/6b178c56607e1d6367f7fea7/images/ons_4BlZlYYwcWzd2j0BNlIzC9UKglSF-XHsraYUo4JWSv2phFjzIiBgAQlymobS.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMTkxMjAxMDcxMS9jb3Vyc2UuaHRtbBIEGgIIABrsAxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDIAwgIEAAYACAAKg0KBuS4reS6rBX-T4BAKhAKCeODgOODvOODiBUWrW8_KgwKBTE4MDBtFXT7P0AqFQoG5YK-5ZCRFbZ33j4aBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDE5MTIwMTA3MTEvY291cnNlLmh0bWw6YzxiPuS4reS6rDwvYj7jg4A8Yj4xODAwbTwvYj7jga7jgrPjg7zjgrnop6PmnpDjgJAyMDE55bm0MTLmnIgx5pelPGI-5Lit5LqsPC9iPjExUuOAkSAtIOertummrOODqeODnELYAeODm-ODvOODoOOCueODiOODrOODg-ODgeOBruS4iuOCiuWdgumAlOS4reOBi-OCieOCueOCv-ODvOODiOOAguWJjeWNiuOBr-S7luOBruOCs-ODvOOCueOBq-avlOOBueOBpuOCr-ODqeOCueOBlOOBqOOBruW5s-Wdh-ODqeODg-ODl-OBq-W3ruOBjOOBquOBhOOAguWQkeato-mdouOBr-S4i-OCiuOBp-acgOW-jOOBruebtOe3muOBq-WGjeOBs-S4iuOCiuWdguOBqCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMTkxMjAxMDcxMS9jb3Vyc2UuaHRtbBIEGgIIABrsAxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDIAwgIEAAYACAAKg0KBuS4reS6rBX-T4BAKhAKCeODgOODvOODiBUWrW8_KgwKBTE4MDBtFXT7P0AqFQoG5YK-5ZCRFbZ33j4aBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDE5MTIwMTA3MTEvY291cnNlLmh0bWw6YzxiPuS4reS6rDwvYj7jg4A8Yj4xODAwbTwvYj7jga7jgrPjg7zjgrnop6PmnpDjgJAyMDE55bm0MTLmnIgx5pelPGI-5Lit5LqsPC9iPjExUuOAkSAtIOertummrOODqeODnELYAeODm-ODvOODoOOCueODiOODrOODg-ODgeOBruS4iuOCiuWdgumAlOS4reOBi-OCieOCueOCv-ODvOODiOOAguWJjeWNiuOBr-S7luOBruOCs-ODvOOCueOBq-avlOOBueOBpuOCr-ODqeOCueOBlOOBqOOBruW5s-Wdh-ODqeODg-ODl-OBq-W3ruOBjOOBquOBhOOAguWQkeato-mdouOBr-S4i-OCiuOBp-acgOW-jOOBruebtOe3muOBq-WGjeOBs-S4iuOCiuWdguOBqCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "競馬ラボ"
+  }
+ ]
+}
