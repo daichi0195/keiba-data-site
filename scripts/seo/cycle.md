@@ -7,6 +7,8 @@
 作業フォルダ：`seo/runs/<今日の日付>/`（以下 RUN）。スクリーンショットなど大きいファイルは RUN/tmp/ に置き、コミットしない（.gitignore 済み）。
 
 ## 0. 準備
+- クラウドには「未コミットの変更があれば push せよ」という終了時のフックがある。途中でターンが終わる（審査のエージェントの結果待ちなど）と促されるので、そのときは**作業ブランチ `claude/seo-<日付>` に commit・push する**（main には出さない）。撮影画像（RUN/tmp）はコミットしない。
+
 ```bash
 git fetch origin && git checkout main && git pull --ff-only
 npm ci
@@ -56,9 +58,9 @@ git checkout -b claude/seo-<日付>
 - PLAYBOOK の「やってはいけないこと」「見た目のルール」「文章のトンマナ」を守る。既存の部品と書き方に合わせる。
 - 変更前の撮影：実装を始める前に開発サーバー（下と同じ起動方法）で、同じページを `RUN/tmp/before` に撮影し、計測結果も保存する。
   - 開発サーバーでは変更前から hydration の警告などが出る。**変更前にも出ているエラーは問題にせず、変更後に増えたものだけを直す**（レビューにも両方の計測結果を渡す）。
-- 型チェック：`npx tsc --noEmit`（エラー0）。
+- 型チェック：`npx tsc --noEmit 2>&1 | grep -c 'error TS'` が、実装前（main）の件数から**増えていない**こと（main の時点で `vd/` などに既存のエラーが約90件ある）。
 - 開発サーバー（`npx next dev -p 3100 &`、起動を待つ）で、見本3ページ＋**データが少ないページ2件**（同じ種別で出走・出走頭数・表示の少ないもの）を撮影：
-  `node scripts/seo/shot.mjs http://localhost:3100<パス> RUN/tmp/after --name <短い名前>`
+  `node scripts/seo/shot.mjs http://localhost:3100<パス> RUN/tmp/after --name <短い名前> --widths 390,768,1280`（変更前も同じ幅で。768 はタブレットで、2列の枠が折り返しやすい）
   - 横はみ出しが0、JS エラーが変更前から増えていないこと。撮影した画像は**全部目で見る**。
 - 最後に開発サーバーを止める。
 
@@ -83,7 +85,8 @@ node scripts/seo/ledger.mjs add '{"kind":"action", … ,"commit":"<上のコミ�
 - `RUN/report.md` を書く（下の形）→ 台帳と報告をコミット。
 - main へ反映：`git fetch origin && git rebase origin/main && git push origin HEAD:main`
   - push が拒否された（権限・保護）→ `git push origin HEAD` でブランチを push し、可能ならプルリクエストを作る。report.md に「main へ直接 push できなかった」と書く。
-- main に push できたら、10〜20分待って本番のページ（見本1件）を取得し、変更が反映されたかを確かめて report.md に追記（反映されていなければその旨。Cloudflare Workers Builds が main の push でビルドする）。
+- main に push できたら、作業ブランチを消す（`git push origin --delete claude/seo-<日付>`）。
+- 10〜20分待って本番のページ（見本1件）を取得し、変更が反映されたかを確かめて report.md に追記（反映されていなければその旨。Cloudflare Workers Builds が main の push でビルドする）。
 
 ## 8. 何も出さない回
 - 実装に失敗した・レビューで取り消した・やるべきものが見つからなかった回も、**台帳（run・backlog・skip）と report.md は必ずコミットして main に push する**（次回の重複を防ぐため）。
