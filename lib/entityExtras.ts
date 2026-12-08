@@ -629,57 +629,61 @@ const n0 = (v: number) => v.toLocaleString('ja-JP');
 
 /**
  * 芝・ダートそれぞれの距離区分別（30走以上の区分が2つ以上ある方だけ）。
- * flat＝最も高い区分と最も低い区分の複勝率の差が2ポイント未満（特徴判定の「差分なし」と同じ幅）。このときは「最も高い」と言わず「差は小さめ」とする。
+ * 比較は表示と同じ小数1桁に丸めた複勝率で行う。幅は特徴判定の「差分なし」と同じ2ポイント。
+ *  - top＝最も高い区分と、そこから2ポイント未満の区分（僅差の区分を1つだけ名指ししないため、並ぶものは全部挙げる）
+ *  - flat＝すべての区分が top に入る（最高と最低の差が2ポイント未満）。このときは区分を挙げず「差は小さめ」とする
  */
 export function surfaceDistanceBands(courses: CourseStatLike[] | undefined) {
+  const r1 = (v: number) => Math.round(v * 10) / 10;
   return ([['芝', 'turf'], ['ダート', 'dirt']] as const)
     .map(([surface, en]) => ({
       surface,
-      bands: DIST_BANDS.map((b) => pool(b, (courses ?? []).filter((c) => c.surface_en === en && distBandOf(c.distance) === b))).filter((b) => b.races >= CROSS_MIN),
+      bands: DIST_BANDS.map((b) => pool(b, (courses ?? []).filter((c) => c.surface_en === en && distBandOf(c.distance) === b)))
+        .filter((b) => b.races >= CROSS_MIN)
+        .map((b) => ({ ...b, rate: r1(b.rate) })),
     }))
     .filter((x) => x.bands.length >= 2)
     .map((x) => {
-      const best = maxRate(x.bands);
+      const high = Math.max(...x.bands.map((b) => b.rate));
       const low = Math.min(...x.bands.map((b) => b.rate));
-      return { ...x, best, low, flat: best.rate - low < 2 };
+      const top = x.bands.filter((b) => r1(high - b.rate) < 2);
+      return { ...x, high, low, top, flat: top.length === x.bands.length };
     });
 }
 type SurfaceBands = ReturnType<typeof surfaceDistanceBands>[number];
-const bandRange = (x: SurfaceBands) => `${x.low.toFixed(1)}%〜${x.best.rate.toFixed(1)}%`;
+const bandRange = (x: SurfaceBands) => `${x.low.toFixed(1)}%〜${x.high.toFixed(1)}%`;
+// 1区分だけが抜けているときは「最も高く」、並ぶ区分があるときは「高く」
+const topWord = (x: SurfaceBands) => (x.top.length === 1 ? '最も高く' : '高く');
 
 /** データ概要「芝・ダート・距離」に足す1文 */
 export function buildSurfaceDistanceSentence(courses: CourseStatLike[] | undefined): string | null {
   const sd = surfaceDistanceBands(courses);
   if (!sd.length) return null;
-  const item = (x: SurfaceBands) => `${x.best.label}（${n0(x.best.races)}戦・複勝率${x.best.rate.toFixed(1)}%）`;
+  const items = (x: SurfaceBands) => x.top.map((b) => `${b.label}（${n0(b.races)}戦・${b.rate.toFixed(1)}%）`).join('・');
+  const mid = (x: SurfaceBands) => (x.flat ? `${x.surface}は${bandRange(x)}で距離による差が小さく` : `${x.surface}は${items(x)}の複勝率が${topWord(x)}`);
+  const end = (x: SurfaceBands) => (x.flat ? `${x.surface}は${bandRange(x)}で距離による差は小さめです。` : `${x.surface}は${items(x)}の複勝率が${topWord(x)}なっています。`);
   if (sd.length === 1) {
     return sd[0].flat
       ? `${sd[0].surface}の距離別の複勝率は${bandRange(sd[0])}で、距離による差は小さめです。`
-      : `${sd[0].surface}の距離別では、${sd[0].best.label}（${n0(sd[0].best.races)}戦）の複勝率${sd[0].best.rate.toFixed(1)}%が最も高くなっています。`;
+      : `${sd[0].surface}の距離別では、${items(sd[0])}の複勝率が${topWord(sd[0])}なっています。`;
   }
   if (sd.every((x) => x.flat)) return `芝・ダート別に見ても、複勝率は芝が${bandRange(sd[0])}、ダートが${bandRange(sd[1])}で、距離による差は小さめです。`;
-  if (sd.every((x) => !x.flat)) return `芝・ダート別に見ると、複勝率が最も高い距離は芝が${item(sd[0])}、ダートが${item(sd[1])}です。`;
-  const [peak, even] = sd[0].flat ? [sd[1], sd[0]] : [sd[0], sd[1]];
-  return `芝・ダート別に見ると、${peak.surface}は${item(peak)}が最も高く、${even.surface}は${bandRange(even)}で距離による差は小さめです。`;
+  return `芝・ダート別に見ると、${mid(sd[0])}、${end(sd[1])}`;
 }
 
 /** Q&A「芝・ダート別の得意な距離は？」 */
 export function buildSurfaceDistanceAnswer(courses: CourseStatLike[] | undefined): string | null {
   const sd = surfaceDistanceBands(courses);
   if (!sd.length) return null;
-  let head: string;
-  if (sd.length === 1) {
-    head = sd[0].flat ? `${sd[0].surface}は距離による複勝率の差が小さめです。` : `${sd[0].surface}で複勝率が最も高い距離は${sd[0].best.label}です。`;
-  } else if (sd.every((x) => x.flat)) {
-    head = '芝・ダートとも、距離による複勝率の差は小さめです。';
-  } else if (sd.every((x) => !x.flat)) {
-    head = `複勝率が最も高い距離は、芝が${sd[0].best.label}、ダートが${sd[1].best.label}です。`;
-  } else {
-    const [peak, even] = sd[0].flat ? [sd[1], sd[0]] : [sd[0], sd[1]];
-    head = `${peak.surface}は${peak.best.label}の複勝率が最も高く、${even.surface}は距離による差が小さめです。`;
-  }
-  const lines = sd.map((x) => `${x.surface}の複勝率は、${x.bands.map((b) => `${b.label}${b === x.best && !x.flat ? `**${b.rate.toFixed(1)}%**` : `${b.rate.toFixed(1)}%`}（${n0(b.races)}戦）`).join('、')}です。`);
-  return [head, ...lines, `※直近3年間で${CROSS_MIN}走以上の区分が対象です。短距離は1400m以下、マイルは1401〜1800m、中距離は1801〜2100m、長距離は2101m以上。`].join('\n');
+  const items = (x: SurfaceBands) => x.top.map((b) => `${b.label}（${n0(b.races)}戦）`).join('・');
+  const mid = (x: SurfaceBands) => (x.flat ? `${x.surface}は距離による差が小さく` : `${x.surface}は${items(x)}の複勝率が${topWord(x)}`);
+  const end = (x: SurfaceBands) => (x.flat ? `${x.surface}は距離による差が小さめです。` : `${x.surface}は${items(x)}の複勝率が${topWord(x)}なっています。`);
+  const head = sd.length === 1 ? end(sd[0])
+    : sd.every((x) => x.flat) ? '芝・ダートとも、距離による複勝率の差は小さめです。'
+      : `${mid(sd[0])}、${end(sd[1])}`;
+  // 太字は、2番目に2ポイント以上の差をつけた区分だけ
+  const lines = sd.map((x) => `${x.surface}の複勝率は、${x.bands.map((b) => `${b.label}${x.top.length === 1 && b === x.top[0] ? `**${b.rate.toFixed(1)}%**` : `${b.rate.toFixed(1)}%`}（${n0(b.races)}戦）`).join('、')}です。`);
+  return [head, ...lines, `※直近3年間で${CROSS_MIN}走以上の区分が対象です。複勝率の差が2ポイント未満の区分は並べて挙げています。短距離は1400m以下、マイルは1401〜1800m、中距離は1801〜2100m、長距離は2101m以上。`].join('\n');
 }
 
 // 左回りの競馬場（そのほかの7場は右回り）。新潟の芝1000mは直線だけのコースなので、どちらにも入れない
@@ -697,10 +701,14 @@ export function buildTurnAnswer(courses: CourseStatLike[] | undefined): string |
   const right = pool('右回り', flat.filter((c) => RIGHT_VENUES.includes(venue(c))));
   const left = pool('左回り', flat.filter((c) => LEFT_VENUES.includes(venue(c))));
   if (right.races < CROSS_MIN || left.races < CROSS_MIN) return null;
-  const diff = left.rate - right.rate;
+  // 表示と同じ小数1桁に丸めた値で比べる
+  const diff = Math.round(left.rate * 10) / 10 - Math.round(right.rate * 10) / 10;
   const better = diff > 0 ? '左回り' : '右回り';
-  const head = Math.abs(diff) >= 5 ? `${better}の方が複勝率が高い傾向です。`
-    : Math.abs(diff) >= 2 ? `${better}の方が複勝率がやや高い傾向です。`
+  // 少ない側が100戦未満のときは、差があっても「参考程度」と添える
+  const fewer = left.races < right.races ? left : right;
+  const caveat = fewer.races < 100 ? `ですが、${fewer.label}は${n0(fewer.races)}戦と少なく参考程度です。` : 'です。';
+  const head = Math.abs(diff) >= 5 ? `${better}の方が複勝率が高い傾向${caveat}`
+    : Math.abs(diff) >= 2 ? `${better}の方が複勝率がやや高い傾向${caveat}`
       : '右回りと左回りで複勝率の差は小さめです。';
   return [
     head,
