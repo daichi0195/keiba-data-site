@@ -110,3 +110,15 @@ export function straightLabel(m: number | undefined): string | null {
   if (m >= 320) return '直線は標準的';
   return '直線が短い';
 }
+
+/**
+ * ダートの直線の長さが JRA 全10場のうち何番目か（長い順。1＝最も長い）
+ * ダートは各場1コースで、10場すべてに公式の記載値があるため順位を出せる。
+ * 芝は内回り・外回りで直線が異なる場があるため、ここでは扱わない。
+ */
+export function dirtStraightRank(venue: string): { rank: number; total: number } | null {
+  const own = FACTS[venue]?.dirt?.straight;
+  const all = Object.values(FACTS).map((v) => v.dirt?.straight);
+  if (!own || all.some((m) => !m)) return null;
+  return { rank: all.filter((m) => (m as number) > own).length + 1, total: all.length };
+}

@@ -5,7 +5,7 @@
  * - 文の組み立ては lib/dataPageText.ts と同じ方針：数値が欠けた要素は省く、言い切りは判定がある場合だけ
  */
 
-import { getTrackFacts, hasTurfVariants, isDirtTurfStart, straightLabel } from './courseFacts';
+import { dirtStraightRank, getTrackFacts, hasTurfVariants, isDirtTurfStart, straightLabel } from './courseFacts';
 
 export interface CourseProfile {
   direction?: string | null;
@@ -60,7 +60,16 @@ export function buildCourseOverview(args: {
 
   const items: OverviewItem[] = [];
   if (direction) items.push({ label: '回り', value: [direction, variant].filter(Boolean).join('・') });
-  if (facts?.straight) items.push({ label: '直線の長さ', value: `${facts.straight.toLocaleString()}m`, sub: straightCourse ? undefined : straightLabel(facts.straight) ?? undefined });
+  // ダートは全10場の中での順位を添える（例：「ダート10場で2番目の長さ」）
+  const sRank = surface === 'dirt' && facts?.straight ? dirtStraightRank(venue) : null;
+  const straightRankText = sRank
+    ? sRank.rank === 1 ? `ダート${sRank.total}場で最も長い` : sRank.rank === sRank.total ? `ダート${sRank.total}場で最も短い` : `ダート${sRank.total}場で${sRank.rank}番目の長さ`
+    : null;
+  // 概要の枠はスマホで1行に収めるため短い書き方にする（「10場中2番目」）
+  const straightRankShort = sRank
+    ? sRank.rank === 1 ? `${sRank.total}場で最長` : sRank.rank === sRank.total ? `${sRank.total}場で最短` : `${sRank.total}場中${sRank.rank}番目`
+    : null;
+  if (facts?.straight) items.push({ label: '直線の長さ', value: `${facts.straight.toLocaleString()}m`, sub: straightCourse ? undefined : [straightLabel(facts.straight), straightRankShort].filter(Boolean).join('・') || undefined });
   if (facts?.lap && !straightCourse) items.push({ label: '1周の距離', value: `${facts.lap.toLocaleString()}m` });
   if (facts?.elevation) items.push({ label: '高低差', value: `${facts.elevation}m` });
   if (facts?.slope) items.push({ label: '坂', value: facts.slope });
@@ -81,7 +90,7 @@ export function buildCourseOverview(args: {
   const graded = profile?.graded_races ?? [];
   const gradedText = graded.length > 0 ? graded.map((g) => `${g.race_name}（${g.grade}）`).join('、') : null; // 集計期間に行われた重賞（直近の格付け）
 
-  return { items, direction, variant, straight: facts?.straight, straightText: straightLabel(facts?.straight), slope: facts?.slope, elevation: facts?.elevation, turfStart, gradedText, finish: enoughFinish ? finish : null };
+  return { items, direction, variant, straight: facts?.straight, straightText: straightLabel(facts?.straight), straightRankText, slope: facts?.slope, elevation: facts?.elevation, turfStart, gradedText, finish: enoughFinish ? finish : null };
 }
 
 export type CourseOverview = NonNullable<ReturnType<typeof buildCourseOverview>>;
@@ -127,7 +136,8 @@ export function buildCourseShapeAnswer(courseName: string, overview: CourseOverv
   if (!overview || overview.items.length === 0) return null;
   const parts: string[] = [];
   if (overview.direction) parts.push(`${overview.direction}${overview.variant ? `（${overview.variant}）` : ''}`);
-  if (overview.straight) parts.push(`直線は**${overview.straight.toLocaleString()}m**${overview.straightText && overview.direction !== '直線コース' ? `（${overview.straightText}）` : ''}`);
+  const straightNotes = overview.direction !== '直線コース' ? [overview.straightText, overview.straightRankText ? `JRAの${overview.straightRankText}` : null].filter(Boolean).join('、') : '';
+  if (overview.straight) parts.push(`直線は**${overview.straight.toLocaleString()}m**${straightNotes ? `（${straightNotes}）` : ''}`);
   if (overview.elevation) parts.push(`高低差${overview.elevation}m`);
   if (overview.slope) parts.push(overview.slope);
   if (overview.turfStart) parts.push('芝スタート');
@@ -242,4 +252,59 @@ export function buildGradedWinnersAnswer(courseName: string, rows: GradedWinner[
   const recent = list.slice(0, 5).map((w) => `${w.date.slice(0, 4)}年${w.race_name}（${w.horse_name}・${w.jockey_name}・${w.popularity ?? '-'}番人気）`).join('、');
   const fav = list.filter((w) => w.popularity === 1).length;
   return `直近${periodYears}年間に${courseName}で行われた重賞は${list.length}レースで、最近の勝ち馬は${recent}です。\n1番人気が勝ったのは${list.length}レース中${fav}レースです。`;
+}
+
+// ---------------------------------------------------------------------------
+// 2026-12 追加（seo/runs/2026-12-08/research.md）
+// ---------------------------------------------------------------------------
+
+/**
+ * Q&A「有利な脚質は？」に添える、4脚質それぞれの勝率
+ * 判定（逃げ・先行／差し・追込の2区分の複勝率）だけでは「逃げ馬は残るのか」に答えられないため、勝率を並べる。
+ * 4脚質すべてが30走以上あるときだけ出す（少ない脚質の勝率はぶれが大きいため）。
+ */
+export function buildRunningStyleWinText(rows: { style_label?: string; races?: number; win_rate?: number; win_payback?: number }[] | undefined): string {
+  const ok = (rows ?? []).filter((r) => r.style_label && (r.races ?? 0) >= 30 && typeof r.win_rate === 'number');
+  if (ok.length < 4) return '';
+  const top = [...ok].sort((a, b) => (b.win_rate as number) - (a.win_rate as number))[0];
+  const list = ok.map((r) => `${r.style_label}${(r.win_rate as number).toFixed(1)}%`).join('、');
+  const payback = typeof top.win_payback === 'number' ? `（単勝回収率${top.win_payback.toFixed(1)}%）` : '';
+  return `脚質ごとの勝率は${list}で、最も高いのは**${top.style_label}**${payback}です。`;
+}
+
+/**
+ * Q&A「馬体重の重い馬と軽い馬どちらが有利？」
+ * 20kg刻みの集計を 460kg以下／461〜500kg／501kg以上 の3つにまとめて複勝率を比べる。
+ * - 判定は 501kg以上 と 460kg以下 の複勝率の差。2ポイント未満は「差は小さめ」（距離短縮・延長の判定と同じしきい値）
+ * - 501kg以上・460kg以下のどちらかが30走未満なら出さない
+ */
+export function buildHorseWeightAnswer(
+  courseName: string,
+  rows: { weight_category?: string; races?: number; wins?: number; places_2?: number; places_3?: number; place_rate?: number }[] | undefined,
+): string | null {
+  const groups = { light: { races: 0, places: 0 }, mid: { races: 0, places: 0 }, heavy: { races: 0, places: 0 } };
+  for (const r of rows ?? []) {
+    const cat = String(r.weight_category ?? '');
+    const n = Number(cat.match(/\d+/)?.[0]);
+    if (!n || !r.races) continue;
+    // 「400kg以下」「401-420kg」…「541kg以上」。先頭の数値（下限）で振り分ける
+    const g = cat.includes('以下') || n <= 441 ? groups.light : n >= 501 ? groups.heavy : groups.mid;
+    g.races += r.races;
+    g.places += (r.wins ?? 0) + (r.places_2 ?? 0) + (r.places_3 ?? 0);
+  }
+  if (groups.light.races < 30 || groups.heavy.races < 30) return null;
+  const rate = (g: { races: number; places: number }) => (g.places / g.races) * 100;
+  const diff = rate(groups.heavy) - rate(groups.light);
+  const head = Math.abs(diff) < 2
+    ? '馬体重による成績の差は小さめです。'
+    : `馬体重が**${diff > 0 ? '重い馬' : '軽い馬'}**の方が成績が良い傾向です。`;
+  const mid = groups.mid.races >= 30 ? `、461〜500kgは${rate(groups.mid).toFixed(1)}%` : '';
+  const best = [...(rows ?? [])].filter((r) => (r.races ?? 0) >= 30 && typeof r.place_rate === 'number').sort((a, b) => (b.place_rate as number) - (a.place_rate as number))[0];
+  const bestLabel = best ? String(best.weight_category).replace('-', '〜') : ''; // 「521〜540kg」「541kg以上」
+  return [
+    head,
+    `複勝率は460kg以下が${rate(groups.light).toFixed(1)}%${mid}、501kg以上が${rate(groups.heavy).toFixed(1)}%です。`,
+    best ? `20kg刻みで最も高いのは${bestLabel}の${(best.place_rate as number).toFixed(1)}%です。` : '',
+    '※レース当日の馬体重。20kg刻みの比較は30走以上の区分が対象です。',
+  ].filter(Boolean).join('\n');
 }

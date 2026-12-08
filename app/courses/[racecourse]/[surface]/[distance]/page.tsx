@@ -15,7 +15,7 @@ import { evaluateHighlights } from '@/lib/courseHighlights';
 import { courseDescription } from '@/lib/metaDescriptions';
 import {
   buildCourseOverview, buildCourseLeadText, buildCourseShapeAnswer, buildBadGateAnswer, buildClassTimeAnswer, buildCourseDistanceChangeAnswer,
-  buildGradedWinnersAnswer, buildTrackConditionAnswer, formatRaceTime, jaYmd,
+  buildGradedWinnersAnswer, buildHorseWeightAnswer, buildRunningStyleWinText, buildTrackConditionAnswer, formatRaceTime, jaYmd,
   type ClassTime, type CourseProfile, type DistanceChangeRow, type FastestTime, type FinishStats, type GradedWinner, type TrackConditionRow,
 } from '@/lib/courseOverview';
 import { buildAimAnswer, pickAim, type AimRow } from '@/lib/entityExtras';
@@ -810,6 +810,7 @@ export default async function CoursePage({ params }: Props) {
   const runningStyleAnswer = [
     runningStyleConclusions[course_info.characteristics.running_style_trend_position] ?? '',
     runningStyleDataText,
+    buildRunningStyleWinText(running_style_stats),
   ].filter(Boolean).join('\n');
 
   // FAQ 騎手回答
@@ -847,6 +848,7 @@ export default async function CoursePage({ params }: Props) {
   const classTimeAnswer = buildClassTimeAnswer(seoPrefix, classTimes, fastestTime, fastestYear);
   const trackCondAnswer = buildTrackConditionAnswer(seoPrefix, trackCondRows);
   const distChangeAnswer = buildCourseDistanceChangeAnswer(seoPrefix, distChange);
+  const horseWeightAnswer = buildHorseWeightAnswer(seoPrefix, horse_weight_stats);
   const gradedWinnersAnswer = buildGradedWinnersAnswer(seoPrefix, gradedWinners, periodYears);
   const tcHasStyle = trackCondRows.some((r) => r.front_place_rate !== null);
   const badGateAnswer = buildBadGateAnswer(seoPrefix, gateStatsByCondition?.bad);
@@ -865,6 +867,7 @@ export default async function CoursePage({ params }: Props) {
       { question: `${seoPrefix}で有利な脚質は？`, answer: runningStyleAnswer },
       ...(trackCondAnswer ? [{ question: `${seoPrefix}は道悪（重馬場）でどう変わる？`, answer: trackCondAnswer }] : []),
       ...(distChangeAnswer ? [{ question: `${seoPrefix}は距離短縮と延長どちらが有利？`, answer: distChangeAnswer }] : []),
+      ...(horseWeightAnswer ? [{ question: `${seoPrefix}は馬体重の重い馬と軽い馬どちらが有利？`, answer: horseWeightAnswer }] : []),
       ...(gradedWinnersAnswer ? [{ question: `${seoPrefix}の重賞の勝ち馬は？`, answer: gradedWinnersAnswer }] : []),
       { question: `${seoPrefix}が得意な騎手は？`, answer: jockeyAnswer },
       { question: `${seoPrefix}が得意な調教師は？`, answer: trainerAnswer },
@@ -1435,6 +1438,7 @@ export default async function CoursePage({ params }: Props) {
               { question: `${seoPrefix}で有利な脚質は？`, answer: runningStyleAnswer, boldFirstLine: true },
               ...(trackCondAnswer ? [{ question: `${seoPrefix}は道悪（重馬場）でどう変わる？`, answer: trackCondAnswer, boldFirstLine: true }] : []),
               ...(distChangeAnswer ? [{ question: `${seoPrefix}は距離短縮と延長どちらが有利？`, answer: distChangeAnswer, boldFirstLine: true }] : []),
+              ...(horseWeightAnswer ? [{ question: `${seoPrefix}は馬体重の重い馬と軽い馬どちらが有利？`, answer: horseWeightAnswer, boldFirstLine: true }] : []),
               ...(aimAnswer ? [{ question: `${seoPrefix}の狙い目の条件は？`, answer: aimAnswer }] : []),
               ...(gradedWinnersAnswer ? [{ question: `${seoPrefix}の重賞の勝ち馬は？`, answer: gradedWinnersAnswer }] : []),
               { question: `${seoPrefix}が得意な騎手は？`, answer: jockeyAnswer, links: jockeyLinks },
