@@ -793,14 +793,14 @@ export function sireConditionSentence(surface: '芝' | 'ダート', t: Condition
     return `${surface}は${fewer.label}が${n0(fewer.races)}戦と少ないため、傾向は判定していません（良馬場の複勝率${t.good.rate.toFixed(1)}%・${n0(t.good.races)}戦、道悪${t.bad.rate.toFixed(1)}%・${n0(t.bad.races)}戦）。`;
   }
   const gap = `${Math.abs(t.good.rate - t.bad.rate).toFixed(1)}ポイント`;
-  const tail = t.pos === 5 ? `道悪の方が${gap}高く、道悪が得意な傾向です`
+  const tail = t.pos === 5 ? `道悪の方が${gap}高く、**道悪が得意**な傾向です`
     : t.pos === 4 ? '道悪の方がやや上です'
-      : t.pos === 1 ? `良馬場の方が${gap}高く、道悪は割り引きたい傾向です`
+      : t.pos === 1 ? `良馬場の方が${gap}高く、**道悪は割り引きたい**傾向です`
         : t.pos === 2 ? '良馬場の方がやや上です'
           : '馬場状態による差は小さめです';
   const note = fewer ? `（${fewer.label}は${n0(fewer.races)}戦と少なく参考程度）` : '';
   // 「重馬場」で探す人向けに、重・不良だけの数字も添える（20戦以上あるとき）
-  const heavy = t.heavy.races >= 20 ? `重・不良に限ると複勝率${t.heavy.rate.toFixed(1)}%（${n0(t.heavy.races)}戦）で、${heavyVsGood(t)}。` : '';
+  const heavy = t.heavy.races >= 20 ? `重・不良に限ると${t.heavy.rate.toFixed(1)}%（${n0(t.heavy.races)}戦）で、${heavyVsGood(t)}。` : '';
   return `${surface}は良馬場の複勝率${t.good.rate.toFixed(1)}%（${n0(t.good.races)}戦）に対し、道悪（稍重〜不良）は複勝率${t.bad.rate.toFixed(1)}%（${n0(t.bad.races)}戦）で、${tail}${note}。${heavy}`;
 }
 
@@ -821,7 +821,7 @@ export function buildSireConditionAnswer(turf: ConditionTrend | null, dirt: Cond
       `${surface}は道悪の方が得意な傾向があります。`,
     ][t.pos - 1];
     const rain = ['雨が降った馬場では割引が必要です。', '雨が降った馬場ではやや割引が必要です。', '', '雨が降った馬場ではやや有利になる傾向があります。', '雨が降った馬場では有利になる傾向があります。'][t.pos - 1];
-    const heavy = t.heavy.races >= 20 ? `重・不良馬場に限ると複勝率は${t.heavy.rate.toFixed(1)}%（${n0(t.heavy.races)}戦）で、${heavyVsGood(t)}。` : '';
+    const heavy = t.heavy.races >= 20 ? `重・不良に限ると${t.heavy.rate.toFixed(1)}%（${n0(t.heavy.races)}戦）で、${heavyVsGood(t)}。` : '';
     const note = fewer ? `${fewer.label}は${n0(fewer.races)}戦と少なく、参考程度です。` : '';
     return [`**${trend}**`, detail, heavy, t.pos === 3 ? '' : rain, note].filter(Boolean).join('\n');
   };

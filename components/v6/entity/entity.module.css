@@ -322,6 +322,8 @@
 .jk-seg.big i.on{background:var(--green)}
 .jk-seg.big::after{content:"";box-sizing:border-box;position:absolute;left:var(--kp,50%);top:50%;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;background:var(--here);border:3px solid #FFFFFF;box-shadow:0 1px 4px rgba(16,24,40,.4)}
 .jk-seg.big:has(i:nth-child(1).on){--kp:10%}.jk-seg.big:has(i:nth-child(2).on){--kp:30%}.jk-seg.big:has(i:nth-child(3).on){--kp:50%}.jk-seg.big:has(i:nth-child(4).on){--kp:70%}.jk-seg.big:has(i:nth-child(5).on){--kp:90%}
+/* 判定なし（どの区画も点灯していない）ときは、つまみも出さない */
+.jk-seg.big:not(:has(i.on))::after{display:none}
 .jk-mt .sc3{display:grid;grid-template-columns:1fr auto 1fr;font-size:12px;line-height:16px;color:var(--ink-sub);white-space:nowrap}
 .jk-mt .sc3 span:last-child{text-align:right}
 .jk-ev{list-style:none;display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;gap:4px 10px;margin-top:6px}

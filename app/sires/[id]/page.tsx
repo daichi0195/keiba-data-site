@@ -972,6 +972,10 @@ export default async function SirePage({
   const condText = (t: typeof turfConditionTrend) => (!t || t.unjudged ? '判定なし' : CT[t.pos - 1]);
   const turfCondText = condText(turfConditionTrend);
   const dirtCondText = condText(dirtConditionTrend);
+  // 判定なしのときは目盛りをどこも点灯させない（0＝該当なし）
+  const condSeg = (t: typeof turfConditionTrend) => (!t || t.unjudged ? 0 : t.pos);
+  const turfSeg = condSeg(turfConditionTrend);
+  const dirtSeg = condSeg(dirtConditionTrend);
 
   // 良馬場と道悪（稍重〜不良）
   const condOf = (merged: any[]) => {
@@ -1190,8 +1194,8 @@ export default async function SirePage({
           verdict={enoughRaces ? [
             { label: '芝・ダート', pos: surfacePos, text: surfaceTrendText },
             { label: '距離', pos: distancePos, text: distanceTrendText },
-            { label: '芝の馬場', pos: turfPos, text: turfCondText },
-            { label: <><span className={cx('es-s')}>ダ</span><span className={cx('es-lg')}>ダート</span>の馬場</>, pos: dirtPos, text: dirtCondText },
+            { label: '芝の馬場', pos: turfSeg, text: turfCondText },
+            { label: <><span className={cx('es-s')}>ダ</span><span className={cx('es-lg')}>ダート</span>の馬場</>, pos: dirtSeg, text: dirtCondText },
             ...(growthTrend && genderTrend ? [
               { label: '成長', pos: growthTrend.pos, text: growthTrend.label },
               { label: '性別', pos: genderTrend.pos, text: genderTrend.label },
@@ -1249,8 +1253,8 @@ export default async function SirePage({
               items={[
                 { label: '得意なコース傾向', pos: surfacePos, result: surfaceTrendText, scale: ['芝が得意', '差分なし', 'ダートが得意'], ev: ev([['芝', turf], ['ダート', dirt]]) },
                 { label: '得意な距離傾向', pos: distancePos, result: distanceTrendText, scale: ['短距離が得意', '差分なし', '長距離が得意'], ev: ev([['短距離〜マイル', md('短〜マ')], ['中距離〜長距離', md('中〜長')]]) },
-                { label: '得意な馬場傾向 - 芝', pos: turfPos, result: turfCondText, scale: ['良馬場が得意', '差分なし', '重馬場が得意'], ev: ev([['良', turfCond.good], ['稍重〜不良', turfCond.bad]]) },
-                { label: '得意な馬場傾向 - ダート', pos: dirtPos, result: dirtCondText, scale: ['良馬場が得意', '差分なし', '重馬場が得意'], ev: ev([['良', dirtCond.good], ['稍重〜不良', dirtCond.bad]]) },
+                { label: '得意な馬場傾向 - 芝', pos: turfSeg, result: turfCondText, scale: ['良馬場が得意', '差分なし', '重馬場が得意'], ev: ev([['良', turfCond.good], ['稍重〜不良', turfCond.bad]]) },
+                { label: '得意な馬場傾向 - ダート', pos: dirtSeg, result: dirtCondText, scale: ['良馬場が得意', '差分なし', '重馬場が得意'], ev: ev([['良', dirtCond.good], ['稍重〜不良', dirtCond.bad]]) },
                 // 2列で並ぶので、成長と性別は両方そろうときだけ出す（片方だけだと段がずれる）
                 ...(growthTrend && genderTrend ? [
                   {
