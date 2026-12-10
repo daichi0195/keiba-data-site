@@ -1,0 +1,351 @@
+{
+ "q": "マクフィ産駒 特徴",
+ "fetched_at": "2026-12-10T18:03:12.135Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "日本（JRA・地方）におけるマクフィ産駒は、芝・ダート兼用でパワーと持続力に優れたタイプが多く、特にダート全般やローカル・洋芝・道悪（重馬場〜不良馬場）での好走が目立ちます。代表産駒にはヴァルツァーシャル（シリウスS、マーチS）、オールアットワンス（アイビスサマーダッシュ連覇）、エーティーマクフィ（京阪杯）などがいます。",
+    "reference_indexes": [
+     0,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "芝・ダート適性と距離傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "ダートは主力・距離不問：出走数が多く安定感があり、1400〜1800m前後のマイル〜中距離を中心に幅広い距離で走れます。芝からのダート替わりも狙い目です。"
+     },
+     {
+      "snippet": "芝は短距離〜1400m中心：芝ではスピードとパワーを活かしやすい1000〜1400m前後の短距離戦が狙い目です。",
+      "reference_indexes": [
+       2,
+       3,
+       4,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "馬場・コース傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "道悪・洋芝が得意：欧州血統（父Dubawi、母父Green Desert）らしいパワーとタフさがあり、芝の道悪や函館・札幌の洋芝、ローカル競馬場で力を発揮しやすい傾向があります。",
+      "reference_indexes": [
+       0,
+       2,
+       3,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "血統・性別のポイント"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "母父のタイプ：サンデーサイレンス系や米国型血統（パワー・スピードを補うタイプ）との組み合わせでダートやスピード戦での良績が見られます。"
+     },
+     {
+      "snippet": "性別による違い：牡馬はダートでのパワー型、牝馬は芝短距離や距離短縮でのスピード・しぶとさを活かした狙い方がしやすいとされます。",
+      "reference_indexes": [
+       0,
+       1,
+       2,
+       5,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "血統や適性の具体的な見方を深掘りしたい方向けに、マクフィ産駒の配合や狙い目を解説した動画です:"
+   },
+   {
+    "type": "paragraph",
+    "snippet": "狙っているレースがある場合は、競馬場・距離・馬場状態を教えていただければ、条件に合った狙い方をより具体的に整理できます。"
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "【No.16】リオンディーズ＆マクフィを配合とデータから徹底解説（坂上明 ...",
+    "link": "https://www.youtube.com/watch?v=1FYNYzXzzu8",
+    "snippet": "リオンディーズ産駒は早期デビューの2歳戦や新馬戦で好成績。マクフィ産駒は洋芝や重馬場、母父サンデーサイレンス系と好相性。",
+    "source": "YouTube",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRidP2u5o7XvwExKmCJySe85RNQAVCKOzwjNDMBuNmIp1kPmA63ch9kJGCsOoE6scDk9Xk9_rgXMLkdYchta4yS7_n92lnsZpqP-WzjbzMAfAgqU17mWhpfDOH2WevX2zVTKSjDozeeSmVf2IfXrgnJHw"
+   },
+   {
+    "index": 1,
+    "title": "[Makfi] A stallion that we can confidently say will be even more ...",
+    "link": "https://www.youtube.com/watch?t=338&v=pmP5CHL5ttY",
+    "snippet": "マクフィー産駒のもう一つの買いポイントは、母父が米国型の馬がダートで走る場合である. まだ数は少ないながらも、優秀な成績を収めている. スマート出馬表で母父の国別タイプを確認することで、米国型かどうかを判断できる. マクフィーは欧州思考の強い血統だが、スピード能力も高い. 特に母父が米国型の場合、砂適性と持続力が強化され、ダ...",
+    "source": "YouTube",
+    "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTp7KLUuaO7TksgHotE-L5iVPg__yuaM5cl-GY1PeXKwaKXQVFJKAd6HFjg37PWq_PCkT49L9Bdm-U1p37hOt98_lq02DHpZmsbpIZvYaZbiKDFT_dWXRyuRLrwL6H4OFoaWwPwd9QOoPF1VZounw2wOtA"
+   },
+   {
+    "index": 2,
+    "title": "マクフィ産駒の特徴は？得意条件、好走コースは？｜浅次郎",
+    "link": "https://note.com/asajirok845/n/n81bd58a0de4e",
+    "snippet": "マクフィ産駒: ミスプロ～シーキングザゴールド～ドバウィ系譜; 芝・ダート兼用（出走数はダート圧倒的、種牡馬C級、2023年リーディング34位、種付け料180万円）; 代表産駒はオールアットワンス、ヴァルツァーシャル、シリウスコルト。 適性・馬場: 芝は短距離狙い目（B級相当、回収率高め）、中距離は2～3着多め、道悪は鬼（重...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXU1Zqwf3EpzGkow4dSFGTjEWSVyXNw4tQ403QVn8ahR2174jfQcaEwTBtylvlFJCKjhnsW2B0gNHOQQFu67ZDHIYRV-vGEyvaY_6ZyR2R57Z8PCzn6jMYdbZSpem_4SNZRRClptSHbTYt9izvbrbcHUs"
+   },
+   {
+    "index": 3,
+    "title": "マクフィ産駒の特徴は？芝ダート兼用のC級種牡馬！ただし一発の魅力 ...",
+    "link": "https://note.com/asajirok845/n/ne8e391c3c1e9",
+    "snippet": "マクフィまとめ. ・芝は短距離、ダートは距離不問。 ・ローカル得意。 ・芝の道悪は鬼。サンデー系と好相性。 芝に関してはかなり尖ったタイプで好走条件は限られる。基本的にはローカルの芝短距離だ。道悪だと尚良し。ダートに関しては距離不問で競馬場はあまり選ばないが、函館と札幌ダートは鬼。そしてピンポイントで東京ダート1600が狙い...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZYO0LrJTHC46HBLqnVSVmYJfnee6ax3shD_SimR3J1MJ8-5UPHoZqdJQLIpziyk6G-poIWzHqfc1VCFiR1TsReLnuJd1mc4plseX3tn97XTduSzKQQorsqFTHPVcng-P4K7f7LpyepDsuABIK9Ru8az8"
+   },
+   {
+    "index": 4,
+    "title": "マクフィ産駒の特徴・傾向｜得意距離・コース・重 ... - 競馬データ.com",
+    "link": "https://www.keibadata.com/sires/62397",
+    "snippet": "マクフィ産駒のデータ概要. マクフィはミスタープロスペクター系の種牡馬です（父Dubawi、母父Green Desert）。産駒はややダートが得意で、距離はやや長距離が得意、成長曲線は標準的です。最も成績が良い距離帯は、芝が1300〜1400m（複勝率17.4%）、ダートが1500〜1600m（複勝率22.6%）です。代表産...",
+    "source": "競馬データ.com",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.keibadata.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+   },
+   {
+    "index": 5,
+    "title": "種牡馬データ分析No.14 マクフィ産駒徹底解剖~2021改訂版~産駒の特徴 ...",
+    "link": "https://keibamemo.hateblo.jp/entry/2021/08/19/231018",
+    "snippet": "全体的には芝よりダートの方が狙い目となりそうなマクフィ産駒ですが…",
+    "source": "血統データ備忘録",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://keibamemo.hateblo.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZG0m_T2bZdxWhZxmSUBJz1CQk_YN8ijkHbyU5kE2hqlfu8Fow-3YerRV_M7fvTLt-HgyKkBNRCdTJRk4F77uAD9qmLaf_AUiuOJuGhZngrQkGgyCw-3tiZQCnbzHMD-vXaKJHRNBysiiCKtoYlrm2jeA"
+   },
+   {
+    "index": 6,
+    "title": "【第62回】マクフィ#2 牡馬と牝馬で狙い方が大きく異なる！/今井雅宏 ...",
+    "link": "https://www.keiba-salon.com/imai-column-20230816_38254/",
+    "snippet": "今： 牝馬のほうが、柔らかさとしぶとさがあるから揉まれてもある程度対応出来る。だから短縮で得た自慢のスタミナとパワーをそのままぶつけられるんだよね。牡馬もまずまずダートの短縮は走るけど、特に「牝馬の短縮」は万馬券が今後も飛び出す筈だから覚えておくと良いよ(笑)。あんまり激しく揉まれると厳しくなるけど。 ▽参考記事 【第55回...",
+    "source": "亀谷敬正 オフィシャル競馬サロン",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.keiba-salon.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "期待している現役種牡馬はいますか？ - マクフィとシルバーステートに期待... - Yahoo!知恵袋",
+   "link": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q11252245956",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q11252245956&sa=U&ved=2ahUKEwjPhoOctsmYAxVHg4kEHWWnBvUQFnoECBAQAQ&usg=AOvVaw2AddKRxRmF09bPJIvXdf6l",
+   "displayed_link": "https://detail.chiebukuro.yahoo.co.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAdVBMVEX____o6PbS0u7i4fO6uudrastfXsdjYshkY8ifntvy8vpzc8ttbMtnZsnY1_Bwb8zExOeiottmZcny8verq974-PyIiNOxseNPTcTKyumpqeDt7fiYmNp8e9C2tuW1teXAwOiDgtLd3fNAP7xYV8Y4N7pRUMFJW3_CAAAA_UlEQVR4AbXRVWKEMBQF0HjC8IJDcG27_yWWWx_77MU58bB_DhdCPiGljXXGRpd7usSOyFlP3iZ3SJp0miW5JTLyxqKCqCjPl8qTTq-tNkS6YaEtpSWy4gqFpVODr1jniHx_hR2QbMOkRqmGl3_RAb1iFkhpH5T8wcEQEo8eDz3N8xLWH900alY8JeCo5pN_dECnLmOTRsUpgob9d6KayGtYPB4xcJm_LH9pGuO8Jk1bXwFR9c-Y-VrF0xYtqv_G4Xpngjp_969feLlCseCnypcZWW42LuBnfzQKJth1BLR6w0QXxW6TQRUM07zNvoRlWULo1jtFeCKErNm_5h2lihYnWHrS1QAAAABJRU5ErkJggg.png",
+   "date": "2021/11/09",
+   "snippet": "マクフィとシルバーステートに期待しています。 この両馬の共通点は、 早くして競走生活を終えた、という点です。 マクフィ産駒は、芝もダートも走り ...",
+   "about_this_result": {
+    "source": {
+     "description": "マクフィとシルバーステートに期待しています。 この両馬の共通点は、 早くして競走生活を終えた、という点です。 マクフィ産駒は、芝もダートも走り ...",
+     "source_info_link": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q11252245956",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAdVBMVEX____o6PbS0u7i4fO6uudrastfXsdjYshkY8ifntvy8vpzc8ttbMtnZsnY1_Bwb8zExOeiottmZcny8verq974-PyIiNOxseNPTcTKyumpqeDt7fiYmNp8e9C2tuW1teXAwOiDgtLd3fNAP7xYV8Y4N7pRUMFJW3_CAAAA_UlEQVR4AbXRVWKEMBQF0HjC8IJDcG27_yWWWx_77MU58bB_DhdCPiGljXXGRpd7usSOyFlP3iZ3SJp0miW5JTLyxqKCqCjPl8qTTq-tNkS6YaEtpSWy4gqFpVODr1jniHx_hR2QbMOkRqmGl3_RAb1iFkhpH5T8wcEQEo8eDz3N8xLWH900alY8JeCo5pN_dECnLmOTRsUpgob9d6KayGtYPB4xcJm_LH9pGuO8Jk1bXwFR9c-Y-VrF0xYtqv_G4Xpngjp_969feLlCseCnypcZWW42LuBnfzQKJth1BLR6w0QXxW6TQRUM07zNvoRlWULo1jtFeCKErNm_5h2lihYnWHrS1QAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CkVodHRwczovL2RldGFpbC5jaGllYnVrdXJvLnlhaG9vLmNvLmpwL3FhL3F1ZXN0aW9uX2RldGFpbC9xMTEyNTIyNDU5NTYSBBoCCAAa6AQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAxAQICBAAGAAgACokCgzjg57jgq_jg5XjgqMVLGdOQBoP44Oe44Kv44OV44Kj44O8KiYKA-eUoxX4PW0_GgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IV-D1tPxoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMkVodHRwczovL2RldGFpbC5jaGllYnVrdXJvLnlhaG9vLmNvLmpwL3FhL3F1ZXN0aW9uX2RldGFpbC9xMTEyNTIyNDU5NTY6ggHmnJ_lvoXjgZfjgabjgYTjgovnj77lvbnnqK7niaHppqzjga_jgYTjgb7jgZnjgYvvvJ8gLSA8Yj7jg57jgq_jg5XjgqM8L2I-44Go44K344Or44OQ44O844K544OG44O844OI44Gr5pyf5b6FLi4uIC0gWWFob28h55-l5oG16KKLQtgB44Oe44Kv44OV44Kj44Go44K344Or44OQ44O844K544OG44O844OI44Gr5pyf5b6F44GX44Gm44GE44G-44GZ44CCIOOBk-OBruS4oemmrOOBruWFsemAmueCueOBr-OAgSDml6njgY_jgZfjgabnq7botbDnlJ_mtLvjgpLntYLjgYjjgZ_jgIHjgajjgYTjgYbngrnjgafjgZnjgIIg44Oe44Kv44OV44Kj55Sj6aeS44Gv44CB6Iqd44KC44OA44O844OI44KC6LWw44KKJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CkVodHRwczovL2RldGFpbC5jaGllYnVrdXJvLnlhaG9vLmNvLmpwL3FhL3F1ZXN0aW9uX2RldGFpbC9xMTEyNTIyNDU5NTYSBBoCCAAa6AQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAxAQICBAAGAAgACokCgzjg57jgq_jg5XjgqMVLGdOQBoP44Oe44Kv44OV44Kj44O8KiYKA-eUoxX4PW0_GgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IV-D1tPxoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMkVodHRwczovL2RldGFpbC5jaGllYnVrdXJvLnlhaG9vLmNvLmpwL3FhL3F1ZXN0aW9uX2RldGFpbC9xMTEyNTIyNDU5NTY6ggHmnJ_lvoXjgZfjgabjgYTjgovnj77lvbnnqK7niaHppqzjga_jgYTjgb7jgZnjgYvvvJ8gLSA8Yj7jg57jgq_jg5XjgqM8L2I-44Go44K344Or44OQ44O844K544OG44O844OI44Gr5pyf5b6FLi4uIC0gWWFob28h55-l5oG16KKLQtgB44Oe44Kv44OV44Kj44Go44K344Or44OQ44O844K544OG44O844OI44Gr5pyf5b6F44GX44Gm44GE44G-44GZ44CCIOOBk-OBruS4oemmrOOBruWFsemAmueCueOBr-OAgSDml6njgY_jgZfjgabnq7botbDnlJ_mtLvjgpLntYLjgYjjgZ_jgIHjgajjgYTjgYbngrnjgafjgZnjgIIg44Oe44Kv44OV44Kj55Sj6aeS44Gv44CB6Iqd44KC44OA44O844OI44KC6LWw44KKJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "Yahoo!知恵袋"
+  },
+  {
+   "position": 2,
+   "title": "これからがさらに美味しい！と断言できる種牡馬 マクフィ編の配信スタート！ / YouTubeチャンネル『亀谷敬正の競馬血統辞典』",
+   "link": "https://k-beam.com/21392",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://k-beam.com/21392&sa=U&ved=2ahUKEwjPhoOctsmYAxVHg4kEHWWnBvUQtwJ6BAghEAE&usg=AOvVaw3sb9R8l9eVk0D7ZoLoLd4E",
+   "thumbnail": "https://serpapi.com/searches/6b1ae95f43087540f14fd0e9/images/Nf72DiG5lAT8T9fBs4vt9edhQa99xYZxH1n4EHZbVoA.webp",
+   "favicon": "https://serpapi.com/searches/6b1ae95f43087540f14fd0e9/images/Nf72DiG5lAT8T9fBs4vt9ZxJLbhVxICJGYVfAU7f890.png",
+   "duration": "11:12",
+   "snippet": "マクフィは2011年にイギリスで種牡馬入りし、初年度産駒からメイクビリーヴなどの大物を出して注目されました。そして、2016年に日本軽種馬協会が購入 ...",
+   "about_this_result": {
+    "source": {
+     "description": "マクフィは2011年にイギリスで種牡馬入りし、初年度産駒からメイクビリーヴなどの大物を出して注目されました。そして、2016年に日本軽種馬協会が購入 ...",
+     "icon": "https://serpapi.com/searches/6b1ae95f43087540f14fd0e9/images/Nf72DiG5lAT8T9fBs4vt9fmEkkt6SXCpfFhCUXWq4hfy-hT3tJt_4gDG86z3IKW7.png"
+    }
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=ChhodHRwczovL2stYmVhbS5jb20vMjEzOTISFgoQCgQIMEgCCgQISEgCCgIIPxoCCAAaFhIAGgAiACoAMgA6AEIASgBaAHIAegAiAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=ChhodHRwczovL2stYmVhbS5jb20vMjEzOTISFgoQCgQIMEgCCgQISEgCCgIIPxoCCAAaFhIAGgAiACoAMgA6AEIASgBaAHIAegAiAhABSABYAGgA",
+   "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcSEQZYFahS6KSeMOCMrtP2T-2QIhNHc1g_25w",
+   "source": "亀谷敬正 · 亀谷敬正の競馬血統辞典"
+  },
+  {
+   "position": 3,
+   "title": "マクフィ(GB) - 産駒一覧（現役馬）｜種牡馬情報",
+   "link": "https://www.jbis.or.jp/horse/0001128881/sire/progeny/?year=0000",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.jbis.or.jp/horse/0001128881/sire/progeny/%3Fyear%3D0000%26belong%3D2%26sort%3Dprize%26items%3D20%26page%3D5%26order%3DA&sa=U&ved=2ahUKEwjPhoOctsmYAxVHg4kEHWWnBvUQFnoECDoQAQ&usg=AOvVaw3iXE30tvV3SM_FHZo_zQ_h",
+   "displayed_link": "https://www.jbis.or.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAn1BMVEX____4-fjO1tC_ysLI0crz9fSZq56FnIve4t-WqZtyjXlqh3Lj5uPo7OmMoZK7xL1pfGwAHwCRnpMABgA4Vz4AIwASQB2wubKruq_s7-0ALgAAORIAKQAfTSs8aElOc1insqkALABJb1NcfWUpTDBNZlJ3iXva3tt4lYCHo4-1v7eQq5ietqWswrMAGwAAIgDP39UGOhTB1ccADwAAHQDPGMTRAAABA0lEQVR4AcXQ1XaDQABF0Yu7RNC44s7_f1szrHY60dccnI0O2DheECW8TlZEldcU7pXpKkiS8eJmzaRXgcmyAHA2PXZ4Bt3ZHBD_z3AaaOpi6flBGIH7e7DCYIR4td7oxna7U0GywbY_rDY70vQtvAA2x1t526Ny3J2Yr6WdL8HegD6hxj_g_gpEunzUkehC-qC8O61T3XaQpYbFGie7Tp7nznxOxi_LUg40K09CslUlJ48AqyiYYUiWTgSS5SxVclFZVhTVet14cRx7zbqeRqmtSp6i13XdarW6rRuCN-0ri0ESRaIfEBw-IL6Kw-rXVsMTYu6PHmn053gRpyZJonIA2w8nCiJn-QpH1QAAAABJRU5ErkJggg.png",
+   "snippet": "マクフィ(GB) · 基本情報 · 血統情報 · 競走成績 · 種牡馬情報. 種牡馬成績 · 世代・年次別 · 産駒一覧 · BMS成績 · 産駒出走表 · 市場取引情報.",
+   "about_this_result": {
+    "source": {
+     "description": "マクフィ(GB) · 基本情報 · 血統情報 · 競走成績 · 種牡馬情報. 種牡馬成績 · 世代・年次別 · 産駒一覧 · BMS成績 · 産駒出走表 · 市場取引情報.",
+     "source_info_link": "https://www.jbis.or.jp/horse/0001128881/sire/progeny/?year=0000&belong=2&sort=prize&items=20&page=5&order=A",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAn1BMVEX____4-fjO1tC_ysLI0crz9fSZq56FnIve4t-WqZtyjXlqh3Lj5uPo7OmMoZK7xL1pfGwAHwCRnpMABgA4Vz4AIwASQB2wubKruq_s7-0ALgAAORIAKQAfTSs8aElOc1insqkALABJb1NcfWUpTDBNZlJ3iXva3tt4lYCHo4-1v7eQq5ietqWswrMAGwAAIgDP39UGOhTB1ccADwAAHQDPGMTRAAABA0lEQVR4AcXQ1XaDQABF0Yu7RNC44s7_f1szrHY60dccnI0O2DheECW8TlZEldcU7pXpKkiS8eJmzaRXgcmyAHA2PXZ4Bt3ZHBD_z3AaaOpi6flBGIH7e7DCYIR4td7oxna7U0GywbY_rDY70vQtvAA2x1t526Ny3J2Yr6WdL8HegD6hxj_g_gpEunzUkehC-qC8O61T3XaQpYbFGie7Tp7nznxOxi_LUg40K09CslUlJ48AqyiYYUiWTgSS5SxVclFZVhTVet14cRx7zbqeRqmtSp6i13XdarW6rRuCN-0ri0ESRaIfEBw-IL6Kw-rXVsMTYu6PHmn053gRpyZJonIA2w8nCiJn-QpH1QAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CmtodHRwczovL3d3dy5qYmlzLm9yLmpwL2hvcnNlLzAwMDExMjg4ODEvc2lyZS9wcm9nZW55Lz95ZWFyPTAwMDAmYmVsb25nPTImc29ydD1wcml6ZSZpdGVtcz0yMCZwYWdlPTUmb3JkZXI9QRIEGgIIABqIBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDkBAgIEAAYACAAKiQKDOODnuOCr-ODleOCoxVNJGlAGg_jg57jgq_jg5XjgqPjg7wqJgoD55SjFeg0T0AaBuOCteODsxoK56iuIOeJoemmrBoG6KGA57WxKi4KA-mnkhXoNE9AGgbjgZPjgb4aBuOCs-ODnhoK56iuIOeJoemmrBoG6KGA57WxKhUKBueJueW-tBUAAAAAGgbooYDntbEya2h0dHBzOi8vd3d3LmpiaXMub3IuanAvaG9yc2UvMDAwMTEyODg4MS9zaXJlL3Byb2dlbnkvP3llYXI9MDAwMCZiZWxvbmc9MiZzb3J0PXByaXplJml0ZW1zPTIwJnBhZ2U9NSZvcmRlcj1BOl48Yj7jg57jgq_jg5XjgqM8L2I-KEdCKSAtIDxiPueUo-mnkjwvYj7kuIDopqfvvIjnj77lvbnppqzvvInvvZznqK7niaHppqzmg4XloLEgLSBKQklT7727772w776BQvcB44Oe44Kv44OV44KjKEdCKSAmbWlkZG90OyDln7rmnKzmg4XloLEgJm1pZGRvdDsg6KGA57Wx5oOF5aCxICZtaWRkb3Q7IOertui1sOaIkOe4viAmbWlkZG90OyDnqK7niaHppqzmg4XloLEuIOeorueJoemmrOaIkOe4viAmbWlkZG90OyDkuJbku6Pjg7vlubTmrKHliKUgJm1pZGRvdDsg55Sj6aeS5LiA6KanICZtaWRkb3Q7IEJNU-aIkOe4viAmbWlkZG90OyDnlKPpp5Llh7rotbDooaggJm1pZGRvdDsg5biC5aC05Y-W5byV5oOF5aCxLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CmtodHRwczovL3d3dy5qYmlzLm9yLmpwL2hvcnNlLzAwMDExMjg4ODEvc2lyZS9wcm9nZW55Lz95ZWFyPTAwMDAmYmVsb25nPTImc29ydD1wcml6ZSZpdGVtcz0yMCZwYWdlPTUmb3JkZXI9QRIEGgIIABqIBRIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDkBAgIEAAYACAAKiQKDOODnuOCr-ODleOCoxVNJGlAGg_jg57jgq_jg5XjgqPjg7wqJgoD55SjFeg0T0AaBuOCteODsxoK56iuIOeJoemmrBoG6KGA57WxKi4KA-mnkhXoNE9AGgbjgZPjgb4aBuOCs-ODnhoK56iuIOeJoemmrBoG6KGA57WxKhUKBueJueW-tBUAAAAAGgbooYDntbEya2h0dHBzOi8vd3d3LmpiaXMub3IuanAvaG9yc2UvMDAwMTEyODg4MS9zaXJlL3Byb2dlbnkvP3llYXI9MDAwMCZiZWxvbmc9MiZzb3J0PXByaXplJml0ZW1zPTIwJnBhZ2U9NSZvcmRlcj1BOl48Yj7jg57jgq_jg5XjgqM8L2I-KEdCKSAtIDxiPueUo-mnkjwvYj7kuIDopqfvvIjnj77lvbnppqzvvInvvZznqK7niaHppqzmg4XloLEgLSBKQklT7727772w776BQvcB44Oe44Kv44OV44KjKEdCKSAmbWlkZG90OyDln7rmnKzmg4XloLEgJm1pZGRvdDsg6KGA57Wx5oOF5aCxICZtaWRkb3Q7IOertui1sOaIkOe4viAmbWlkZG90OyDnqK7niaHppqzmg4XloLEuIOeorueJoemmrOaIkOe4viAmbWlkZG90OyDkuJbku6Pjg7vlubTmrKHliKUgJm1pZGRvdDsg55Sj6aeS5LiA6KanICZtaWRkb3Q7IEJNU-aIkOe4viAmbWlkZG90OyDnlKPpp5Llh7rotbDooaggJm1pZGRvdDsg5biC5aC05Y-W5byV5oOF5aCxLiICEAFIAFgAaAA",
+   "source": "JBIS"
+  },
+  {
+   "position": 4,
+   "title": "【オールアットワンス】父マクフィは欧州、南半球でGI馬輩出 母父ディープで奥がありそうなスピードタイプに",
+   "link": "https://tospo-keiba.jp/family-line/1458",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://tospo-keiba.jp/family-line/1458&sa=U&ved=2ahUKEwjPhoOctsmYAxVHg4kEHWWnBvUQFnoECDgQAQ&usg=AOvVaw0rw9Yv4wxaRBCoh-tNrzhu",
+   "displayed_link": "https://tospo-keiba.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAdVBMVEX____y7_X6-fvZ0OL49fqDX6R5T51lLo91SZqFY6WrlcBkLI9uP5ZxQ5dpNpLh2um8q8yAWqKVd7Cki7y3pcmdg7atmMLp4-7Kvdevm8NfIYyObqvTyN3GuNTf1-diJ47WzOBnMZFrOZN9VaDAsM9YEIiWebFgIZWgAAABFElEQVR4AbWPUa6DIBAAF1BRAPFVqCgASm3vf8RHv0j475AMIZOQXfgxCCoYA6mvrh_oOGHGhZxVt_w92FqjZmZ4MtiQpRtoM-87VI71zz0YADkQeG-NCrXZcae7UBAE32CIU-w9VCbnKAY9gAgodQfqobJGtq3RGoBF-4XoDaDlJKcnpLjcsWnbMXPOr7k4DV0TdX7tz93JsRhaRuFCsE70Nty-aeqSV0qXLD4cNOz5hTt8Z9kVoEHKnBLPX7_vpsVL3NZqIRYbFDQwIRljHyGKDW4in2dKadnyErlvGvb-_J7T25xDO-vkJ--CYXDOtBkWJXencNjDQi_aLc1bjR8z6jeSPLW_EgIExU0pRSLB8GP-AVL4FbSnQmonAAAAAElFTkSuQmCC.png",
+   "date": "2021/07/22",
+   "snippet": "父マクフィはたった1世代を残して急死したドバイミレニアムの貴重な後継種牡馬ドバウィの初年度産駒。英GⅠ2000ギニー、仏GⅠジャックルマロワ賞を ...",
+   "about_this_result": {
+    "source": {
+     "description": "父マクフィはたった１世代を残して急死したドバイミレニアムの貴重な後継種牡馬ドバウィの初年度産駒。英ＧⅠ２０００ギニー、仏ＧⅠジャックルマロワ賞を ...",
+     "source_info_link": "https://tospo-keiba.jp/family-line/1458",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAdVBMVEX____y7_X6-fvZ0OL49fqDX6R5T51lLo91SZqFY6WrlcBkLI9uP5ZxQ5dpNpLh2um8q8yAWqKVd7Cki7y3pcmdg7atmMLp4-7Kvdevm8NfIYyObqvTyN3GuNTf1-diJ47WzOBnMZFrOZN9VaDAsM9YEIiWebFgIZWgAAABFElEQVR4AbWPUa6DIBAAF1BRAPFVqCgASm3vf8RHv0j475AMIZOQXfgxCCoYA6mvrh_oOGHGhZxVt_w92FqjZmZ4MtiQpRtoM-87VI71zz0YADkQeG-NCrXZcae7UBAE32CIU-w9VCbnKAY9gAgodQfqobJGtq3RGoBF-4XoDaDlJKcnpLjcsWnbMXPOr7k4DV0TdX7tz93JsRhaRuFCsE70Nty-aeqSV0qXLD4cNOz5hTt8Z9kVoEHKnBLPX7_vpsVL3NZqIRYbFDQwIRljHyGKDW4in2dKadnyErlvGvb-_J7T25xDO-vkJ--CYXDOtBkWJXencNjDQi_aLc1bjR8z6jeSPLW_EgIExU0pRSLB8GP-AVL4FbSnQmonAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CidodHRwczovL3Rvc3BvLWtlaWJhLmpwL2ZhbWlseS1saW5lLzE0NTgSBBoCCAAahAUSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA4AQICBAAGAAgACokCgzjg57jgq_jg5XjgqMVqmE_QBoP44Oe44Kv44OV44Kj44O8KiYKA-eUoxXe_xJAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IVjskUQBoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMidodHRwczovL3Rvc3BvLWtlaWJhLmpwL2ZhbWlseS1saW5lLzE0NTg6swHjgJDjgqrjg7zjg6vjgqLjg4Pjg4jjg6_jg7PjgrnjgJHniLY8Yj7jg57jgq_jg5XjgqM8L2I-44Gv5qyn5bee44CB5Y2X5Y2K55CD44Gn77yn77yp6aas6Lyp5Ye6IOavjeeItuODh-OCo-ODvOODl-OBp-WlpeOBjOOBguOCiuOBneOBhuOBquOCueODlOODvOODieOCv-OCpOODl-OBqyAtIOadseOCueODneertummrELhAeeItuODnuOCr-ODleOCo-OBr-OBn-OBo-OBn--8keS4luS7o-OCkuaui-OBl-OBpuaApeatu-OBl-OBn-ODieODkOOCpOODn-ODrOODi-OCouODoOOBruiytOmHjeOBquW-jOe2meeorueJoemmrOODieODkOOCpuOCo-OBruWIneW5tOW6pueUo-mnkuOAguiLse-8p-KFoO-8ku-8kO-8kO-8kOOCruODi-ODvOOAgeS7j--8p-KFoOOCuOODo-ODg-OCr-ODq-ODnuODreODr-iznuOCkiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CidodHRwczovL3Rvc3BvLWtlaWJhLmpwL2ZhbWlseS1saW5lLzE0NTgSBBoCCAAahAUSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA4AQICBAAGAAgACokCgzjg57jgq_jg5XjgqMVqmE_QBoP44Oe44Kv44OV44Kj44O8KiYKA-eUoxXe_xJAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IVjskUQBoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMidodHRwczovL3Rvc3BvLWtlaWJhLmpwL2ZhbWlseS1saW5lLzE0NTg6swHjgJDjgqrjg7zjg6vjgqLjg4Pjg4jjg6_jg7PjgrnjgJHniLY8Yj7jg57jgq_jg5XjgqM8L2I-44Gv5qyn5bee44CB5Y2X5Y2K55CD44Gn77yn77yp6aas6Lyp5Ye6IOavjeeItuODh-OCo-ODvOODl-OBp-WlpeOBjOOBguOCiuOBneOBhuOBquOCueODlOODvOODieOCv-OCpOODl-OBqyAtIOadseOCueODneertummrELhAeeItuODnuOCr-ODleOCo-OBr-OBn-OBo-OBn--8keS4luS7o-OCkuaui-OBl-OBpuaApeatu-OBl-OBn-ODieODkOOCpOODn-ODrOODi-OCouODoOOBruiytOmHjeOBquW-jOe2meeorueJoemmrOODieODkOOCpuOCo-OBruWIneW5tOW6pueUo-mnkuOAguiLse-8p-KFoO-8ku-8kO-8kO-8kOOCruODi-ODvOOAgeS7j--8p-KFoOOCuOODo-ODg-OCr-ODq-ODnuODreODr-iznuOCkiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "東スポ競馬"
+  },
+  {
+   "position": 5,
+   "title": "マクフィ(GB) - 産駒一覧（現役馬）｜種牡馬情報",
+   "link": "https://www.jbis.or.jp/horse/0001128881/sire/progeny/?year=0000",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.jbis.or.jp/horse/0001128881/sire/progeny/%3Fyear%3D0000%26belong%3D2%26sort%3Dsex%26items%3D20%26page%3D7%26order%3DD&sa=U&ved=2ahUKEwjPhoOctsmYAxVHg4kEHWWnBvUQFnoECDsQAQ&usg=AOvVaw27bBfCNVHp43Rt8hiIACOh",
+   "displayed_link": "https://www.jbis.or.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAn1BMVEX____4-fjO1tC_ysLI0crz9fSZq56FnIve4t-WqZtyjXlqh3Lj5uPo7OmMoZK7xL1pfGwAHwCRnpMABgA4Vz4AIwASQB2wubKruq_s7-0ALgAAORIAKQAfTSs8aElOc1insqkALABJb1NcfWUpTDBNZlJ3iXva3tt4lYCHo4-1v7eQq5ietqWswrMAGwAAIgDP39UGOhTB1ccADwAAHQDPGMTRAAABA0lEQVR4AcXQ1XaDQABF0Yu7RNC44s7_f1szrHY60dccnI0O2DheECW8TlZEldcU7pXpKkiS8eJmzaRXgcmyAHA2PXZ4Bt3ZHBD_z3AaaOpi6flBGIH7e7DCYIR4td7oxna7U0GywbY_rDY70vQtvAA2x1t526Ny3J2Yr6WdL8HegD6hxj_g_gpEunzUkehC-qC8O61T3XaQpYbFGie7Tp7nznxOxi_LUg40K09CslUlJ48AqyiYYUiWTgSS5SxVclFZVhTVet14cRx7zbqeRqmtSp6i13XdarW6rRuCN-0ri0ESRaIfEBw-IL6Kw-rXVsMTYu6PHmn053gRpyZJonIA2w8nCiJn-QpH1QAAAABJRU5ErkJggg.png",
+   "snippet": "マクフィ(GB) · 基本情報 · 血統情報 · 競走成績 · 種牡馬情報. 種牡馬成績 · 世代・年次別 · 産駒一覧 · BMS成績 · 産駒出走表 · 市場取引情報.",
+   "about_this_result": {
+    "source": {
+     "description": "マクフィ(GB) · 基本情報 · 血統情報 · 競走成績 · 種牡馬情報. 種牡馬成績 · 世代・年次別 · 産駒一覧 · BMS成績 · 産駒出走表 · 市場取引情報.",
+     "source_info_link": "https://www.jbis.or.jp/horse/0001128881/sire/progeny/?year=0000&belong=2&sort=sex&items=20&page=7&order=D",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAn1BMVEX____4-fjO1tC_ysLI0crz9fSZq56FnIve4t-WqZtyjXlqh3Lj5uPo7OmMoZK7xL1pfGwAHwCRnpMABgA4Vz4AIwASQB2wubKruq_s7-0ALgAAORIAKQAfTSs8aElOc1insqkALABJb1NcfWUpTDBNZlJ3iXva3tt4lYCHo4-1v7eQq5ietqWswrMAGwAAIgDP39UGOhTB1ccADwAAHQDPGMTRAAABA0lEQVR4AcXQ1XaDQABF0Yu7RNC44s7_f1szrHY60dccnI0O2DheECW8TlZEldcU7pXpKkiS8eJmzaRXgcmyAHA2PXZ4Bt3ZHBD_z3AaaOpi6flBGIH7e7DCYIR4td7oxna7U0GywbY_rDY70vQtvAA2x1t526Ny3J2Yr6WdL8HegD6hxj_g_gpEunzUkehC-qC8O61T3XaQpYbFGie7Tp7nznxOxi_LUg40K09CslUlJ48AqyiYYUiWTgSS5SxVclFZVhTVet14cRx7zbqeRqmtSp6i13XdarW6rRuCN-0ri0ESRaIfEBw-IL6Kw-rXVsMTYu6PHmn053gRpyZJonIA2w8nCiJn-QpH1QAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CmlodHRwczovL3d3dy5qYmlzLm9yLmpwL2hvcnNlLzAwMDExMjg4ODEvc2lyZS9wcm9nZW55Lz95ZWFyPTAwMDAmYmVsb25nPTImc29ydD1zZXgmaXRlbXM9MjAmcGFnZT03Jm9yZGVyPUQSBBoCCAAahgUSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA4gQICBAAGAAgACokCgzjg57jgq_jg5XjgqMVNDBeQBoP44Oe44Kv44OV44Kj44O8KiYKA-eUoxWKPklAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IVij5JQBoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMmlodHRwczovL3d3dy5qYmlzLm9yLmpwL2hvcnNlLzAwMDExMjg4ODEvc2lyZS9wcm9nZW55Lz95ZWFyPTAwMDAmYmVsb25nPTImc29ydD1zZXgmaXRlbXM9MjAmcGFnZT03Jm9yZGVyPUQ6XjxiPuODnuOCr-ODleOCozwvYj4oR0IpIC0gPGI-55Sj6aeSPC9iPuS4gOimp--8iOePvuW9uemmrO-8ie-9nOeorueJoemmrOaDheWgsSAtIEpCSVPvvbvvvbDvvoFC9wHjg57jgq_jg5XjgqMoR0IpICZtaWRkb3Q7IOWfuuacrOaDheWgsSAmbWlkZG90OyDooYDntbHmg4XloLEgJm1pZGRvdDsg56u26LWw5oiQ57i-ICZtaWRkb3Q7IOeorueJoemmrOaDheWgsS4g56iu54mh6aas5oiQ57i-ICZtaWRkb3Q7IOS4luS7o-ODu-W5tOasoeWIpSAmbWlkZG90OyDnlKPpp5LkuIDopqcgJm1pZGRvdDsgQk1T5oiQ57i-ICZtaWRkb3Q7IOeUo-mnkuWHuui1sOihqCAmbWlkZG90OyDluILloLTlj5blvJXmg4XloLEuIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CmlodHRwczovL3d3dy5qYmlzLm9yLmpwL2hvcnNlLzAwMDExMjg4ODEvc2lyZS9wcm9nZW55Lz95ZWFyPTAwMDAmYmVsb25nPTImc29ydD1zZXgmaXRlbXM9MjAmcGFnZT03Jm9yZGVyPUQSBBoCCAAahgUSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA4gQICBAAGAAgACokCgzjg57jgq_jg5XjgqMVNDBeQBoP44Oe44Kv44OV44Kj44O8KiYKA-eUoxWKPklAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IVij5JQBoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMmlodHRwczovL3d3dy5qYmlzLm9yLmpwL2hvcnNlLzAwMDExMjg4ODEvc2lyZS9wcm9nZW55Lz95ZWFyPTAwMDAmYmVsb25nPTImc29ydD1zZXgmaXRlbXM9MjAmcGFnZT03Jm9yZGVyPUQ6XjxiPuODnuOCr-ODleOCozwvYj4oR0IpIC0gPGI-55Sj6aeSPC9iPuS4gOimp--8iOePvuW9uemmrO-8ie-9nOeorueJoemmrOaDheWgsSAtIEpCSVPvvbvvvbDvvoFC9wHjg57jgq_jg5XjgqMoR0IpICZtaWRkb3Q7IOWfuuacrOaDheWgsSAmbWlkZG90OyDooYDntbHmg4XloLEgJm1pZGRvdDsg56u26LWw5oiQ57i-ICZtaWRkb3Q7IOeorueJoemmrOaDheWgsS4g56iu54mh6aas5oiQ57i-ICZtaWRkb3Q7IOS4luS7o-ODu-W5tOasoeWIpSAmbWlkZG90OyDnlKPpp5LkuIDopqcgJm1pZGRvdDsgQk1T5oiQ57i-ICZtaWRkb3Q7IOeUo-mnkuWHuui1sOihqCAmbWlkZG90OyDluILloLTlj5blvJXmg4XloLEuIgIQAUgAWABoAA",
+   "source": "JBIS"
+  },
+  {
+   "position": 6,
+   "title": "重賞勝ち馬考察：オールアットワンス（アイビスSD）｜配合パズル工房（佐藤かずあき）",
+   "link": "https://note.com/kurigasila_kaz/n/ne379c95d0669",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://note.com/kurigasila_kaz/n/ne379c95d0669&sa=U&ved=2ahUKEwjPhoOctsmYAxVHg4kEHWWnBvUQFnoECFgQAQ&usg=AOvVaw14IHaF07ievfhKvuos9zoD",
+   "displayed_link": "いいね 1 件",
+   "date": "3 年前",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7IOrMtVU9R_l2mGKL0VpF5eWFDcaiDEUE9L1X3P-feyKDZCaSEk1et4E&usqp=CAE&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+   "snippet": "父：マクフィ 母：シュプリームギフト 母父：ディープインパクト 祖母のスーヴェニアギフトはパワースピードに優れた牝祖。血統構成がキングマンボに ...",
+   "about_this_result": {
+    "source": {
+     "description": "父：マクフィ 母：シュプリームギフト 母父：ディープインパクト 祖母のスーヴェニアギフトはパワースピードに優れた牝祖。血統構成がキングマンボに ...",
+     "source_info_link": "https://note.com/kurigasila_kaz/n/ne379c95d0669",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL25vdGUuY29tL2t1cmlnYXNpbGFfa2F6L24vbmUzNzljOTVkMDY2ORIEGgIIABrPBBIAGgIIASIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQKkECAgQABgAIAAqJAoM44Oe44Kv44OV44KjFQ0aVj8aD-ODnuOCr-ODleOCo-ODvComCgPnlKMVXc5_PxoG44K144OzGgrnqK4g54mh6aasGgbooYDntbEqLgoD6aeSFV3Ofz8aBuOBk-OBvhoG44Kz44OeGgrnqK4g54mh6aasGgbooYDntbEqFQoG54m55b60FQAAAAAaBuihgOe1sTIvaHR0cHM6Ly9ub3RlLmNvbS9rdXJpZ2FzaWxhX2thei9uL25lMzc5Yzk1ZDA2Njk6fumHjeiznuWLneOBoemmrOiAg-Wvn--8muOCquODvOODq-OCouODg-ODiOODr-ODs-OCue-8iOOCouOCpOODk-OCuVNE77yJ772c6YWN5ZCI44OR44K644Or5bel5oi_77yI5L2Q6Jek44GL44Ga44GC44GN77yJIC0gbm90ZULYAeeItu-8muODnuOCr-ODleOCoyDmr43vvJrjgrfjg6Xjg5fjg6rjg7zjg6Djgq7jg5Xjg4gg5q-N54i277ya44OH44Kj44O844OX44Kk44Oz44OR44Kv44OIIOelluavjeOBruOCueODvOODtOOCp-ODi-OCouOCruODleODiOOBr-ODkeODr-ODvOOCueODlOODvOODieOBq-WEquOCjOOBn-eJneelluOAguihgOe1seani-aIkOOBjOOCreODs-OCsOODnuODs-ODnOOBqyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Ci9odHRwczovL25vdGUuY29tL2t1cmlnYXNpbGFfa2F6L24vbmUzNzljOTVkMDY2ORIEGgIIABrPBBIAGgIIASIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQKkECAgQABgAIAAqJAoM44Oe44Kv44OV44KjFQ0aVj8aD-ODnuOCr-ODleOCo-ODvComCgPnlKMVXc5_PxoG44K144OzGgrnqK4g54mh6aasGgbooYDntbEqLgoD6aeSFV3Ofz8aBuOBk-OBvhoG44Kz44OeGgrnqK4g54mh6aasGgbooYDntbEqFQoG54m55b60FQAAAAAaBuihgOe1sTIvaHR0cHM6Ly9ub3RlLmNvbS9rdXJpZ2FzaWxhX2thei9uL25lMzc5Yzk1ZDA2Njk6fumHjeiznuWLneOBoemmrOiAg-Wvn--8muOCquODvOODq-OCouODg-ODiOODr-ODs-OCue-8iOOCouOCpOODk-OCuVNE77yJ772c6YWN5ZCI44OR44K644Or5bel5oi_77yI5L2Q6Jek44GL44Ga44GC44GN77yJIC0gbm90ZULYAeeItu-8muODnuOCr-ODleOCoyDmr43vvJrjgrfjg6Xjg5fjg6rjg7zjg6Djgq7jg5Xjg4gg5q-N54i277ya44OH44Kj44O844OX44Kk44Oz44OR44Kv44OIIOelluavjeOBruOCueODvOODtOOCp-ODi-OCouOCruODleODiOOBr-ODkeODr-ODvOOCueODlOODvOODieOBq-WEquOCjOOBn-eJneelluOAguihgOe1seani-aIkOOBjOOCreODs-OCsOODnuODs-ODnOOBqyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "note · 配合パズル工房（佐藤かずあき）"
+  },
+  {
+   "position": 7,
+   "title": "マクフィの産駒成績｜競走馬データ - 競馬データベース - netkeiba",
+   "link": "https://db.netkeiba.com/horse/sire/000a011c77/?syusai=10",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://db.netkeiba.com/horse/sire/000a011c77/%3Fsyusai%3D10%26mode%3D2%26type%3D0&sa=U&ved=2ahUKEwjPhoOctsmYAxVHg4kEHWWnBvUQFnoECDcQAQ&usg=AOvVaw3f_zPpaXUaZtTsjI5xx-_n",
+   "displayed_link": "https://db.netkeiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAmVBMVEX____l6Pairdz5-f27w-VNYrxBWLjv8fmWotcvSbI5UbVdccPGzOn19_xwgMg0TbRsfMZHXbre4vJWa8ElQrCRntbP1Oy1vuM6U7Z5iMuut-CqtN83T7R0g8jy9PqBkNDf4_P--vr85-f4zMz629v98PDzqan4vbvGx-T0sbHvi4vxlZXtf3_viorwmJj1pKK2ttvpYWHCvNtfh3OHAAABAElEQVR4AdWPVWKEMBBAIR6cCO7rLvc_XNF6_7svbjMvxutigj-PIMKE_vWMEW7ZDvzlyHU87geMh8D8eSikIjqKuZ-k3x9HQKA0E7ksrMKX4HNmN7OL0qlEnfiW1Z8mpfgwqYlf-DineW800D9Gyw-A8nu48hrh-ROc183sUntlj5dGhsvGab_wmDm_rUZGyWqBfnFuW9ed_KpP-91qvVmvuu1uHzVUiCaKM1GJiI4vDsfT4Xy5Hm93zaKagZxphhwdw-Fwe7ieHsfDdodCFAUsBwxlTKfAHQ53u8PhfFvvbs9cR3UcxbnWMdMITiatsenadgMNF1IKYd8Zo-2_4w1_aBcjaA1FmAAAAABJRU5ErkJggg.png",
+   "snippet": "マクフィ. Makfi. 牡 鹿毛. 共有. お気に入り馬登録 · 271人. シェアする. X ... 距離別. □種牡馬→産駒一覧. 年度, 順位, 出走頭数, 勝馬頭数, 出走回数, 勝利回数, 重賞 ...",
+   "about_this_result": {
+    "source": {
+     "description": "マクフィ. Makfi. 牡 鹿毛. 共有. お気に入り馬登録 · 271人. シェアする. X ...",
+     "source_info_link": "https://db.netkeiba.com/horse/sire/000a011c77/?syusai=10&mode=2&type=0",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAmVBMVEX____l6Pairdz5-f27w-VNYrxBWLjv8fmWotcvSbI5UbVdccPGzOn19_xwgMg0TbRsfMZHXbre4vJWa8ElQrCRntbP1Oy1vuM6U7Z5iMuut-CqtN83T7R0g8jy9PqBkNDf4_P--vr85-f4zMz629v98PDzqan4vbvGx-T0sbHvi4vxlZXtf3_viorwmJj1pKK2ttvpYWHCvNtfh3OHAAABAElEQVR4AdWPVWKEMBBAIR6cCO7rLvc_XNF6_7svbjMvxutigj-PIMKE_vWMEW7ZDvzlyHU87geMh8D8eSikIjqKuZ-k3x9HQKA0E7ksrMKX4HNmN7OL0qlEnfiW1Z8mpfgwqYlf-DineW800D9Gyw-A8nu48hrh-ROc183sUntlj5dGhsvGab_wmDm_rUZGyWqBfnFuW9ed_KpP-91qvVmvuu1uHzVUiCaKM1GJiI4vDsfT4Xy5Hm93zaKagZxphhwdw-Fwe7ieHsfDdodCFAUsBwxlTKfAHQ53u8PhfFvvbs9cR3UcxbnWMdMITiatsenadgMNF1IKYd8Zo-2_4w1_aBcjaA1FmAAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CkZodHRwczovL2RiLm5ldGtlaWJhLmNvbS9ob3JzZS9zaXJlLzAwMGEwMTFjNzcvP3N5dXNhaT0xMCZtb2RlPTImdHlwZT0wEgQaAggAGtsEEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQLcECAgQABgAIAAqJAoM44Oe44Kv44OV44KjFfHaW0AaD-ODnuOCr-ODleOCo-ODvComCgPnlKMVa_WEQBoG44K144OzGgrnqK4g54mh6aasGgbooYDntbEqLgoD6aeSFWv1hEAaBuOBk-OBvhoG44Kz44OeGgrnqK4g54mh6aasGgbooYDntbEqFQoG54m55b60FQAAAAAaBuihgOe1sTJGaHR0cHM6Ly9kYi5uZXRrZWliYS5jb20vaG9yc2Uvc2lyZS8wMDBhMDExYzc3Lz9zeXVzYWk9MTAmbW9kZT0yJnR5cGU9MDpkPGI-44Oe44Kv44OV44KjPC9iPuOBrjxiPueUo-mnkjwvYj7miJDnuL7vvZznq7botbDppqzjg4fjg7zjgr8gLSDnq7bppqzjg4fjg7zjgr_jg5njg7zjgrkgLSBuZXRrZWliYULpAeODnuOCr-ODleOCoy4gTWFrZmkuIOeJoSDpub_mr5suIOWFseaciS4g44GK5rCX44Gr5YWl44KK6aas55m76YyyICZtaWRkb3Q7IDI3MeS6ui4g44K344Kn44Ki44GZ44KLLiBYIC4uLiDot53pm6LliKUuIOKWoeeorueJoemmrOKGkueUo-mnkuS4gOimpy4g5bm05bqmLCDpoIbkvY0sIOWHuui1sOmgreaVsCwg5Yud6aas6aCt5pWwLCDlh7rotbDlm57mlbAsIOWLneWIqeWbnuaVsCwg6YeN6LOeJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CkZodHRwczovL2RiLm5ldGtlaWJhLmNvbS9ob3JzZS9zaXJlLzAwMGEwMTFjNzcvP3N5dXNhaT0xMCZtb2RlPTImdHlwZT0wEgQaAggAGtsEEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQLcECAgQABgAIAAqJAoM44Oe44Kv44OV44KjFfHaW0AaD-ODnuOCr-ODleOCo-ODvComCgPnlKMVa_WEQBoG44K144OzGgrnqK4g54mh6aasGgbooYDntbEqLgoD6aeSFWv1hEAaBuOBk-OBvhoG44Kz44OeGgrnqK4g54mh6aasGgbooYDntbEqFQoG54m55b60FQAAAAAaBuihgOe1sTJGaHR0cHM6Ly9kYi5uZXRrZWliYS5jb20vaG9yc2Uvc2lyZS8wMDBhMDExYzc3Lz9zeXVzYWk9MTAmbW9kZT0yJnR5cGU9MDpkPGI-44Oe44Kv44OV44KjPC9iPuOBrjxiPueUo-mnkjwvYj7miJDnuL7vvZznq7botbDppqzjg4fjg7zjgr8gLSDnq7bppqzjg4fjg7zjgr_jg5njg7zjgrkgLSBuZXRrZWliYULpAeODnuOCr-ODleOCoy4gTWFrZmkuIOeJoSDpub_mr5suIOWFseaciS4g44GK5rCX44Gr5YWl44KK6aas55m76YyyICZtaWRkb3Q7IDI3MeS6ui4g44K344Kn44Ki44GZ44KLLiBYIC4uLiDot53pm6LliKUuIOKWoeeorueJoemmrOKGkueUo-mnkuS4gOimpy4g5bm05bqmLCDpoIbkvY0sIOWHuui1sOmgreaVsCwg5Yud6aas6aCt5pWwLCDlh7rotbDlm57mlbAsIOWLneWIqeWbnuaVsCwg6YeN6LOeJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "netkeiba"
+  },
+  {
+   "position": 8,
+   "title": "マクフィ (Makfi)産駒の出走情報 | 競走馬データ - netkeiba",
+   "link": "https://db.sp.netkeiba.com/000a011c77/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://db.sp.netkeiba.com/000a011c77/&sa=U&ved=2ahUKEwjPhoOctsmYAxVHg4kEHWWnBvUQFnoECDkQAQ&usg=AOvVaw3UDzNQF3d2onTUkQFdKLw9",
+   "displayed_link": "https://db.sp.netkeiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____6-v2Ml8_O0uotSbLo6vUaPK8qRrJDWbiuttza3e-Vn9MhQLBic8H09fpIXbkzTbRpeMM5UbXCyOXv8Phaa74NNq0dPq97iMm7weIAHqgAL6yao9SosNr41dX87u7rg4PsiorjNzff4vH76Ojxq6vwo6P0wcHpcnLnZmb-9_fKz-hufsWlrdn3zs7mU1OEks8R8dpgAAAAsElEQVR4AWIYpgDQ3TgkMBBDATROObZt3f90tb3tS74F0esaJoS-qiHGZ2z-tLSYcbaEq9VaeKxRKkoLIEuKxNW7kqYb233qSlK2mNZNzd5mV2u4kIiyg0iLqzmHbOGGDSxG9q6LLlV16W1Z4q3nHVj64AcCsD9Fta25EEZxGMdBEiI_9Tyc6kvNX8JjMcuLsqqbCBhqizobL7Hay_RSHKocjOE04UlVF-sJd5YA_ooN7lAMmuWg664AAAAASUVORK5CYII.png",
+   "snippet": "マクフィ (Makfi)産駒の出走情報の競走馬データです。競走成績、血統情報、産駒情報などをはじめ、50万頭以上の競走馬・騎手・調教師・馬主・生産者・レースの全データ ...",
+   "about_this_result": {
+    "source": {
+     "description": "マクフィ (Makfi)産駒の出走情報の競走馬データです。競走成績、血統情報、産駒情報などをはじめ、50万頭以上の競走馬・騎手・調教師・馬主・生産者・レースの全データ ...",
+     "source_info_link": "https://db.sp.netkeiba.com/000a011c77/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____6-v2Ml8_O0uotSbLo6vUaPK8qRrJDWbiuttza3e-Vn9MhQLBic8H09fpIXbkzTbRpeMM5UbXCyOXv8Phaa74NNq0dPq97iMm7weIAHqgAL6yao9SosNr41dX87u7rg4PsiorjNzff4vH76Ojxq6vwo6P0wcHpcnLnZmb-9_fKz-hufsWlrdn3zs7mU1OEks8R8dpgAAAAsElEQVR4AWIYpgDQ3TgkMBBDATROObZt3f90tb3tS74F0esaJoS-qiHGZ2z-tLSYcbaEq9VaeKxRKkoLIEuKxNW7kqYb233qSlK2mNZNzd5mV2u4kIiyg0iLqzmHbOGGDSxG9q6LLlV16W1Z4q3nHVj64AcCsD9Fta25EEZxGMdBEiI_9Tyc6kvNX8JjMcuLsqqbCBhqizobL7Hay_RSHKocjOE04UlVF-sJd5YA_ooN7lAMmuWg664AAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CiZodHRwczovL2RiLnNwLm5ldGtlaWJhLmNvbS8wMDBhMDExYzc3LxIEGgIIABqsBBIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCIBAgIEAAYACAAKiQKDOODnuOCr-ODleOCoxXGwTZAGg_jg57jgq_jg5XjgqPjg7wqJgoD55SjFSkChEAaBuOCteODsxoK56iuIOeJoemmrBoG6KGA57WxKi4KA-mnkhUzIxVAGgbjgZPjgb4aBuOCs-ODnhoK56iuIOeJoemmrBoG6KGA57WxKhUKBueJueW-tBUAAAAAGgbooYDntbEyJmh0dHBzOi8vZGIuc3AubmV0a2VpYmEuY29tLzAwMGEwMTFjNzcvOlA8Yj7jg57jgq_jg5XjgqM8L2I-IChNYWtmaSnnlKPpp5Ljga7lh7rotbDmg4XloLEgfCDnq7botbDppqzjg4fjg7zjgr8gLSBuZXRrZWliYULuAeODnuOCr-ODleOCoyAoTWFrZmkp55Sj6aeS44Gu5Ye66LWw5oOF5aCx44Gu56u26LWw6aas44OH44O844K_44Gn44GZ44CC56u26LWw5oiQ57i-44CB6KGA57Wx5oOF5aCx44CB55Sj6aeS5oOF5aCx44Gq44Gp44KS44Gv44GY44KB44CBNTDkuIfpoK3ku6XkuIrjga7nq7botbDppqzjg7vpqI7miYvjg7voqr_mlZnluKvjg7vppqzkuLvjg7vnlJ_nlKPogIXjg7vjg6zjg7zjgrnjga7lhajjg4fjg7zjgr8mbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CiZodHRwczovL2RiLnNwLm5ldGtlaWJhLmNvbS8wMDBhMDExYzc3LxIEGgIIABqsBBIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCIBAgIEAAYACAAKiQKDOODnuOCr-ODleOCoxXGwTZAGg_jg57jgq_jg5XjgqPjg7wqJgoD55SjFSkChEAaBuOCteODsxoK56iuIOeJoemmrBoG6KGA57WxKi4KA-mnkhUzIxVAGgbjgZPjgb4aBuOCs-ODnhoK56iuIOeJoemmrBoG6KGA57WxKhUKBueJueW-tBUAAAAAGgbooYDntbEyJmh0dHBzOi8vZGIuc3AubmV0a2VpYmEuY29tLzAwMGEwMTFjNzcvOlA8Yj7jg57jgq_jg5XjgqM8L2I-IChNYWtmaSnnlKPpp5Ljga7lh7rotbDmg4XloLEgfCDnq7botbDppqzjg4fjg7zjgr8gLSBuZXRrZWliYULuAeODnuOCr-ODleOCoyAoTWFrZmkp55Sj6aeS44Gu5Ye66LWw5oOF5aCx44Gu56u26LWw6aas44OH44O844K_44Gn44GZ44CC56u26LWw5oiQ57i-44CB6KGA57Wx5oOF5aCx44CB55Sj6aeS5oOF5aCx44Gq44Gp44KS44Gv44GY44KB44CBNTDkuIfpoK3ku6XkuIrjga7nq7botbDppqzjg7vpqI7miYvjg7voqr_mlZnluKvjg7vppqzkuLvjg7vnlJ_nlKPogIXjg7vjg6zjg7zjgrnjga7lhajjg4fjg7zjgr8mbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "netkeiba"
+  }
+ ]
+}

@@ -716,3 +716,139 @@ export function buildTurnAnswer(courses: CourseStatLike[] | undefined): string |
     '※平地（芝・ダート）が対象で、新潟の直線芝1000mは除いています。複勝率をそのまま比べた値で、乗った馬の人気の偏りは補正していません。',
   ].join('\n');
 }
+
+// ===== 種牡馬：馬場傾向（芝・ダート別）と母父 =====
+
+interface ConditionStatLike {
+  surface?: string;
+  condition?: string;
+  races?: number;
+  wins?: number;
+  places_2?: number;
+  places_3?: number;
+}
+
+interface ConditionSide {
+  races: number;
+  rate: number;
+}
+
+export interface ConditionTrend {
+  /** 1 良馬場が得意／2 やや良馬場が得意／3 差分なし／4 やや重馬場が得意／5 重馬場が得意 */
+  pos: 1 | 2 | 3 | 4 | 5;
+  /** 良 */
+  good: ConditionSide;
+  /** 道悪（稍重・重・不良） */
+  bad: ConditionSide;
+  /** 重・不良だけ */
+  heavy: ConditionSide;
+  /** 良・道悪のどちらかが COND_JUDGE_MIN 戦未満で、判定していない */
+  unjudged: boolean;
+}
+
+// 良・道悪のどちらかがこの出走数に満たないときは判定しない（3戦0%のような数字で「良馬場が得意」と出さないため）。
+// 個別の条件に言及する最低出走数（lib/dataPageRules.ts MIN_RACES_FOR_MENTION）と同じ20戦
+const COND_JUDGE_MIN = 20;
+// 少ない側がこの出走数に満たないときは、判定に「参考程度」と添える
+const COND_NOTE_MIN = 30;
+
+/**
+ * 種牡馬の馬場傾向（「特徴」の判定、データ概要、Q&A で同じものを使う）
+ * 良 と 道悪（稍重〜不良）の複勝率を、表示と同じ小数1桁に丸めた値で比べる。
+ * 差が5ポイント以上＝得意、2ポイント以上＝やや得意、それ未満＝差分なし。比較対象は同じ種牡馬の良馬場の複勝率。
+ */
+export function sireConditionTrend(rows: ConditionStatLike[] | undefined, surface: '芝' | 'ダート'): ConditionTrend | null {
+  const side = (list: ConditionStatLike[]): ConditionSide => {
+    const races = list.reduce((s, r) => s + (r.races ?? 0), 0);
+    const hits = list.reduce((s, r) => s + (r.wins ?? 0) + (r.places_2 ?? 0) + (r.places_3 ?? 0), 0);
+    return { races, rate: races > 0 ? Math.round((hits / races) * 1000) / 10 : 0 };
+  };
+  const own = (rows ?? []).filter((r) => r.surface === surface);
+  const good = side(own.filter((r) => r.condition === 'good'));
+  const bad = side(own.filter((r) => r.condition === 'yielding' || r.condition === 'soft' || r.condition === 'heavy'));
+  const heavy = side(own.filter((r) => r.condition === 'soft' || r.condition === 'heavy'));
+  if (good.races === 0 || bad.races === 0) return null;
+  const unjudged = Math.min(good.races, bad.races) < COND_JUDGE_MIN;
+  const diff = Math.round((good.rate - bad.rate) * 10) / 10;
+  const pos = unjudged ? 3 : diff >= 5 ? 1 : diff >= 2 ? 2 : diff <= -5 ? 5 : diff <= -2 ? 4 : 3;
+  return { pos, good, bad, heavy, unjudged };
+}
+
+// 少ない側の出走数が少ないときの添え書き
+const conditionFewer = (t: ConditionTrend): { label: string; races: number } | null => {
+  const fewer = t.bad.races <= t.good.races ? { label: '道悪', races: t.bad.races } : { label: '良馬場', races: t.good.races };
+  return fewer.races < COND_NOTE_MIN ? fewer : null;
+};
+
+/** データ概要「馬場状態」の1文（芝・ダートそれぞれ）。判定は sireConditionTrend と同じ */
+export function sireConditionSentence(surface: '芝' | 'ダート', t: ConditionTrend): string {
+  const fewer = conditionFewer(t);
+  if (t.unjudged && fewer) {
+    return `${surface}は${fewer.label}が${n0(fewer.races)}戦と少ないため、傾向は判定していません。`;
+  }
+  const gap = `${Math.abs(t.good.rate - t.bad.rate).toFixed(1)}ポイント`;
+  const tail = t.pos === 5 ? `道悪の方が${gap}高く、道悪が得意な傾向です`
+    : t.pos === 4 ? '道悪の方がやや上です'
+      : t.pos === 1 ? `良馬場の方が${gap}高く、道悪は割り引きたい傾向です`
+        : t.pos === 2 ? '良馬場の方がやや上です'
+          : '馬場状態による差は小さめです';
+  const note = fewer ? `（${fewer.label}は${n0(fewer.races)}戦と少なく参考程度）` : '';
+  // 「重馬場」で探す人向けに、重・不良だけの数字も添える（20戦以上あるとき）
+  const heavy = t.heavy.races >= 20 ? `重・不良に限ると複勝率${t.heavy.rate.toFixed(1)}%（${n0(t.heavy.races)}戦）です。` : '';
+  return `${surface}は良馬場の複勝率${t.good.rate.toFixed(1)}%（${n0(t.good.races)}戦）に対し、道悪（稍重〜不良）は複勝率${t.bad.rate.toFixed(1)}%（${n0(t.bad.races)}戦）で、${tail}${note}。${heavy}`;
+}
+
+/** Q&A「馬場適性は？」：芝・ダートそれぞれ。結論は「特徴」の馬場傾向（sireConditionTrend）と同じ */
+export function buildSireConditionAnswer(turf: ConditionTrend | null, dirt: ConditionTrend | null): string {
+  const part = (surface: string, t: ConditionTrend | null): string | null => {
+    if (!t) return null;
+    const detail = `良馬場の複勝率は**${t.good.rate.toFixed(1)}%**（${n0(t.good.races)}戦）、稍重〜不良馬場は**${t.bad.rate.toFixed(1)}%**（${n0(t.bad.races)}戦）です。`;
+    const fewer = conditionFewer(t);
+    if (t.unjudged && fewer) {
+      return [`**${surface}は${fewer.label}の出走が${n0(fewer.races)}戦と少ないため、傾向は判定していません。**`, detail].join('\n');
+    }
+    const trend = [
+      `${surface}は良馬場の方が得意な傾向があります。`,
+      `${surface}はやや良馬場の方が得意な傾向があります。`,
+      `${surface}は馬場状態による差はありません。`,
+      `${surface}はやや道悪の方が得意な傾向があります。`,
+      `${surface}は道悪の方が得意な傾向があります。`,
+    ][t.pos - 1];
+    const rain = ['雨が降った馬場では割引が必要です。', '雨が降った馬場ではやや割引が必要です。', '', '雨が降った馬場ではやや有利になる傾向があります。', '雨が降った馬場では有利になる傾向があります。'][t.pos - 1];
+    const heavy = t.heavy.races >= 20 ? `重・不良馬場に限ると複勝率は${t.heavy.rate.toFixed(1)}%（${n0(t.heavy.races)}戦）です。` : '';
+    const note = fewer ? `${fewer.label}は${n0(fewer.races)}戦と少なく、参考程度です。` : '';
+    return [`**${trend}**`, detail, heavy, t.pos === 3 ? '' : rain, note].filter(Boolean).join('\n');
+  };
+  const parts = [part('芝', turf), part('ダート', dirt)].filter(Boolean);
+  return parts.length ? parts.join('\n\n') : '対象となるデータが存在しません。';
+}
+
+interface DamSireStatLike {
+  name: string;
+  races: number;
+  wins: number;
+  place_rate: number;
+}
+
+// 母父として挙げる最低出走数（データ概要の母父の段落と同じ20走）
+const DAM_SIRE_MIN = 20;
+
+/**
+ * Q&A「相性の良い母父は？」：20走以上の母父について、勝利数の上位3と複勝率の上位3を、出走数つきで挙げる。
+ * 比較対象として産駒全体の複勝率を添える（「相性が良い」とは言い切らず、数値を並べる）。
+ */
+export function buildDamSireAnswer(name: string, damSires: DamSireStatLike[] | undefined, overallPlaceRate: number | null | undefined): string | null {
+  const q = (damSires ?? []).filter((d) => d.races >= DAM_SIRE_MIN);
+  if (q.length === 0) return null;
+  const byWins = [...q].filter((d) => d.wins > 0).sort((a, b) => b.wins - a.wins || b.races - a.races).slice(0, 3)
+    .map((d) => `${d.name}（**${n0(d.wins)}勝**・${n0(d.races)}戦）`).join('、');
+  const byPlace = [...q].sort((a, b) => b.place_rate - a.place_rate || b.races - a.races).slice(0, 3)
+    .map((d) => `${d.name}（**${d.place_rate.toFixed(1)}%**・${n0(d.races)}戦）`).join('、');
+  const top = q.length >= 3 ? 'TOP3' : '';
+  return [
+    byWins ? `勝利数が多い母父${top}は${byWins}です。` : '',
+    `複勝率が高い母父${top}は${byPlace}です。`,
+    typeof overallPlaceRate === 'number' ? `${name}産駒全体の複勝率は${overallPlaceRate.toFixed(1)}%です。` : '',
+    `※直近3年間で${DAM_SIRE_MIN}走以上の母父を対象としています。`,
+  ].filter(Boolean).join('\n');
+}

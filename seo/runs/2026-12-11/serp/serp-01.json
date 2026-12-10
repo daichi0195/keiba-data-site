@@ -1,0 +1,419 @@
+{
+ "q": "キタサンブラック産駒 特徴",
+ "fetched_at": "2026-12-10T18:03:10.571Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "キタサンブラック産駒は、芝・ダートを問わず高いレベルで走るトップクラスの種牡馬で、持久力と馬力を活かした粘り強さや先行力に特徴があります。",
+    "reference_indexes": [
+     0,
+     1
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "芝・ダートの適性と距離傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "芝適性：中距離を中心にマイル〜短距離まで幅広く対応できる万能タイプです。道悪（稍重・重馬場）も苦にしません。"
+     },
+     {
+      "snippet": "ダート適性：パワーや持続力を活かせる中距離（1600〜1800m前後）で牡馬を中心に好走が目立ちます。",
+      "reference_indexes": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "コース・競馬場の特徴"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "得意な競馬場：広い東京コースや、洋芝でタフさが求められる札幌・函館、また京都や中山などでも安定した成績を残します。"
+     },
+     {
+      "snippet": "注意点：コース形態や馬場状態によっては苦戦するケースもあり、条件替わりでの巻き返しが狙い目になることもあります。",
+      "reference_indexes": [
+       1,
+       2,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "血統・成長の傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "相性の良い血統：キングカメハメハをはじめ、ヘイローのクロスやサドラーズウェルズ・ヌレイエフなどの欧州系、ダンジグやフレンチデピュティといった血統との組み合わせが注目されます。"
+     },
+     {
+      "snippet": "成長力と人気：2歳〜3歳春から動ける早熟さと、その後の持続力を兼ね備える馬が多い一方、注目度が高く人気になりやすいため単勝・複勝の回収率は落ち着く傾向があります。",
+      "reference_indexes": [
+       1,
+       4,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "詳しい分析やデータを見たい場合は、ナビ競馬のキタサンブラック産駒分析や、競馬ブロガーによる浅次郎のキタサンブラック産駒考察も参考になります。",
+    "snippet_links": [
+     {
+      "text": "ナビ競馬のキタサンブラック産駒分析",
+      "link": "https://navi-keiba.com/sire/kitasanblack"
+     },
+     {
+      "text": "浅次郎のキタサンブラック産駒考察",
+      "link": "https://note.com/asajirok845/n/ne6cc6846679b"
+     }
+    ],
+    "reference_indexes": [
+     1,
+     3
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "馬券の狙い目や一口馬主・POG検討など、どのような目的で調べているか教えていただければ、条件の絞り込み方や注目したいポイントをさらに詳しくお伝えできます。"
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "[Kitasan Black / Re-evaluation] The True Nature ...",
+    "link": "https://www.youtube.com/watch?v=x4HtiOyENig",
+    "snippet": "キタサンブラック産駒はスタミナ・馬力・持久力・パワーが特徴。ダート中距離や先行粘り込みに適性があり、イクイノックスは例外。",
+    "source": "YouTube",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEAzO_Z3sijAYX7EsElBK5gNe_jxahRVvQI_mFNjvtbhtRr5ZNmvD7p6DdSc2qA7pMH3u8_3T6P9JKUX0ZTHXrigYdWdddzQtyRSktvTyj0UzuBiMPJJjQbiSjeH13lWHktNlQuMf8uJJ3DKk3LihnryI"
+   },
+   {
+    "index": 1,
+    "title": "キタサンブラック産駒の特徴は？芝ダート問わず文句なしのS級種牡馬！東京は鬼！唯一新潟は苦手？ニックスはキングカメハメハ！｜浅次郎",
+    "link": "https://note.com/asajirok845/n/ne6cc6846679b",
+    "snippet": "キタサンブラック産駒: 芝ダート問わず走るS級種牡馬、勝率・連対率・複勝率トップクラス、人気になりやすく回収率はそこそこ。 芝・ダート傾向: 芝は全距離・重馬場も好成績、2000m前後の中距離や短距離も走る、新潟芝のみ苦手。ダートは距離が伸びるほど良く不良馬場も好成績、短距離はやや苦手、新潟ダートは得意。東京は芝ダートとも得...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZYO0LrJTHC46HBLqnVSVmYJfnee6ax3shD_SimR3J1MJ8-5UPHoZqdJQLIpziyk6G-poIWzHqfc1VCFiR1TsReLnuJd1mc4plseX3tn97XTduSzKQQorsqFTHPVcng-P4K7f7LpyepDsuABIK9Ru8az8"
+   },
+   {
+    "index": 2,
+    "title": "キタサンブラック産駒の特徴は？得意条件、好走コースは？狙いは小回り芝短距離！｜浅次郎",
+    "link": "https://note.com/asajirok845/n/nab8429eb8abf",
+    "snippet": "キタサンブラック: S級種牡馬; 種付け料2000万円; 勝率12%超、複勝率30%超、回収率も高い; 芝ダート兼用（ダート活躍馬ウィルソンテソーロなど）; 代表馬イクイノックス、クロワデュノール、カムニャック。 芝適性: 万能型、特に1200～2000mで強い（2100m以上やや落ちる、短距離も良好）; 稍重・重の道悪得意...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXU1Zqwf3EpzGkow4dSFGTjEWSVyXNw4tQ403QVn8ahR2174jfQcaEwTBtylvlFJCKjhnsW2B0gNHOQQFu67ZDHIYRV-vGEyvaY_6ZyR2R57Z8PCzn6jMYdbZSpem_4SNZRRClptSHbTYt9izvbrbcHUs"
+   },
+   {
+    "index": 3,
+    "title": "キタサンブラック産駒の特徴｜得意なコースや距離、重馬場適性や血統分析",
+    "link": "https://navi-keiba.com/sire/kitasanblack",
+    "snippet": "1勝クラス以上でダートを使われているのは主に牡馬ですが、左回りを得意とする産駒が多いのが特徴です。距離は1400mからこなしクラスが上がると1800mが中心になります。牝馬は2勝クラスで頭打ちですが、1勝クラスまででは1600～1800mなら押さえられます。",
+    "source": "重賞ナビ",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://navi-keiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeX5c7MJwpTXCl_kWrdStArzyuivNpwHkwuZqiP0aR09V6MWwGLE5SF1PGVaUcIjBWpjDhWIyRAKBDwD015p0u6RbIrwOGmQO68dNN11MzHqAwXoXnfX_FcXDQl0JKU_aZbqZduuPFrbX-zfi32DCHWjQ"
+   },
+   {
+    "index": 4,
+    "title": "【競馬プロ予想家直伝】キタサンブラック産駒の特徴！データ専門 ...",
+    "link": "https://www.youtube.com/shorts/slgGGI9jpww",
+    "snippet": "キタサンブラック産駒は芝とダートの両方で適性があり、世間のイメージ以上にダート適性が高いと言える。 芝の距離適性は万能型であり、特に距離を気にする必要はない。 ダートは中距離向きであるが、牝馬に関しては短距離が得意である。 芝の馬場適性は万能型で特に不安な点はない。 ダートも万能型であり、こちらも特に不安な点はない。 サンプ...",
+    "source": "YouTube",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCAzQkZoEj0XPI0I_QSzvDbZwdcBIhD7CwVJilKJk96qsemOHCxZmx9VHVRz1xxANd3CM5IS36LFhSLcH3Tfx6djSsMZCf-RBwiCaamqYNZv5IgP_WyJ357LDsUS6Umn1_a38tCpjYzfQjYb4M_8WLgaU"
+   },
+   {
+    "index": 5,
+    "title": "【種牡馬】キタサンブラックの成功パターンは？その１ | ケイバ旅程",
+    "link": "https://keiba-ryotei.com/successpattern-kitasanblack-offspring-1/5967/",
+    "snippet": "キタサンブラック産駒の成功パターン: 1.ヘイローのクロス、2.スペシャル牝系（サドラーズウェルズ、ヌレイエフ）、3.ダンジグ、4.フレンチデピュティ。重賞馬はG1勝ち4頭を含む10頭。 事例: イクイノックス（ヘイロー4×4、ヌレイエフ、ニアリークロス）；スキルヴィング（ヘイロー3×4、ヌレイエフ）；ピコチャンブラック（ヘ...",
+    "source": "ケイバ旅程",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://keiba-ryotei.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpzRHR_Zhp7DE_L9TyRkOZh_tn2zI_HoINEdRsER7ZmZzCzhzR1wPJP8NMTDubx_sOrvLZhPjyvqLLc1iQhxuyTQRbw8Es2mGbm75LuRpbUQIzwp1zRwc0WDo4nt--oRpq2cAnAy08OKGCobc2kuprUVI"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "日本ダービーに滅法強いキタサンブラック産駒 | その他競技",
+   "link": "https://sportsbull.jp/p/2084094/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://sportsbull.jp/p/2084094/&sa=U&ved=2ahUKEwimjZubtsmYAxVGkokEHS5xBYEQFnoECBAQAQ&usg=AOvVaw0XSN_N6ojYbZGYZZAb-Gt6",
+   "displayed_link": "https://sportsbull.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAeElEQVR4AWIgAoyCuwC65RAHQBgIouiesQK_Bo_iCggsHssVSLay90A162pXDS2EIpqaL-ZlACTSSIz5RB4WcMXL9oBBtaA0qDR-2D4BgHpom4B7WOZRI7mK7kckAz-dfG5aYIbhxV3EH-R86Zor7EXCPRfCYTAKADg0ZxvZZg84AAAAAElFTkSuQmCC.png",
+   "date": "2025/06/02",
+   "snippet": "日本ダービーに滅法強いキタサンブラック産駒 日本ダービー制覇のクロワデュノール(撮影：下野雄規). 日本ダービーに滅法強いキタサンブラック産駒.",
+   "about_this_result": {
+    "source": {
+     "description": "日本ダービーに滅法強いキタサンブラック産駒 日本ダービー制覇のクロワデュノール(撮影：下野雄規). 日本ダービーに滅法強いキタサンブラック産駒.",
+     "source_info_link": "https://sportsbull.jp/p/2084094/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAeElEQVR4AWIgAoyCuwC65RAHQBgIouiesQK_Bo_iCggsHssVSLay90A162pXDS2EIpqaL-ZlACTSSIz5RB4WcMXL9oBBtaA0qDR-2D4BgHpom4B7WOZRI7mK7kckAz-dfG5aYIbhxV3EH-R86Zor7EXCPRfCYTAKADg0ZxvZZg84AAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CiBodHRwczovL3Nwb3J0c2J1bGwuanAvcC8yMDg0MDk0LxIEGgIIABq5BBIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCVBAgIEAAYACAAKhMKDOOCreOCv-OCteODsxWhVHBAKhgKDOODluODqeODg-OCrxWhVHBAGgPpu5IqJgoD55SjFZAff0AaBuOCteODsxoK56iuIOeJoemmrBoG6KGA57WxKi4KA-mnkhWQH39AGgbjgZPjgb4aBuOCs-ODnhoK56iuIOeJoemmrBoG6KGA57WxKhUKBueJueW-tBUAAAAAGgbooYDntbEyIGh0dHBzOi8vc3BvcnRzYnVsbC5qcC9wLzIwODQwOTQvOnzml6XmnKzjg4Djg7zjg5Pjg7zjgavmu4Xms5XlvLfjgYQ8Yj7jgq3jgr_jgrXjg7Pjg5bjg6njg4Pjgq_nlKPpp5I8L2I-IHwg44Gd44Gu5LuW56u25oqAIHwg44K544Od44O844OE44OW44OrICjjgrnjg53jg5bjg6spQswB5pel5pys44OA44O844OT44O844Gr5ruF5rOV5by344GE44Kt44K_44K144Oz44OW44Op44OD44Kv55Sj6aeSIOaXpeacrOODgOODvOODk-ODvOWItuimh-OBruOCr-ODreODr-ODh-ODpeODjuODvOODqyjmkq7lvbHvvJrkuIvph47pm4Topo8pLiDml6XmnKzjg4Djg7zjg5Pjg7zjgavmu4Xms5XlvLfjgYTjgq3jgr_jgrXjg7Pjg5bjg6njg4Pjgq_nlKPpp5IuIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CiBodHRwczovL3Nwb3J0c2J1bGwuanAvcC8yMDg0MDk0LxIEGgIIABq5BBIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCVBAgIEAAYACAAKhMKDOOCreOCv-OCteODsxWhVHBAKhgKDOODluODqeODg-OCrxWhVHBAGgPpu5IqJgoD55SjFZAff0AaBuOCteODsxoK56iuIOeJoemmrBoG6KGA57WxKi4KA-mnkhWQH39AGgbjgZPjgb4aBuOCs-ODnhoK56iuIOeJoemmrBoG6KGA57WxKhUKBueJueW-tBUAAAAAGgbooYDntbEyIGh0dHBzOi8vc3BvcnRzYnVsbC5qcC9wLzIwODQwOTQvOnzml6XmnKzjg4Djg7zjg5Pjg7zjgavmu4Xms5XlvLfjgYQ8Yj7jgq3jgr_jgrXjg7Pjg5bjg6njg4Pjgq_nlKPpp5I8L2I-IHwg44Gd44Gu5LuW56u25oqAIHwg44K544Od44O844OE44OW44OrICjjgrnjg53jg5bjg6spQswB5pel5pys44OA44O844OT44O844Gr5ruF5rOV5by344GE44Kt44K_44K144Oz44OW44Op44OD44Kv55Sj6aeSIOaXpeacrOODgOODvOODk-ODvOWItuimh-OBruOCr-ODreODr-ODh-ODpeODjuODvOODqyjmkq7lvbHvvJrkuIvph47pm4Topo8pLiDml6XmnKzjg4Djg7zjg5Pjg7zjgavmu4Xms5XlvLfjgYTjgq3jgr_jgrXjg7Pjg5bjg6njg4Pjgq_nlKPpp5IuIgIQAUgAWABoAA",
+   "source": "スポーツブル"
+  },
+  {
+   "position": 2,
+   "title": "キタサンブラック産駒の青鹿毛は走る？話題の説を徹底検証。",
+   "link": "https://www.youtube.com/watch?v=5ul07SPKizs",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.youtube.com/watch%3Fv%3D5ul07SPKizs&sa=U&ved=2ahUKEwimjZubtsmYAxVGkokEHS5xBYEQtwJ6BAgwEAE&usg=AOvVaw1FL3B_SnAm-J81fe-MwrjS",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9ayuOmHUPpEqcCv71MqVwyD5exqoP_1daiiPiVoY0pG5MUkWxcSOOAA&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+   "duration": "12:07",
+   "snippet": "K.Arakiさん：https://x.com/Plucky_Liege 父と同じ毛色の産駒は走る？： ... 馬の毛色と特徴、全１４種類まとめました！ ホースアカデミア ...",
+   "about_this_result": {
+    "source": {
+     "description": "K.Arakiさん：https://x.com/Plucky_Liege 父と同じ毛色の産駒は走る？： ...",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+    }
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTV1bDA3U1BLaXpzEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTV1bDA3U1BLaXpzEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+   "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQQ6EvHQAxGmWTo7gkoQfzjajC61asqQ7O6ag",
+   "source": "YouTube · オニオンむちお競馬ch"
+  },
+  {
+   "position": 3,
+   "title": "キタサンブラック産駒の距離適性",
+   "link": "https://www.umadb.com/research/sire/s30713/data/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.umadb.com/research/sire/s30713/data/&sa=U&ved=2ahUKEwimjZubtsmYAxVGkokEHS5xBYEQFnoECEIQAQ&usg=AOvVaw0zA-vmHWCOupN9cHDc1jiL",
+   "displayed_link": "https://www.umadb.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAbFBMVEX_jAD_igD_iwD_p1X_mTT_kBX_hQD_gwD_iAD_______z__Pb_69v_vof_rGr_9vH_2r3_xpf_y6D_9u3_hwD_fwD___3_r2j_sXT_rGD_07H_w5H_tHr_q1z_nj__6Nf_mCj_7uT_17j_5s-H2-6ZAAAAt0lEQVR4Ac2PRQKDMBBF0wIR3N25_x07Uvclb_FHHpKIHXI4HAme7np0lu0gR6k0jNwriR6lIVzPD6QOuY9ih61MzIVUoSSynP-S4xD7EF6BskwjyEqTPJTQ140BWBYtZJezxHU_YEqSCmXyInOSI_6i0W8l4ldSfJRmco5vpTtPkK18_0_ZQi7qT1n3d_dcn6Tv0ZrkhovtThKxQskEWpCNiGxKtQ5L6pctkIJRZ3Ih9KXXYoecAMLbEonGT_lTAAAAAElFTkSuQmCC.png",
+   "snippet": "キタサンブラック産駒の分析データ. サマリー · 距離適性 · 成長傾向 · 性別傾向 · BMS相性 · 重賞勝利 · コース適性 · 代表産駒. ※ 各分析系データはプレミアム会員登録で ...",
+   "about_this_result": {
+    "source": {
+     "description": "キタサンブラック産駒の分析データ. サマリー · 距離適性 · 成長傾向 · 性別傾向 · BMS相性 · 重賞勝利 · コース適性 · 代表産駒. ※ 各分析系データはプレミアム会員登録で ...",
+     "source_info_link": "https://www.umadb.com/research/sire/s30713/data/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAbFBMVEX_jAD_igD_iwD_p1X_mTT_kBX_hQD_gwD_iAD_______z__Pb_69v_vof_rGr_9vH_2r3_xpf_y6D_9u3_hwD_fwD___3_r2j_sXT_rGD_07H_w5H_tHr_q1z_nj__6Nf_mCj_7uT_17j_5s-H2-6ZAAAAt0lEQVR4Ac2PRQKDMBBF0wIR3N25_x07Uvclb_FHHpKIHXI4HAme7np0lu0gR6k0jNwriR6lIVzPD6QOuY9ih61MzIVUoSSynP-S4xD7EF6BskwjyEqTPJTQ140BWBYtZJezxHU_YEqSCmXyInOSI_6i0W8l4ldSfJRmco5vpTtPkK18_0_ZQi7qT1n3d_dcn6Tv0ZrkhovtThKxQskEWpCNiGxKtQ5L6pctkIJRZ3Ih9KXXYoecAMLbEonGT_lTAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL3d3dy51bWFkYi5jb20vcmVzZWFyY2gvc2lyZS9zMzA3MTMvZGF0YS8SBBoCCAAa4wQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAvwQICBAAGAAgACoTCgzjgq3jgr_jgrXjg7MVvPFJQCoYCgzjg5bjg6njg4Pjgq8VvPFJQBoD6buSKiYKA-eUoxV4e1NAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IV0AEEPxoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMjBodHRwczovL3d3dy51bWFkYi5jb20vcmVzZWFyY2gvc2lyZS9zMzA3MTMvZGF0YS86RTxiPuOCreOCv-OCteODs-ODluODqeODg-OCr-eUozwvYj7pp5Ljga7ot53pm6LpganmgKcgLSDkuIDlj6PppqzkuLtEQkKdAuOCreOCv-OCteODs-ODluODqeODg-OCr-eUo-mnkuOBruWIhuaekOODh-ODvOOCvy4g44K144Oe44Oq44O8ICZtaWRkb3Q7IOi3nemboumBqeaApyAmbWlkZG90OyDmiJDplbflgr7lkJEgJm1pZGRvdDsg5oCn5Yil5YK-5ZCRICZtaWRkb3Q7IEJNU-ebuOaApyAmbWlkZG90OyDph43os57li53liKkgJm1pZGRvdDsg44Kz44O844K56YGp5oCnICZtaWRkb3Q7IOS7o-ihqOeUo-mnki4g4oC7IOWQhOWIhuaekOezu-ODh-ODvOOCv-OBr-ODl-ODrOODn-OCouODoOS8muWToeeZu-mMsuOBpyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjBodHRwczovL3d3dy51bWFkYi5jb20vcmVzZWFyY2gvc2lyZS9zMzA3MTMvZGF0YS8SBBoCCAAa4wQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAvwQICBAAGAAgACoTCgzjgq3jgr_jgrXjg7MVvPFJQCoYCgzjg5bjg6njg4Pjgq8VvPFJQBoD6buSKiYKA-eUoxV4e1NAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IV0AEEPxoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMjBodHRwczovL3d3dy51bWFkYi5jb20vcmVzZWFyY2gvc2lyZS9zMzA3MTMvZGF0YS86RTxiPuOCreOCv-OCteODs-ODluODqeODg-OCr-eUozwvYj7pp5Ljga7ot53pm6LpganmgKcgLSDkuIDlj6PppqzkuLtEQkKdAuOCreOCv-OCteODs-ODluODqeODg-OCr-eUo-mnkuOBruWIhuaekOODh-ODvOOCvy4g44K144Oe44Oq44O8ICZtaWRkb3Q7IOi3nemboumBqeaApyAmbWlkZG90OyDmiJDplbflgr7lkJEgJm1pZGRvdDsg5oCn5Yil5YK-5ZCRICZtaWRkb3Q7IEJNU-ebuOaApyAmbWlkZG90OyDph43os57li53liKkgJm1pZGRvdDsg44Kz44O844K56YGp5oCnICZtaWRkb3Q7IOS7o-ihqOeUo-mnki4g4oC7IOWQhOWIhuaekOezu-ODh-ODvOOCv-OBr-ODl-ODrOODn-OCouODoOS8muWToeeZu-mMsuOBpyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "一口馬主DB"
+  },
+  {
+   "position": 4,
+   "title": "2021-08-05 ​キタサンブラック産駒のイメージ。",
+   "link": "https://www.hicchu.net/column/edogawa/6607",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.hicchu.net/column/edogawa/6607&sa=U&ved=2ahUKEwimjZubtsmYAxVGkokEHS5xBYEQFnoECEAQAQ&usg=AOvVaw3sSmj27VX1q_tNSwxhECK2",
+   "displayed_link": "https://www.hicchu.net",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAA-VBMVEVjsRxnvBx46RobABhZtRvP__9NnQBuzhwQABg_NTlz2Bxf8P9dvgAAAA0WABdAPDUvMzIZJTkAAABN2P8IABccLzgAHDX_jBH_YgAh7f_E7v-x__8AFSdk0hsAABj_liP_hSKc__-u8P8_zuj_bRc7zhn_diP_ehzzdR8n-v8j3__A6_JIvBr_YCSnlWD_TgCxjlE9wRr_ZB7Cl1bUpFzArG3_WwD___-4m1_fqFxl6j-5o2bgtGho3jj_VRqzpWzqQQBrySlN7jnvbBDnTABj_0GN_z3X32xa2yLE22DY53LyMQDG8XK59nC37GC120W00TTgl2LMe1bjL427AAAAxElEQVR4ASXIRULEQBAF0P-7K57gsMFhg56D-y9wWeE2HmeKyCsvgiTUkFU7VQmvf5Qe6-ZRCKywMV4cJ1a1BhGG7P1JoWkqWCWZB6SqtRqkIn77aFrmDxZVhWfMQqRRlWcbnKeBikM69OgnuQMNRQ0Quk-PALynJzcEJMjt9UmBxqF3dYzA2Pjr_GsQAuGgWWIrwvhjixMg29MXeBSXcYoJGpM4z26HxhjZmKyhsTaRdKC8gDVsQHVexO-QEnANOnPLEv-54FGt2koznAAAAABJRU5ErkJggg.png",
+   "date": "2021/08/05",
+   "snippet": "ネットの世界を中心に「キタサンブラック失敗種牡馬説」が流れている。 ... ストレートで勝ち上がった馬は今のところナシ。 初年度産駒が快調に勝ち星を重ね ...",
+   "about_this_result": {
+    "source": {
+     "description": "ネットの世界を中心に「キタサンブラック失敗種牡馬説」が流れている。 ...",
+     "source_info_link": "https://www.hicchu.net/column/edogawa/6607",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAA-VBMVEVjsRxnvBx46RobABhZtRvP__9NnQBuzhwQABg_NTlz2Bxf8P9dvgAAAA0WABdAPDUvMzIZJTkAAABN2P8IABccLzgAHDX_jBH_YgAh7f_E7v-x__8AFSdk0hsAABj_liP_hSKc__-u8P8_zuj_bRc7zhn_diP_ehzzdR8n-v8j3__A6_JIvBr_YCSnlWD_TgCxjlE9wRr_ZB7Cl1bUpFzArG3_WwD___-4m1_fqFxl6j-5o2bgtGho3jj_VRqzpWzqQQBrySlN7jnvbBDnTABj_0GN_z3X32xa2yLE22DY53LyMQDG8XK59nC37GC120W00TTgl2LMe1bjL427AAAAxElEQVR4ASXIRULEQBAF0P-7K57gsMFhg56D-y9wWeE2HmeKyCsvgiTUkFU7VQmvf5Qe6-ZRCKywMV4cJ1a1BhGG7P1JoWkqWCWZB6SqtRqkIn77aFrmDxZVhWfMQqRRlWcbnKeBikM69OgnuQMNRQ0Quk-PALynJzcEJMjt9UmBxqF3dYzA2Pjr_GsQAuGgWWIrwvhjixMg29MXeBSXcYoJGpM4z26HxhjZmKyhsTaRdKC8gDVsQHVexO-QEnANOnPLEv-54FGt2koznAAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CipodHRwczovL3d3dy5oaWNjaHUubmV0L2NvbHVtbi9lZG9nYXdhLzY2MDcSBBoCCAAauQQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAlQQICBAAGAAgACoTCgzjgq3jgr_jgrXjg7MVVWSTQCoYCgzjg5bjg6njg4Pjgq8VfPSfQBoD6buSKiYKA-eUoxWBJoxAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IV8-maPxoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMipodHRwczovL3d3dy5oaWNjaHUubmV0L2NvbHVtbi9lZG9nYXdhLzY2MDc6XTIwMjEtMDgtMDUg4oCLPGI-44Kt44K_44K144Oz44OW44Op44OD44Kv55SjPC9iPumnkuOBruOCpOODoeODvOOCuOOAgiAtIOertummrOOCueODlOODquODg-ODhELhAeODjeODg-ODiOOBruS4lueVjOOCkuS4reW_g-OBq-OAjOOCreOCv-OCteODs-ODluODqeODg-OCr-WkseaVl-eorueJoemmrOiqrOOAjeOBjOa1geOCjOOBpuOBhOOCi-OAgiAuLi4g44K544OI44Os44O844OI44Gn5Yud44Gh5LiK44GM44Gj44Gf6aas44Gv5LuK44Gu44Go44GT44KN44OK44K344CCIOWIneW5tOW6pueUo-mnkuOBjOW_q-iqv-OBq-WLneOBoeaYn-OCkumHjeOBrSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CipodHRwczovL3d3dy5oaWNjaHUubmV0L2NvbHVtbi9lZG9nYXdhLzY2MDcSBBoCCAAauQQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAlQQICBAAGAAgACoTCgzjgq3jgr_jgrXjg7MVVWSTQCoYCgzjg5bjg6njg4Pjgq8VfPSfQBoD6buSKiYKA-eUoxWBJoxAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IV8-maPxoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMipodHRwczovL3d3dy5oaWNjaHUubmV0L2NvbHVtbi9lZG9nYXdhLzY2MDc6XTIwMjEtMDgtMDUg4oCLPGI-44Kt44K_44K144Oz44OW44Op44OD44Kv55SjPC9iPumnkuOBruOCpOODoeODvOOCuOOAgiAtIOertummrOOCueODlOODquODg-ODhELhAeODjeODg-ODiOOBruS4lueVjOOCkuS4reW_g-OBq-OAjOOCreOCv-OCteODs-ODluODqeODg-OCr-WkseaVl-eorueJoemmrOiqrOOAjeOBjOa1geOCjOOBpuOBhOOCi-OAgiAuLi4g44K544OI44Os44O844OI44Gn5Yud44Gh5LiK44GM44Gj44Gf6aas44Gv5LuK44Gu44Go44GT44KN44OK44K344CCIOWIneW5tOW6pueUo-mnkuOBjOW_q-iqv-OBq-WLneOBoeaYn-OCkumHjeOBrSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "競馬スピリッツ"
+  },
+  {
+   "position": 5,
+   "title": "キタサンブラック3歳世代産駒振り返り 【新馬馬体コラム番外編】｜競馬むさし",
+   "link": "https://note.com/musashi_keiba/n/n46c5bb7ee067",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://note.com/musashi_keiba/n/n46c5bb7ee067&sa=U&ved=2ahUKEwimjZubtsmYAxVGkokEHS5xBYEQFnoECD8QAQ&usg=AOvVaw0IeiLmHVY1L8AH13F2Jumr",
+   "displayed_link": "1 年前",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm80Z2lPU14H-ROYy2Z24bzfGFFl5GJo7gZ82xVFbUUl6j_lzIZPVrFvc&usqp=CAE&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+   "snippet": "去年も新馬戦までの時期に各種牡馬の特徴を書いてきましたが、今年は実際に近々で活躍した種牡馬についてまとめていこうと思います。 ※ ...",
+   "about_this_result": {
+    "source": {
+     "description": "去年も新馬戦までの時期に各種牡馬の特徴を書いてきましたが、今年は実際に近々で活躍した種牡馬についてまとめていこうと思います。 ※ ...",
+     "source_info_link": "https://note.com/musashi_keiba/n/n46c5bb7ee067",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Ci5odHRwczovL25vdGUuY29tL211c2FzaGlfa2VpYmEvbi9uNDZjNWJiN2VlMDY3EgQaAggAGssEEgAaAggBIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJApQQICBAAGAAgACoTCgzjgq3jgr_jgrXjg7MVM_qnQCoYCgzjg5bjg6njg4Pjgq8VM_qnQBoD6buSKiYKA-eUoxUz-qdAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IVQAuYQBoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQV66tsPhoG6KGA57WxMi5odHRwczovL25vdGUuY29tL211c2FzaGlfa2VpYmEvbi9uNDZjNWJiN2VlMDY3OoIBPGI-44Kt44K_44K144Oz44OW44Op44OD44KvPC9iPu-8k-ats-S4luS7ozxiPueUo-mnkjwvYj7mjK_jgorov5Tjgoog44CQ5paw6aas6aas5L2T44Kz44Op44Og55Wq5aSW57eo44CR772c56u26aas44KA44GV44GXIC0gbm90ZULHAeWOu-W5tOOCguaWsOmmrOaIpuOBvuOBp-OBruaZguacn-OBq-WQhOeorueJoemmrOOBrueJueW-tOOCkuabuOOBhOOBpuOBjeOBvuOBl-OBn-OBjOOAgeS7iuW5tOOBr-Wun-mam-OBq-i_keOAheOBp-a0u-i6jeOBl-OBn-eorueJoemmrOOBq-OBpOOBhOOBpuOBvuOBqOOCgeOBpuOBhOOBk-OBhuOBqOaAneOBhOOBvuOBmeOAgiDigLsmbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Ci5odHRwczovL25vdGUuY29tL211c2FzaGlfa2VpYmEvbi9uNDZjNWJiN2VlMDY3EgQaAggAGssEEgAaAggBIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJApQQICBAAGAAgACoTCgzjgq3jgr_jgrXjg7MVM_qnQCoYCgzjg5bjg6njg4Pjgq8VM_qnQBoD6buSKiYKA-eUoxUz-qdAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IVQAuYQBoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQV66tsPhoG6KGA57WxMi5odHRwczovL25vdGUuY29tL211c2FzaGlfa2VpYmEvbi9uNDZjNWJiN2VlMDY3OoIBPGI-44Kt44K_44K144Oz44OW44Op44OD44KvPC9iPu-8k-ats-S4luS7ozxiPueUo-mnkjwvYj7mjK_jgorov5Tjgoog44CQ5paw6aas6aas5L2T44Kz44Op44Og55Wq5aSW57eo44CR772c56u26aas44KA44GV44GXIC0gbm90ZULHAeWOu-W5tOOCguaWsOmmrOaIpuOBvuOBp-OBruaZguacn-OBq-WQhOeorueJoemmrOOBrueJueW-tOOCkuabuOOBhOOBpuOBjeOBvuOBl-OBn-OBjOOAgeS7iuW5tOOBr-Wun-mam-OBq-i_keOAheOBp-a0u-i6jeOBl-OBn-eorueJoemmrOOBq-OBpOOBhOOBpuOBvuOBqOOCgeOBpuOBhOOBk-OBhuOBqOaAneOBhOOBvuOBmeOAgiDigLsmbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "note · 競馬むさし"
+  },
+  {
+   "position": 6,
+   "title": "キタサンブラック産駒の快進撃について・・・ | カニコロの下剋上、1口馬主 と ...",
+   "link": "https://ameblo.jp/22grwa156jr/entry-12725507302.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://ameblo.jp/22grwa156jr/entry-12725507302.html&sa=U&ved=2ahUKEwimjZubtsmYAxVGkokEHS5xBYEQFnoECEQQAQ&usg=AOvVaw3H0ZLC9U3htQsKbj-X3qpx",
+   "displayed_link": "https://ameblo.jp",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZMURcNI_fUQRk6ay1_zDZildFM_u5aRuIsvYvtwbHns2S7hxhbHtn2Z0&usqp=CAE&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____2-vb8_v0tjDw2kEQpizkhiDNFllHl7-YOhCYYhiwAgyJgommFtYuvzrODtYlPm1rS49QAfQmWv5uoyaygxaXd6d7z8_NhYWFtbW2gnqBVVVXAwMCoqKiQkJBYWFjR0dFNTU2RkZGkpKTJyck3Nzfu7u62trZDQ0MnJyd4eHhnZ2cAAADj4-OZmZkdHR3V1dWXZ2HuAAAA_0lEQVR4AayRRwKEIAwAgzGR0Pv_n7qWm-a4Q2fowD8wG5xsRpW4b6fbUZXEh7UHky6RRIj0mY7whJzmrA98ErxVZHTpyPlILiqSJIH3kIQU6QtArQDFK1LQQIxgSBSJJP5E1LswcgSIZ_F1yT29jC59LtLI4b26o_a-TB978ueUM9tHhw-TpRThCQq1seQo3KoizZhzrTnH67d_pYnFFcQwEEPnpQgzM9v9V7e5LJ0zKOljQq-PYfgfciEpUKUNKIKpdeB1-MCIE8-uhGqaoE10I-X4QDtGz5ngakacHS8R1xdWSDZLnsbcavm-01j1A889KZ37TwEQJmBxwaN6ATSlEoZVdW9kAAAAAElFTkSuQmCC.png",
+   "date": "2022/02/11",
+   "snippet": "新馬勝ちをしてるのも凄いです。 （ 上記馬は、追加募集馬なので、通常募集馬でのデビューした馬は、. すべて勝ち上がっている ...",
+   "about_this_result": {
+    "source": {
+     "description": "新馬勝ちをしてるのも凄いです。 （ 上記馬は、追加募集馬なので、通常募集馬でのデビューした馬は、. すべて勝ち上がっている ...",
+     "source_info_link": "https://ameblo.jp/22grwa156jr/entry-12725507302.html",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____2-vb8_v0tjDw2kEQpizkhiDNFllHl7-YOhCYYhiwAgyJgommFtYuvzrODtYlPm1rS49QAfQmWv5uoyaygxaXd6d7z8_NhYWFtbW2gnqBVVVXAwMCoqKiQkJBYWFjR0dFNTU2RkZGkpKTJyck3Nzfu7u62trZDQ0MnJyd4eHhnZ2cAAADj4-OZmZkdHR3V1dWXZ2HuAAAA_0lEQVR4AayRRwKEIAwAgzGR0Pv_n7qWm-a4Q2fowD8wG5xsRpW4b6fbUZXEh7UHky6RRIj0mY7whJzmrA98ErxVZHTpyPlILiqSJIH3kIQU6QtArQDFK1LQQIxgSBSJJP5E1LswcgSIZ_F1yT29jC59LtLI4b26o_a-TB978ueUM9tHhw-TpRThCQq1seQo3KoizZhzrTnH67d_pYnFFcQwEEPnpQgzM9v9V7e5LJ0zKOljQq-PYfgfciEpUKUNKIKpdeB1-MCIE8-uhGqaoE10I-X4QDtGz5ngakacHS8R1xdWSDZLnsbcavm-01j1A889KZ37TwEQJmBxwaN6ATSlEoZVdW9kAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL2FtZWJsby5qcC8yMmdyd2ExNTZqci9lbnRyeS0xMjcyNTUwNzMwMi5odG1sEgQaAggAGsQEEgAaAggBIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAngQICBAAGAAgACoTCgzjgq3jgr_jgrXjg7MVuT2oQCoYCgzjg5bjg6njg4Pjgq8VnKi8QBoD6buSKiYKA-eUoxWaiKVAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IVJBkIQBoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMjRodHRwczovL2FtZWJsby5qcC8yMmdyd2ExNTZqci9lbnRyeS0xMjcyNTUwNzMwMi5odG1sOoQBPGI-44Kt44K_44K144Oz44OW44Op44OD44Kv55SjPC9iPumnkuOBruW_q-mAsuaSg-OBq-OBpOOBhOOBpuODu-ODu-ODuyB8IOOCq-ODi-OCs-ODreOBruS4i-WJi-S4iuOAge-8keWPo-mmrOS4uyDjgagg5qCq44Gu44OW44Ot44KwQrgB5paw6aas5Yud44Gh44KS44GX44Gm44KL44Gu44KC5YeE44GE44Gn44GZ44CCIO-8iCDkuIroqJjppqzjga_jgIHov73liqDli5_pm4bppqzjgarjga7jgafjgIHpgJrluLjli5_pm4bppqzjgafjga7jg4fjg5Pjg6Xjg7zjgZfjgZ_ppqzjga_jgIEuIOOBmeOBueOBpuWLneOBoeS4iuOBjOOBo-OBpuOBhOOCiyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjRodHRwczovL2FtZWJsby5qcC8yMmdyd2ExNTZqci9lbnRyeS0xMjcyNTUwNzMwMi5odG1sEgQaAggAGsQEEgAaAggBIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAngQICBAAGAAgACoTCgzjgq3jgr_jgrXjg7MVuT2oQCoYCgzjg5bjg6njg4Pjgq8VnKi8QBoD6buSKiYKA-eUoxWaiKVAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IVJBkIQBoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMjRodHRwczovL2FtZWJsby5qcC8yMmdyd2ExNTZqci9lbnRyeS0xMjcyNTUwNzMwMi5odG1sOoQBPGI-44Kt44K_44K144Oz44OW44Op44OD44Kv55SjPC9iPumnkuOBruW_q-mAsuaSg-OBq-OBpOOBhOOBpuODu-ODu-ODuyB8IOOCq-ODi-OCs-ODreOBruS4i-WJi-S4iuOAge-8keWPo-mmrOS4uyDjgagg5qCq44Gu44OW44Ot44KwQrgB5paw6aas5Yud44Gh44KS44GX44Gm44KL44Gu44KC5YeE44GE44Gn44GZ44CCIO-8iCDkuIroqJjppqzjga_jgIHov73liqDli5_pm4bppqzjgarjga7jgafjgIHpgJrluLjli5_pm4bppqzjgafjga7jg4fjg5Pjg6Xjg7zjgZfjgZ_ppqzjga_jgIEuIOOBmeOBueOBpuWLneOBoeS4iuOBjOOBo-OBpuOBhOOCiyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "アメーバブログ"
+  },
+  {
+   "position": 7,
+   "title": "キタサンブラック産駒の血統分析｜距離延長で買い！成長型スタミナ血統",
+   "link": "https://www.keibajima.jp/north/bloodline/kitasan-black",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibajima.jp/north/bloodline/kitasan-black&sa=U&ved=2ahUKEwimjZubtsmYAxVGkokEHS5xBYEQFnoECEYQAQ&usg=AOvVaw3xqPIPhBliMPfJrMcrd0-t",
+   "displayed_link": "https://www.keibajima.jp",
+   "favicon": "https://serpapi.com/searches/6b1ae95d94c42b451e8875da/images/XA9MH4qCG7kMQ9r9RpQUklMgrfp2k7ttBxIZwyt9230.png",
+   "snippet": "「キタサンブラック産駒は\"伸び続ける血統\"。中長距離で持続戦になれば、評価を最大にするのが合理的です。」 日本独自進化系（日本馬場最適化）. イスラボニータ ...",
+   "about_this_result": {
+    "source": {
+     "description": "「キタサンブラック産駒は\"伸び続ける血統\"。中長距離で持続戦になれば、評価を最大にするのが合理的です。」 日本独自進化系（日本馬場最適化）. イスラボニータ ...",
+     "source_info_link": "https://www.keibajima.jp/north/bloodline/kitasan-black",
+     "icon": "https://serpapi.com/searches/6b1ae95d94c42b451e8875da/images/XA9MH4qCG7kMQ9r9RpQUkvISWDmTiEliZD7dkrbMBlywPlnCCxDstztVtFdYSWqR.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3d3dy5rZWliYWppbWEuanAvbm9ydGgvYmxvb2RsaW5lL2tpdGFzYW4tYmxhY2sSBBoCCAAa8AQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAzAQICBAAGAAgACoTCgzjgq3jgr_jgrXjg7MVSMa0QCoYCgzjg5bjg6njg4Pjgq8VEnG8QBoD6buSKiYKA-eUoxXwwopAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IV4GSqPxoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMjZodHRwczovL3d3dy5rZWliYWppbWEuanAvbm9ydGgvYmxvb2RsaW5lL2tpdGFzYW4tYmxhY2s6djxiPuOCreOCv-OCteODs-ODluODqeODg-OCr-eUozwvYj7pp5Ljga7ooYDntbHliIbmnpDvvZzot53pm6Llu7bplbfjgafosrfjgYTvvIHmiJDplbflnovjgrnjgr_jg5_jg4rooYDntbEgLSDnq7bppqzls7ZC8wHjgIzjgq3jgr_jgrXjg7Pjg5bjg6njg4Pjgq_nlKPpp5Ljga8mcXVvdDvkvLjjgbPntprjgZHjgovooYDntbEmcXVvdDvjgILkuK3plbfot53pm6LjgafmjIHntprmiKbjgavjgarjgozjgbDjgIHoqZXkvqHjgpLmnIDlpKfjgavjgZnjgovjga7jgYzlkIjnkIbnmoTjgafjgZnjgILjgI0g5pel5pys54us6Ieq6YCy5YyW57O777yI5pel5pys6aas5aC05pyA6YGp5YyW77yJLiDjgqTjgrnjg6njg5zjg4vjg7zjgr8mbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjZodHRwczovL3d3dy5rZWliYWppbWEuanAvbm9ydGgvYmxvb2RsaW5lL2tpdGFzYW4tYmxhY2sSBBoCCAAa8AQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAzAQICBAAGAAgACoTCgzjgq3jgr_jgrXjg7MVSMa0QCoYCgzjg5bjg6njg4Pjgq8VEnG8QBoD6buSKiYKA-eUoxXwwopAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IV4GSqPxoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMjZodHRwczovL3d3dy5rZWliYWppbWEuanAvbm9ydGgvYmxvb2RsaW5lL2tpdGFzYW4tYmxhY2s6djxiPuOCreOCv-OCteODs-ODluODqeODg-OCr-eUozwvYj7pp5Ljga7ooYDntbHliIbmnpDvvZzot53pm6Llu7bplbfjgafosrfjgYTvvIHmiJDplbflnovjgrnjgr_jg5_jg4rooYDntbEgLSDnq7bppqzls7ZC8wHjgIzjgq3jgr_jgrXjg7Pjg5bjg6njg4Pjgq_nlKPpp5Ljga8mcXVvdDvkvLjjgbPntprjgZHjgovooYDntbEmcXVvdDvjgILkuK3plbfot53pm6LjgafmjIHntprmiKbjgavjgarjgozjgbDjgIHoqZXkvqHjgpLmnIDlpKfjgavjgZnjgovjga7jgYzlkIjnkIbnmoTjgafjgZnjgILjgI0g5pel5pys54us6Ieq6YCy5YyW57O777yI5pel5pys6aas5aC05pyA6YGp5YyW77yJLiDjgqTjgrnjg6njg5zjg4vjg7zjgr8mbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "競馬島"
+  },
+  {
+   "position": 8,
+   "title": "「キタサンブラック産駒」の検索結果 - Yahoo!ニュース",
+   "link": "https://news.yahoo.co.jp/search?p=%E3%82%AD%E3%82%BF%E3%82%B5%E3%83%B3%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E7%94%A3%E9%A7%92",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://news.yahoo.co.jp/search%3Fp%3D%25E3%2582%25AD%25E3%2582%25BF%25E3%2582%25B5%25E3%2583%25B3%25E3%2583%2596%25E3%2583%25A9%25E3%2583%2583%25E3%2582%25AF%25E7%2594%25A3%25E9%25A7%2592&sa=U&ved=2ahUKEwimjZubtsmYAxVGkokEHS5xBYEQFnoECGQQAQ&usg=AOvVaw2aAVXivWwjzo-spPWSpANh",
+   "displayed_link": "https://news.yahoo.co.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAeFBMVEX____o6Ojh4eHi4eH39_fs6ue3xtwAddEZe9LJ0-B_l7gAPJFCb6a_v7-1tbXZ2dkzg9OHnLsATJdReKq3t7eqqqrT09MAVZodbLUAUpc8ic83htElcrZztLZusLcMXJwAU56enp7Dw8Ovr6-QpL8tZKFoh7Hx8fGiwlUzAAAAkUlEQVR4AdXR1QGAIBRAUXnY3d25_4R2KwNwfw8NQ10I8C0AwMDe8N0NOV4QzwRJVlRO040TRfNMlCzb4VzPf2AQkjEIotCMk18M5qI0y_9wtSLLsvyNiC8XnG3RN2JubXsETn5h5Xu1Xmtu3fjeH_ozarVOxv-ZM_laXWu16zdc2_V3hEeYQ6CdyAzf5n-hrQmLIhTA27nJfwAAAABJRU5ErkJggg.png",
+   "snippet": "キズナ産駒ほどの信頼度はないものの、キタサンブラック産駒は84走と ... キタサンブラック産駒の本馬はサンデーサイレンスの3×3が特徴的で、距離適性は中長距離寄…",
+   "about_this_result": {
+    "source": {
+     "description": "キズナ産駒ほどの信頼度はないものの、キタサンブラック産駒は84走と ...",
+     "source_info_link": "https://news.yahoo.co.jp/search?p=%E3%82%AD%E3%82%BF%E3%82%B5%E3%83%B3%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E7%94%A3%E9%A7%92",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAeFBMVEX____o6Ojh4eHi4eH39_fs6ue3xtwAddEZe9LJ0-B_l7gAPJFCb6a_v7-1tbXZ2dkzg9OHnLsATJdReKq3t7eqqqrT09MAVZodbLUAUpc8ic83htElcrZztLZusLcMXJwAU56enp7Dw8Ovr6-QpL8tZKFoh7Hx8fGiwlUzAAAAkUlEQVR4AdXR1QGAIBRAUXnY3d25_4R2KwNwfw8NQ10I8C0AwMDe8N0NOV4QzwRJVlRO040TRfNMlCzb4VzPf2AQkjEIotCMk18M5qI0y_9wtSLLsvyNiC8XnG3RN2JubXsETn5h5Xu1Xmtu3fjeH_ozarVOxv-ZM_laXWu16zdc2_V3hEeYQ6CdyAzf5n-hrQmLIhTA27nJfwAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CnxodHRwczovL25ld3MueWFob28uY28uanAvc2VhcmNoP3A9JUUzJTgyJUFEJUUzJTgyJUJGJUUzJTgyJUI1JUUzJTgzJUIzJUUzJTgzJTk2JUUzJTgzJUE5JUUzJTgzJTgzJUUzJTgyJUFGJUU3JTk0JUEzJUU5JUE3JTkyEgQaAggAGv8EEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQNsECAgQABgAIAAqEwoM44Kt44K_44K144OzFdzQpEAqGAoM44OW44Op44OD44KvFWz9pUAaA-m7kiomCgPnlKMVOaCmQBoG44K144OzGgrnqK4g54mh6aasGgbooYDntbEqLgoD6aeSFfCMnEAaBuOBk-OBvhoG44Kz44OeGgrnqK4g54mh6aasGgbooYDntbEqFQoG54m55b60FcjtcT0aBuihgOe1sTJ8aHR0cHM6Ly9uZXdzLnlhaG9vLmNvLmpwL3NlYXJjaD9wPSVFMyU4MiVBRCVFMyU4MiVCRiVFMyU4MiVCNSVFMyU4MyVCMyVFMyU4MyU5NiVFMyU4MyVBOSVFMyU4MyU4MyVFMyU4MiVBRiVFNyU5NCVBMyVFOSVBNyU5MjpP44CMPGI-44Kt44K_44K144Oz44OW44Op44OD44Kv55Sj6aeSPC9iPuOAjeOBruaknOe0oue1kOaenCAtIFlhaG9vIeODi-ODpeODvOOCuULjAeOCreOCuuODiueUo-mnkuOBu-OBqeOBruS_oemgvOW6puOBr-OBquOBhOOCguOBruOBruOAgeOCreOCv-OCteODs-ODluODqeODg-OCr-eUo-mnkuOBrzg06LWw44GoIC4uLiDjgq3jgr_jgrXjg7Pjg5bjg6njg4Pjgq_nlKPpp5Ljga7mnKzppqzjga_jgrXjg7Pjg4fjg7zjgrXjgqTjg6zjg7Pjgrnjga4zw5cz44GM54m55b6055qE44Gn44CB6Led6Zui6YGp5oCn44Gv5Lit6ZW36Led6Zui5a-E4oCmIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CnxodHRwczovL25ld3MueWFob28uY28uanAvc2VhcmNoP3A9JUUzJTgyJUFEJUUzJTgyJUJGJUUzJTgyJUI1JUUzJTgzJUIzJUUzJTgzJTk2JUUzJTgzJUE5JUUzJTgzJTgzJUUzJTgyJUFGJUU3JTk0JUEzJUU5JUE3JTkyEgQaAggAGv8EEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQNsECAgQABgAIAAqEwoM44Kt44K_44K144OzFdzQpEAqGAoM44OW44Op44OD44KvFWz9pUAaA-m7kiomCgPnlKMVOaCmQBoG44K144OzGgrnqK4g54mh6aasGgbooYDntbEqLgoD6aeSFfCMnEAaBuOBk-OBvhoG44Kz44OeGgrnqK4g54mh6aasGgbooYDntbEqFQoG54m55b60FcjtcT0aBuihgOe1sTJ8aHR0cHM6Ly9uZXdzLnlhaG9vLmNvLmpwL3NlYXJjaD9wPSVFMyU4MiVBRCVFMyU4MiVCRiVFMyU4MiVCNSVFMyU4MyVCMyVFMyU4MyU5NiVFMyU4MyVBOSVFMyU4MyU4MyVFMyU4MiVBRiVFNyU5NCVBMyVFOSVBNyU5MjpP44CMPGI-44Kt44K_44K144Oz44OW44Op44OD44Kv55Sj6aeSPC9iPuOAjeOBruaknOe0oue1kOaenCAtIFlhaG9vIeODi-ODpeODvOOCuULjAeOCreOCuuODiueUo-mnkuOBu-OBqeOBruS_oemgvOW6puOBr-OBquOBhOOCguOBruOBruOAgeOCreOCv-OCteODs-ODluODqeODg-OCr-eUo-mnkuOBrzg06LWw44GoIC4uLiDjgq3jgr_jgrXjg7Pjg5bjg6njg4Pjgq_nlKPpp5Ljga7mnKzppqzjga_jgrXjg7Pjg4fjg7zjgrXjgqTjg6zjg7Pjgrnjga4zw5cz44GM54m55b6055qE44Gn44CB6Led6Zui6YGp5oCn44Gv5Lit6ZW36Led6Zui5a-E4oCmIgIQAUgAWABoAA",
+   "source": "Yahoo!ニュース"
+  },
+  {
+   "position": 9,
+   "title": "キタサンブラック系の血統と代表産駒｜イクイノックス・ソールオリエンス",
+   "link": "https://specialized-nurse.hatenablog.com/entry/kitasan-black",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://specialized-nurse.hatenablog.com/entry/kitasan-black&sa=U&ved=2ahUKEwimjZubtsmYAxVGkokEHS5xBYEQFnoECEEQAQ&usg=AOvVaw25of2EewSIOiQy23dDAmXl",
+   "displayed_link": "https://specialized-nurse.hatenablog.com",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVYyfZtnxxtTQdy02alXcXffH05YN3TcgBJQxNgrSetBcpo6zB0KqiVQ4&usqp=CAE&s",
+   "favicon": "https://serpapi.com/searches/6b1ae95d94c42b451e8875da/images/XA9MH4qCG7kMQ9r9RpQUknPpJBt0RRfPgDJCwtskplQ.jpg",
+   "date": "2025/08/07",
+   "snippet": "キタサンブラックの代表産駒は？ イクイノックス、ソールオリエンス、クロワデュノールなどが代表例です。活躍した時代や距離、レース内容を比較すると、 ...",
+   "about_this_result": {
+    "source": {
+     "description": "キタサンブラックの代表産駒は？ イクイノックス、ソールオリエンス、クロワデュノールなどが代表例です。活躍した時代や距離、レース内容を比較すると、 ...",
+     "source_info_link": "https://specialized-nurse.hatenablog.com/entry/kitasan-black",
+     "icon": "https://serpapi.com/searches/6b1ae95d94c42b451e8875da/images/XA9MH4qCG7kMQ9r9RpQUkhFdRz48AeQQxBkNXG-Nbx8w2SCVjY9LgNoVP4k-4iSv.jpg"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjxodHRwczovL3NwZWNpYWxpemVkLW51cnNlLmhhdGVuYWJsb2cuY29tL2VudHJ5L2tpdGFzYW4tYmxhY2sSBBoCCAAa4gQSABoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC8BAgIEAAYACAAKhMKDOOCreOCv-OCteODsxUC_9xAKhgKDOODluODqeODg-OCrxVYauVAGgPpu5IqJgoD55SjFac1uEAaBuOCteODsxoK56iuIOeJoemmrBoG6KGA57WxKi4KA-mnkhXsGKpAGgbjgZPjgb4aBuOCs-ODnhoK56iuIOeJoemmrBoG6KGA57WxKhUKBueJueW-tBV4e9I_GgbooYDntbEyPGh0dHBzOi8vc3BlY2lhbGl6ZWQtbnVyc2UuaGF0ZW5hYmxvZy5jb20vZW50cnkva2l0YXNhbi1ibGFjazp0PGI-44Kt44K_44K144Oz44OW44Op44OD44KvPC9iPuezu-OBruihgOe1seOBqOS7o-ihqDxiPueUo-mnkjwvYj7vvZzjgqTjgq_jgqTjg47jg4Pjgq_jgrnjg7vjgr3jg7zjg6vjgqrjg6rjgqjjg7PjgrlC3wHjgq3jgr_jgrXjg7Pjg5bjg6njg4Pjgq_jga7ku6PooajnlKPpp5Ljga_vvJ8g44Kk44Kv44Kk44OO44OD44Kv44K544CB44K944O844Or44Kq44Oq44Ko44Oz44K544CB44Kv44Ot44Ov44OH44Ol44OO44O844Or44Gq44Gp44GM5Luj6KGo5L6L44Gn44GZ44CC5rS76LqN44GX44Gf5pmC5Luj44KE6Led6Zui44CB44Os44O844K55YaF5a6544KS5q-U6LyD44GZ44KL44Go44CBJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjxodHRwczovL3NwZWNpYWxpemVkLW51cnNlLmhhdGVuYWJsb2cuY29tL2VudHJ5L2tpdGFzYW4tYmxhY2sSBBoCCAAa4gQSABoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC8BAgIEAAYACAAKhMKDOOCreOCv-OCteODsxUC_9xAKhgKDOODluODqeODg-OCrxVYauVAGgPpu5IqJgoD55SjFac1uEAaBuOCteODsxoK56iuIOeJoemmrBoG6KGA57WxKi4KA-mnkhXsGKpAGgbjgZPjgb4aBuOCs-ODnhoK56iuIOeJoemmrBoG6KGA57WxKhUKBueJueW-tBV4e9I_GgbooYDntbEyPGh0dHBzOi8vc3BlY2lhbGl6ZWQtbnVyc2UuaGF0ZW5hYmxvZy5jb20vZW50cnkva2l0YXNhbi1ibGFjazp0PGI-44Kt44K_44K144Oz44OW44Op44OD44KvPC9iPuezu-OBruihgOe1seOBqOS7o-ihqDxiPueUo-mnkjwvYj7vvZzjgqTjgq_jgqTjg47jg4Pjgq_jgrnjg7vjgr3jg7zjg6vjgqrjg6rjgqjjg7PjgrlC3wHjgq3jgr_jgrXjg7Pjg5bjg6njg4Pjgq_jga7ku6PooajnlKPpp5Ljga_vvJ8g44Kk44Kv44Kk44OO44OD44Kv44K544CB44K944O844Or44Kq44Oq44Ko44Oz44K544CB44Kv44Ot44Ov44OH44Ol44OO44O844Or44Gq44Gp44GM5Luj6KGo5L6L44Gn44GZ44CC5rS76LqN44GX44Gf5pmC5Luj44KE6Led6Zui44CB44Os44O844K55YaF5a6544KS5q-U6LyD44GZ44KL44Go44CBJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "はてなブログ"
+  }
+ ],
+ "related_questions": [
+  {
+   "question": "サンデーサイレンスは何がすごいのですか?",
+   "type": "ai_overview",
+   "page_token": "HU0XhnicHdBLjpswAIBh9Ro9wCwTDElaRYoqkfAYpnGF40dsqRoZm8RgB2hgAumyZ-mqh-kB5gZzi466_qVv8f_67arGvn64mWHo-vV8Po7j7Ny2Z1fOVDuru7ns742aK-lcIZVdrz6twJeT2kQvUbj98RjmBEXcacdr1_EL3MHGQMHQvqTwKoGYGDNWUcSE5X7ZGMJ_6l5hUeWeGymNTRF0KWVZK1LIJcue0C7ui1oH8jJJ4j8uscvuxRYIuVML4iFQOLfFiR45tcuSgegr1sHedzLH2VXXdiqpq4qETjTxRtoImbMOYBD7uhbp4aKNIMu9thHArGPE6yfRuCeWZjd25Hed8gXeZfG7FURGcM0Gw7GQxdFMxPem_AAATMPjgcAwqbLwEC1GhHWCjuFK088Drt47AYkGIvjG7FjW0MoYIpKg4OGkbpvg4f_NzfPpMqy7a3v-o66lHEr9LIe_9uPb93_rwYqA",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=HU0XhnicHdBLjpswAIBh9Ro9wCwTDElaRYoqkfAYpnGF40dsqRoZm8RgB2hgAumyZ-mqh-kB5gZzi466_qVv8f_67arGvn64mWHo-vV8Po7j7Ny2Z1fOVDuru7ns742aK-lcIZVdrz6twJeT2kQvUbj98RjmBEXcacdr1_EL3MHGQMHQvqTwKoGYGDNWUcSE5X7ZGMJ_6l5hUeWeGymNTRF0KWVZK1LIJcue0C7ui1oH8jJJ4j8uscvuxRYIuVML4iFQOLfFiR45tcuSgegr1sHedzLH2VXXdiqpq4qETjTxRtoImbMOYBD7uhbp4aKNIMu9thHArGPE6yfRuCeWZjd25Hed8gXeZfG7FURGcM0Gw7GQxdFMxPem_AAATMPjgcAwqbLwEC1GhHWCjuFK088Drt47AYkGIvjG7FjW0MoYIpKg4OGkbpvg4f_NzfPpMqy7a3v-o66lHEr9LIe_9uPb93_rwYqA",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaExTMVFaekZuU3pBNVREUnZRVkZWYkZkek1VSnVTSFJIUmtGUGEwc3phVjlmT1ZSeFFrcGlSME5uUzFvemVTMHlWMlpOVWtNek1FWlpNVzVmUkRsdk5HdHRMVVJOUkdOUE5XNDFUVTFYVkRsNlNGQnBjelJHYkVaSGR4SVdXSFZyWVdFMldtMTRjVk50TVVFdGRUUndWMGxEUVJvaVFVaE9NRVUzU0ZoZlJXcEVia1JaVVd4cGRtVlNlbkpNUjA1c1MzWmZTVmxhZHciLCJmY3YiOiIzIiwiZWkiOm51bGwsInFjIjoiQ2lqamdxM2pncl9qZ3JYamc3TWc0NE9XNDRPcDQ0T0Q0NEt2SU9lVW95RHBwNUlnNTRtNTViNjBFQWg5bGpyTVBnIiwicXVlc3Rpb24iOiLjgrXjg7Pjg4fjg7zjgrXjgqTjg6zjg7Pjgrnjga/kvZXjgYzjgZnjgZTjgYTjga7jgafjgZnjgYs/IiwibGsiOiJjNVBTZmR5MDlYSHo1c2ZON1ktYjk0RFlUVXNlTjY4QmlUVHRWSGl5ZDZyQzQ4WWVJSjc1dUhISzQ4WVdBQSIsImJzIjoiYy1QSzViSjYzTFQxY2ZQbXg4M3RqNXYzZ05oTlN4NDNyd0dKTk8xODNMai15ZDZwanh0N0hqZk9mTnc0NVhGanktUEdkWThibDRPNTNmWkctbEs2ZUhRckFQVXFBRFVyd0hWelJYTHBQVzVhLTdocFAwemJ0TWZOS3g4M056OXVXZy0wNjhXcURVRHpuNjZkZ0dTRnVwUXFzZzRGWkMwS1FBMUF3OWNwQUxWdy1YSnBQRzd1QTd0aUc5am9OakI3NS1QbWp1ZWJkMFBNZmJwMk5kQWFleU5GS1hsY2FoVWd5cmdLdUp4eHUzVGR5OGFWejlZdWZyRjk3c3ZaaTRBbVBtNWNDUTZZX3NkTm5lQkFnanRmVTBvZGpfUEItaFVnaGdrd0FnQSIsImlkIjoiZmNfWHVrYWE2Wm14cVNtMUEtdTRwV0lDQV81In0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaExTMVFaekZuU3pBNVREUnZRVkZWYkZkek1VSnVTSFJIUmtGUGEwc3phVjlmT1ZSeFFrcGlSME5uUzFvemVTMHlWMlpOVWtNek1FWlpNVzVmUkRsdk5HdHRMVVJOUkdOUE5XNDFUVTFYVkRsNlNGQnBjelJHYkVaSGR4SVdXSFZyWVdFMldtMTRjVk50TVVFdGRUUndWMGxEUVJvaVFVaE9NRVUzU0ZoZlJXcEVia1JaVVd4cGRtVlNlbkpNUjA1c1MzWmZTVmxhZHciLCJmY3YiOiIzIiwiZWkiOm51bGwsInFjIjoiQ2lqamdxM2pncl9qZ3JYamc3TWc0NE9XNDRPcDQ0T0Q0NEt2SU9lVW95RHBwNUlnNTRtNTViNjBFQWg5bGpyTVBnIiwicXVlc3Rpb24iOiLjgrXjg7Pjg4fjg7zjgrXjgqTjg6zjg7Pjgrnjga%2FkvZXjgYzjgZnjgZTjgYTjga7jgafjgZnjgYs%2FIiwibGsiOiJjNVBTZmR5MDlYSHo1c2ZON1ktYjk0RFlUVXNlTjY4QmlUVHRWSGl5ZDZyQzQ4WWVJSjc1dUhISzQ4WVdBQSIsImJzIjoiYy1QSzViSjYzTFQxY2ZQbXg4M3RqNXYzZ05oTlN4NDNyd0dKTk8xODNMai15ZDZwanh0N0hqZk9mTnc0NVhGanktUEdkWThibDRPNTNmWkctbEs2ZUhRckFQVXFBRFVyd0hWelJYTHBQVzVhLTdocFAwemJ0TWZOS3g4M056OXVXZy0wNjhXcURVRHpuNjZkZ0dTRnVwUXFzZzRGWkMwS1FBMUF3OWNwQUxWdy1YSnBQRzd1QTd0aUc5am9OakI3NS1QbWp1ZWJkMFBNZmJwMk5kQWFleU5GS1hsY2FoVWd5cmdLdUp4eHUzVGR5OGFWejlZdWZyRjk3c3ZaaTRBbVBtNWNDUTZZX3NkTm5lQkFnanRmVTBvZGpfUEItaFVnaGdrd0FnQSIsImlkIjoiZmNfWHVrYWE2Wm14cVNtMUEtdTRwV0lDQV81In0%3D"
+  },
+  {
+   "question": "キタサンブラックは誰の子ですか?",
+   "type": "ai_overview",
+   "page_token": "y3B-43icHdBRbpswAABQ7Ro7QD8T4xC2RYomsZoQNqiwjQ1IU2VsAsEOsNYtTj93ln31MDtAb7BbbNoJnvR-_jLnUb-9e-6tnR936_WyLKtumjrTruS0Gua1eLyOci2FMY2Qehd8CLzPJ7lHTyj88uMY5gVGlVGG824jLj0UAF-o7jHmCDbFJ5-AyBG9vFBT-XcshfK286WJYsJqlLNZiCgK0yHdpuW0LQGyFZx8jEzAoHT4kNCW1S85kFcZKcKR5-RtFmRxeOBxfW1j7dHCLVgnvojnhV0yVMF0Q7mzYogmNRpCORMKuKAYE9IUnf3GspwX2R0D5msNomOj8ZnEamBmcjXClvGPCy-TEfV1pbjtK1qLpuxdAYHLief9s0tSZOHhnIQE-Qum6sBNlFZlvknHI8i4AkLXkeDMw3ArMu1DOoTjzUk-7zc3_zf396eL3c0PU_cqH1phW3Uv7G_9_s_3v8FgiO4",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=y3B-43icHdBRbpswAABQ7Ro7QD8T4xC2RYomsZoQNqiwjQ1IU2VsAsEOsNYtTj93ln31MDtAb7BbbNoJnvR-_jLnUb-9e-6tnR936_WyLKtumjrTruS0Gua1eLyOci2FMY2Qehd8CLzPJ7lHTyj88uMY5gVGlVGG824jLj0UAF-o7jHmCDbFJ5-AyBG9vFBT-XcshfK286WJYsJqlLNZiCgK0yHdpuW0LQGyFZx8jEzAoHT4kNCW1S85kFcZKcKR5-RtFmRxeOBxfW1j7dHCLVgnvojnhV0yVMF0Q7mzYogmNRpCORMKuKAYE9IUnf3GspwX2R0D5msNomOj8ZnEamBmcjXClvGPCy-TEfV1pbjtK1qLpuxdAYHLief9s0tSZOHhnIQE-Qum6sBNlFZlvknHI8i4AkLXkeDMw3ArMu1DOoTjzUk-7zc3_zf396eL3c0PU_cqH1phW3Uv7G_9_s_3v8FgiO4",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaExTMVFaekZuU3pBNVREUnZRVkZWYkZkek1VSnVTSFJIUmtGUGEwc3phVjlmT1ZSeFFrcGlSME5uUzFvemVTMHlWMlpOVWtNek1FWlpNVzVmUkRsdk5HdHRMVVJOUkdOUE5XNDFUVTFYVkRsNlNGQnBjelJHYkVaSGR4SVdXSFZyWVdFMldtMTRjVk50TVVFdGRUUndWMGxEUVJvaVFVaE9NRVUzU0ZoZlJXcEVia1JaVVd4cGRtVlNlbkpNUjA1c1MzWmZTVmxhZHciLCJmY3YiOiIzIiwiZWkiOm51bGwsInFjIjoiQ2lqamdxM2pncl9qZ3JYamc3TWc0NE9XNDRPcDQ0T0Q0NEt2SU9lVW95RHBwNUlnNTRtNTViNjBFQWg5bGpyTVBnIiwicXVlc3Rpb24iOiLjgq3jgr/jgrXjg7Pjg5bjg6njg4Pjgq/jga/oqrDjga7lrZDjgafjgZnjgYs/IiwibGsiOiJHaVhqZ3EzamdyX2pnclhqZzdNZzQ0T1c0NE9wNDRPRDQ0S3ZJT2lxc0NEamdhNGc1YTJRIiwiYnMiOiJjLVBLNWJKNjNMVDFjZlBteDgzdGo1djNnTmhOU3g0M3J3R0pOTzE4M0xqLXlkNnBqeHQ3SGpmT2ZOdzQ1WEZqeS1QR2RZOGJsNE81M2ZaRy1sSzZlSFFyQVBVcUFEVXJ3SFZ6UlhMcFBXNWEtN2hwUDB6YnRNZk5LeDgzTno5dVdnLTA2OFdxRFVEem42NmRnR1NGdXBRcXNnNEZaQzBLUUExQXc5Y3BBTFZ3LVhKcFBHN3VBN3RpRzlqb05qQjc1LVBtanVlYmQwUE1mYnAyTmRBYWV5TkZLWGxjYWhVZ3lyZ0t1Snh4dTNUZHk4YVZ6OVl1ZnJGOTdzdlppNEFtUG01Y0NRNllfc2RObmVCQWdqdGZVMG9kal9QQi1oVWdoZ2t3QWdBIiwiaWQiOiJmY19YdWthYTZabXhxU20xQS11NHBXSUNBXzUifQ==",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaExTMVFaekZuU3pBNVREUnZRVkZWYkZkek1VSnVTSFJIUmtGUGEwc3phVjlmT1ZSeFFrcGlSME5uUzFvemVTMHlWMlpOVWtNek1FWlpNVzVmUkRsdk5HdHRMVVJOUkdOUE5XNDFUVTFYVkRsNlNGQnBjelJHYkVaSGR4SVdXSFZyWVdFMldtMTRjVk50TVVFdGRUUndWMGxEUVJvaVFVaE9NRVUzU0ZoZlJXcEVia1JaVVd4cGRtVlNlbkpNUjA1c1MzWmZTVmxhZHciLCJmY3YiOiIzIiwiZWkiOm51bGwsInFjIjoiQ2lqamdxM2pncl9qZ3JYamc3TWc0NE9XNDRPcDQ0T0Q0NEt2SU9lVW95RHBwNUlnNTRtNTViNjBFQWg5bGpyTVBnIiwicXVlc3Rpb24iOiLjgq3jgr%2FjgrXjg7Pjg5bjg6njg4Pjgq%2Fjga%2FoqrDjga7lrZDjgafjgZnjgYs%2FIiwibGsiOiJHaVhqZ3EzamdyX2pnclhqZzdNZzQ0T1c0NE9wNDRPRDQ0S3ZJT2lxc0NEamdhNGc1YTJRIiwiYnMiOiJjLVBLNWJKNjNMVDFjZlBteDgzdGo1djNnTmhOU3g0M3J3R0pOTzE4M0xqLXlkNnBqeHQ3SGpmT2ZOdzQ1WEZqeS1QR2RZOGJsNE81M2ZaRy1sSzZlSFFyQVBVcUFEVXJ3SFZ6UlhMcFBXNWEtN2hwUDB6YnRNZk5LeDgzTno5dVdnLTA2OFdxRFVEem42NmRnR1NGdXBRcXNnNEZaQzBLUUExQXc5Y3BBTFZ3LVhKcFBHN3VBN3RpRzlqb05qQjc1LVBtanVlYmQwUE1mYnAyTmRBYWV5TkZLWGxjYWhVZ3lyZ0t1Snh4dTNUZHk4YVZ6OVl1ZnJGOTdzdlppNEFtUG01Y0NRNllfc2RObmVCQWdqdGZVMG9kal9QQi1oVWdoZ2t3QWdBIiwiaWQiOiJmY19YdWthYTZabXhxU20xQS11NHBXSUNBXzUifQ%3D%3D"
+  },
+  {
+   "question": "ノーザンテースト系の子孫は?",
+   "type": "ai_overview",
+   "page_token": "w1apB3icHdDfjdMwAIBxsQYD3GObP7RwlSokUzu9qDayU9tJJHRy7LS52ElzrWnSPjILTwzDAGzAFpxY4JN-34-f7qW3f95dG--Hy2o-H8dxdjydjq6e6dOsHebqcuv1XCvnKqXtavlxGX4-6DX8DsGX1ydAOYOFM072xa2WY7yTTIiIjLQbWNankIimJVskaOwinDQhjtNLGQwUBwtoBOBqY77iTi8yO406ehxEmyoWgjPvRYoR2NC7DkgoCiEcki0BVdz0qrN3KQ3EIXEVnJamJ1fR0ptOiGfJI-eJicwmRTxHWAlSUotAxklR8E9hHix2uHWSI0CVFKLelhmDA2R5euZSvGKIPOGIwaYsjPRNsS9VlTcTj4KJZmFItiB_a4HkJQUZ_DCyvXkqER2r_hjzwPo3w9JYZEW0sPtuivdRuhP3Mn446Os6fvh_c_186PxqOJ-Ov_S5Vr42z8r_tu__fvsHgamIYA",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=w1apB3icHdDfjdMwAIBxsQYD3GObP7RwlSokUzu9qDayU9tJJHRy7LS52ElzrWnSPjILTwzDAGzAFpxY4JN-34-f7qW3f95dG--Hy2o-H8dxdjydjq6e6dOsHebqcuv1XCvnKqXtavlxGX4-6DX8DsGX1ydAOYOFM072xa2WY7yTTIiIjLQbWNankIimJVskaOwinDQhjtNLGQwUBwtoBOBqY77iTi8yO406ehxEmyoWgjPvRYoR2NC7DkgoCiEcki0BVdz0qrN3KQ3EIXEVnJamJ1fR0ptOiGfJI-eJicwmRTxHWAlSUotAxklR8E9hHix2uHWSI0CVFKLelhmDA2R5euZSvGKIPOGIwaYsjPRNsS9VlTcTj4KJZmFItiB_a4HkJQUZ_DCyvXkqER2r_hjzwPo3w9JYZEW0sPtuivdRuhP3Mn446Os6fvh_c_186PxqOJ-Ov_S5Vr42z8r_tu__fvsHgamIYA",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaExTMVFaekZuU3pBNVREUnZRVkZWYkZkek1VSnVTSFJIUmtGUGEwc3phVjlmT1ZSeFFrcGlSME5uUzFvemVTMHlWMlpOVWtNek1FWlpNVzVmUkRsdk5HdHRMVVJOUkdOUE5XNDFUVTFYVkRsNlNGQnBjelJHYkVaSGR4SVdXSFZyWVdFMldtMTRjVk50TVVFdGRUUndWMGxEUVJvaVFVaE9NRVUzU0ZoZlJXcEVia1JaVVd4cGRtVlNlbkpNUjA1c1MzWmZTVmxhZHciLCJmY3YiOiIzIiwiZWkiOm51bGwsInFjIjoiQ2lqamdxM2pncl9qZ3JYamc3TWc0NE9XNDRPcDQ0T0Q0NEt2SU9lVW95RHBwNUlnNTRtNTViNjBFQWg5bGpyTVBnIiwicXVlc3Rpb24iOiLjg47jg7zjgrbjg7Pjg4bjg7zjgrnjg4jns7vjga7lrZDlravjga8/IiwibGsiOiJHaF9qZzQ3amc3empncmJqZzdQamc0YmpnN3pqZ3Juamc0Z2c1YTJRNWEyciIsImJzIjoiYy1QSzViSjYzTFQxY2ZQbXg4M3RqNXYzZ05oTlN4NDNyd0dKTk8xODNMai15ZDZwanh0N0hqZk9mTnc0NVhGanktUEdkWThibDRPNTNmWkctbEs2ZUhRckFQVXFBRFVyd0hWelJYTHBQVzVhLTdocFAwemJ0TWZOS3g4M056OXVXZy0wNjhXcURVRHpuNjZkZ0dTRnVwUXFzZzRGWkMwS1FBMUF3OWNwQUxWdy1YSnBQRzd1QTd0aUc5am9OakI3NS1QbWp1ZWJkMFBNZmJwMk5kQWFleU5GS1hsY2FoVWd5cmdLdUp4eHUzVGR5OGFWejlZdWZyRjk3c3ZaaTRBbVBtNWNDUTZZX3NkTm5lQkFnanRmVTBvZGpfUEItaFVnaGdrd0FnQSIsImlkIjoiZmNfWHVrYWE2Wm14cVNtMUEtdTRwV0lDQV81In0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaExTMVFaekZuU3pBNVREUnZRVkZWYkZkek1VSnVTSFJIUmtGUGEwc3phVjlmT1ZSeFFrcGlSME5uUzFvemVTMHlWMlpOVWtNek1FWlpNVzVmUkRsdk5HdHRMVVJOUkdOUE5XNDFUVTFYVkRsNlNGQnBjelJHYkVaSGR4SVdXSFZyWVdFMldtMTRjVk50TVVFdGRUUndWMGxEUVJvaVFVaE9NRVUzU0ZoZlJXcEVia1JaVVd4cGRtVlNlbkpNUjA1c1MzWmZTVmxhZHciLCJmY3YiOiIzIiwiZWkiOm51bGwsInFjIjoiQ2lqamdxM2pncl9qZ3JYamc3TWc0NE9XNDRPcDQ0T0Q0NEt2SU9lVW95RHBwNUlnNTRtNTViNjBFQWg5bGpyTVBnIiwicXVlc3Rpb24iOiLjg47jg7zjgrbjg7Pjg4bjg7zjgrnjg4jns7vjga7lrZDlravjga8%2FIiwibGsiOiJHaF9qZzQ3amc3empncmJqZzdQamc0YmpnN3pqZ3Juamc0Z2c1YTJRNWEyciIsImJzIjoiYy1QSzViSjYzTFQxY2ZQbXg4M3RqNXYzZ05oTlN4NDNyd0dKTk8xODNMai15ZDZwanh0N0hqZk9mTnc0NVhGanktUEdkWThibDRPNTNmWkctbEs2ZUhRckFQVXFBRFVyd0hWelJYTHBQVzVhLTdocFAwemJ0TWZOS3g4M056OXVXZy0wNjhXcURVRHpuNjZkZ0dTRnVwUXFzZzRGWkMwS1FBMUF3OWNwQUxWdy1YSnBQRzd1QTd0aUc5am9OakI3NS1QbWp1ZWJkMFBNZmJwMk5kQWFleU5GS1hsY2FoVWd5cmdLdUp4eHUzVGR5OGFWejlZdWZyRjk3c3ZaaTRBbVBtNWNDUTZZX3NkTm5lQkFnanRmVTBvZGpfUEItaFVnaGdrd0FnQSIsImlkIjoiZmNfWHVrYWE2Wm14cVNtMUEtdTRwV0lDQV81In0%3D"
+  },
+  {
+   "question": "キタサンブラックの適正距離はどのくらいですか?",
+   "type": "ai_overview",
+   "page_token": "i8XaonicHdBdbpswAABg7Ro7QB8TTJpuiRRNotghLFgN-AcsTZWxSVzsAGso0Dz2LHvaYXqA3mC32LQjfN_bL_fU2I9Pg-n77rKez8dxnJ3a9uSqmWpndTeXl9dGzZV0rpTKru--3IFvR7WBLzC4_7kLDjSFhdOO19iWuU6SrQEYsKhYtF7Cl37ihGWUUQw7wEgBVB2Yg7fMGAvu2TaGAqjXKo9tcY1vGepaDNxQQjfxMB0SJlDJQULoyit8RDDtJG6MEOEOSNrtq8bkOGJeEhmnuXlQBF-EFQ8E9oT4XxecxjUJ2b70dY5rfCUWnPd8XGYNnphFoXKri2wQqUKNqLcKKwqGiiSjsMsAGlFo3puCCFnmZqK-Nx0yAHAU5BnFwfYpDjJ4O6ZE70o40ZSg7_yM_tl3V-lQndY6IkxT5buXtEHBzVENm8XN_83N4_Hcr7vn9vRbPVeyr_Sj7N_t5z8__gIrI4jI",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=i8XaonicHdBdbpswAABg7Ro7QB8TTJpuiRRNotghLFgN-AcsTZWxSVzsAGso0Dz2LHvaYXqA3mC32LQjfN_bL_fU2I9Pg-n77rKez8dxnJ3a9uSqmWpndTeXl9dGzZV0rpTKru--3IFvR7WBLzC4_7kLDjSFhdOO19iWuU6SrQEYsKhYtF7Cl37ihGWUUQw7wEgBVB2Yg7fMGAvu2TaGAqjXKo9tcY1vGepaDNxQQjfxMB0SJlDJQULoyit8RDDtJG6MEOEOSNrtq8bkOGJeEhmnuXlQBF-EFQ8E9oT4XxecxjUJ2b70dY5rfCUWnPd8XGYNnphFoXKri2wQqUKNqLcKKwqGiiSjsMsAGlFo3puCCFnmZqK-Nx0yAHAU5BnFwfYpDjJ4O6ZE70o40ZSg7_yM_tl3V-lQndY6IkxT5buXtEHBzVENm8XN_83N4_Hcr7vn9vRbPVeyr_Sj7N_t5z8__gIrI4jI",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaExTMVFaekZuU3pBNVREUnZRVkZWYkZkek1VSnVTSFJIUmtGUGEwc3phVjlmT1ZSeFFrcGlSME5uUzFvemVTMHlWMlpOVWtNek1FWlpNVzVmUkRsdk5HdHRMVVJOUkdOUE5XNDFUVTFYVkRsNlNGQnBjelJHYkVaSGR4SVdXSFZyWVdFMldtMTRjVk50TVVFdGRUUndWMGxEUVJvaVFVaE9NRVUzU0ZoZlJXcEVia1JaVVd4cGRtVlNlbkpNUjA1c1MzWmZTVmxhZHciLCJmY3YiOiIzIiwiZWkiOm51bGwsInFjIjoiQ2lqamdxM2pncl9qZ3JYamc3TWc0NE9XNDRPcDQ0T0Q0NEt2SU9lVW95RHBwNUlnNTRtNTViNjBFQWg5bGpyTVBnIiwicXVlc3Rpb24iOiLjgq3jgr/jgrXjg7Pjg5bjg6njg4Pjgq/jga7pganmraPot53pm6Ljga/jganjga7jgY/jgonjgYTjgafjgZnjgYs/IiwibGsiOiJHaWZqZ3EzamdyX2pnclhqZzdNZzQ0T1c0NE9wNDRPRDQ0S3ZJT2kzbmVtYm9pRHBnYW5tcmFNIiwiYnMiOiJjLVBLNWJKNjNMVDFjZlBteDgzdGo1djNnTmhOU3g0M3J3R0pOTzE4M0xqLXlkNnBqeHQ3SGpmT2ZOdzQ1WEZqeS1QR2RZOGJsNE81M2ZaRy1sSzZlSFFyQVBVcUFEVXJ3SFZ6UlhMcFBXNWEtN2hwUDB6YnRNZk5LeDgzTno5dVdnLTA2OFdxRFVEem42NmRnR1NGdXBRcXNnNEZaQzBLUUExQXc5Y3BBTFZ3LVhKcFBHN3VBN3RpRzlqb05qQjc1LVBtanVlYmQwUE1mYnAyTmRBYWV5TkZLWGxjYWhVZ3lyZ0t1Snh4dTNUZHk4YVZ6OVl1ZnJGOTdzdlppNEFtUG01Y0NRNllfc2RObmVCQWdqdGZVMG9kal9QQi1oVWdoZ2t3QWdBIiwiaWQiOiJmY19YdWthYTZabXhxU20xQS11NHBXSUNBXzUifQ==",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFBQkNtSkJSRVJpVjJWaExTMVFaekZuU3pBNVREUnZRVkZWYkZkek1VSnVTSFJIUmtGUGEwc3phVjlmT1ZSeFFrcGlSME5uUzFvemVTMHlWMlpOVWtNek1FWlpNVzVmUkRsdk5HdHRMVVJOUkdOUE5XNDFUVTFYVkRsNlNGQnBjelJHYkVaSGR4SVdXSFZyWVdFMldtMTRjVk50TVVFdGRUUndWMGxEUVJvaVFVaE9NRVUzU0ZoZlJXcEVia1JaVVd4cGRtVlNlbkpNUjA1c1MzWmZTVmxhZHciLCJmY3YiOiIzIiwiZWkiOm51bGwsInFjIjoiQ2lqamdxM2pncl9qZ3JYamc3TWc0NE9XNDRPcDQ0T0Q0NEt2SU9lVW95RHBwNUlnNTRtNTViNjBFQWg5bGpyTVBnIiwicXVlc3Rpb24iOiLjgq3jgr%2FjgrXjg7Pjg5bjg6njg4Pjgq%2Fjga7pganmraPot53pm6Ljga%2Fjganjga7jgY%2FjgonjgYTjgafjgZnjgYs%2FIiwibGsiOiJHaWZqZ3EzamdyX2pnclhqZzdNZzQ0T1c0NE9wNDRPRDQ0S3ZJT2kzbmVtYm9pRHBnYW5tcmFNIiwiYnMiOiJjLVBLNWJKNjNMVDFjZlBteDgzdGo1djNnTmhOU3g0M3J3R0pOTzE4M0xqLXlkNnBqeHQ3SGpmT2ZOdzQ1WEZqeS1QR2RZOGJsNE81M2ZaRy1sSzZlSFFyQVBVcUFEVXJ3SFZ6UlhMcFBXNWEtN2hwUDB6YnRNZk5LeDgzTno5dVdnLTA2OFdxRFVEem42NmRnR1NGdXBRcXNnNEZaQzBLUUExQXc5Y3BBTFZ3LVhKcFBHN3VBN3RpRzlqb05qQjc1LVBtanVlYmQwUE1mYnAyTmRBYWV5TkZLWGxjYWhVZ3lyZ0t1Snh4dTNUZHk4YVZ6OVl1ZnJGOTdzdlppNEFtUG01Y0NRNllfc2RObmVCQWdqdGZVMG9kal9QQi1oVWdoZ2t3QWdBIiwiaWQiOiJmY19YdWthYTZabXhxU20xQS11NHBXSUNBXzUifQ%3D%3D"
+  }
+ ]
+}

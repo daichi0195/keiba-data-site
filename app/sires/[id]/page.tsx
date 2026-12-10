@@ -9,7 +9,7 @@ import { MIN_RACES_FOR_TRENDS, hasEnoughRaces, THIN_PAGE_ROBOTS } from '@/lib/da
 import { jaDateToIso, periodFromDataPeriod, buildWebPageJsonLd } from '@/lib/dataDate';
 import { buildSireSummaryBlocks } from '@/lib/sireSummaryBlocks';
 import { sireDescription } from '@/lib/metaDescriptions';
-import { bestBand, buildSireLead, formatTitles, buildSireBandAnswer, buildSireGrowthAnswer, buildProgenyAnswer, buildSireFemaleAnswer, buildDistanceChangeAnswer, buildCropAnswer, cropTotals, sireLineText, gradedTotals, thisYearOf, type NotableHorse, type SireProfile, type GrowthRate, type GrowthTrend, type GenderTrend, type CropStat } from '@/lib/entityExtras';
+import { bestBand, buildSireLead, formatTitles, buildSireBandAnswer, buildSireGrowthAnswer, buildProgenyAnswer, buildSireFemaleAnswer, buildDistanceChangeAnswer, buildCropAnswer, buildDamSireAnswer, buildSireConditionAnswer, sireConditionTrend, cropTotals, sireLineText, gradedTotals, thisYearOf, type NotableHorse, type SireProfile, type GrowthRate, type GrowthTrend, type GenderTrend, type CropStat } from '@/lib/entityExtras';
 import {
   About, Ad, BestNote, Cnt, CourseAcc, DefLink, EntityRoot, Faq, GTag, H, Head, Highlights, Hero, Hno, HorseList, InfoTable, MaybeLink, Meters,
   PageNav, Pn, Sec, SfTag, Stats, Subs, Summary, ThinNote, Titles, gateRows as toGateRows, sfKey,
@@ -416,63 +416,11 @@ export default async function SirePage({
   const runningStyleTrendPosition = sire.characteristics?.running_style_trend_position ?? 3;
   const distanceTrendPosition = sire.characteristics?.distance_trend_position ?? 3;
 
-  // 芝馬場状態別傾向を計算（良 vs 稍重・重・不良の複勝率差から判定）
-  const turfGoodConditions = sire.track_condition_stats.filter(s =>
-    s.surface === '芝' && s.condition === 'good'
-  );
-  const turfBadConditions = sire.track_condition_stats.filter(s =>
-    s.surface === '芝' && (s.condition === 'yielding' || s.condition === 'soft' || s.condition === 'heavy')
-  );
-
-  let turfConditionTrendPosition = 3; // デフォルトは互角
-  if (turfGoodConditions.length > 0 && turfBadConditions.length > 0) {
-    // 加重平均で複勝率を計算（出走数で重み付け）
-    const goodTotalRaces = turfGoodConditions.reduce((sum, s) => sum + s.races, 0);
-    const goodWeightedPlaceRate = turfGoodConditions.reduce((sum, s) =>
-      sum + (s.place_rate * s.races), 0
-    ) / goodTotalRaces;
-
-    const badTotalRaces = turfBadConditions.reduce((sum, s) => sum + s.races, 0);
-    const badWeightedPlaceRate = turfBadConditions.reduce((sum, s) =>
-      sum + (s.place_rate * s.races), 0
-    ) / badTotalRaces;
-
-    const diff = goodWeightedPlaceRate - badWeightedPlaceRate;
-    if (diff >= 5) turfConditionTrendPosition = 1; // 良馬場が得意
-    else if (diff >= 2) turfConditionTrendPosition = 2; // やや良馬場が得意
-    else if (diff <= -5) turfConditionTrendPosition = 5; // 重馬場が得意
-    else if (diff <= -2) turfConditionTrendPosition = 4; // やや重馬場が得意
-    else turfConditionTrendPosition = 3; // 互角
-  }
-
-  // ダート馬場状態別傾向を計算（良 vs 稍重・重・不良の複勝率差から判定）
-  const dirtGoodConditions = sire.track_condition_stats.filter(s =>
-    s.surface === 'ダート' && s.condition === 'good'
-  );
-  const dirtBadConditions = sire.track_condition_stats.filter(s =>
-    s.surface === 'ダート' && (s.condition === 'yielding' || s.condition === 'soft' || s.condition === 'heavy')
-  );
-
-  let dirtConditionTrendPosition = 3; // デフォルトは互角
-  if (dirtGoodConditions.length > 0 && dirtBadConditions.length > 0) {
-    // 加重平均で複勝率を計算（出走数で重み付け）
-    const goodTotalRaces = dirtGoodConditions.reduce((sum, s) => sum + s.races, 0);
-    const goodWeightedPlaceRate = dirtGoodConditions.reduce((sum, s) =>
-      sum + (s.place_rate * s.races), 0
-    ) / goodTotalRaces;
-
-    const badTotalRaces = dirtBadConditions.reduce((sum, s) => sum + s.races, 0);
-    const badWeightedPlaceRate = dirtBadConditions.reduce((sum, s) =>
-      sum + (s.place_rate * s.races), 0
-    ) / badTotalRaces;
-
-    const diff = goodWeightedPlaceRate - badWeightedPlaceRate;
-    if (diff >= 5) dirtConditionTrendPosition = 1; // 良馬場が得意
-    else if (diff >= 2) dirtConditionTrendPosition = 2; // やや良馬場が得意
-    else if (diff <= -5) dirtConditionTrendPosition = 5; // 重馬場が得意
-    else if (diff <= -2) dirtConditionTrendPosition = 4; // やや重馬場が得意
-    else dirtConditionTrendPosition = 3; // 互角
-  }
+  // 馬場傾向（芝・ダート別）。特徴・データ概要・Q&A で同じ判定を使う（lib/entityExtras.ts sireConditionTrend）
+  const turfConditionTrend = sireConditionTrend(sire.track_condition_stats as any, '芝');
+  const dirtConditionTrend = sireConditionTrend(sire.track_condition_stats as any, 'ダート');
+  const turfConditionTrendPosition = turfConditionTrend?.pos ?? 3;
+  const dirtConditionTrendPosition = dirtConditionTrend?.pos ?? 3;
 
   // 馬場状態別データをテーブル形式に変換（全ての馬場状態を表示）
   const trackConditionSurfaces = ['芝', 'ダート', '障害'];
@@ -875,13 +823,16 @@ export default async function SirePage({
     if (!sireTurfStat && !sireDirtStat) return '対象となるデータが存在しません。';
     if (!sireTurfStat) return `ダートの成績のみあります。ダートの複勝率は**${sireDirtStat!.place_rate.toFixed(1)}%**です。`;
     if (!sireDirtStat) return `芝の成績のみあります。芝の複勝率は**${sireTurfStat.place_rate.toFixed(1)}%**です。`;
-    const diff = sireTurfStat.place_rate - sireDirtStat.place_rate;
     const detail = `芝の複勝率は**${sireTurfStat.place_rate.toFixed(1)}%**、ダートは**${sireDirtStat.place_rate.toFixed(1)}%**です。`;
-    if (diff >= 5) return `芝の方が得意な傾向があります。\n${detail}`;
-    if (diff >= 3) return `やや芝の方が得意な傾向があります。\n${detail}`;
-    if (diff <= -5) return `ダートの方が得意な傾向があります。\n${detail}`;
-    if (diff <= -3) return `ややダートの方が得意な傾向があります。\n${detail}`;
-    return `芝とダートで差はありません。\n${detail}`;
+    // 結論は「特徴」の判定（characteristics の位置。複勝率の差が5ポイント以上＝得意、2ポイント以上＝やや得意）に揃える
+    const conclusion = [
+      '芝の方が得意な傾向があります。',
+      'やや芝の方が得意な傾向があります。',
+      '芝とダートで差はありません。',
+      'ややダートの方が得意な傾向があります。',
+      'ダートの方が得意な傾向があります。',
+    ][Math.min(5, Math.max(1, Math.round(surfaceTrendPosition) || 3)) - 1];
+    return `${conclusion}\n${detail}`;
   })();
 
   // 得意な距離は？
@@ -890,51 +841,20 @@ export default async function SirePage({
   const sireDistanceFaqAnswer = (() => {
     const groups = mergedDistanceStats as any[];
     if (groups.length === 0) return '対象となるデータが存在しません。';
-    const best = [...groups].sort((a, b) => b.place_rate - a.place_rate)[0];
-    const other = groups.find(g => g.category !== best.category);
-    const diff = other ? best.place_rate - other.place_rate : 0;
     const detail = groups.map(g => `${sireDistanceCategoryFullName(g.category)}の複勝率は**${g.place_rate.toFixed(1)}%**`).join('、');
-    const conclusion = diff >= 5
-      ? `${sireDistanceCategoryFullName(best.category)}が得意な傾向があります。`
-      : diff >= 3
-      ? `やや${sireDistanceCategoryFullName(best.category)}が得意な傾向があります。`
-      : '距離帯で差はありません。';
-    return [conclusion, `${detail}です。`].join('\n');
+    // 結論は「特徴」の判定（5ポイント以上＝得意、2ポイント以上＝やや得意）に揃える。片方の距離帯しか無いときは結論を出さない
+    const conclusion = groups.length < 2 ? '' : [
+      '短距離〜マイルが得意な傾向があります。',
+      'やや短距離〜マイルが得意な傾向があります。',
+      '距離帯で差はありません。',
+      'やや中距離〜長距離が得意な傾向があります。',
+      '中距離〜長距離が得意な傾向があります。',
+    ][Math.min(5, Math.max(1, Math.round(distanceTrendPosition) || 3)) - 1];
+    return [conclusion, `${detail}です。`].filter(Boolean).join('\n');
   })();
 
   // 馬場適性（芝・ダート両方）
-  const sireTrackConditionFaqAnswer = (() => {
-    const turfGood = (mergedTurfConditionStats as any[]).find(s => s.condition_label === '良');
-    const turfBad = (mergedTurfConditionStats as any[]).find(s => s.condition_label === '稍〜不');
-    const dirtGood = (mergedDirtConditionStats as any[]).find(s => s.condition_label === '良');
-    const dirtBad = (mergedDirtConditionStats as any[]).find(s => s.condition_label === '稍〜不');
-
-    const conditionText = (good: any, bad: any, surface: string) => {
-      if (!good && !bad) return null;
-      const detail = [
-        good ? `良馬場の複勝率は**${good.place_rate.toFixed(1)}%**` : '',
-        bad ? `稍〜不良馬場は**${bad.place_rate.toFixed(1)}%**` : '',
-      ].filter(Boolean).join('、');
-      if (!good || !bad) return `${surface}：${detail}です。`;
-      const diff = good.place_rate - bad.place_rate;
-      const trend = diff >= 5 ? `**${surface}は良馬場の方が得意な傾向があります。**`
-        : diff >= 3 ? `**${surface}はやや良馬場の方が得意な傾向があります。**`
-        : diff <= -5 ? `**${surface}は道悪の方が得意な傾向があります。**`
-        : diff <= -3 ? `**${surface}はやや道悪の方が得意な傾向があります。**`
-        : `**${surface}は馬場状態による差はありません。**`;
-      const rainNote = diff <= -5 ? `雨が降った馬場では有利になる傾向があります。`
-        : diff <= -3 ? `雨が降った馬場ではやや有利になる傾向があります。`
-        : diff >= 5 ? `雨が降った馬場では割引が必要です。`
-        : diff >= 3 ? `雨が降った馬場ではやや割引が必要です。`
-        : '';
-      return [trend, `${detail}です。`, rainNote].filter(Boolean).join('\n');
-    };
-
-    const turfText = conditionText(turfGood, turfBad, '芝');
-    const dirtText = conditionText(dirtGood, dirtBad, 'ダート');
-    if (!turfText && !dirtText) return '対象となるデータが存在しません。';
-    return [turfText, dirtText].filter(Boolean).join('\n\n');
-  })();
+  const sireTrackConditionFaqAnswer = buildSireConditionAnswer(turfConditionTrend, dirtConditionTrend);
 
   // 検索意図に合わせた追加項目（gcs/v2/generate_extras.py）：基本情報・代表産駒・芝ダート別の距離帯・馬齢別
   const sireProfile: SireProfile | null = (sire as any).profile ?? null;
@@ -955,6 +875,7 @@ export default async function SirePage({
   const sireChangeAnswer = buildDistanceChangeAnswer(sire.name, distanceChange);
   const sireCropAnswer = buildCropAnswer(sire.name, crops);
   const sireProgenyAnswer = buildProgenyAnswer(sire.name, notableProgeny);
+  const sireDamSireAnswer = buildDamSireAnswer(sire.name, sire.dam_sire_stats as any, sire.total_stats?.place_rate);
   const turfBandRows: ConditionRow[] = (distanceSurface.turf ?? []).map((r: any) => ({ ...r, label: r.category }));
   const dirtBandRows: ConditionRow[] = (distanceSurface.dirt ?? []).map((r: any) => ({ ...r, label: r.category }));
   const hasBandRows = turfBandRows.length > 0 || dirtBandRows.length > 0;
@@ -974,6 +895,7 @@ export default async function SirePage({
       ...(sireFemaleAnswer ? [{ question: `${sire.name}産駒の牝馬の特徴は？`, answer: sireFemaleAnswer }] : []),
       ...(sireChangeAnswer ? [{ question: `${sire.name}産駒は距離短縮と延長どちらが得意？`, answer: sireChangeAnswer }] : []),
       ...(sireCropAnswer ? [{ question: `${sire.name}産駒の勝ち上がり率は？`, answer: sireCropAnswer }] : []),
+      ...(sireDamSireAnswer ? [{ question: `${sire.name}産駒と相性の良い母父は？`, answer: sireDamSireAnswer }] : []),
       ...(sireProgenyAnswer ? [{ question: `${sire.name}の代表産駒は？`, answer: sireProgenyAnswer }] : []),
       { question: `${sire.name}産駒の苦手な競馬場は？`, answer: sireBadRacecourseAnswer },
       { question: `${sire.name}産駒の苦手なコースは？`, answer: sireBadCourseAnswer },
@@ -1045,6 +967,8 @@ export default async function SirePage({
   const surfaceTrendText = ['芝が得意', 'やや芝が得意', '差分なし', 'ややダートが得意', 'ダートが得意'][surfacePos - 1];
   const distanceTrendText = ['短距離が得意', 'やや短距離が得意', '差分なし', 'やや長距離が得意', '長距離が得意'][distancePos - 1];
   const CT = ['良馬場が得意', 'やや良馬場が得意', '差分なし', 'やや重馬場が得意', '重馬場が得意'];
+  // 良・道悪のどちらかが20戦未満のときは判定しない（目盛りは中央のまま。理由はデータ概要と Q&A に書く）
+  const CT_UNJUDGED = '判定なし';
 
   // 良馬場と道悪（稍重〜不良）
   const condOf = (merged: any[]) => {
@@ -1206,6 +1130,7 @@ export default async function SirePage({
     ...(sireFemaleAnswer ? [{ q: `${n}産駒の牝馬の特徴は？`, a: sireFemaleAnswer }] : []),
     ...(sireChangeAnswer ? [{ q: `${n}産駒は距離短縮と延長どちらが得意？`, a: sireChangeAnswer }] : []),
     ...(sireCropAnswer ? [{ q: `${n}産駒の勝ち上がり率は？`, a: sireCropAnswer }] : []),
+    ...(sireDamSireAnswer ? [{ q: `${n}産駒と相性の良い母父は？`, a: sireDamSireAnswer, links: summaryLinks.damSire }] : []),
     ...(sireProgenyAnswer ? [{ q: `${n}の代表産駒は？`, a: sireProgenyAnswer }] : []),
     { q: `${n}産駒の苦手な競馬場は？`, a: sireBadRacecourseAnswer },
     { q: `${n}産駒の苦手なコースは？`, a: sireBadCourseAnswer },
@@ -1321,8 +1246,8 @@ export default async function SirePage({
               items={[
                 { label: '得意なコース傾向', pos: surfacePos, result: surfaceTrendText, scale: ['芝が得意', '差分なし', 'ダートが得意'], ev: ev([['芝', turf], ['ダート', dirt]]) },
                 { label: '得意な距離傾向', pos: distancePos, result: distanceTrendText, scale: ['短距離が得意', '差分なし', '長距離が得意'], ev: ev([['短距離〜マイル', md('短〜マ')], ['中距離〜長距離', md('中〜長')]]) },
-                { label: '得意な馬場傾向 - 芝', pos: turfPos, result: CT[turfPos - 1], scale: ['良馬場が得意', '差分なし', '重馬場が得意'], ev: ev([['良', turfCond.good], ['稍重〜不良', turfCond.bad]]) },
-                { label: '得意な馬場傾向 - ダート', pos: dirtPos, result: CT[dirtPos - 1], scale: ['良馬場が得意', '差分なし', '重馬場が得意'], ev: ev([['良', dirtCond.good], ['稍重〜不良', dirtCond.bad]]) },
+                { label: '得意な馬場傾向 - 芝', pos: turfPos, result: turfConditionTrend?.unjudged ? CT_UNJUDGED : CT[turfPos - 1], scale: ['良馬場が得意', '差分なし', '重馬場が得意'], ev: ev([['良', turfCond.good], ['稍重〜不良', turfCond.bad]]) },
+                { label: '得意な馬場傾向 - ダート', pos: dirtPos, result: dirtConditionTrend?.unjudged ? CT_UNJUDGED : CT[dirtPos - 1], scale: ['良馬場が得意', '差分なし', '重馬場が得意'], ev: ev([['良', dirtCond.good], ['稍重〜不良', dirtCond.bad]]) },
                 // 2列で並ぶので、成長と性別は両方そろうときだけ出す（片方だけだと段がずれる）
                 ...(growthTrend && genderTrend ? [
                   {

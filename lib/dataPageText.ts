@@ -8,6 +8,7 @@
 
 import { MIN_RACES_FOR_MENTION, MIN_RACES_FOR_TRENDS, hasEnoughRaces } from './dataPageRules';
 import { periodFromDataPeriod } from './dataDate';
+import { sireConditionSentence, sireConditionTrend } from './entityExtras';
 
 // 汎用の成績行
 export interface StatRow {
@@ -647,24 +648,16 @@ export function buildSireSummaryKeyed(s: SireInput): PersonSummaryBlock[] {
     }
   }
   let condition: ScoredBlock | null = null;
-  const tc = qualified(s.track_condition_stats);
-  if (tc.length >= 2) {
-    const g = pooledPlaceRate(tc.filter((r) => r.condition_label === '良')).rate;
-    const h = pooledPlaceRate(tc.filter((r) => r.condition_label === '重' || r.condition_label === '不')).rate;
-    if (g !== null && h !== null) {
-      const diff = h - g;
-      const tier = tierOf(diff);
-      const rates = `重・不良馬場の複勝率${h.toFixed(1)}%は良馬場の${g.toFixed(1)}%`;
-      condition = {
-        key: 'condition',
-        text: tier === 'strong'
-          ? `馬場状態別では**${diff > 0 ? '道悪巧者' : '道悪は苦手'}**の傾向がはっきりしており、${rates}を${pt(diff)}${diff > 0 ? '上回ります' : '下回ります'}。`
-          : tier === 'mild'
-            ? `馬場状態別では、${rates}をやや${diff > 0 ? '上回り' : '下回り'}、道悪は${diff > 0 ? 'こなせる' : 'やや割り引きたい'}傾向です。`
-            : `馬場状態別では、良馬場${g.toFixed(1)}%、重・不良馬場${h.toFixed(1)}%と、馬場状態による差はほとんどありません。`,
-        salience: Math.abs(diff),
-      };
-    }
+  // 芝・ダートを分けて書く（障害は含めない）。判定は「特徴」の馬場傾向と同じ（良 と 稍重〜不良 の複勝率の差。5ポイント以上＝得意、2ポイント以上＝やや得意）
+  const condTrends = (['芝', 'ダート'] as const)
+    .map((surface) => ({ surface, trend: sireConditionTrend(s.track_condition_stats as any, surface) }))
+    .filter((c): c is { surface: '芝' | 'ダート'; trend: NonNullable<ReturnType<typeof sireConditionTrend>> } => c.trend !== null);
+  if (condTrends.length) {
+    condition = {
+      key: 'condition',
+      text: `馬場状態別では、${condTrends.map((c) => sireConditionSentence(c.surface, c.trend)).join('')}`,
+      salience: Math.max(...condTrends.map((c) => (c.trend.unjudged ? 0 : Math.abs(c.trend.good.rate - c.trend.bad.rate)))),
+    };
   }
   let damSire: ScoredBlock | null = null;
   const dq = qualified(s.dam_sire_stats);
