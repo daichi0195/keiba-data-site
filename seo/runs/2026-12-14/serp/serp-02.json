@@ -1,0 +1,658 @@
+{
+ "q": "ホープフルステークス 過去10年",
+ "fetched_at": "2026-12-13T18:02:54.851Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "中山競馬場・芝2000mで行われるホープフルステークス（G1）の過去10年（2016年〜2025年）の勝ち馬と主なデータ傾向です。次回2026年は12月26日（土）に開催予定です。",
+    "reference_indexes": [
+     0,
+     1
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "過去10年の優勝馬（2016年〜2025年）"
+   },
+   {
+    "type": "table",
+    "table": [
+     [
+      "年",
+      "優勝馬",
+      "騎手",
+      "人気・タイム"
+     ],
+     [
+      "2025年",
+      "ロブチェン",
+      "-",
+      "-"
+     ],
+     [
+      "2024年",
+      "クロワデュノール",
+      "北村友一",
+      "1人気 / 2:00.5"
+     ],
+     [
+      "2023年",
+      "レガレイラ",
+      "C.ルメール",
+      "1人気 / 2:00.2"
+     ],
+     [
+      "2022年",
+      "ドゥラエレーデ",
+      "B.ムルザバエフ",
+      "14人気 / 2:01.5"
+     ],
+     [
+      "2021年",
+      "キラーアビリティ",
+      "横山武史",
+      "2人気 / 2:00.6"
+     ],
+     [
+      "2020年",
+      "ダノンザキッド",
+      "川田将雅",
+      "1人気 / 2:02.8"
+     ],
+     [
+      "2019年",
+      "コントレイル",
+      "福永祐一",
+      "1人気 / 2:01.4"
+     ],
+     [
+      "2018年",
+      "サートゥルナーリア",
+      "M.デムーロ",
+      "1人気 / 2:01.6"
+     ],
+     [
+      "2017年",
+      "タイムフライヤー",
+      "C.デムーロ",
+      "1人気 / 2:01.4"
+     ],
+     [
+      "2016年",
+      "レイデオロ",
+      "C.ルメール",
+      "1人気 / 2:01.3"
+     ]
+    ],
+    "detailed": [
+     [
+      {
+       "snippet": "年"
+      },
+      {
+       "snippet": "優勝馬"
+      },
+      {
+       "snippet": "騎手"
+      },
+      {
+       "snippet": "人気・タイム"
+      }
+     ],
+     [
+      {
+       "snippet": "2025年"
+      },
+      {
+       "snippet": "ロブチェン"
+      },
+      {
+       "snippet": "-"
+      },
+      {
+       "snippet": "-"
+      }
+     ],
+     [
+      {
+       "snippet": "2024年"
+      },
+      {
+       "snippet": "クロワデュノール"
+      },
+      {
+       "snippet": "北村友一"
+      },
+      {
+       "snippet": "1人気 / 2:00.5"
+      }
+     ],
+     [
+      {
+       "snippet": "2023年"
+      },
+      {
+       "snippet": "レガレイラ"
+      },
+      {
+       "snippet": "C.ルメール"
+      },
+      {
+       "snippet": "1人気 / 2:00.2"
+      }
+     ],
+     [
+      {
+       "snippet": "2022年"
+      },
+      {
+       "snippet": "ドゥラエレーデ"
+      },
+      {
+       "snippet": "B.ムルザバエフ"
+      },
+      {
+       "snippet": "14人気 / 2:01.5"
+      }
+     ],
+     [
+      {
+       "snippet": "2021年"
+      },
+      {
+       "snippet": "キラーアビリティ"
+      },
+      {
+       "snippet": "横山武史"
+      },
+      {
+       "snippet": "2人気 / 2:00.6"
+      }
+     ],
+     [
+      {
+       "snippet": "2020年"
+      },
+      {
+       "snippet": "ダノンザキッド"
+      },
+      {
+       "snippet": "川田将雅"
+      },
+      {
+       "snippet": "1人気 / 2:02.8"
+      }
+     ],
+     [
+      {
+       "snippet": "2019年"
+      },
+      {
+       "snippet": "コントレイル"
+      },
+      {
+       "snippet": "福永祐一"
+      },
+      {
+       "snippet": "1人気 / 2:01.4"
+      }
+     ],
+     [
+      {
+       "snippet": "2018年"
+      },
+      {
+       "snippet": "サートゥルナーリア"
+      },
+      {
+       "snippet": "M.デムーロ"
+      },
+      {
+       "snippet": "1人気 / 2:01.6"
+      }
+     ],
+     [
+      {
+       "snippet": "2017年"
+      },
+      {
+       "snippet": "タイムフライヤー"
+      },
+      {
+       "snippet": "C.デムーロ"
+      },
+      {
+       "snippet": "1人気 / 2:01.4"
+      }
+     ],
+     [
+      {
+       "snippet": "2016年"
+      },
+      {
+       "snippet": "レイデオロ"
+      },
+      {
+       "snippet": "C.ルメール"
+      },
+      {
+       "snippet": "1人気 / 2:01.3"
+      }
+     ]
+    ],
+    "formatted": [
+     {
+      "年": "2025年",
+      "優勝馬": "ロブチェン",
+      "騎手": "-",
+      "人気_タイム": "-"
+     },
+     {
+      "年": "2024年",
+      "優勝馬": "クロワデュノール",
+      "騎手": "北村友一",
+      "人気_タイム": "1人気 / 2:00.5"
+     },
+     {
+      "年": "2023年",
+      "優勝馬": "レガレイラ",
+      "騎手": "C.ルメール",
+      "人気_タイム": "1人気 / 2:00.2"
+     },
+     {
+      "年": "2022年",
+      "優勝馬": "ドゥラエレーデ",
+      "騎手": "B.ムルザバエフ",
+      "人気_タイム": "14人気 / 2:01.5"
+     },
+     {
+      "年": "2021年",
+      "優勝馬": "キラーアビリティ",
+      "騎手": "横山武史",
+      "人気_タイム": "2人気 / 2:00.6"
+     },
+     {
+      "年": "2020年",
+      "優勝馬": "ダノンザキッド",
+      "騎手": "川田将雅",
+      "人気_タイム": "1人気 / 2:02.8"
+     },
+     {
+      "年": "2019年",
+      "優勝馬": "コントレイル",
+      "騎手": "福永祐一",
+      "人気_タイム": "1人気 / 2:01.4"
+     },
+     {
+      "年": "2018年",
+      "優勝馬": "サートゥルナーリア",
+      "騎手": "M.デムーロ",
+      "人気_タイム": "1人気 / 2:01.6"
+     },
+     {
+      "年": "2017年",
+      "優勝馬": "タイムフライヤー",
+      "騎手": "C.デムーロ",
+      "人気_タイム": "1人気 / 2:01.4"
+     },
+     {
+      "年": "2016年",
+      "優勝馬": "レイデオロ",
+      "騎手": "C.ルメール",
+      "人気_タイム": "1人気 / 2:01.3"
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "主な傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "人気傾向: 1番人気は【7.0.0.3】と勝ち切る力が高い一方、近年は波乱も目立ちます。"
+     },
+     {
+      "snippet": "キャリア・前走 : 勝ち馬はキャリア4戦以内で、前走上がり2位以内が9勝を占めます。前走距離は1800mが7勝、2000mが3勝です。"
+     },
+     {
+      "snippet": "生産馬: ノーザンファーム生産馬が8勝を挙げています。",
+      "reference_indexes": [
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "詳しい過去データや出走予定馬の確認には、 JRA-VAN 過去10年の傾向 やウマニティ ホープフルステークス2026特集 が役立ちます。",
+    "snippet_links": [
+     {
+      "text": "JRA-VAN 過去10年の傾向",
+      "link": "https://www.google.com/url?sa=i&source=web&rct=j&url=https://jra-van.jp/fun/tokusyu/g1/hopeful/stats.html&ved=2ahUKEwj7x-7d-9CYAxVSE1kFHWBvB1oQy_kOeggIAggACA8QAg&opi=89978449&cd&psig=AOvVaw0hhI7aw-HxnSTyK8Y5LH4T&ust=1797271370007000"
+     },
+     {
+      "text": "ウマニティ ホープフルステークス2026特集",
+      "link": "https://www.google.com/url?sa=i&source=web&rct=j&url=https://umanity.jp/racedata/graderace/0135/&ved=2ahUKEwj7x-7d-9CYAxVSE1kFHWBvB1oQy_kOeggIAggACA8QAw&opi=89978449&cd&psig=AOvVaw0hhI7aw-HxnSTyK8Y5LH4T&ust=1797271370007000"
+     }
+    ],
+    "reference_indexes": [
+     2,
+     3
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "2026年の予想や馬券検討に向けて、どのような情報が知りたいですか？"
+   },
+   {
+    "type": "paragraph",
+    "snippet": "前走ローテーション別 や枠順別の詳細データ2026年出走予定馬 の注目馬ピックアップ配当傾向 の詳しい振り返り",
+    "snippet_links": [
+     {
+      "text": "前走ローテーション別 や枠順別の詳細データ",
+      "link": "https://www.google.com/search?q=%E5%89%8D%E8%B5%B0%E3%83%AD%E3%83%BC%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%88%A5+%E3%82%84%E6%9E%A0%E9%A0%86%E5%88%A5%E3%81%AE%E8%A9%B3%E7%B4%B0%E3%83%87%E3%83%BC%E3%82%BF&udm=50",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_ai_mode&q=%E5%89%8D%E8%B5%B0%E3%83%AD%E3%83%BC%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%88%A5+%E3%82%84%E6%9E%A0%E9%A0%86%E5%88%A5%E3%81%AE%E8%A9%B3%E7%B4%B0%E3%83%87%E3%83%BC%E3%82%BF"
+     },
+     {
+      "text": "2026年出走予定馬 の注目馬ピックアップ",
+      "link": "https://www.google.com/search?q=2026%E5%B9%B4%E5%87%BA%E8%B5%B0%E4%BA%88%E5%AE%9A%E9%A6%AC+%E3%81%AE%E6%B3%A8%E7%9B%AE%E9%A6%AC%E3%83%94%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97&udm=50",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_ai_mode&q=2026%E5%B9%B4%E5%87%BA%E8%B5%B0%E4%BA%88%E5%AE%9A%E9%A6%AC+%E3%81%AE%E6%B3%A8%E7%9B%AE%E9%A6%AC%E3%83%94%E3%83%83%E3%82%AF%E3%82%A2%E3%83%83%E3%83%97"
+     },
+     {
+      "text": "配当傾向 の詳しい振り返り",
+      "link": "https://www.google.com/search?q=%E9%85%8D%E5%BD%93%E5%82%BE%E5%90%91+%E3%81%AE%E8%A9%B3%E3%81%97%E3%81%84%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A&udm=50",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_ai_mode&q=%E9%85%8D%E5%BD%93%E5%82%BE%E5%90%91+%E3%81%AE%E8%A9%B3%E3%81%97%E3%81%84%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A"
+     }
+    ]
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "ホープフルS2026特集 - 過去10年の結果（動画）｜競馬予想のウマニティ",
+    "link": "https://umanity.jp/racedata/graderace/0135/past_result.php",
+    "snippet": "ホープフルステークス 2026 G1: 2026年12月26日(土) 中山／芝2000m。 ホープフルS過去10年の結果: 2016年〜2025年の中山芝2000mレース着順・払戻金一覧。2025年1着ロブチェン、2024年1着クロワデュノール、2023年1着レガレイラ、2022年1着ドゥラエレーデ、2021年1着キラーアビ...",
+    "source": "競馬予想のウマニティ",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://umanity.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUitrTJ8mfJGDI6zP7R1AP7yVyxiruy7_H2CCd2GFzbnORI_1UYUmZ_erY9IkdQgVoDnjKJAH9B0fULjwtT1HcHniCuWeb71BSS5ZP"
+   },
+   {
+    "index": 1,
+    "title": "ホープフルステークス (中央競馬) - Wikipedia",
+    "link": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%BC%E3%83%97%E3%83%95%E3%83%AB%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AF%E3%82%B9_(%E4%B8%AD%E5%A4%AE%E7%AB%B6%E9%A6%AC)",
+    "snippet": "ホープフルステークス: JRAが中山競馬場芝2000mで施行する2歳牡馬・牝馬GI重賞（1着賞金8000万円、馬齢牡56kg・牝55kg）。 変遷: 1984年ラジオたんぱ杯3歳牝馬S創設、1991年牡馬・騸馬2000m化、2014年現名称・中山移転・GII昇格、2017年GI昇格（原則12月28日開催）。 記録: レコード...",
+    "source": "Wikipedia",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://ja.wikipedia.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7XCk7VDS0h4f4bjFVV9HI7XWdzWfRnE7OYZaWnSu0DwQ9FdkC3PdOaYqH3Ya8e-fnFbevbDerdv7NtcHI7FXP_0YQxA6MwDQbCJFA"
+   },
+   {
+    "index": 2,
+    "title": "ホープフルステークス2026 過去10年の傾向(データ)｜G1特集｜競馬予想・競馬情報ならJRA-VAN",
+    "link": "https://jra-van.jp/fun/tokusyu/g1/hopeful/stats.html",
+    "snippet": "ホープフルステークス過去10年傾向: 1番人気【7.0.0.3】、2番人気【1.2.2.5】、近4年は9番人気以下が1頭ずつ激走、3連単は3万円未満5回と22年246万円など波乱両極端。 キャリア・前走: 勝ち馬は4戦以内（2戦【6.6.3.46】6勝、1戦ロブチェンら1勝）；前走上がり2位以内9勝（1位6勝、2位3勝）；前...",
+    "source": "JRA-VAN",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://jra-van.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKvFGZcqzgPT_S2sHPwg1CBuYkgznBhf0Aju2HLTZvSVG_yIGDTJa45B2Oz0D0hQiViZseslAOBBIXC03S-QZHaM0_at59GNZS0yTB"
+   },
+   {
+    "index": 3,
+    "title": "ホープフルステークス2026特集｜出走予定馬・予想・過去10年データ - ウマニティ",
+    "link": "https://umanity.jp/racedata/graderace/0135/",
+    "snippet": "2026年12月26日 中山競馬場芝2000mのホープフルステークス(G1)。特別登録馬（出走予定馬）のU指数、プロ予想家の予想、過去10年の結果と傾向をまとめています。",
+    "source": "競馬予想のウマニティ",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://umanity.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzq4_e9wmaZBogJ6zFGt9mknJ0xidzRQF91IZLGKgt2vYBnGtrcT8w7CQL9BPQRVkesj0WFdBuxTZM6fhOY0wgi3Vfip0EJMPQE11U"
+   },
+   {
+    "index": 4,
+    "title": "ホープフルステークスの過去10年データ、好走馬一覧（2025年12月27日中山11R） | 競馬ラボ",
+    "link": "https://www.keibalab.jp/db/race/202512270611/past.html",
+    "snippet": "過去10年 * 12/20(土) 12/21(日) 12/27(土) 12/28(日) 1/4(日) 1/5(月) 12/12(土) 12/13(日) 12/19(土) 12/20(日) 12/26(土) 12/27(日) * 中山11R. ...",
+    "source": "競馬ラボ",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.keibalab.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvRo_W4ZkOThKidkuZ7eTdKHroSTPqbUj3okh-Rv1-b6FOPOKaZnsmNG3horicRjLoStsoM7Q4fHPL9cE"
+   },
+   {
+    "index": 5,
+    "title": "ホープフルステークス（過去GⅠ成績） JRA",
+    "link": "https://jra.jp/datafile/seiseki/g1/hopeful/index.html",
+    "snippet": "ホープフルステークス（過去GⅠ成績）: 第42回 2025年 ロブチェン; 第41回 2024年 クロワデュノール; 第40回 2023年 レガレイラ; 第39回 2022年 ドゥラエレーデ; 第38回 2021年 キラーアビリティ; 第37回 2020年 ダノンザキッド; 第36回 2019年 コントレイル; 第35回 2...",
+    "source": "JRA日本中央競馬会",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://jra.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "ホープフルステークス2026 過去10年の傾向(データ)｜G1特集",
+   "link": "https://jra-van.jp/fun/tokusyu/g1/hopeful/stats.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://jra-van.jp/fun/tokusyu/g1/hopeful/stats.html&sa=U&ved=2ahUKEwjIp_jc-9CYAxXpGFkFHZ-4I-sQFnoECBAQAQ&usg=AOvVaw3L6IlJG2laauvNc0j2xrVt",
+   "displayed_link": "https://jra-van.jp",
+   "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Kzc3Nzc3Nzc3Nzc3NzctNzc3Nzc3Nzc3Nzc3Nzc3Nzc3NTUrN__AABEIABwAHAMBIgACEQEDEQH_xAAbAAACAgMBAAAAAAAAAAAAAAAEBgMFAQIHAP_EACwQAAIBAwMEAAMJAAAAAAAAAAECAwQFEQASMRMhUZEGYXEVIjI0QUJSU4H_xAAZAQACAwEAAAAAAAAAAAAAAAACBAEDBQD_xAAdEQACAgMAAwAAAAAAAAAAAAABAgADERIhBDFh_9oADAMBAAIRAxEAPwAt5337VZixOAATknRF0tl1ttJHVVcMiRPjJyTszxu8Z002e32f4bp4rleK6lSokXckk0yoiZH7cnue_PrVot4t1_oJ0o6jrUrqUaZI8ow4OGZdrfrnGcaztFC5YxKvxCw6ezkstY_9je9By1blvxt70bJZKp7hU01EXmpoD-cmXpIU_kSe3rnkDBGquoe2xStH9pddlOGemi3pn5EspPrVIPcRY1uvsSGrp4aiq608YkkUbFL98DPGONM1n-MGsdkFFHbnqnRm6YSQIoB798_PPHnSy0h3HsOdY3nwNcy7DDQq7HrbZZNc7hdr--681O2DOVoqf7sa_Xz_ALn66hCLGoSNQqgdgBgDXt58DWrOc8DU_BBZmc5af__Z.jpg",
+   "snippet": "過去10年（G2時代の2016年を含む）の人気別成績は、1番人気馬が【7.0.0.3】。一昨年のクロワデュノールら過半数の7勝をあげ、1着か4着以下かハッキリしている。2番 ...",
+   "about_this_result": {
+    "source": {
+     "description": "過去10年（Ｇ２時代の2016年を含む）の人気別成績は、１番人気馬が【7.0.0.3】。一昨年のクロワデュノールら過半数の７勝をあげ、１着か４着以下かハッキリしている。２番 ...",
+     "source_info_link": "https://jra-van.jp/fun/tokusyu/g1/hopeful/stats.html",
+     "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Kzc3Nzc3Nzc3Nzc3NzctNzc3Nzc3Nzc3Nzc3Nzc3Nzc3NTUrN__AABEIABwAHAMBIgACEQEDEQH_xAAbAAACAgMBAAAAAAAAAAAAAAAEBgMFAQIHAP_EACwQAAIBAwMEAAMJAAAAAAAAAAECAwQFEQASMRMhUZEGYXEVIjI0QUJSU4H_xAAZAQACAwEAAAAAAAAAAAAAAAACBAEDBQD_xAAdEQACAgMAAwAAAAAAAAAAAAABAgADERIhBDFh_9oADAMBAAIRAxEAPwAt5337VZixOAATknRF0tl1ttJHVVcMiRPjJyTszxu8Z002e32f4bp4rleK6lSokXckk0yoiZH7cnue_PrVot4t1_oJ0o6jrUrqUaZI8ow4OGZdrfrnGcaztFC5YxKvxCw6ezkstY_9je9By1blvxt70bJZKp7hU01EXmpoD-cmXpIU_kSe3rnkDBGquoe2xStH9pddlOGemi3pn5EspPrVIPcRY1uvsSGrp4aiq608YkkUbFL98DPGONM1n-MGsdkFFHbnqnRm6YSQIoB798_PPHnSy0h3HsOdY3nwNcy7DDQq7HrbZZNc7hdr--681O2DOVoqf7sa_Xz_ALn66hCLGoSNQqgdgBgDXt58DWrOc8DU_BBZmc5af__Z.jpg"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjRodHRwczovL2pyYS12YW4uanAvZnVuL3Rva3VzeXUvZzEvaG9wZWZ1bC9zdGF0cy5odG1sEgQaAggAGpIEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA7AMICBAAGAAgACoWCg_jg5vjg7zjg5fjg5Xjg6sVlrumQCoWCg_jgrnjg4bjg7zjgq_jgrkVlrumQCoVCgbpgY7ljrsVuAi3QBoG5q205LujKgkKAjEwFeLQo0AqCgoD5bm0FYiUxUAyNGh0dHBzOi8vanJhLXZhbi5qcC9mdW4vdG9rdXN5dS9nMS9ob3BlZnVsL3N0YXRzLmh0bWw6WjxiPuODm-ODvOODl-ODleODq-OCueODhuODvOOCr-OCuTwvYj4yMDI2IDxiPumBjuWOuzEw5bm0PC9iPuOBruWCvuWQkSjjg4fjg7zjgr8pIC0gSlJBLVZBTkLxAemBjuWOuzEw5bm077yI77yn77yS5pmC5Luj44GuMjAxNuW5tOOCkuWQq-OCgO-8ieOBruS6uuawl-WIpeaIkOe4vuOBr-OAge-8keeVquS6uuawl-mmrOOBjOOAkDcuMC4wLjPjgJHjgILkuIDmmKjlubTjga7jgq_jg63jg6_jg4fjg6Xjg47jg7zjg6vjgonpgY7ljYrmlbDjga7vvJfli53jgpLjgYLjgZLjgIHvvJHnnYDjgYvvvJTnnYDku6XkuIvjgYvjg4_jg4Pjgq3jg6rjgZfjgabjgYTjgovjgILvvJLnlaombmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjRodHRwczovL2pyYS12YW4uanAvZnVuL3Rva3VzeXUvZzEvaG9wZWZ1bC9zdGF0cy5odG1sEgQaAggAGpIEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA7AMICBAAGAAgACoWCg_jg5vjg7zjg5fjg5Xjg6sVlrumQCoWCg_jgrnjg4bjg7zjgq_jgrkVlrumQCoVCgbpgY7ljrsVuAi3QBoG5q205LujKgkKAjEwFeLQo0AqCgoD5bm0FYiUxUAyNGh0dHBzOi8vanJhLXZhbi5qcC9mdW4vdG9rdXN5dS9nMS9ob3BlZnVsL3N0YXRzLmh0bWw6WjxiPuODm-ODvOODl-ODleODq-OCueODhuODvOOCr-OCuTwvYj4yMDI2IDxiPumBjuWOuzEw5bm0PC9iPuOBruWCvuWQkSjjg4fjg7zjgr8pIC0gSlJBLVZBTkLxAemBjuWOuzEw5bm077yI77yn77yS5pmC5Luj44GuMjAxNuW5tOOCkuWQq-OCgO-8ieOBruS6uuawl-WIpeaIkOe4vuOBr-OAge-8keeVquS6uuawl-mmrOOBjOOAkDcuMC4wLjPjgJHjgILkuIDmmKjlubTjga7jgq_jg63jg6_jg4fjg6Xjg47jg7zjg6vjgonpgY7ljYrmlbDjga7vvJfli53jgpLjgYLjgZLjgIHvvJHnnYDjgYvvvJTnnYDku6XkuIvjgYvjg4_jg4Pjgq3jg6rjgZfjgabjgYTjgovjgILvvJLnlaombmJzcDsuLi4iAhABSABYAGgA",
+   "source": "JRA-VAN"
+  },
+  {
+   "position": 2,
+   "title": "ホープフルS2026特集 - 過去10年の結果（動画）",
+   "link": "https://umanity.jp/sp/racedata/graderace/0135/past_result.php",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://umanity.jp/sp/racedata/graderace/0135/past_result.php&sa=U&ved=2ahUKEwjIp_jc-9CYAxXpGFkFHZ-4I-sQFnoECCoQAQ&usg=AOvVaw3ephVkwFmNu09Mkf_z8kYq",
+   "displayed_link": "https://umanity.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAaVBMVEX8_vzM3tTc6uSMtpwEmiQEjiREoly80sRUpmwUijR0viyswiwEriSsxrwEpiQUkjRUriysuiwEkiTs9vRkriw0mkwEtixEsix0toR8poz8yjREuixUtiyMspxkqnRkonQEoiScwqy8viwE-tAcAAAAn0lEQVR4AUWOBQLCQBADUwhX37p7__9IGnRO1gUXHj7c3uLOh_MvdxDyDhFEcZICqcVRAJHlRVkBFYs6k-0xsUZKYwnVzm-7pJejt671AQzdOA2QMo2zlIGTAkqd-Ha0tsixWEs50jaeVzm2OW5TrVcWXekBXtkVvCnirCW3oNxbcxA-mVg3W0L6gDj2xM7TbD_wwXclWToffyrfr97aE11cCNaTj1UZAAAAAElFTkSuQmCC.png",
+   "snippet": "ホープフルS【G1・中山芝2000m】の過去10年の結果。歴代の勝ち馬・着順・配当・人気を動画つきで振り返り、傾向を予想に活用。",
+   "about_this_result": {
+    "source": {
+     "description": "ホープフルS【G1・中山芝2000m】の過去10年の結果。歴代の勝ち馬・着順・配当・人気を動画つきで振り返り、傾向を予想に活用。",
+     "source_info_link": "https://umanity.jp/sp/racedata/graderace/0135/past_result.php",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAaVBMVEX8_vzM3tTc6uSMtpwEmiQEjiREoly80sRUpmwUijR0viyswiwEriSsxrwEpiQUkjRUriysuiwEkiTs9vRkriw0mkwEtixEsix0toR8poz8yjREuixUtiyMspxkqnRkonQEoiScwqy8viwE-tAcAAAAn0lEQVR4AUWOBQLCQBADUwhX37p7__9IGnRO1gUXHj7c3uLOh_MvdxDyDhFEcZICqcVRAJHlRVkBFYs6k-0xsUZKYwnVzm-7pJejt671AQzdOA2QMo2zlIGTAkqd-Ha0tsixWEs50jaeVzm2OW5TrVcWXekBXtkVvCnirCW3oNxbcxA-mVg3W0L6gDj2xM7TbD_wwXclWToffyrfr97aE11cCNaTj1UZAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Cj1odHRwczovL3VtYW5pdHkuanAvc3AvcmFjZWRhdGEvZ3JhZGVyYWNlLzAxMzUvcGFzdF9yZXN1bHQucGhwEgQaAggAGugDEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAwgMICBAAGAAgACoWCg_jg5vjg7zjg5fjg5Xjg6sVxsqxQCoWCg_jgrnjg4bjg7zjgq_jgrkVXiR0PyoVCgbpgY7ljrsVwLeQQBoG5q205LujKgkKAjEwFX3fl0AqCgoD5bm0FaLIqUAyPWh0dHBzOi8vdW1hbml0eS5qcC9zcC9yYWNlZGF0YS9ncmFkZXJhY2UvMDEzNS9wYXN0X3Jlc3VsdC5waHA6bDxiPuODm-ODvOODl-ODleODqzwvYj5TMjAyNueJuembhiAtIDxiPumBjuWOuzEw5bm0PC9iPuOBrue1kOaenO-8iOWLleeUu--8ie-9nOertummrOS6iOaDs-OBruOCpuODnuODi-ODhuOCo0KsAeODm-ODvOODl-ODleODq1PjgJBHMeODu-S4reWxseiKnTIwMDBt44CR44Gu6YGO5Y67MTDlubTjga7ntZDmnpzjgILmrbTku6Pjga7li53jgaHppqzjg7vnnYDpoIbjg7vphY3lvZPjg7vkurrmsJfjgpLli5XnlLvjgaTjgY3jgafmjK_jgorov5TjgorjgIHlgr7lkJHjgpLkuojmg7PjgavmtLvnlKjjgIIiAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Cj1odHRwczovL3VtYW5pdHkuanAvc3AvcmFjZWRhdGEvZ3JhZGVyYWNlLzAxMzUvcGFzdF9yZXN1bHQucGhwEgQaAggAGugDEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAwgMICBAAGAAgACoWCg_jg5vjg7zjg5fjg5Xjg6sVxsqxQCoWCg_jgrnjg4bjg7zjgq_jgrkVXiR0PyoVCgbpgY7ljrsVwLeQQBoG5q205LujKgkKAjEwFX3fl0AqCgoD5bm0FaLIqUAyPWh0dHBzOi8vdW1hbml0eS5qcC9zcC9yYWNlZGF0YS9ncmFkZXJhY2UvMDEzNS9wYXN0X3Jlc3VsdC5waHA6bDxiPuODm-ODvOODl-ODleODqzwvYj5TMjAyNueJuembhiAtIDxiPumBjuWOuzEw5bm0PC9iPuOBrue1kOaenO-8iOWLleeUu--8ie-9nOertummrOS6iOaDs-OBruOCpuODnuODi-ODhuOCo0KsAeODm-ODvOODl-ODleODq1PjgJBHMeODu-S4reWxseiKnTIwMDBt44CR44Gu6YGO5Y67MTDlubTjga7ntZDmnpzjgILmrbTku6Pjga7li53jgaHppqzjg7vnnYDpoIbjg7vphY3lvZPjg7vkurrmsJfjgpLli5XnlLvjgaTjgY3jgafmjK_jgorov5TjgorjgIHlgr7lkJHjgpLkuojmg7PjgavmtLvnlKjjgIIiAhABSABYAGgA",
+   "source": "競馬予想のウマニティ"
+  },
+  {
+   "position": 3,
+   "title": "ホープフルステークス（過去GⅠ成績） JRA",
+   "link": "https://jra.jp/datafile/seiseki/g1/hopeful/index.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://jra.jp/datafile/seiseki/g1/hopeful/index.html&sa=U&ved=2ahUKEwjIp_jc-9CYAxXpGFkFHZ-4I-sQFnoECCkQAQ&usg=AOvVaw20YlaPX605swHKSlLvuJqE",
+   "displayed_link": "https://jra.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEX________q8ur0-PSpwqlMh0wAXAAAWAAAYwBllmW2y7Z5onkcbxyeu57A1MDe6d40ejQAVADO3c6Nr43___8Bx9m9AAAAFXRSTlM5_________________________8Zpsc_7AAABH0lEQVR4AXXSVZIDMQxF0cigJzPN_tc6VkOlQvf3dJsfD_qZ2u9e0Bhjv6J1nrGTEN_RpgNyFgBcXrAKw0dDu-Y6kNsT3eDe6KrqpzxvrAPpElvEE5FntBMt82UtMaPSofnExJ206CGCTJoVOEULTCK7hIURJp0VzooOmWYAb1xGvwpWlTE3JqwyRNAj7YwMEf3do2z0iG1wanQVhmCR_nMihdqmZlQrC3e7LiyUBmsYS9V6FumsuDjQHNBYRiWtQITjxgkmMkeRRSxpLTPMRsq86CpCPJ0FT4oR_FyqwNGZPZA8i6EzKwLzetmZedJZhfRXtJ0R2j0wrxckWoPRk6vVBZExX5FMYgBjAJBlXlGbJe2K_vaCP5_83y_6e_wDW04N0_ampVEAAAAASUVORK5CYII.png",
+   "snippet": "ホープフルステークス ; 第38回, 2021年, キラーアビリティ ; 第37回, 2020年, ダノンザキッド ; 第36回, 2019年, コントレイル ; 第35回, 2018年, サートゥルナーリア ...",
+   "about_this_result": {
+    "source": {
+     "description": "ホープフルステークス ; 第38回, 2021年, キラーアビリティ ; 第37回, 2020年, ダノンザキッド ; 第36回, 2019年, コントレイル ; 第35回, 2018年, サートゥルナーリア ...",
+     "source_info_link": "https://jra.jp/datafile/seiseki/g1/hopeful/index.html",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAP1BMVEX________q8ur0-PSpwqlMh0wAXAAAWAAAYwBllmW2y7Z5onkcbxyeu57A1MDe6d40ejQAVADO3c6Nr43___8Bx9m9AAAAFXRSTlM5_________________________8Zpsc_7AAABH0lEQVR4AXXSVZIDMQxF0cigJzPN_tc6VkOlQvf3dJsfD_qZ2u9e0Bhjv6J1nrGTEN_RpgNyFgBcXrAKw0dDu-Y6kNsT3eDe6KrqpzxvrAPpElvEE5FntBMt82UtMaPSofnExJ206CGCTJoVOEULTCK7hIURJp0VzooOmWYAb1xGvwpWlTE3JqwyRNAj7YwMEf3do2z0iG1wanQVhmCR_nMihdqmZlQrC3e7LiyUBmsYS9V6FumsuDjQHNBYRiWtQITjxgkmMkeRRSxpLTPMRsq86CpCPJ0FT4oR_FyqwNGZPZA8i6EzKwLzetmZedJZhfRXtJ0R2j0wrxckWoPRk6vVBZExX5FMYgBjAJBlXlGbJe2K_vaCP5_83y_6e_wDW04N0_ampVEAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjVodHRwczovL2pyYS5qcC9kYXRhZmlsZS9zZWlzZWtpL2cxL2hvcGVmdWwvaW5kZXguaHRtbBIEGgIIABrnAxICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMEDCAgQABgAIAAqFgoP44Ob44O844OX44OV44OrFWRaV0AqFgoP44K544OG44O844Kv44K5FWRaV0AqFQoG6YGO5Y67FXR-UUAaBuattOS7oyoJCgIxMBUPrrg9KgoKA-W5tBWGazk_MjVodHRwczovL2pyYS5qcC9kYXRhZmlsZS9zZWlzZWtpL2cxL2hvcGVmdWwvaW5kZXguaHRtbDpGPGI-44Ob44O844OX44OV44Or44K544OG44O844Kv44K5PC9iPu-8iDxiPumBjuWOuzwvYj5H4oWg5oiQ57i-77yJIEpSQULZAeODm-ODvOODl-ODleODq-OCueODhuODvOOCr-OCuSA7IOesrDM45ZueLCAyMDIx5bm0LCDjgq3jg6njg7zjgqLjg5Pjg6rjg4bjgqMgOyDnrKwzN-WbniwgMjAyMOW5tCwg44OA44OO44Oz44K244Kt44OD44OJIDsg56ysMzblm54sIDIwMTnlubQsIOOCs-ODs-ODiOODrOOCpOODqyA7IOesrDM15ZueLCAyMDE45bm0LCDjgrXjg7zjg4jjgqXjg6vjg4rjg7zjg6rjgqImbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjVodHRwczovL2pyYS5qcC9kYXRhZmlsZS9zZWlzZWtpL2cxL2hvcGVmdWwvaW5kZXguaHRtbBIEGgIIABrnAxICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMEDCAgQABgAIAAqFgoP44Ob44O844OX44OV44OrFWRaV0AqFgoP44K544OG44O844Kv44K5FWRaV0AqFQoG6YGO5Y67FXR-UUAaBuattOS7oyoJCgIxMBUPrrg9KgoKA-W5tBWGazk_MjVodHRwczovL2pyYS5qcC9kYXRhZmlsZS9zZWlzZWtpL2cxL2hvcGVmdWwvaW5kZXguaHRtbDpGPGI-44Ob44O844OX44OV44Or44K544OG44O844Kv44K5PC9iPu-8iDxiPumBjuWOuzwvYj5H4oWg5oiQ57i-77yJIEpSQULZAeODm-ODvOODl-ODleODq-OCueODhuODvOOCr-OCuSA7IOesrDM45ZueLCAyMDIx5bm0LCDjgq3jg6njg7zjgqLjg5Pjg6rjg4bjgqMgOyDnrKwzN-WbniwgMjAyMOW5tCwg44OA44OO44Oz44K244Kt44OD44OJIDsg56ysMzblm54sIDIwMTnlubQsIOOCs-ODs-ODiOODrOOCpOODqyA7IOesrDM15ZueLCAyMDE45bm0LCDjgrXjg7zjg4jjgqXjg6vjg4rjg7zjg6rjgqImbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "JRA日本中央競馬会"
+  },
+  {
+   "position": 4,
+   "title": "ホープフルステークスの過去10年データ、好走馬一覧（2025年12月27日中山11R）",
+   "link": "https://www.keibalab.jp/db/race/202512270611/past.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/race/202512270611/past.html&sa=U&ved=2ahUKEwjIp_jc-9CYAxXpGFkFHZ-4I-sQFnoECDoQAQ&usg=AOvVaw1pMoDfdkRVxgdFiH_nmDZJ",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b1eddc71ea4e9808e19ccbc/images/lGLLcpC7UTICm5i5OoF4IMB5ObUgZH7jhXEz5rqbF6k.png",
+   "date": "2025/12/27",
+   "snippet": "ホープフルステークス[2025年12月27日中山11R]過去10年データです。",
+   "about_this_result": {
+    "source": {
+     "description": "ホープフルステークス[2025年12月27日中山11R]過去10年データです。",
+     "source_info_link": "https://www.keibalab.jp/db/race/202512270611/past.html",
+     "icon": "https://serpapi.com/searches/6b1eddc71ea4e9808e19ccbc/images/lGLLcpC7UTICm5i5OoF4IPchmbPyoaz1A8xPRN8ovgVwsBkD0fkwa7dYLNmygH3j.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUxMjI3MDYxMS9wYXN0Lmh0bWwSBBoCCAAaogMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA_gIICBAAGAAgACoWCg_jg5vjg7zjg5fjg5Xjg6sV4om_QCoWCg_jgrnjg4bjg7zjgq_jgrkVjyu2QCoVCgbpgY7ljrsVqam5QBoG5q205LujKgkKAjEwFb-p3UAqCgoD5bm0FWjAyEAyNmh0dHBzOi8vd3d3LmtlaWJhbGFiLmpwL2RiL3JhY2UvMjAyNTEyMjcwNjExL3Bhc3QuaHRtbDqEATxiPuODm-ODvOODl-ODleODq-OCueODhuODvOOCr-OCuTwvYj7jga48Yj7pgY7ljrsxMOW5tDwvYj7jg4fjg7zjgr_jgIHlpb3otbDppqzkuIDopqfvvIgyMDI15bm0MTLmnIgyN-aXpeS4reWxsTExUu-8iSB8IOertummrOODqeODnEJX44Ob44O844OX44OV44Or44K544OG44O844Kv44K5WzIwMjXlubQxMuaciDI35pel5Lit5bGxMTFSXemBjuWOuzEw5bm044OH44O844K_44Gn44GZ44CCIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjZodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUxMjI3MDYxMS9wYXN0Lmh0bWwSBBoCCAAaogMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA_gIICBAAGAAgACoWCg_jg5vjg7zjg5fjg5Xjg6sV4om_QCoWCg_jgrnjg4bjg7zjgq_jgrkVjyu2QCoVCgbpgY7ljrsVqam5QBoG5q205LujKgkKAjEwFb-p3UAqCgoD5bm0FWjAyEAyNmh0dHBzOi8vd3d3LmtlaWJhbGFiLmpwL2RiL3JhY2UvMjAyNTEyMjcwNjExL3Bhc3QuaHRtbDqEATxiPuODm-ODvOODl-ODleODq-OCueODhuODvOOCr-OCuTwvYj7jga48Yj7pgY7ljrsxMOW5tDwvYj7jg4fjg7zjgr_jgIHlpb3otbDppqzkuIDopqfvvIgyMDI15bm0MTLmnIgyN-aXpeS4reWxsTExUu-8iSB8IOertummrOODqeODnEJX44Ob44O844OX44OV44Or44K544OG44O844Kv44K5WzIwMjXlubQxMuaciDI35pel5Lit5bGxMTFSXemBjuWOuzEw5bm044OH44O844K_44Gn44GZ44CCIgIQAUgAWABoAA",
+   "source": "競馬ラボ"
+  },
+  {
+   "position": 5,
+   "title": "ホープフルステークス(G1) 過去10年の結果・優勝馬 データ分析・過去の傾向 | 2025年12月27日 中山11R レース情報(JRA) - netkeiba",
+   "link": "https://race.sp.netkeiba.com/modal/course.html?race_id=202506050711",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://race.sp.netkeiba.com/modal/course.html%3Frace_id%3D202506050711%26tab%3Drace-past&sa=U&ved=2ahUKEwjIp_jc-9CYAxXpGFkFHZ-4I-sQFnoECF8QAQ&usg=AOvVaw1t_MyeRqTYERPHqoGuC2ye",
+   "displayed_link": "https://race.sp.netkeiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____6-v2Ml8_O0uotSbLo6vUaPK8qRrJDWbiuttza3e-Vn9MhQLBic8H09fpIXbkzTbRpeMM5UbXCyOXv8Phaa74NNq0dPq97iMm7weIAHqgAL6yao9SosNr41dX87u7rg4PsiorjNzff4vH76Ojxq6vwo6P0wcHpcnLnZmb-9_fKz-hufsWlrdn3zs7mU1OEks8R8dpgAAAAsElEQVR4AWIYpgDQ3TgkMBBDATROObZt3f90tb3tS74F0esaJoS-qiHGZ2z-tLSYcbaEq9VaeKxRKkoLIEuKxNW7kqYb233qSlK2mNZNzd5mV2u4kIiyg0iLqzmHbOGGDSxG9q6LLlV16W1Z4q3nHVj64AcCsD9Fta25EEZxGMdBEiI_9Tyc6kvNX8JjMcuLsqqbCBhqizobL7Hay_RSHKocjOE04UlVF-sJd5YA_ooN7lAMmuWg664AAAAASUVORK5CYII.png",
+   "snippet": "過去10年の結果・優勝馬 ; 2024/12/28 · 第41回 ホープフルステークス 中山 芝2000m 18頭 晴 良 ; 2023/12/28 · 第40回 ホープフルステークス 中山 芝2000m 16頭 晴 良 ; 2022/ ...",
+   "about_this_result": {
+    "source": {
+     "description": "過去10年の結果・優勝馬 ; 2024/12/28 · 第41回 ホープフルステークス 中山 芝2000m 18頭 晴 良 ; 2023/12/28 · 第40回 ホープフルステークス 中山 芝2000m 16頭 晴 良 ; 2022/ ...",
+     "source_info_link": "https://race.sp.netkeiba.com/modal/course.html?race_id=202506050711&tab=race-past",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____6-v2Ml8_O0uotSbLo6vUaPK8qRrJDWbiuttza3e-Vn9MhQLBic8H09fpIXbkzTbRpeMM5UbXCyOXv8Phaa74NNq0dPq97iMm7weIAHqgAL6yao9SosNr41dX87u7rg4PsiorjNzff4vH76Ojxq6vwo6P0wcHpcnLnZmb-9_fKz-hufsWlrdn3zs7mU1OEks8R8dpgAAAAsElEQVR4AWIYpgDQ3TgkMBBDATROObZt3f90tb3tS74F0esaJoS-qiHGZ2z-tLSYcbaEq9VaeKxRKkoLIEuKxNW7kqYb233qSlK2mNZNzd5mV2u4kIiyg0iLqzmHbOGGDSxG9q6LLlV16W1Z4q3nHVj64AcCsD9Fta25EEZxGMdBEiI_9Tyc6kvNX8JjMcuLsqqbCBhqizobL7Hay_RSHKocjOE04UlVF-sJd5YA_ooN7lAMmuWg664AAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=ClFodHRwczovL3JhY2Uuc3AubmV0a2VpYmEuY29tL21vZGFsL2NvdXJzZS5odG1sP3JhY2VfaWQ9MjAyNTA2MDUwNzExJnRhYj1yYWNlLXBhc3QSBBoCCAAa_wQSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDZBAgIEAAYACAAKhYKD-ODm-ODvOODl-ODleODqxWrJeNAKhYKD-OCueODhuODvOOCr-OCuRX_PNxAKhUKBumBjuWOuxXUXKBAGgbmrbTku6MqCQoCMTAVlwiOQCoKCgPlubQV1FygQDJRaHR0cHM6Ly9yYWNlLnNwLm5ldGtlaWJhLmNvbS9tb2RhbC9jb3Vyc2UuaHRtbD9yYWNlX2lkPTIwMjUwNjA1MDcxMSZ0YWI9cmFjZS1wYXN0OrEBPGI-44Ob44O844OX44OV44Or44K544OG44O844Kv44K5PC9iPihHMSkgPGI-6YGO5Y67MTDlubQ8L2I-44Gu57WQ5p6c44O75YSq5Yud6aasIOODh-ODvOOCv-WIhuaekOODu-mBjuWOu-OBruWCvuWQkSB8IDIwMjXlubQxMuaciDI35pelIOS4reWxsTExUiDjg6zjg7zjgrnmg4XloLEoSlJBKSAtIG5ldGtlaWJhQukB6YGO5Y67MTDlubTjga7ntZDmnpzjg7vlhKrli53ppqwgOyAyMDI0LzEyLzI4ICZtaWRkb3Q7IOesrDQx5ZueIOODm-ODvOODl-ODleODq-OCueODhuODvOOCr-OCuSDkuK3lsbEg6IqdMjAwMG0gMTjpoK0g5pm0IOiJryA7IDIwMjMvMTIvMjggJm1pZGRvdDsg56ysNDDlm54g44Ob44O844OX44OV44Or44K544OG44O844Kv44K5IOS4reWxsSDoip0yMDAwbSAxNumgrSDmmbQg6ImvIDsgMjAyMi8mbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=ClFodHRwczovL3JhY2Uuc3AubmV0a2VpYmEuY29tL21vZGFsL2NvdXJzZS5odG1sP3JhY2VfaWQ9MjAyNTA2MDUwNzExJnRhYj1yYWNlLXBhc3QSBBoCCAAa_wQSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDZBAgIEAAYACAAKhYKD-ODm-ODvOODl-ODleODqxWrJeNAKhYKD-OCueODhuODvOOCr-OCuRX_PNxAKhUKBumBjuWOuxXUXKBAGgbmrbTku6MqCQoCMTAVlwiOQCoKCgPlubQV1FygQDJRaHR0cHM6Ly9yYWNlLnNwLm5ldGtlaWJhLmNvbS9tb2RhbC9jb3Vyc2UuaHRtbD9yYWNlX2lkPTIwMjUwNjA1MDcxMSZ0YWI9cmFjZS1wYXN0OrEBPGI-44Ob44O844OX44OV44Or44K544OG44O844Kv44K5PC9iPihHMSkgPGI-6YGO5Y67MTDlubQ8L2I-44Gu57WQ5p6c44O75YSq5Yud6aasIOODh-ODvOOCv-WIhuaekOODu-mBjuWOu-OBruWCvuWQkSB8IDIwMjXlubQxMuaciDI35pelIOS4reWxsTExUiDjg6zjg7zjgrnmg4XloLEoSlJBKSAtIG5ldGtlaWJhQukB6YGO5Y67MTDlubTjga7ntZDmnpzjg7vlhKrli53ppqwgOyAyMDI0LzEyLzI4ICZtaWRkb3Q7IOesrDQx5ZueIOODm-ODvOODl-ODleODq-OCueODhuODvOOCr-OCuSDkuK3lsbEg6IqdMjAwMG0gMTjpoK0g5pm0IOiJryA7IDIwMjMvMTIvMjggJm1pZGRvdDsg56ysNDDlm54g44Ob44O844OX44OV44Or44K544OG44O844Kv44K5IOS4reWxsSDoip0yMDAwbSAxNumgrSDmmbQg6ImvIDsgMjAyMi8mbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "netkeiba"
+  },
+  {
+   "position": 6,
+   "title": "ホープフルステークス2025過去データの傾向と予想",
+   "link": "https://fukakukeiba.com/hopeful-stakes/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://fukakukeiba.com/hopeful-stakes/&sa=U&ved=2ahUKEwjIp_jc-9CYAxXpGFkFHZ-4I-sQFnoECHkQAQ&usg=AOvVaw3K0FnM6XFJO_gu788gkDIw",
+   "displayed_link": "https://fukakukeiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAilBMVEWzjnCxjXCf2vOg2O-b1-_09fbx8vLy8vL09PT4-Pjj4-Pn5-fa2trMzMy9vb2zsrLV1dU-PDtfXl24t7dCQT-bm5qNjIx8e3pramlZWFdMS0pLSklVVFNzcnGFhYRlZGOkpKP____s7Ow0MjCXl5aop6fOzs6KiYny8vPx8u-yjWzA1wDE2iDD2CQ4A3r1AAABfklEQVR4AX2Q14KcMAxFSWHRpdj0IgkYs739_-_FTJJdmAcfOj5Wi6IfQfz6zyA_vPArwC78DuJzxHcB4sgLyQ4d7x7g-v4lUAr4e4adJMsLY0s6CLGp6gawbdcP48Qiwtwm9C1Qqsozer2uTeO8rLrilCKrWWjlS2HSO7NkbmwLOgnYuiIXSYt2cbPY9L7DsUjKNwBFVWPkxQ1sXe7oIFBZcbcRcrIsKQYd7MOc0kFIZlb1hhExcA_CIpWhYwos0qZoKrGunB-by6MtbgZFtgDlDynQce12ToIHAFFaFmbRul_mVZ_oRnjssbTCrNOkzNw2OAmUt236IPU4ebQzxdNNCgy6AnDPqlOtdQpKzkU-iT4iQcc66GhFS5wFrCoZ4SJSPPLqFmaLY5F4ZO1BvYhxvk3QqjxkdBBq3UcsWgBXYVulfcZBsNr4pX5DchX88J9SnGoA9hvtbjVjH-13my9n4iym7w8vvAaJorf3IG_R28dngI9dCPLmcwSJ_gAXpESO7oC3sQAAAABJRU5ErkJggg.png",
+   "date": "2025/12/28",
+   "snippet": "過去10年のホープフルステークス3着以内30頭中5頭を占めます。G1昇格後の2017年以降は、好走例が激減しましたが、昨年穴（17番人気）をあけています。",
+   "about_this_result": {
+    "source": {
+     "description": "過去10年のホープフルステークス3着以内30頭中5頭を占めます\n。G1昇格後の2017年以降は、好走例が激減しましたが、昨年穴（17番人気）をあけています。",
+     "source_info_link": "https://fukakukeiba.com/hopeful-stakes/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAilBMVEWzjnCxjXCf2vOg2O-b1-_09fbx8vLy8vL09PT4-Pjj4-Pn5-fa2trMzMy9vb2zsrLV1dU-PDtfXl24t7dCQT-bm5qNjIx8e3pramlZWFdMS0pLSklVVFNzcnGFhYRlZGOkpKP____s7Ow0MjCXl5aop6fOzs6KiYny8vPx8u-yjWzA1wDE2iDD2CQ4A3r1AAABfklEQVR4AX2Q14KcMAxFSWHRpdj0IgkYs739_-_FTJJdmAcfOj5Wi6IfQfz6zyA_vPArwC78DuJzxHcB4sgLyQ4d7x7g-v4lUAr4e4adJMsLY0s6CLGp6gawbdcP48Qiwtwm9C1Qqsozer2uTeO8rLrilCKrWWjlS2HSO7NkbmwLOgnYuiIXSYt2cbPY9L7DsUjKNwBFVWPkxQ1sXe7oIFBZcbcRcrIsKQYd7MOc0kFIZlb1hhExcA_CIpWhYwos0qZoKrGunB-by6MtbgZFtgDlDynQce12ToIHAFFaFmbRul_mVZ_oRnjssbTCrNOkzNw2OAmUt236IPU4ebQzxdNNCgy6AnDPqlOtdQpKzkU-iT4iQcc66GhFS5wFrCoZ4SJSPPLqFmaLY5F4ZO1BvYhxvk3QqjxkdBBq3UcsWgBXYVulfcZBsNr4pX5DchX88J9SnGoA9hvtbjVjH-13my9n4iym7w8vvAaJorf3IG_R28dngI9dCPLmcwSJ_gAXpESO7oC3sQAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CidodHRwczovL2Z1a2FrdWtlaWJhLmNvbS9ob3BlZnVsLXN0YWtlcy8SBBoCCAAa9gMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA0gMICBAAGAAgACoWCg_jg5vjg7zjg5fjg5Xjg6sV_4bZQCoWCg_jgrnjg4bjg7zjgq_jgrkVfcTsQCoVCgbpgY7ljrsV6tPhQBoG5q205LujKgkKAjEwFUXPgEAqCgoD5bm0FUFBiUAyJ2h0dHBzOi8vZnVrYWt1a2VpYmEuY29tL2hvcGVmdWwtc3Rha2VzLzpsPGI-44Ob44O844OX44OV44Or44K544OG44O844Kv44K5PC9iPjIwMjU8Yj7pgY7ljrs8L2I-44OH44O844K_44Gu5YK-5ZCR44Go5LqI5oOzIC0g5rex44GP6ICD44GI44Gq44GE56u26aasQtIBPGI-6YGO5Y67MTDlubTjga7jg5vjg7zjg5fjg5Xjg6vjgrnjg4bjg7zjgq_jgrkz552A5Lul5YaFMzDpoK3kuK016aCt44KS5Y2g44KB44G-44GZPC9iPuOAgkcx5piH5qC85b6M44GuMjAxN-W5tOS7pemZjeOBr-OAgeWlvei1sOS-i-OBjOa_gOa4m-OBl-OBvuOBl-OBn-OBjOOAgeaYqOW5tOeptO-8iDE355Wq5Lq65rCX77yJ44KS44GC44GR44Gm44GE44G-44GZ44CCIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CidodHRwczovL2Z1a2FrdWtlaWJhLmNvbS9ob3BlZnVsLXN0YWtlcy8SBBoCCAAa9gMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA0gMICBAAGAAgACoWCg_jg5vjg7zjg5fjg5Xjg6sV_4bZQCoWCg_jgrnjg4bjg7zjgq_jgrkVfcTsQCoVCgbpgY7ljrsV6tPhQBoG5q205LujKgkKAjEwFUXPgEAqCgoD5bm0FUFBiUAyJ2h0dHBzOi8vZnVrYWt1a2VpYmEuY29tL2hvcGVmdWwtc3Rha2VzLzpsPGI-44Ob44O844OX44OV44Or44K544OG44O844Kv44K5PC9iPjIwMjU8Yj7pgY7ljrs8L2I-44OH44O844K_44Gu5YK-5ZCR44Go5LqI5oOzIC0g5rex44GP6ICD44GI44Gq44GE56u26aasQtIBPGI-6YGO5Y67MTDlubTjga7jg5vjg7zjg5fjg5Xjg6vjgrnjg4bjg7zjgq_jgrkz552A5Lul5YaFMzDpoK3kuK016aCt44KS5Y2g44KB44G-44GZPC9iPuOAgkcx5piH5qC85b6M44GuMjAxN-W5tOS7pemZjeOBr-OAgeWlvei1sOS-i-OBjOa_gOa4m-OBl-OBvuOBl-OBn-OBjOOAgeaYqOW5tOeptO-8iDE355Wq5Lq65rCX77yJ44KS44GC44GR44Gm44GE44G-44GZ44CCIgIQAUgAWABoAA",
+   "source": "深く考えない競馬"
+  },
+  {
+   "position": 7,
+   "title": "ホープフルステークス (中央競馬)",
+   "link": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%BC%E3%83%97%E3%83%95%E3%83%AB%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AF%E3%82%B9_(%E4%B8%AD%E5%A4%AE%E7%AB%B6%E9%A6%AC)",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://ja.wikipedia.org/wiki/%25E3%2583%259B%25E3%2583%25BC%25E3%2583%2597%25E3%2583%2595%25E3%2583%25AB%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25BC%25E3%2582%25AF%25E3%2582%25B9_(%25E4%25B8%25AD%25E5%25A4%25AE%25E7%25AB%25B6%25E9%25A6%25AC)&sa=U&ved=2ahUKEwjIp_jc-9CYAxXpGFkFHZ-4I-sQFnoECFoQAQ&usg=AOvVaw0K31IEXXVHKboXu_azsLL0",
+   "displayed_link": "https://ja.wikipedia.org",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAnklEQVR4AeTNIQiDQABG4b-u17X1aF6PK3YEO9iMJqPVau82y4FgMezS0oVLhqsHtrcqeqzDXv3CEz_6L4yTtZM3dnHmPTtjzXZAXKYVo4agkU2GI2Lloc6JDez1-flswMu1EQZ3xlE7lK8eKDkjtwE-crBMV-wesKmCiisGGepZIfQJpMj9SNb2MYWrChjVkULuCyCfRvsdmBieyQQAsoDk_9ryhFMAAAAASUVORK5CYII.png",
+   "snippet": "歴代優勝馬 ; 第8回, 1991年12月21日, 阪神, 2000m, ノーザンコンダクト ; 第9回, 1992年12月26日, 阪神, 2000m, ナリタタイシン ...",
+   "about_this_result": {
+    "source": {
+     "description": "歴代優勝馬 ; 第8回, 1991年12月21日, 阪神, 2000m, ノーザンコンダクト ; 第9回, 1992年12月26日, 阪神, 2000m, ナリタタイシン ...",
+     "source_info_link": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%BC%E3%83%97%E3%83%95%E3%83%AB%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AF%E3%82%B9_(%E4%B8%AD%E5%A4%AE%E7%AB%B6%E9%A6%AC)",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAnklEQVR4AeTNIQiDQABG4b-u17X1aF6PK3YEO9iMJqPVau82y4FgMezS0oVLhqsHtrcqeqzDXv3CEz_6L4yTtZM3dnHmPTtjzXZAXKYVo4agkU2GI2Lloc6JDez1-flswMu1EQZ3xlE7lK8eKDkjtwE-crBMV-wesKmCiisGGepZIfQJpMj9SNb2MYWrChjVkULuCyCfRvsdmBieyQQAsoDk_9ryhFMAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Cp8BaHR0cHM6Ly9qYS53aWtpcGVkaWEub3JnL3dpa2kvJUUzJTgzJTlCJUUzJTgzJUJDJUUzJTgzJTk3JUUzJTgzJTk1JUUzJTgzJUFCJUUzJTgyJUI5JUUzJTgzJTg2JUUzJTgzJUJDJUUzJTgyJUFGJUUzJTgyJUI5XyglRTQlQjglQUQlRTUlQTQlQUUlRTclQUIlQjYlRTklQTYlQUMpEgQaAggAGpcEEgIIARoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA8QMICBAAGAAgACoWCg_jg5vjg7zjg5fjg5Xjg6sVxBmMQCoWCg_jgrnjg4bjg7zjgq_jgrkVarifQCoVCgbpgY7ljrsVAAAAABoG5q205LujKgkKAjEwFRrbkz4qCgoD5bm0FWuABEAynwFodHRwczovL2phLndpa2lwZWRpYS5vcmcvd2lraS8lRTMlODMlOUIlRTMlODMlQkMlRTMlODMlOTclRTMlODMlOTUlRTMlODMlQUIlRTMlODIlQjklRTMlODMlODYlRTMlODMlQkMlRTMlODIlQUYlRTMlODIlQjlfKCVFNCVCOCVBRCVFNSVBNCVBRSVFNyVBQiVCNiVFOSVBNiVBQyk6QDxiPuODm-ODvOODl-ODleODq-OCueODhuODvOOCr-OCuTwvYj4gKOS4reWkruertummrCkgLSBXaWtpcGVkaWFCpAHmrbTku6PlhKrli53ppqwgOyDnrKw45ZueLCAxOTkx5bm0MTLmnIgyMeaXpSwg6Ziq56WeLCAyMDAwbSwg44OO44O844K244Oz44Kz44Oz44OA44Kv44OIIDsg56ysOeWbniwgMTk5MuW5tDEy5pyIMjbml6UsIOmYquelniwgMjAwMG0sIOODiuODquOCv-OCv-OCpOOCt-ODsyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Cp8BaHR0cHM6Ly9qYS53aWtpcGVkaWEub3JnL3dpa2kvJUUzJTgzJTlCJUUzJTgzJUJDJUUzJTgzJTk3JUUzJTgzJTk1JUUzJTgzJUFCJUUzJTgyJUI5JUUzJTgzJTg2JUUzJTgzJUJDJUUzJTgyJUFGJUUzJTgyJUI5XyglRTQlQjglQUQlRTUlQTQlQUUlRTclQUIlQjYlRTklQTYlQUMpEgQaAggAGpcEEgIIARoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA8QMICBAAGAAgACoWCg_jg5vjg7zjg5fjg5Xjg6sVxBmMQCoWCg_jgrnjg4bjg7zjgq_jgrkVarifQCoVCgbpgY7ljrsVAAAAABoG5q205LujKgkKAjEwFRrbkz4qCgoD5bm0FWuABEAynwFodHRwczovL2phLndpa2lwZWRpYS5vcmcvd2lraS8lRTMlODMlOUIlRTMlODMlQkMlRTMlODMlOTclRTMlODMlOTUlRTMlODMlQUIlRTMlODIlQjklRTMlODMlODYlRTMlODMlQkMlRTMlODIlQUYlRTMlODIlQjlfKCVFNCVCOCVBRCVFNSVBNCVBRSVFNyVBQiVCNiVFOSVBNiVBQyk6QDxiPuODm-ODvOODl-ODleODq-OCueODhuODvOOCr-OCuTwvYj4gKOS4reWkruertummrCkgLSBXaWtpcGVkaWFCpAHmrbTku6PlhKrli53ppqwgOyDnrKw45ZueLCAxOTkx5bm0MTLmnIgyMeaXpSwg6Ziq56WeLCAyMDAwbSwg44OO44O844K244Oz44Kz44Oz44OA44Kv44OIIDsg56ysOeWbniwgMTk5MuW5tDEy5pyIMjbml6UsIOmYquelniwgMjAwMG0sIOODiuODquOCv-OCv-OCpOOCt-ODsyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "Wikipedia"
+  },
+  {
+   "position": 8,
+   "title": "ホープフルステークス2026特集｜出走予定馬・予想・過去10年データ",
+   "link": "https://umanity.jp/sp/racedata/graderace/0135/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://umanity.jp/sp/racedata/graderace/0135/&sa=U&ved=2ahUKEwjIp_jc-9CYAxXpGFkFHZ-4I-sQFnoECFkQAQ&usg=AOvVaw2mmfmztWp9b44lv-T80qWo",
+   "displayed_link": "https://umanity.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAaVBMVEX8_vzM3tTc6uSMtpwEmiQEjiREoly80sRUpmwUijR0viyswiwEriSsxrwEpiQUkjRUriysuiwEkiTs9vRkriw0mkwEtixEsix0toR8poz8yjREuixUtiyMspxkqnRkonQEoiScwqy8viwE-tAcAAAAn0lEQVR4AUWOBQLCQBADUwhX37p7__9IGnRO1gUXHj7c3uLOh_MvdxDyDhFEcZICqcVRAJHlRVkBFYs6k-0xsUZKYwnVzm-7pJejt671AQzdOA2QMo2zlIGTAkqd-Ha0tsixWEs50jaeVzm2OW5TrVcWXekBXtkVvCnirCW3oNxbcxA-mVg3W0L6gDj2xM7TbD_wwXclWToffyrfr97aE11cCNaTj1UZAAAAAElFTkSuQmCC.png",
+   "snippet": "2026年12月26日 中山競馬場芝2000mのホープフルステークス(G1)。特別登録馬（出走予定馬）のU指数、プロ予想家の予想、過去10年の結果と傾向をまとめています。",
+   "about_this_result": {
+    "source": {
+     "description": "2026年12月26日 中山競馬場芝2000mのホープフルステークス(G1)。特別登録馬（出走予定馬）のU指数、プロ予想家の予想、過去10年の結果と傾向をまとめています。",
+     "source_info_link": "https://umanity.jp/sp/racedata/graderace/0135/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAaVBMVEX8_vzM3tTc6uSMtpwEmiQEjiREoly80sRUpmwUijR0viyswiwEriSsxrwEpiQUkjRUriysuiwEkiTs9vRkriw0mkwEtixEsix0toR8poz8yjREuixUtiyMspxkqnRkonQEoiScwqy8viwE-tAcAAAAn0lEQVR4AUWOBQLCQBADUwhX37p7__9IGnRO1gUXHj7c3uLOh_MvdxDyDhFEcZICqcVRAJHlRVkBFYs6k-0xsUZKYwnVzm-7pJejt671AQzdOA2QMo2zlIGTAkqd-Ha0tsixWEs50jaeVzm2OW5TrVcWXekBXtkVvCnirCW3oNxbcxA-mVg3W0L6gDj2xM7TbD_wwXclWToffyrfr97aE11cCNaTj1UZAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Ci5odHRwczovL3VtYW5pdHkuanAvc3AvcmFjZWRhdGEvZ3JhZGVyYWNlLzAxMzUvEgQaAggAGpAEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA6gMICBAAGAAgACoWCg_jg5vjg7zjg5fjg5Xjg6sVYOe_QCoWCg_jgrnjg4bjg7zjgq_jgrkVocOTQCoVCgbpgY7ljrsVzx-bQBoG5q205LujKgkKAjEwFbDUmkAqCgoD5bm0FbTuyEAyLmh0dHBzOi8vdW1hbml0eS5qcC9zcC9yYWNlZGF0YS9ncmFkZXJhY2UvMDEzNS86ejxiPuODm-ODvOODl-ODleODq-OCueODhuODvOOCr-OCuTwvYj4yMDI254m56ZuG772c5Ye66LWw5LqI5a6a6aas44O75LqI5oOz44O7PGI-6YGO5Y67MTDlubQ8L2I-44OH44O844K_IC0g44Km44Oe44OL44OG44KjQtUBMjAyNuW5tDEy5pyIMjbml6Ug5Lit5bGx56u26aas5aC06IqdMjAwMG3jga7jg5vjg7zjg5fjg5Xjg6vjgrnjg4bjg7zjgq_jgrkoRzEp44CC54m55Yil55m76Yyy6aas77yI5Ye66LWw5LqI5a6a6aas77yJ44GuVeaMh-aVsOOAgeODl-ODreS6iOaDs-WutuOBruS6iOaDs-OAgemBjuWOuzEw5bm044Gu57WQ5p6c44Go5YK-5ZCR44KS44G-44Go44KB44Gm44GE44G-44GZ44CCIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Ci5odHRwczovL3VtYW5pdHkuanAvc3AvcmFjZWRhdGEvZ3JhZGVyYWNlLzAxMzUvEgQaAggAGpAEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA6gMICBAAGAAgACoWCg_jg5vjg7zjg5fjg5Xjg6sVYOe_QCoWCg_jgrnjg4bjg7zjgq_jgrkVocOTQCoVCgbpgY7ljrsVzx-bQBoG5q205LujKgkKAjEwFbDUmkAqCgoD5bm0FbTuyEAyLmh0dHBzOi8vdW1hbml0eS5qcC9zcC9yYWNlZGF0YS9ncmFkZXJhY2UvMDEzNS86ejxiPuODm-ODvOODl-ODleODq-OCueODhuODvOOCr-OCuTwvYj4yMDI254m56ZuG772c5Ye66LWw5LqI5a6a6aas44O75LqI5oOz44O7PGI-6YGO5Y67MTDlubQ8L2I-44OH44O844K_IC0g44Km44Oe44OL44OG44KjQtUBMjAyNuW5tDEy5pyIMjbml6Ug5Lit5bGx56u26aas5aC06IqdMjAwMG3jga7jg5vjg7zjg5fjg5Xjg6vjgrnjg4bjg7zjgq_jgrkoRzEp44CC54m55Yil55m76Yyy6aas77yI5Ye66LWw5LqI5a6a6aas77yJ44GuVeaMh-aVsOOAgeODl-ODreS6iOaDs-WutuOBruS6iOaDs-OAgemBjuWOuzEw5bm044Gu57WQ5p6c44Go5YK-5ZCR44KS44G-44Go44KB44Gm44GE44G-44GZ44CCIgIQAUgAWABoAA",
+   "source": "競馬予想のウマニティ"
+  },
+  {
+   "position": 9,
+   "title": "2026 ホープフルステークス 過去10年データ・傾向＆予想",
+   "link": "https://www.keibahint.com/blog-entry-2070.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibahint.com/blog-entry-2070.html&sa=U&ved=2ahUKEwjIp_jc-9CYAxXpGFkFHZ-4I-sQFnoECHUQAQ&usg=AOvVaw1RwbZeYWawVIiYT2x640Zp",
+   "displayed_link": "https://www.keibahint.com",
+   "favicon": "https://serpapi.com/searches/6b1eddc71ea4e9808e19ccbc/images/lGLLcpC7UTICm5i5OoF4IMYAsbOv5Bxo71-RXV-zeDM.png",
+   "date": "7 日前",
+   "snippet": "データはG2時代も含めた 2016～2025年の過去10年間となります。 過去10年のデータで傾向を探っていきましょう。 「予想」は枠順確定後に更新します ...",
+   "about_this_result": {
+    "source": {
+     "description": "データはG2時代も含めた 2016～2025年の過去１０年間となります。 過去10年のデータで傾向を探っていきましょう。 「予想」は枠順確定後に更新します ...",
+     "source_info_link": "https://www.keibahint.com/blog-entry-2070.html",
+     "icon": "https://serpapi.com/searches/6b1eddc71ea4e9808e19ccbc/images/lGLLcpC7UTICm5i5OoF4IC2OF-Xeri58jBkO4sEBx6FLioF9njnllTnIyOEkelrJ.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Ci5odHRwczovL3d3dy5rZWliYWhpbnQuY29tL2Jsb2ctZW50cnktMjA3MC5odG1sEgQaAggAGvUDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQNEDCAgQABgAIAAqFgoP44Ob44O844OX44OV44OrFY0BskAqFgoP44K544OG44O844Kv44K5FVCzrUAqFQoG6YGO5Y67Fch4tkAaBuattOS7oyoJCgIxMBVPeq9AKgoKA-W5tBWlR7tAMi5odHRwczovL3d3dy5rZWliYWhpbnQuY29tL2Jsb2ctZW50cnktMjA3MC5odG1sOmQyMDI2IDxiPuODm-ODvOODl-ODleODq-OCueODhuODvOOCr-OCuSDpgY7ljrsxMOW5tDwvYj7jg4fjg7zjgr_jg7vlgr7lkJHvvIbkuojmg7MgLSBUVVJG44Gr5ZC544GP6aKoQtIB44OH44O844K_44GvRzLmmYLku6PjgoLlkKvjgoHjgZ8gMjAxNu-9njIwMjXlubTjga7pgY7ljrvvvJHvvJDlubTplpPjgajjgarjgorjgb7jgZnjgIIg6YGO5Y67MTDlubTjga7jg4fjg7zjgr_jgaflgr7lkJHjgpLmjqLjgaPjgabjgYTjgY3jgb7jgZfjgofjgYbjgIIg44CM5LqI5oOz44CN44Gv5p6g6aCG56K65a6a5b6M44Gr5pu05paw44GX44G-44GZJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Ci5odHRwczovL3d3dy5rZWliYWhpbnQuY29tL2Jsb2ctZW50cnktMjA3MC5odG1sEgQaAggAGvUDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQNEDCAgQABgAIAAqFgoP44Ob44O844OX44OV44OrFY0BskAqFgoP44K544OG44O844Kv44K5FVCzrUAqFQoG6YGO5Y67Fch4tkAaBuattOS7oyoJCgIxMBVPeq9AKgoKA-W5tBWlR7tAMi5odHRwczovL3d3dy5rZWliYWhpbnQuY29tL2Jsb2ctZW50cnktMjA3MC5odG1sOmQyMDI2IDxiPuODm-ODvOODl-ODleODq-OCueODhuODvOOCr-OCuSDpgY7ljrsxMOW5tDwvYj7jg4fjg7zjgr_jg7vlgr7lkJHvvIbkuojmg7MgLSBUVVJG44Gr5ZC544GP6aKoQtIB44OH44O844K_44GvRzLmmYLku6PjgoLlkKvjgoHjgZ8gMjAxNu-9njIwMjXlubTjga7pgY7ljrvvvJHvvJDlubTplpPjgajjgarjgorjgb7jgZnjgIIg6YGO5Y67MTDlubTjga7jg4fjg7zjgr_jgaflgr7lkJHjgpLmjqLjgaPjgabjgYTjgY3jgb7jgZfjgofjgYbjgIIg44CM5LqI5oOz44CN44Gv5p6g6aCG56K65a6a5b6M44Gr5pu05paw44GX44G-44GZJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "TURFに吹く風"
+  }
+ ]
+}

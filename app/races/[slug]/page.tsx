@@ -106,6 +106,15 @@ function Results({ e }: { e: RaceEdition }) {
 const prevText = (x: RaceRunner) =>
   x.prev ? `${x.prev.name ?? x.prev.kind}${x.prev.finish ? ` ${x.prev.finish}着` : ''}${x.prev.last3f_rank ? `・上がり${x.prev.last3f_rank}位` : ''}` : '—';
 
+/** その年の k 着の馬（馬名と人気）。同着は2頭を並べ、該当なし（上の着順が同着）は「—」 */
+function placedCell(e: RaceEdition, k: number) {
+  const hs = e.results.filter((x) => x.fin === k);
+  if (!hs.length) return '—';
+  return hs.map((x) => (
+    <span key={`${x.num}-${x.horse}`} className={r.hp}>{x.horse}<small>{x.pop ? `${x.pop}番人気` : '—'}</small></span>
+  ));
+}
+
 /** 上がり3F：「33.2（1位）」 */
 const l3Text = (t: number | null, rank: number | null) => (t ? `${t.toFixed(1)}${rank ? `（${rank}位）` : ''}` : '—');
 
@@ -129,6 +138,8 @@ export default async function RacePage({ params }: Props) {
   })();
   const baseNote = `回収率は100円ずつ買った場合の払戻の割合。${NAME}は全頭で単勝${base.win}%・複勝${base.place}%です。条件別の回収率はこの数字と比べて見てください`;
   const excluded = d.editions.filter((e) => !e.included);
+  // 3着以内に同着がある年があるか（1〜3着馬の表の注記に使う）
+  const deadHeat = d.editions.some((e) => [1, 2, 3].some((k) => e.results.filter((x) => x.fin === k).length > 1));
   const updatedAt = getDataUpdatedAt() ?? new Date();
   const surf = SURF[d.surface] ?? '';
   const url = `${BASE}/races/${slug}`;
@@ -140,7 +151,7 @@ export default async function RacePage({ params }: Props) {
   const sires = withLink(S.sire, ALL_SIRES, '/sires');
   const damsires = withLink(S.damsire, ALL_SIRES, '/sires');
 
-  const condSections: { id: string; chip: string; title: string; sub?: string; key: StatKey; label: string; gate?: boolean }[] = [
+  const condSections = ([
     { id: 'popularity', chip: '人気', title: '人気別データ', key: 'popularity', label: '人気' },
     { id: 'frame', chip: '枠順', title: '枠順別データ', key: 'frame', label: '枠番', gate: true },
     { id: 'number', chip: '馬番', title: '馬番別データ', key: 'number', label: '馬番' },
@@ -156,11 +167,13 @@ export default async function RacePage({ params }: Props) {
     { id: 'interval', chip: '間隔', title: 'レース間隔別データ', key: 'interval', label: '間隔' },
     { id: 'jockey-change', chip: '乗り替わり', title: '継続騎乗・乗り替わり別データ', sub: '前走が中央のレースの馬', key: 'jockey_change', label: '騎乗' },
     { id: 'body-weight', chip: '馬体重', title: '馬体重別データ', sub: '馬体重（kg）別', key: 'body_weight', label: '馬体重' },
-  ];
+    // データが1行もない条件（2歳戦の年齢、直線コースの脚質）は、節もページ内リンクも出さない
+  ] as { id: string; chip: string; title: string; sub?: string; key: StatKey; label: string; gate?: boolean }[]).filter((c) => S[c.key].length > 0);
 
   const chips = [
     { id: 'points', label: '傾向' },
     { id: 'winners', label: '勝ち馬' },
+    { id: 'top3', label: '1〜3着' },
     { id: 'conditions', label: '消去法' },
     ...condSections.flatMap((c) => (c.id === 'prev-class' ? [{ id: c.id, label: c.chip }, { id: 'prev-race', label: '前走レース' }] : [{ id: c.id, label: c.chip }])),
     { id: 'jockey', label: '騎手' },
@@ -302,6 +315,26 @@ export default async function RacePage({ params }: Props) {
             note={excluded.length
               ? `${courseLabel(d)}以外で行われた年（代替開催など）は「対象外」とし、ページ内の集計には含めていません`
               : `${d.period.count}回とも${courseLabel(d)}で行われています。良馬場以外の年はタイムに馬場を表示`}
+          />
+        </section>
+
+        {/* 過去10年の1〜3着馬（勝ち馬の表は1着の詳細、こちらは3着までの馬名と人気を1年1行で） */}
+        <section id="top3" className={s.sc} aria-label="過去10年の1〜3着馬">
+          <Head title={`${NAME} 過去10年の結果（1〜3着馬）`} sub="新しい順・馬名の下は人気" />
+          <ListTable
+            table
+            className={r.t3}
+            label={`${NAME}の過去10年の1〜3着馬`}
+            cols={[{ label: '年', key: true }, { label: '1着' }, { label: '2着' }, { label: '3着' }, { label: '3連単', num: true }]}
+            rows={d.editions.map((e) => [
+              <><span className={r.y}>{e.year}</span>{!e.included && <span className={r.ex}>対象外</span>}</>,
+              ...[1, 2, 3].map((k) => placedCell(e, k)),
+              pay(e, 'trifecta'),
+            ])}
+            note={<>
+              {deadHeat ? '同着の年は同じ欄に2頭を並べ、次の着順は「—」です。' : ''}{excluded.length ? `「対象外」は${courseLabel(d)}以外で行われた年で、ページ内の集計には含めていません。` : ''}
+              4着以下を含む全着順は<a href="#results">年度別の結果</a>にあります
+            </>}
           />
         </section>
 
