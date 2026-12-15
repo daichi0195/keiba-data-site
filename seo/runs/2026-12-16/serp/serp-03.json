@@ -1,0 +1,455 @@
+{
+ "q": "中山ダート1800m 傾向",
+ "fetched_at": "2026-12-15T18:02:30.049Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "中山ダート1800mは、高低差約4.4〜4.5mの起伏とゴール前の急坂を2度越える、JRA屈指のタフなコースです。直線が308mと短いため、逃げ・先行馬が有利で、外枠が比較的スムーズに運びやすい傾向にあります。",
+    "snippet_links": [
+     {
+      "text": "中山ダート1800m",
+      "link": "https://umanity.jp/keibasapuri/view.php?id=9"
+     }
+    ],
+    "reference_indexes": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "コースの特徴"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "スタート〜1コーナー：4コーナー出口付近からスタートし、1コーナーまでは約300〜375m。"
+     },
+     {
+      "snippet": "起伏とラップ：スタンド前の急坂を1周目・2周目と2回上り、向こう正面から下り坂に入るため、3〜4コーナーから早めに動くロングスパートも起きやすいです。"
+     },
+     {
+      "snippet": "求められる適性：瞬発力よりも、急坂と深い砂に耐えるパワー・スタミナ・コーナーでの機動力が重要です。",
+      "reference_indexes": [
+       1,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "枠順・脚質の傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "脚質：逃げ・先行が中心。差し・追い込みは、向こう正面や3〜4コーナーからまくり気味にポジションを上げられる馬が狙い目です。"
+     },
+     {
+      "snippet": "枠順：砂を被りにくく好位につけやすい中〜外枠が安定しやすい一方、最内枠は砂を被るリスクや進路取りの難しさから苦戦するケースも見られます。",
+      "reference_indexes": [
+       1,
+       3,
+       4,
+       5,
+       6,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "人気・血統・騎手の目安"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "人気傾向：未勝利〜2勝クラスあたりまでは上位人気が比較的素直に走りやすく、3勝クラス以上や新馬戦では中穴〜穴馬の台頭にも注意が必要です。"
+     },
+     {
+      "snippet": "血統・騎手：ドレフォン、ホッコータルマエ、シニスターミニスター、ルヴァンスレーヴといったパワー型ダート血統や、戸崎圭太騎手、横山武史騎手、C.ルメール騎手などの成績が目立ちます。",
+      "reference_indexes": [
+       0,
+       4,
+       8,
+       9
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "狙っているレースのクラスや馬場状態（良・稍重・重・不良）を教えていただければ、より具体的な狙い目やペース想定を絞り込めます。"
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "中山ダート1800mのコース傾向とデータ分析｜競馬サプリ｜競馬予想のウマニティ",
+    "link": "https://umanity.jp/keibasapuri/view.php?id=9",
+    "snippet": "中山ダート1800m: 高低差約4.4m、直線308mに急坂2回、1コーナーまで約375m、レコード1分48秒5（キヨヒダカ）、3月マーチステークス開催。 傾向: 人気は標準的、逃げ・先行有利（早め進出も注意）、外枠有利。 注目: 種牡馬はホッコータルマエ、ドレフォン、シニスターミニスター、ルヴァンスレーヴ；騎手は横山武史、",
+    "source": "競馬予想のウマニティ",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://umanity.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9nXfzkrt9vFC0bSa4rEcxB4s_Fij4Eha8EEQYmi7DVHWLNA8VbUiWCdsvRFvTnfHesfOWMA3IOtgOK3G6z8gfGum9qtZ-iiRid8qp"
+   },
+   {
+    "index": 1,
+    "title": "中山ダ1800mのコース解析【2025年9月20日中山11R】 | 競馬ラボ",
+    "link": "https://www.keibalab.jp/db/race/202509200611/course.html",
+    "snippet": "中山競馬場ダート1800m: スタートから最初のコーナー375m、最終直線308m、高低差4.4mで急坂と深い砂のタフなコース。 脚質・枠順: 先行・逃げ有利、4角位置重要。枠順1位は8枠（勝率9.5%）。 買いの法則・1位: 騎手は戸崎圭太（勝率18.7%）、調教師は中舘英二（勝率10.6%）、種牡馬はドレフォン（勝率10...",
+    "source": "競馬ラボ",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.keibalab.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDGFW_8A9uxVZnTBCSlqPB5Y_D7Yk230kjFNRSxZLweQjudJb6KyzhMbFC0ZMv7WEwDfhVA69YUv7J9jEbwegidw5Hk3ZmTjX3j9RL"
+   },
+   {
+    "index": 2,
+    "title": "コース紹介：中山競馬場 JRA",
+    "link": "https://jra.jp/facilities/race/nakayama/course/",
+    "snippet": "一方のダートコースも、起伏構成は芝コースとほぼ同じ。 1周距離が1493メートル、直線の長さが308メートルと、全体のサイズは「ローカル場を少し大きくした程度」に過ぎないが、全体の高低差は4.5メートルにも及び、ゴール前には芝コースと同様の高低差がある急坂が設けられている。",
+    "source": "JRA日本中央競馬会",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://jra.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ90yokAts2AmJV_QaVsA3i4y7MKbhr4LY77OIGpheQcl85u8EAb6qEOknBZ4z3QmGVhn4IsQFE_skZcdEGmDL7cHoKUoYsmdlaUOKF"
+   },
+   {
+    "index": 3,
+    "title": "中山競馬場 ダート1800mの特徴と攻略情報まとめ - うましる",
+    "link": "https://umasiru.com/archives/976",
+    "snippet": "3.4コーナーは比較的平たんですが、中山は直線が短いため早くて向こう正面、遅くても3.4コーナーから動き出す馬は少なくありません。 最後の直線は308mです。 スタート地点に駆け上がった急坂をのぼったらその先にゴールが立っています。 中山のダート1,800mはスタンド前の急坂を2度駆け上がるため非常にタフなコースとなっていま...",
+    "source": "うましる",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://umasiru.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScgYJ_ghCi7IvJY0fvWjZITZHy0OLKgfp7fZg-94jmC8kLrIQ6k-hFJIiFLrco0TnO3zMIsQUUMLcGNzenV3Ot9xRfi71M8WBMYWiF"
+   },
+   {
+    "index": 4,
+    "title": "中山ダート1800m特徴と傾向・強い血統 得意騎手 枠有利 脚質 重馬場 | 競馬場特徴と傾向",
+    "link": "https://www.umameshi.com/info/keibajou/nakayama-d1800.html",
+    "snippet": "中山競馬場ダート1800m: 4コーナー終わりから1コーナーへ上り坂スタート、向こう正面から下り坂でロングスパートや先頭並びかけも発生。内枠が若干悪く外枠活躍傾向。逃げ・先行有利。 人気・騎手・血統: 1番人気勝率34%、5番人気勝率8%。横山武史、戸崎圭太、横山和生、C.ルメールら上位。ドレフォン、ホッコータルマエ、ルヴァ...",
+    "source": "うまめし.com 競馬必勝法",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.umameshi.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUVOoRjiWr2utApWDveDdxPjRB8BQ_7_CSGa1hnu6I17QfEscuwZkyWfEtJV-fBeM7Rc_H-JlFbi5TPBa_s8gT3Dztwx4-yjx9FdA9"
+   },
+   {
+    "index": 5,
+    "title": "【過去10年データ】中山競馬場のコース傾向｜芝・ダートの枠順・脚 ...",
+    "link": "https://hikky-keiba.com/nakayamacourse/",
+    "snippet": "中山競馬場のコース傾向. 中山競馬場は起伏が大きく、芝・ダートともにゴール前の急坂が大きな特徴です。最後の直線も短いため、東京や新潟のように直線まで脚をためるだけでは届かず、3～4コーナーで前との差を詰める必要があります。 芝1800m、芝2000mなどの内回りでは、コーナーでの機動力と先行力が特に重要です。芝1200m、芝...",
+    "source": "hikky-keiba.com",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://hikky-keiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-shX6nY0_BQ4kWMVMINh37m3wa-rgYKhdy88YjoOXbsRkA-wH-n4TlYGBcVuC83TR6u1ZIvHtVzoLFwwI2tp_BGosmSWpGlydCdo-"
+   },
+   {
+    "index": 6,
+    "title": "【中山ダート1800m】馬券買う前に見とき！｜浪速の馬券おじさん - note",
+    "link": "https://note.com/eager_pika8591/n/ne7f3b3eee7be",
+    "snippet": "コースの特徴 中山ダート1800mは内回りコースのスタート地点から、最初のコーナーまで約300m。芝スタートちゃうからダート適性がモロに出る。直線は308mと短いけど、中山特有の急坂が最後に待ってるんや。ペースもタフになりやすいし、スタミナとパワーが問われるコースやな。 ⸻ 2. 枠順・脚質傾向 ・枠順：1枠～3枠の内目がや...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4_b9f1xINz8cwYzGdSqSjbpZ9yIV3ZTZzC7K3UkixyK3WsCwbTsj7OqkyukVl8bqc11pwgsCGLqyc_LshUySS6sju3g3vUEYlpLJC"
+   },
+   {
+    "index": 7,
+    "title": "中山ダート1800m コース特徴・ラップ傾向",
+    "link": "https://keiba-rap.com/race-course/nakayama/nakayamad1800/",
+    "snippet": "標準ラップ. 中山ダート1800mの標準ラップ。2016年から2025年の良馬場・. 標準ラップでは、1～2コーナーにかかる区間でいったんラップが緩み、その後は向正面から再びペースが上がります。 3～4コーナーから直線では大きく加速するというより、負荷の高い状態で速度を維持し、最後の200mでさらに減速する形です。 中山ダー...",
+    "source": "ラップTIMES",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://keiba-rap.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRC1YycStaCngRVaiBlCqlS39hAHjJ_AX3rMIJt7DdgAhBKYBbFRDvUz4ps_Sk0iswueb_-6SJr4l9QTELdTqab5g9GhHK8lgM3UPOB"
+   },
+   {
+    "index": 8,
+    "title": "中山ダート1800mは外枠有利！その傾向を徹底分析 | 調教タイム理論 - 調教タイム理論 – 危険な人気馬・激走する穴馬を無料公開",
+    "link": "https://speedkeiba.com/nakayama/nydirt1800/",
+    "snippet": "中山ダート1800m: 外枠有利、1枠は最低成績、5枠が勝率・連対率最高。 ペース・脚質: ミドルペース75%で逃げ・先行が有利。 人気・距離: 人気通りの決着になりやすく、前走人気→今走中穴も狙い目；前走も同距離の馬が好成績。 標準タイム: 良馬場平均は新馬1:57:9、未勝利1:56:8、500万下1:54:7、1000...",
+    "source": "調教タイム理論",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://speedkeiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDY_4a_k6Xv9ym0Ej3JeBGPWI8wceRe5krZ0q3dy77cWy6T8P1vHOkcYwdxiQl9d7_CGX10RfK0MfhwJMTt_847ol8LyUtsSHqL2K7"
+   },
+   {
+    "index": 9,
+    "title": "中山ダート1800mの傾向と特徴｜血統や枠順別のデータ分析 - 重賞ナビ",
+    "link": "https://navi-keiba.com/coursedata/nakayama/d1800",
+    "snippet": "1番人気は複勝率66.3％と平均的な成績。上位人気馬は単回値70台・複回値80前後とほぼ横並びで牡馬・牝馬共にまずまず順当に決まりやすいコース。スタート直後にいきなり坂を上り高低差も大きいコース形態なのでリピーターが生まれやすいのも特徴です。 人気薄は新馬戦か3勝クラス以上が狙い目で未勝利戦～2勝クラスでは人気馬優勢。馬場状...",
+    "source": "重賞ナビ",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://navi-keiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTngh3kkCk75x2i6dByGHqJ2hhw3Yhrw6PoxOCSwZGNVdS9eIIUv3MbogNb0Nd-Op5Fu2OO71IyUx5AMoj6ha2ibYBc0U2AZyX6pAvn"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "中山ダ1800mのコース解析【2025年9月20日中山11R】",
+   "link": "https://www.keibalab.jp/db/race/202509200611/course.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/race/202509200611/course.html&sa=U&ved=2ahUKEwjZoJ2x_9WYAxVUDxAIHSh0EXAQFnoECBAQAQ&usg=AOvVaw3FFio3Z0f8PIIvKJ_bMMes",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b2180b4101391fb26dccecd/images/f8L-4mZei1kKcmdeSDpsA61vk88Yv-_zUFRMlcbeuDk.png",
+   "date": "2025/09/20",
+   "snippet": "脚質は逃げ、先行馬が圧倒的に有利で、マクリも決まる。最後の直線では前に行った馬も、後ろにいる馬も同じ脚になるというレースが多々見られ、4コーナー ...",
+   "about_this_result": {
+    "source": {
+     "description": "脚質は逃げ、先行馬が圧倒的に有利で、マクリも決まる。最後の直線では前に行った馬も、後ろにいる馬も同じ脚になるというレースが多々見られ、4コーナー ...",
+     "source_info_link": "https://www.keibalab.jp/db/race/202509200611/course.html",
+     "icon": "https://serpapi.com/searches/6b2180b4101391fb26dccecd/images/f8L-4mZei1kKcmdeSDpsA-M0F-0NrOhSVE0bBFq1lntXNK3cNYYek1SqdWMhRl5y.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUwOTIwMDYxMS9jb3Vyc2UuaHRtbBIEGgIIABr6AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDWAwgIEAAYACAAKg0KBuS4reWxsRXSfXxAKhAKCeODgOODvOODiBVybFI_KgwKBTE4MDBtFdS4OkAqFQoG5YK-5ZCRFUlHzD4aBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDI1MDkyMDA2MTEvY291cnNlLmh0bWw6YzxiPuS4reWxsTwvYj7jg4A8Yj4xODAwbTwvYj7jga7jgrPjg7zjgrnop6PmnpDjgJAyMDI15bm0OeaciDIw5pelPGI-5Lit5bGxPC9iPjExUuOAkSAtIOertummrOODqeODnELmATxiPuiEmuizquOBr-mAg-OBkuOAgeWFiOihjOmmrOOBjOWcp-WAkueahOOBq-acieWIqTwvYj7jgafjgIHjg57jgq_jg6rjgoLmsbrjgb7jgovjgILmnIDlvozjga7nm7Tnt5rjgafjga_liY3jgavooYzjgaPjgZ_ppqzjgoLjgIHlvozjgo3jgavjgYTjgovppqzjgoLlkIzjgZjohJrjgavjgarjgovjgajjgYTjgYbjg6zjg7zjgrnjgYzlpJrjgIXopovjgonjgozjgIE044Kz44O844OK44O8Jm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUwOTIwMDYxMS9jb3Vyc2UuaHRtbBIEGgIIABr6AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDWAwgIEAAYACAAKg0KBuS4reWxsRXSfXxAKhAKCeODgOODvOODiBVybFI_KgwKBTE4MDBtFdS4OkAqFQoG5YK-5ZCRFUlHzD4aBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDI1MDkyMDA2MTEvY291cnNlLmh0bWw6YzxiPuS4reWxsTwvYj7jg4A8Yj4xODAwbTwvYj7jga7jgrPjg7zjgrnop6PmnpDjgJAyMDI15bm0OeaciDIw5pelPGI-5Lit5bGxPC9iPjExUuOAkSAtIOertummrOODqeODnELmATxiPuiEmuizquOBr-mAg-OBkuOAgeWFiOihjOmmrOOBjOWcp-WAkueahOOBq-acieWIqTwvYj7jgafjgIHjg57jgq_jg6rjgoLmsbrjgb7jgovjgILmnIDlvozjga7nm7Tnt5rjgafjga_liY3jgavooYzjgaPjgZ_ppqzjgoLjgIHlvozjgo3jgavjgYTjgovppqzjgoLlkIzjgZjohJrjgavjgarjgovjgajjgYTjgYbjg6zjg7zjgrnjgYzlpJrjgIXopovjgonjgozjgIE044Kz44O844OK44O8Jm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "競馬ラボ"
+  },
+  {
+   "position": 2,
+   "title": "中山ダート1800mは外枠有利！その傾向を徹底分析",
+   "link": "https://speedkeiba.com/nakayama/nydirt1800/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://speedkeiba.com/nakayama/nydirt1800/&sa=U&ved=2ahUKEwjZoJ2x_9WYAxVUDxAIHSh0EXAQFnoECC0QAQ&usg=AOvVaw2eY5JaqkoM-yoUYDFt8v2Y",
+   "displayed_link": "https://speedkeiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEVmmQBkmABhlgBdlAB6pTd3ozKlwX_1-O9-qD9rnBLS3790oSmauXTL27e5zpq80aH___-wyI1VkABRjQCHrVBomwBZkgCXt2_y9uvM3LLH2at9qC_h6tNUjwC2zJy7z6Saum78_fns8uSpxIXZ5cfm7dtxoCS2zJZIiQCUtmWOsljvrfyZAAABH0lEQVR4AWIYMABggyy0GIRhKEobJuhCoMGtMP3_D1zm-uq9J6pEGpQDct7ub8x13cVytfZ8uQRyDyP1hDreiOJQoRwoDx8T_YBAonSZKTTgIDPlRfpgqqwuKooaPXaQsiAv-AEdEDGlZLCuKowRk4I_Eqqbxhj0tEHNbfgGddf3fdetDRpWSMHw7tYhotYb2GAURWNk0bdvlqV8FjgpsQQC4g9LZoCUwKAzV5tq633EDNee6T21w9TugwwX7xAiG8fjzBke7MQLhE8YtakdeLICIfiBwHYgv7-5_WdJ6JKdN-U3tFU1DsctcxGyN7X5t2Vxsq5SrlZBMs32Dfo-qGCfgLRZ5rrBPbzqHMRmHfPj6R2FvejFQD9e54GYtAQAxasY9Knz904AAAAASUVORK5CYII.png",
+   "snippet": "メインスタンドの目の前からスタートし、直線の坂を上ります。2コーナー手前までの約600メートルもの間はずっと上り坂なので、ペースは落ち着きやすい傾向にあります。",
+   "about_this_result": {
+    "source": {
+     "description": "メインスタンドの目の前からスタートし、直線の坂を上ります。2コーナー手前までの約600メートルもの間はずっと上り坂なので、ペースは落ち着きやすい傾向にあります。",
+     "source_info_link": "https://speedkeiba.com/nakayama/nydirt1800/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEVmmQBkmABhlgBdlAB6pTd3ozKlwX_1-O9-qD9rnBLS3790oSmauXTL27e5zpq80aH___-wyI1VkABRjQCHrVBomwBZkgCXt2_y9uvM3LLH2at9qC_h6tNUjwC2zJy7z6Saum78_fns8uSpxIXZ5cfm7dtxoCS2zJZIiQCUtmWOsljvrfyZAAABH0lEQVR4AWIYMABggyy0GIRhKEobJuhCoMGtMP3_D1zm-uq9J6pEGpQDct7ub8x13cVytfZ8uQRyDyP1hDreiOJQoRwoDx8T_YBAonSZKTTgIDPlRfpgqqwuKooaPXaQsiAv-AEdEDGlZLCuKowRk4I_Eqqbxhj0tEHNbfgGddf3fdetDRpWSMHw7tYhotYb2GAURWNk0bdvlqV8FjgpsQQC4g9LZoCUwKAzV5tq633EDNee6T21w9TugwwX7xAiG8fjzBke7MQLhE8YtakdeLICIfiBwHYgv7-5_WdJ6JKdN-U3tFU1DsctcxGyN7X5t2Vxsq5SrlZBMs32Dfo-qGCfgLRZ5rrBPbzqHMRmHfPj6R2FvejFQD9e54GYtAQAxasY9Knz904AAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3NwZWVka2VpYmEuY29tL25ha2F5YW1hL255ZGlydDE4MDAvEgQaAggAGvMDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQM8DCAgQABgAIAAqDQoG5Lit5bGxFdv6yEAqEAoJ44OA44O844OIFSFbxUAqDAoFMTgwMG0V0afFQCoVCgblgr7lkJEVYlCmQBoG54m55b60MitodHRwczovL3NwZWVka2VpYmEuY29tL25ha2F5YW1hL255ZGlydDE4MDAvOmc8Yj7kuK3lsbHjg4Djg7zjg4gxODAwbTwvYj7jga_lpJbmnqDmnInliKnvvIHjgZ3jga48Yj7lgr7lkJE8L2I-44KS5b655bqV5YiG5p6QIC0g6Kq_5pWZ44K_44Kk44Og55CG6KuWQugB44Oh44Kk44Oz44K544K_44Oz44OJ44Gu55uu44Gu5YmN44GL44KJ44K544K_44O844OI44GX44CB55u057ea44Gu5Z2C44KS5LiK44KK44G-44GZ44CCMuOCs-ODvOODiuODvOaJi-WJjeOBvuOBp-OBrue0hDYwMOODoeODvOODiOODq-OCguOBrumWk-OBr-OBmuOBo-OBqOS4iuOCiuWdguOBquOBruOBp-OAgeODmuODvOOCueOBr-iQveOBoeedgOOBjeOChOOBmeOBhOWCvuWQkeOBq-OBguOCiuOBvuOBmeOAgiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CitodHRwczovL3NwZWVka2VpYmEuY29tL25ha2F5YW1hL255ZGlydDE4MDAvEgQaAggAGvMDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQM8DCAgQABgAIAAqDQoG5Lit5bGxFdv6yEAqEAoJ44OA44O844OIFSFbxUAqDAoFMTgwMG0V0afFQCoVCgblgr7lkJEVYlCmQBoG54m55b60MitodHRwczovL3NwZWVka2VpYmEuY29tL25ha2F5YW1hL255ZGlydDE4MDAvOmc8Yj7kuK3lsbHjg4Djg7zjg4gxODAwbTwvYj7jga_lpJbmnqDmnInliKnvvIHjgZ3jga48Yj7lgr7lkJE8L2I-44KS5b655bqV5YiG5p6QIC0g6Kq_5pWZ44K_44Kk44Og55CG6KuWQugB44Oh44Kk44Oz44K544K_44Oz44OJ44Gu55uu44Gu5YmN44GL44KJ44K544K_44O844OI44GX44CB55u057ea44Gu5Z2C44KS5LiK44KK44G-44GZ44CCMuOCs-ODvOODiuODvOaJi-WJjeOBvuOBp-OBrue0hDYwMOODoeODvOODiOODq-OCguOBrumWk-OBr-OBmuOBo-OBqOS4iuOCiuWdguOBquOBruOBp-OAgeODmuODvOOCueOBr-iQveOBoeedgOOBjeOChOOBmeOBhOWCvuWQkeOBq-OBguOCiuOBvuOBmeOAgiICEAFIAFgAaAA",
+   "source": "調教タイム理論"
+  },
+  {
+   "position": 3,
+   "title": "中山ダート1800mのコース傾向とデータ分析｜競馬サプリ",
+   "link": "https://umanity.jp/sp/keibasapuri/view.php?id=9",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://umanity.jp/sp/keibasapuri/view.php%3Fid%3D9&sa=U&ved=2ahUKEwjZoJ2x_9WYAxVUDxAIHSh0EXAQFnoECC8QAQ&usg=AOvVaw3NG61KlwZog0Rcw9ZAD8v8",
+   "displayed_link": "https://umanity.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAaVBMVEX8_vzM3tTc6uSMtpwEmiQEjiREoly80sRUpmwUijR0viyswiwEriSsxrwEpiQUkjRUriysuiwEkiTs9vRkriw0mkwEtixEsix0toR8poz8yjREuixUtiyMspxkqnRkonQEoiScwqy8viwE-tAcAAAAn0lEQVR4AUWOBQLCQBADUwhX37p7__9IGnRO1gUXHj7c3uLOh_MvdxDyDhFEcZICqcVRAJHlRVkBFYs6k-0xsUZKYwnVzm-7pJejt671AQzdOA2QMo2zlIGTAkqd-Ha0tsixWEs50jaeVzm2OW5TrVcWXekBXtkVvCnirCW3oNxbcxA-mVg3W0L6gDj2xM7TbD_wwXclWToffyrfr97aE11cCNaTj1UZAAAAAElFTkSuQmCC.png",
+   "snippet": "コース全体の高低差は約4.4mとアップダウンが激しく、4コーナーからゴール板までは308mと短いが、急坂の分だけ決め手も要求されるコースとなっている。中山のダート戦は ...",
+   "about_this_result": {
+    "source": {
+     "description": "コース全体の高低差は約4.4ｍとアップダウンが激しく、4コーナーからゴール板までは308ｍと短いが、急坂の分だけ決め手も要求されるコースとなっている。中山のダート戦は ...",
+     "source_info_link": "https://umanity.jp/sp/keibasapuri/view.php?id=9",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAaVBMVEX8_vzM3tTc6uSMtpwEmiQEjiREoly80sRUpmwUijR0viyswiwEriSsxrwEpiQUkjRUriysuiwEkiTs9vRkriw0mkwEtixEsix0toR8poz8yjREuixUtiyMspxkqnRkonQEoiScwqy8viwE-tAcAAAAn0lEQVR4AUWOBQLCQBADUwhX37p7__9IGnRO1gUXHj7c3uLOh_MvdxDyDhFEcZICqcVRAJHlRVkBFYs6k-0xsUZKYwnVzm-7pJejt671AQzdOA2QMo2zlIGTAkqd-Ha0tsixWEs50jaeVzm2OW5TrVcWXekBXtkVvCnirCW3oNxbcxA-mVg3W0L6gDj2xM7TbD_wwXclWToffyrfr97aE11cCNaTj1UZAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL3VtYW5pdHkuanAvc3Ava2VpYmFzYXB1cmkvdmlldy5waHA_aWQ9ORIEGgIIABqGBBIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDiAwgIEAAYACAAKg0KBuS4reWxsRXCV6NAKhAKCeODgOODvOODiBX0PpdAKgwKBTE4MDBtFWoHkkAqFQoG5YK-5ZCRFc6pnEAaBueJueW-tDIvaHR0cHM6Ly91bWFuaXR5LmpwL3NwL2tlaWJhc2FwdXJpL3ZpZXcucGhwP2lkPTk6ajxiPuS4reWxseODgOODvOODiDE4MDBtPC9iPuOBruOCs-ODvOOCuTxiPuWCvuWQkTwvYj7jgajjg4fjg7zjgr_liIbmnpDvvZznq7bppqzjgrXjg5fjg6ogLSDjgqbjg57jg4vjg4bjgqNC9AHjgrPjg7zjgrnlhajkvZPjga7pq5jkvY7lt67jga_ntIQ0LjTvvY3jgajjgqLjg4Pjg5fjg4Djgqbjg7PjgYzmv4DjgZfjgY_jgIE044Kz44O844OK44O844GL44KJ44K044O844Or5p2_44G-44Gn44GvMzA4772N44Go55-t44GE44GM44CB5oCl5Z2C44Gu5YiG44Gg44GR5rG644KB5omL44KC6KaB5rGC44GV44KM44KL44Kz44O844K544Go44Gq44Gj44Gm44GE44KL44CC5Lit5bGx44Gu44OA44O844OI5oim44GvJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Ci9odHRwczovL3VtYW5pdHkuanAvc3Ava2VpYmFzYXB1cmkvdmlldy5waHA_aWQ9ORIEGgIIABqGBBIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDiAwgIEAAYACAAKg0KBuS4reWxsRXCV6NAKhAKCeODgOODvOODiBX0PpdAKgwKBTE4MDBtFWoHkkAqFQoG5YK-5ZCRFc6pnEAaBueJueW-tDIvaHR0cHM6Ly91bWFuaXR5LmpwL3NwL2tlaWJhc2FwdXJpL3ZpZXcucGhwP2lkPTk6ajxiPuS4reWxseODgOODvOODiDE4MDBtPC9iPuOBruOCs-ODvOOCuTxiPuWCvuWQkTwvYj7jgajjg4fjg7zjgr_liIbmnpDvvZznq7bppqzjgrXjg5fjg6ogLSDjgqbjg57jg4vjg4bjgqNC9AHjgrPjg7zjgrnlhajkvZPjga7pq5jkvY7lt67jga_ntIQ0LjTvvY3jgajjgqLjg4Pjg5fjg4Djgqbjg7PjgYzmv4DjgZfjgY_jgIE044Kz44O844OK44O844GL44KJ44K044O844Or5p2_44G-44Gn44GvMzA4772N44Go55-t44GE44GM44CB5oCl5Z2C44Gu5YiG44Gg44GR5rG644KB5omL44KC6KaB5rGC44GV44KM44KL44Kz44O844K544Go44Gq44Gj44Gm44GE44KL44CC5Lit5bGx44Gu44OA44O844OI5oim44GvJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "競馬予想のウマニティ"
+  },
+  {
+   "position": 4,
+   "title": "中山ダート1800mの傾向と特徴｜血統や枠順別のデータ分析",
+   "link": "https://navi-keiba.com/coursedata/nakayama/d1800",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://navi-keiba.com/coursedata/nakayama/d1800&sa=U&ved=2ahUKEwjZoJ2x_9WYAxVUDxAIHSh0EXAQFnoECC4QAQ&usg=AOvVaw1k7B9NEaMHFiY9Frh-FDUg",
+   "displayed_link": "https://navi-keiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACttl6nAAAADnRSTlMAzJcr1sFfdeQSPvesTWL_T4oAAACfSURBVCiRzZFLDgMhDEMhCX_G9z9ugQKiMNNlVW-C9BTHCUr9g8wXlmEfWQT0I0wA3B2whglVdGeYA946QmlA-Q7hN0iIDlMpfEBj1PBsk-MkTBpKuiXrVue-5X1ZbBo0YZiu6tBDmYO1yCES7HU2cmWlympK1KK1K3J1z9sotnFEdbw2rtu7Mjlto8b6xT_QwmS9mogLoqfkOv7rp3oBV4kNXOywbmAAAAAASUVORK5CYII.png",
+   "snippet": "8番・10番や12番以降の成績が良く全体的に偶数馬番優勢です。牡馬は10番以降は複勝率24％前後で成績は安定しており、1～2番が複勝率20％弱・9番が複勝率17.6％とやや成績を ...",
+   "about_this_result": {
+    "source": {
+     "description": "8番・10番や12番以降の成績が良く全体的に偶数馬番優勢\nです。牡馬は10番以降は複勝率24％前後で成績は安定しており、1～2番が複勝率20％弱・9番が複勝率17.6％とやや成績を ...",
+     "source_info_link": "https://navi-keiba.com/coursedata/nakayama/d1800",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACttl6nAAAADnRSTlMAzJcr1sFfdeQSPvesTWL_T4oAAACfSURBVCiRzZFLDgMhDEMhCX_G9z9ugQKiMNNlVW-C9BTHCUr9g8wXlmEfWQT0I0wA3B2whglVdGeYA946QmlA-Q7hN0iIDlMpfEBj1PBsk-MkTBpKuiXrVue-5X1ZbBo0YZiu6tBDmYO1yCES7HU2cmWlympK1KK1K3J1z9sotnFEdbw2rtu7Mjlto8b6xT_QwmS9mogLoqfkOv7rp3oBV4kNXOywbmAAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL25hdmkta2VpYmEuY29tL2NvdXJzZWRhdGEvbmFrYXlhbWEvZDE4MDASBBoCCAAaigQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA5gMICBAAGAAgACoNCgbkuK3lsbEVg8fUQCoQCgnjg4Djg7zjg4gVW-7PQCoMCgUxODAwbRUo3M9AKhUKBuWCvuWQkRWJ0qRAGgbnibnlvrQyMGh0dHBzOi8vbmF2aS1rZWliYS5jb20vY291cnNlZGF0YS9uYWtheWFtYS9kMTgwMDpqPGI-5Lit5bGx44OA44O844OIMTgwMG08L2I-44GuPGI-5YK-5ZCRPC9iPuOBqOeJueW-tO-9nOihgOe1seOChOaeoOmghuWIpeOBruODh-ODvOOCv-WIhuaekCAtIOmHjeiznuODiuODk0L3ATxiPjjnlarjg7sxMOeVquOChDEy55Wq5Lul6ZmN44Gu5oiQ57i-44GM6Imv44GP5YWo5L2T55qE44Gr5YG25pWw6aas55Wq5YSq5YuiPC9iPuOBp-OBmeOAgueJoemmrOOBrzEw55Wq5Lul6ZmN44Gv6KSH5Yud546HMjTvvIXliY3lvozjgafmiJDnuL7jga_lronlrprjgZfjgabjgYrjgorjgIEx772eMueVquOBjOikh-WLneeOhzIw77yF5byx44O7OeeVquOBjOikh-WLneeOhzE3LjbvvIXjgajjgoTjgoTmiJDnuL7jgpImbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjBodHRwczovL25hdmkta2VpYmEuY29tL2NvdXJzZWRhdGEvbmFrYXlhbWEvZDE4MDASBBoCCAAaigQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA5gMICBAAGAAgACoNCgbkuK3lsbEVg8fUQCoQCgnjg4Djg7zjg4gVW-7PQCoMCgUxODAwbRUo3M9AKhUKBuWCvuWQkRWJ0qRAGgbnibnlvrQyMGh0dHBzOi8vbmF2aS1rZWliYS5jb20vY291cnNlZGF0YS9uYWtheWFtYS9kMTgwMDpqPGI-5Lit5bGx44OA44O844OIMTgwMG08L2I-44GuPGI-5YK-5ZCRPC9iPuOBqOeJueW-tO-9nOihgOe1seOChOaeoOmghuWIpeOBruODh-ODvOOCv-WIhuaekCAtIOmHjeiznuODiuODk0L3ATxiPjjnlarjg7sxMOeVquOChDEy55Wq5Lul6ZmN44Gu5oiQ57i-44GM6Imv44GP5YWo5L2T55qE44Gr5YG25pWw6aas55Wq5YSq5YuiPC9iPuOBp-OBmeOAgueJoemmrOOBrzEw55Wq5Lul6ZmN44Gv6KSH5Yud546HMjTvvIXliY3lvozjgafmiJDnuL7jga_lronlrprjgZfjgabjgYrjgorjgIEx772eMueVquOBjOikh-WLneeOhzIw77yF5byx44O7OeeVquOBjOikh-WLneeOhzE3LjbvvIXjgajjgoTjgoTmiJDnuL7jgpImbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "重賞ナビ"
+  },
+  {
+   "position": 5,
+   "title": "中山ダート1800m コース特徴・ラップ傾向",
+   "link": "https://keiba-rap.com/race-course/nakayama/nakayamad1800/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://keiba-rap.com/race-course/nakayama/nakayamad1800/&sa=U&ved=2ahUKEwjZoJ2x_9WYAxVUDxAIHSh0EXAQFnoECFgQAQ&usg=AOvVaw3ih0LfQBkd3gIpW_-wPsmm",
+   "displayed_link": "https://keiba-rap.com",
+   "favicon": "https://serpapi.com/searches/6b2180b4101391fb26dccecd/images/f8L-4mZei1kKcmdeSDpsA8IreOYomIGvpNtFrBBTpPM.png",
+   "date": "2026/09/14",
+   "snippet": "中山ダート1800mは、1～2コーナーでいったん速度が落ち、その後に再びペースへ乗るコーナー減速型のコースです。 3～4コーナーから直線では負荷の高い状態 ...",
+   "about_this_result": {
+    "source": {
+     "description": "中山ダート1800mは、1～2コーナーでいったん速度が落ち、その後に再びペースへ乗るコーナー減速型のコースです。 3～4コーナーから直線では負荷の高い状態 ...",
+     "source_info_link": "https://keiba-rap.com/race-course/nakayama/nakayamad1800/",
+     "icon": "https://serpapi.com/searches/6b2180b4101391fb26dccecd/images/f8L-4mZei1kKcmdeSDpsA_DcNMA7-0Heips-oROk1g7vRSqplnfwswqEafODB7Zt.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjlodHRwczovL2tlaWJhLXJhcC5jb20vcmFjZS1jb3Vyc2UvbmFrYXlhbWEvbmFrYXlhbWFkMTgwMC8SBBoCCAAa0gMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJArgMICBAAGAAgACoNCgbkuK3lsbEV8jjXQCoQCgnjg4Djg7zjg4gVweXRQCoMCgUxODAwbRVc8dJAKhUKBuWCvuWQkRVcMKtAGgbnibnlvrQyOWh0dHBzOi8va2VpYmEtcmFwLmNvbS9yYWNlLWNvdXJzZS9uYWtheWFtYS9uYWtheWFtYWQxODAwLzpEPGI-5Lit5bGx44OA44O844OIMTgwMG08L2I-IOOCs-ODvOOCueeJueW-tOODu-ODqeODg-ODlzxiPuWCvuWQkTwvYj5C3AHkuK3lsbHjg4Djg7zjg4gxODAwbeOBr-OAgTHvvZ4y44Kz44O844OK44O844Gn44GE44Gj44Gf44KT6YCf5bqm44GM6JC944Gh44CB44Gd44Gu5b6M44Gr5YaN44Gz44Oa44O844K544G45LmX44KL44Kz44O844OK44O85rib6YCf5Z6L44Gu44Kz44O844K544Gn44GZ44CCIDPvvZ4044Kz44O844OK44O844GL44KJ55u057ea44Gn44Gv6LKg6I2344Gu6auY44GE54q25oWLJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjlodHRwczovL2tlaWJhLXJhcC5jb20vcmFjZS1jb3Vyc2UvbmFrYXlhbWEvbmFrYXlhbWFkMTgwMC8SBBoCCAAa0gMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJArgMICBAAGAAgACoNCgbkuK3lsbEV8jjXQCoQCgnjg4Djg7zjg4gVweXRQCoMCgUxODAwbRVc8dJAKhUKBuWCvuWQkRVcMKtAGgbnibnlvrQyOWh0dHBzOi8va2VpYmEtcmFwLmNvbS9yYWNlLWNvdXJzZS9uYWtheWFtYS9uYWtheWFtYWQxODAwLzpEPGI-5Lit5bGx44OA44O844OIMTgwMG08L2I-IOOCs-ODvOOCueeJueW-tOODu-ODqeODg-ODlzxiPuWCvuWQkTwvYj5C3AHkuK3lsbHjg4Djg7zjg4gxODAwbeOBr-OAgTHvvZ4y44Kz44O844OK44O844Gn44GE44Gj44Gf44KT6YCf5bqm44GM6JC944Gh44CB44Gd44Gu5b6M44Gr5YaN44Gz44Oa44O844K544G45LmX44KL44Kz44O844OK44O85rib6YCf5Z6L44Gu44Kz44O844K544Gn44GZ44CCIDPvvZ4044Kz44O844OK44O844GL44KJ55u057ea44Gn44Gv6LKg6I2344Gu6auY44GE54q25oWLJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "ラップTIMES"
+  },
+  {
+   "position": 6,
+   "title": "【レースの見方・実践編】中山ダート1800m",
+   "link": "https://note.com/dirt_matrix/n/nbd9eba664cea",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://note.com/dirt_matrix/n/nbd9eba664cea&sa=U&ved=2ahUKEwjZoJ2x_9WYAxVUDxAIHSh0EXAQFnoECF0QAQ&usg=AOvVaw3-_f9QeFb7UkzeopUBt5JT",
+   "displayed_link": "20 件以上の高評価",
+   "date": "7 年前",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS9N8-jpeKbwQR-Mji-ZBo2U69rqBpG44N8DSNSnFG1w&usqp=CAE&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+   "snippet": "さて、中山ダート1800mについてですが、一言でいえば中央のダートで最もタフなコースです。 これはコースの設定的に、まずスタートから上り坂になり、 ...",
+   "about_this_result": {
+    "source": {
+     "description": "さて、中山ダート1800ｍについてですが、一言でいえば中央のダートで最もタフなコースです。 これはコースの設定的に、まずスタートから上り坂になり、 ...",
+     "source_info_link": "https://note.com/dirt_matrix/n/nbd9eba664cea",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CixodHRwczovL25vdGUuY29tL2RpcnRfbWF0cml4L24vbmJkOWViYTY2NGNlYRIEGgIIABrwAxIAGgIIASIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMoDCAgQABgAIAAqDQoG5Lit5bGxFfVIgEAqEAoJ44OA44O844OIFfk-oUAqDAoFMTgwMG0VE32AQCoVCgblgr7lkJEVIaM6PxoG54m55b60MixodHRwczovL25vdGUuY29tL2RpcnRfbWF0cml4L24vbmJkOWViYTY2NGNlYTpv44CQ44Os44O844K544Gu6KaL5pa544O75a6f6Le157eo44CRPGI-5Lit5bGx44OA44O844OIMTgwMO-9jTwvYj7vvZzjg4Djg7zjg4jjg57jg4jjg6rjg4Pjgq_jgrnppqzliLjooZMgLSBub3RlQtoB44GV44Gm44CB5Lit5bGx44OA44O844OIMTgwMO-9jeOBq-OBpOOBhOOBpuOBp-OBmeOBjOOAgeS4gOiogOOBp-OBhOOBiOOBsOS4reWkruOBruODgOODvOODiOOBp-acgOOCguOCv-ODleOBquOCs-ODvOOCueOBp-OBmeOAgiDjgZPjgozjga_jgrPjg7zjgrnjga7oqK3lrprnmoTjgavjgIHjgb7jgZrjgrnjgr_jg7zjg4jjgYvjgonkuIrjgorlnYLjgavjgarjgorjgIEmbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CixodHRwczovL25vdGUuY29tL2RpcnRfbWF0cml4L24vbmJkOWViYTY2NGNlYRIEGgIIABrwAxIAGgIIASIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMoDCAgQABgAIAAqDQoG5Lit5bGxFfVIgEAqEAoJ44OA44O844OIFfk-oUAqDAoFMTgwMG0VE32AQCoVCgblgr7lkJEVIaM6PxoG54m55b60MixodHRwczovL25vdGUuY29tL2RpcnRfbWF0cml4L24vbmJkOWViYTY2NGNlYTpv44CQ44Os44O844K544Gu6KaL5pa544O75a6f6Le157eo44CRPGI-5Lit5bGx44OA44O844OIMTgwMO-9jTwvYj7vvZzjg4Djg7zjg4jjg57jg4jjg6rjg4Pjgq_jgrnppqzliLjooZMgLSBub3RlQtoB44GV44Gm44CB5Lit5bGx44OA44O844OIMTgwMO-9jeOBq-OBpOOBhOOBpuOBp-OBmeOBjOOAgeS4gOiogOOBp-OBhOOBiOOBsOS4reWkruOBruODgOODvOODiOOBp-acgOOCguOCv-ODleOBquOCs-ODvOOCueOBp-OBmeOAgiDjgZPjgozjga_jgrPjg7zjgrnjga7oqK3lrprnmoTjgavjgIHjgb7jgZrjgrnjgr_jg7zjg4jjgYvjgonkuIrjgorlnYLjgavjgarjgorjgIEmbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "note · ダートマトリックス馬券術"
+  },
+  {
+   "position": 7,
+   "title": "中山ダート 1800mで活躍する種牡馬を指南する！ 亀谷敬正の動画番組「血統の教室」",
+   "link": "https://news.sp.netkeiba.com/?pid=column_view",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://news.sp.netkeiba.com/%3Fpid%3Dcolumn_view%26cid%3D42186&sa=U&ved=2ahUKEwjZoJ2x_9WYAxVUDxAIHSh0EXAQtwJ6BAhEEAE&usg=AOvVaw30JzPxx351OO9rq-EFnokF",
+   "displayed_link": "https://news.sp.netkeiba.com",
+   "date": "2019/01/08",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1FCrRKhNtqf23sGBkbNJCQfVbNOmua44NrkfE4eSoC63NxFKWWvbJZg&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____6-v2Ml8_O0uotSbLo6vUaPK8qRrJDWbiuttza3e-Vn9MhQLBic8H09fpIXbkzTbRpeMM5UbXCyOXv8Phaa74NNq0dPq97iMm7weIAHqgAL6yao9SosNr41dX87u7rg4PsiorjNzff4vH76Ojxq6vwo6P0wcHpcnLnZmb-9_fKz-hufsWlrdn3zs7mU1OEks8R8dpgAAAAsElEQVR4AWIYpgDQ3TgkMBBDATROObZt3f90tb3tS74F0esaJoS-qiHGZ2z-tLSYcbaEq9VaeKxRKkoLIEuKxNW7kqYb233qSlK2mNZNzd5mV2u4kIiyg0iLqzmHbOGGDSxG9q6LLlV16W1Z4q3nHVj64AcCsD9Fta25EEZxGMdBEiI_9Tyc6kvNX8JjMcuLsqqbCBhqizobL7Hay_RSHKocjOE04UlVF-sJd5YA_ooN7lAMmuWg664AAAAASUVORK5CYII.png",
+   "duration": "7:11",
+   "snippet": "厳選したコースにスポットを当て、その攻略法を血統面から解き明かしていく『厳選コース 血統の傾向』。今回、取り上げるコースは中山ダート1800m。数多く番組が組まれて ...",
+   "about_this_result": {
+    "source": {
+     "description": "厳選したコースにスポットを当て、その攻略法を血統面から解き明かしていく『厳選コース 血統の傾向』。今回、取り上げるコースは中山ダート1800m。数多く番組が組まれて ...",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____6-v2Ml8_O0uotSbLo6vUaPK8qRrJDWbiuttza3e-Vn9MhQLBic8H09fpIXbkzTbRpeMM5UbXCyOXv8Phaa74NNq0dPq97iMm7weIAHqgAL6yao9SosNr41dX87u7rg4PsiorjNzff4vH76Ojxq6vwo6P0wcHpcnLnZmb-9_fKz-hufsWlrdn3zs7mU1OEks8R8dpgAAAAsElEQVR4AWIYpgDQ3TgkMBBDATROObZt3f90tb3tS74F0esaJoS-qiHGZ2z-tLSYcbaEq9VaeKxRKkoLIEuKxNW7kqYb233qSlK2mNZNzd5mV2u4kIiyg0iLqzmHbOGGDSxG9q6LLlV16W1Z4q3nHVj64AcCsD9Fta25EEZxGMdBEiI_9Tyc6kvNX8JjMcuLsqqbCBhqizobL7Hay_RSHKocjOE04UlVF-sJd5YA_ooN7lAMmuWg664AAAAASUVORK5CYII.png"
+    }
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL25ld3Muc3AubmV0a2VpYmEuY29tLz9waWQ9Y29sdW1uX3ZpZXcmY2lkPTQyMTg2EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjdodHRwczovL25ld3Muc3AubmV0a2VpYmEuY29tLz9waWQ9Y29sdW1uX3ZpZXcmY2lkPTQyMTg2EhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+   "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRHCbD6gljjwKZHQ4PxfLIR9s7K2agnljTXYw",
+   "source": "競馬ニュース · netkeiba ネットケイバ 公式"
+  },
+  {
+   "position": 8,
+   "title": "【過去10年データ】中山競馬場のコース傾向｜芝・ダートの枠順・脚質・血統を分析",
+   "link": "https://hikky-keiba.com/nakayamacourse/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://hikky-keiba.com/nakayamacourse/&sa=U&ved=2ahUKEwjZoJ2x_9WYAxVUDxAIHSh0EXAQFnoECFcQAQ&usg=AOvVaw3QfAaGEhX9zytv8uuqHYiK",
+   "displayed_link": "https://hikky-keiba.com",
+   "favicon": "https://serpapi.com/searches/6b2180b4101391fb26dccecd/images/f8L-4mZei1kKcmdeSDpsA8qwE47TgSSqCERx9Pn2Y4U.jpg",
+   "snippet": "ダートでは逃げ・先行馬の好走が目立ちます。ダート1200mと1800mは外寄りの枠が安定しており、砂を被らず好位へつけられる馬を狙いやすい傾向 ...",
+   "about_this_result": {
+    "source": {
+     "description": "ダートでは逃げ・先行馬の好走が目立ちます。ダート1200mと1800mは外寄りの枠が安定しており、砂を被らず好位へつけられる馬を狙いやすい傾向 ...",
+     "source_info_link": "https://hikky-keiba.com/nakayamacourse/",
+     "icon": "https://serpapi.com/searches/6b2180b4101391fb26dccecd/images/f8L-4mZei1kKcmdeSDpsA86cE18xz2knea6NAJRbN-Haje05aoHY4vxGZGWwREdF.jpg"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CidodHRwczovL2hpa2t5LWtlaWJhLmNvbS9uYWtheWFtYWNvdXJzZS8SBBoCCAAa8QMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAzQMICBAAGAAgACoNCgbkuK3lsbEVlwOxQCoQCgnjg4Djg7zjg4gVL_WlQCoMCgUxODAwbRUZHQhAKhUKBuWCvuWQkRXyAKNAGgbnibnlvrQyJ2h0dHBzOi8vaGlra3kta2VpYmEuY29tL25ha2F5YW1hY291cnNlLzqGAeOAkOmBjuWOuzEw5bm044OH44O844K_44CRPGI-5Lit5bGxPC9iPuertummrOWgtOOBruOCs-ODvOOCuTxiPuWCvuWQkTwvYj7vvZzoip3jg7s8Yj7jg4Djg7zjg4g8L2I-44Gu5p6g6aCG44O76ISa6LOq44O76KGA57Wx44KS5YiG5p6QQsoB44OA44O844OI44Gn44Gv6YCD44GS44O75YWI6KGM6aas44Gu5aW96LWw44GM55uu56uL44Gh44G-44GZ44CC44OA44O844OIMTIwMG3jgagxODAwbeOBr-WkluWvhOOCiuOBruaeoOOBjOWuieWumuOBl-OBpuOBiuOCiuOAgeegguOCkuiiq-OCieOBmuWlveS9jeOBuOOBpOOBkeOCieOCjOOCi-mmrOOCkueLmeOBhOOChOOBmeOBhOWCvuWQkSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CidodHRwczovL2hpa2t5LWtlaWJhLmNvbS9uYWtheWFtYWNvdXJzZS8SBBoCCAAa8QMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAzQMICBAAGAAgACoNCgbkuK3lsbEVlwOxQCoQCgnjg4Djg7zjg4gVL_WlQCoMCgUxODAwbRUZHQhAKhUKBuWCvuWQkRXyAKNAGgbnibnlvrQyJ2h0dHBzOi8vaGlra3kta2VpYmEuY29tL25ha2F5YW1hY291cnNlLzqGAeOAkOmBjuWOuzEw5bm044OH44O844K_44CRPGI-5Lit5bGxPC9iPuertummrOWgtOOBruOCs-ODvOOCuTxiPuWCvuWQkTwvYj7vvZzoip3jg7s8Yj7jg4Djg7zjg4g8L2I-44Gu5p6g6aCG44O76ISa6LOq44O76KGA57Wx44KS5YiG5p6QQsoB44OA44O844OI44Gn44Gv6YCD44GS44O75YWI6KGM6aas44Gu5aW96LWw44GM55uu56uL44Gh44G-44GZ44CC44OA44O844OIMTIwMG3jgagxODAwbeOBr-WkluWvhOOCiuOBruaeoOOBjOWuieWumuOBl-OBpuOBiuOCiuOAgeegguOCkuiiq-OCieOBmuWlveS9jeOBuOOBpOOBkeOCieOCjOOCi-mmrOOCkueLmeOBhOOChOOBmeOBhOWCvuWQkSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "hikky-keiba.com"
+  },
+  {
+   "position": 9,
+   "title": "中山ダート1800m特徴と傾向・強い血統 得意騎手 枠有利 脚質 重馬場",
+   "link": "https://www.umameshi.com/info/keibajou/nakayama-d1800.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.umameshi.com/info/keibajou/nakayama-d1800.html&sa=U&ved=2ahUKEwjZoJ2x_9WYAxVUDxAIHSh0EXAQFnoECFkQAQ&usg=AOvVaw1cXejaRaqQJ1ry4wvvevVZ",
+   "displayed_link": "https://www.umameshi.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEUAAACUWgFzRgIXDgBPMAFcNwGZ2paFAAAAAXRSTlMAQObYZgAAAF1JREFUeAE1yNENgCAMhOESHcDiAuaEd6UMAMD-M1lKvNzDl590h13nyV0GEf6RxHBmyDND9bg1bffbNWlhTrLgEdGJnGJM1IZYMWjPGYUVrrVAjEAOYYHQisGm-AA78A0HL9YmxgAAAABJRU5ErkJggg.png",
+   "date": "2026/12/01",
+   "snippet": "中山ダート1800m 騎手傾向. 2023年1回開催以降、中山競馬場のダート1800メートルコースの騎手別成績データを見てみると… 横山 武史騎手の成績は45-24-26- ...",
+   "about_this_result": {
+    "source": {
+     "description": "中山ダート1800m 騎手傾向. 2023年1回開催以降、中山競馬場のダート1800メートルコースの騎手別成績データを見てみると…",
+     "source_info_link": "https://www.umameshi.com/info/keibajou/nakayama-d1800.html",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEUAAACUWgFzRgIXDgBPMAFcNwGZ2paFAAAAAXRSTlMAQObYZgAAAF1JREFUeAE1yNENgCAMhOESHcDiAuaEd6UMAMD-M1lKvNzDl590h13nyV0GEf6RxHBmyDND9bg1bffbNWlhTrLgEdGJnGJM1IZYMWjPGYUVrrVAjEAOYYHQisGm-AA78A0HL9YmxgAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjpodHRwczovL3d3dy51bWFtZXNoaS5jb20vaW5mby9rZWliYWpvdS9uYWtheWFtYS1kMTgwMC5odG1sEgQaAggAGu4DEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMoDCAgQABgAIAAqDQoG5Lit5bGxFTY4nEAqEAoJ44OA44O844OIFf5MmEAqDAoFMTgwMG0VEliNQCoVCgblgr7lkJEVNOahQBoG54m55b60MjpodHRwczovL3d3dy51bWFtZXNoaS5jb20vaW5mby9rZWliYWpvdS9uYWtheWFtYS1kMTgwMC5odG1sOmg8Yj7kuK3lsbHjg4Djg7zjg4gxODAwbTwvYj7nibnlvrTjgag8Yj7lgr7lkJE8L2I-44O75by344GE6KGA57WxIOW-l-aEj-mojuaJiyDmnqDmnInliKkg6ISa6LOqIOmHjemmrOWgtELTAeS4reWxseODgOODvOODiDE4MDBtIOmojuaJi-WCvuWQkS4gMjAyM-W5tDHlm57plovlgqzku6XpmY3jgIHkuK3lsbHnq7bppqzloLTjga7jg4Djg7zjg4gxODAw44Oh44O844OI44Or44Kz44O844K544Gu6aiO5omL5Yil5oiQ57i-44OH44O844K_44KS6KaL44Gm44G_44KL44Go4oCmIOaoquWxsSDmrablj7LpqI7miYvjga7miJDnuL7jga80NS0yNC0yNi0mbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjpodHRwczovL3d3dy51bWFtZXNoaS5jb20vaW5mby9rZWliYWpvdS9uYWtheWFtYS1kMTgwMC5odG1sEgQaAggAGu4DEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQMoDCAgQABgAIAAqDQoG5Lit5bGxFTY4nEAqEAoJ44OA44O844OIFf5MmEAqDAoFMTgwMG0VEliNQCoVCgblgr7lkJEVNOahQBoG54m55b60MjpodHRwczovL3d3dy51bWFtZXNoaS5jb20vaW5mby9rZWliYWpvdS9uYWtheWFtYS1kMTgwMC5odG1sOmg8Yj7kuK3lsbHjg4Djg7zjg4gxODAwbTwvYj7nibnlvrTjgag8Yj7lgr7lkJE8L2I-44O75by344GE6KGA57WxIOW-l-aEj-mojuaJiyDmnqDmnInliKkg6ISa6LOqIOmHjemmrOWgtELTAeS4reWxseODgOODvOODiDE4MDBtIOmojuaJi-WCvuWQkS4gMjAyM-W5tDHlm57plovlgqzku6XpmY3jgIHkuK3lsbHnq7bppqzloLTjga7jg4Djg7zjg4gxODAw44Oh44O844OI44Or44Kz44O844K544Gu6aiO5omL5Yil5oiQ57i-44OH44O844K_44KS6KaL44Gm44G_44KL44Go4oCmIOaoquWxsSDmrablj7LpqI7miYvjga7miJDnuL7jga80NS0yNC0yNi0mbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "うまめし.com 競馬必勝法"
+  }
+ ],
+ "related_questions": [
+  {
+   "question": "中山競馬場のダートコースの特徴は何ですか?",
+   "type": "ai_overview",
+   "page_token": "DN5wR3icVVTbbqs4FH2ZX6FPVYu5JKFSNTLB0JDgBGIb4pcIcBICDqQNPSS8nX85XzVfMzRzKp2R9vJa2tv7IkvbP3_JY13989fPom3Pl5fn567rng5Nc5C7p7x5Ks_P6eVW58_7Rh73f-_kR_46_WicwEMgl9Ut1TnKgH3D8bXhsU8DYM-5s1HX7vlGY7bJpUuCk6rlrtxvelbGSdWmKpNxzWaZ5heLmDHh8mmqRbdMdfv8FHZhzPEOATOurBmjRRloeCU832GupZHeXYR61LO3vBOs6cKjqvHYMNOetxw1bdAXy7RmjXCoITQTYB3eMj0KCHVLURdl5LUbkdiJYH4tCAsDyfaBJ9PIFeaGcpoRTIf63aaOgkRzQUbdk7gBU2jRhgObM611uCpCIqMlRggEsexSGnRMxVgkTZf22IyR5SxRNF9SZmdIzGgd3uLTOaRvvhapjZ6X2I4rP8ASB4JWfQbOTUiv68gt3CCBXZSwOlOLNQZnmh-BDMDZias2ICfrB3eKT6y7ZVbi93UlyM67Eqq2IEO82bk-4bJYp2rkEAmv2OFnroU3mvCWeM1NsEjjpGA5y7VF7JdUl32M8DJMeJTXtCUEdrgPjAWTJAFiRip3TdnEzLWLIaq2zTwr5o6Yh-zcYOKbhIppqOJhWj8M3ly5VotgJ1FPZREE2tWLetHtHOxTkOubE5-z-GKSNzwKK1_Lq6tO9IOxia2aX2eJQNJOPWRmpY-Fi6UAtk3f3FVa8TqMg3SqMhABSWgSlcSV_sP7q4IMxZ4o0FGQqdjgy9BYgbZijxRkKXCkwOlXCKqKbShIVyZAgeguBlN_C3v67ZnchabY-v9Dg8f6I32sTKy7Z2iK_qjs3udxFMv89ox_C-s7fWIruvtw-lohODMOMAqhB2EK7Q7OoA35wYbzgecDLwZeNDY8zFAHkX0boB6QZS6OrZl5V3P0qY3S9GIOD2MY3qdhLOGAyYCZYcz7__Tc_IqZxsk0s9HXvR_mQmMD1wP4gMXKGnoth167gfcD7wcOH-4r_7rdn9qXUyrk43Y4m5edeNwexcv9J9i2M1ikVq0F7XrXreDqfVm6B5hvtcft9fKxf4Fvq_Hn3kSLC8jOXJ48_bLtQp1a-Lps4WwcdYoOwdga6-Z4bFjqaPQvVEpl7A",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=DN5wR3icVVTbbqs4FH2ZX6FPVYu5JKFSNTLB0JDgBGIb4pcIcBICDqQNPSS8nX85XzVfMzRzKp2R9vJa2tv7IkvbP3_JY13989fPom3Pl5fn567rng5Nc5C7p7x5Ks_P6eVW58_7Rh73f-_kR_46_WicwEMgl9Ut1TnKgH3D8bXhsU8DYM-5s1HX7vlGY7bJpUuCk6rlrtxvelbGSdWmKpNxzWaZ5heLmDHh8mmqRbdMdfv8FHZhzPEOATOurBmjRRloeCU832GupZHeXYR61LO3vBOs6cKjqvHYMNOetxw1bdAXy7RmjXCoITQTYB3eMj0KCHVLURdl5LUbkdiJYH4tCAsDyfaBJ9PIFeaGcpoRTIf63aaOgkRzQUbdk7gBU2jRhgObM611uCpCIqMlRggEsexSGnRMxVgkTZf22IyR5SxRNF9SZmdIzGgd3uLTOaRvvhapjZ6X2I4rP8ASB4JWfQbOTUiv68gt3CCBXZSwOlOLNQZnmh-BDMDZias2ICfrB3eKT6y7ZVbi93UlyM67Eqq2IEO82bk-4bJYp2rkEAmv2OFnroU3mvCWeM1NsEjjpGA5y7VF7JdUl32M8DJMeJTXtCUEdrgPjAWTJAFiRip3TdnEzLWLIaq2zTwr5o6Yh-zcYOKbhIppqOJhWj8M3ly5VotgJ1FPZREE2tWLetHtHOxTkOubE5-z-GKSNzwKK1_Lq6tO9IOxia2aX2eJQNJOPWRmpY-Fi6UAtk3f3FVa8TqMg3SqMhABSWgSlcSV_sP7q4IMxZ4o0FGQqdjgy9BYgbZijxRkKXCkwOlXCKqKbShIVyZAgeguBlN_C3v67ZnchabY-v9Dg8f6I32sTKy7Z2iK_qjs3udxFMv89ox_C-s7fWIruvtw-lohODMOMAqhB2EK7Q7OoA35wYbzgecDLwZeNDY8zFAHkX0boB6QZS6OrZl5V3P0qY3S9GIOD2MY3qdhLOGAyYCZYcz7__Tc_IqZxsk0s9HXvR_mQmMD1wP4gMXKGnoth167gfcD7wcOH-4r_7rdn9qXUyrk43Y4m5edeNwexcv9J9i2M1ikVq0F7XrXreDqfVm6B5hvtcft9fKxf4Fvq_Hn3kSLC8jOXJ48_bLtQp1a-Lps4WwcdYoOwdga6-Z4bFjqaPQvVEpl7A",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpFdEhYemwzWkVkVWRYVkdjek10U2xsakxVaHlRMFpsTlZWUGJIQTBlRE40WjE5c1pYcDJkWFJUVEdVM2RsVnlUbFpEWjBSSVVsTkNXRVJoVUV3dE9VSmlhR0ZQZEd3elUyWmhUVFpvYkV0NFIybHJORU01TVd4dVp4SVhkRWxCYUdFNWJqSk5kRk5sZDFCQlVIRlBha1puUVdNYUlrRklUakJGTjBkRFoybG9NVUkwYTFOQmFFMTRjVFJwUzJ0Sk5ITkxjM0Z2Y0VFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoM2t1SzNsc2JFZzQ0T0E0NE84NDRPSUlERTRNREJ0SU9XQ3Z1V1FrUkFJZlRaZXdENCIsInF1ZXN0aW9uIjoi5Lit5bGx56u26aas5aC044Gu44OA44O844OI44Kz44O844K544Gu54m55b6044Gv5L2V44Gn44GZ44GLPyIsImxrIjoiR2lMa3VLM2xzYkVnNTZ1MjZhYXNJT1dndENEamc0RGpnN3pqZzRnZzU0bTU1YjYwIiwiYnMiOiJjLU5LNWJKOXNtUHQwNDBibjZfZTluTFptcWNMdGp4dVhQZTR1ZUZ4ODU3SHpSMlBtemFER0UwN2dZTFBPM2MtM1FlVVhmOWs3OVRIamNzZk44NTgzTmh0YjZRaXBRUXhRQUZpZ2dMUUNBVzRBUW9RWFZ5UlhHWkFWVTkycllITEdGb1lHT1FTWWI2OGxDeEVwd0pZQjZiUktWdzJtRDU0MFRXWFdBdXdlZ0NvSDJvZjFKWmlMai1JTTdDR0U3cGQ2eDgzcmdUSk4zVThibXg3M0xnS1NRcHVyNktVUE5SakNDLUJ6RkdBS3haZ0JBQSIsImlkIjoiZmNfdElBaGE5bjJNdFNld1BBUHFPakZnQWNfMSJ9",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpFdEhYemwzWkVkVWRYVkdjek10U2xsakxVaHlRMFpsTlZWUGJIQTBlRE40WjE5c1pYcDJkWFJUVEdVM2RsVnlUbFpEWjBSSVVsTkNXRVJoVUV3dE9VSmlhR0ZQZEd3elUyWmhUVFpvYkV0NFIybHJORU01TVd4dVp4SVhkRWxCYUdFNWJqSk5kRk5sZDFCQlVIRlBha1puUVdNYUlrRklUakJGTjBkRFoybG9NVUkwYTFOQmFFMTRjVFJwUzJ0Sk5ITkxjM0Z2Y0VFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoM2t1SzNsc2JFZzQ0T0E0NE84NDRPSUlERTRNREJ0SU9XQ3Z1V1FrUkFJZlRaZXdENCIsInF1ZXN0aW9uIjoi5Lit5bGx56u26aas5aC044Gu44OA44O844OI44Kz44O844K544Gu54m55b6044Gv5L2V44Gn44GZ44GLPyIsImxrIjoiR2lMa3VLM2xzYkVnNTZ1MjZhYXNJT1dndENEamc0RGpnN3pqZzRnZzU0bTU1YjYwIiwiYnMiOiJjLU5LNWJKOXNtUHQwNDBibjZfZTluTFptcWNMdGp4dVhQZTR1ZUZ4ODU3SHpSMlBtemFER0UwN2dZTFBPM2MtM1FlVVhmOWs3OVRIamNzZk44NTgzTmh0YjZRaXBRUXhRQUZpZ2dMUUNBVzRBUW9RWFZ5UlhHWkFWVTkycllITEdGb1lHT1FTWWI2OGxDeEVwd0pZQjZiUktWdzJtRDU0MFRXWFdBdXdlZ0NvSDJvZjFKWmlMai1JTTdDR0U3cGQ2eDgzcmdUSk4zVThibXg3M0xnS1NRcHVyNktVUE5SakNDLUJ6RkdBS3haZ0JBQSIsImlkIjoiZmNfdElBaGE5bjJNdFNld1BBUHFPakZnQWNfMSJ9"
+  },
+  {
+   "question": "中京ダート1800mコースの特徴は何ですか?",
+   "type": "ai_overview",
+   "page_token": "_rVvd3icVVPbjqM4FHzZX6Gferq5dkKk1soEnEDAJICPE14iAgkEzCWXHpK8zb_sV-3XLBtNr7SSy1Wu0vGxLJ1ff_FjU_39h19cr91l8v7e9_1b3rY537-l7VvZvSeXe5O-H1p-PPy55-f0c3r2TG9mScCre6JwK8XFnbBbEjOHepKxiM2NGOLuThlsUo4jrxblFPPD5gElW1fXRATOGrB3slO4DCDD8TSRg_tOxI-0XvUrFpO9JWms0m2gRenJZJnNHBOwLkcP7K6U4AHztM8YhtVRlGOmasmD85h2h01Z-EkDbWZSNZN1ThR03ymGEWFcE4jPLOIXkDHzlK4lYMuRaRxWoihDnRWxDG5cXyRCg2sqwUdccZHigFGuX3agR3swpLS6VWDdbiHrFhFu5bgkp1XtcFbjaagYJgHeBQ04Ljj2rgIlw12dlbkYReQQza2rS1uFlKRkHNtDD5fwTN2JXRMojkolAuFR0oCB4uNAcelttqe3EsTOgTl2d-tM2onOOW34htTZ8O68j7gTQGRfSVPEYaUDYLiB1XlxlT-SR-BvFOi9hzON6_buQiBTqYCU0bs_d2bp3HE3a6Crhp_2lB92c6K5zDmHLNdINfSTYbOqRMmP-NGzOh6axWVvcTPh4GZNZlMeTCPT8YN1PPOt7osM_8PMQqWMxy6stHjtkJDqRSDjJqxuwBq-8B5YSXDcZwoQq8jEkOJ2E_Evr5JEKoNCLbxKqX4K6szY3FoX1sTy552dSQEJqPhy-hQsVTDGAjKfAgloKliKMB6W-FsY_zljaSyK9fMkC4by_3xw9KeQBGQJ1kgY609HEwxLMNTvCD_7mIKufTuj30L_Lh8bgoJf6n9HA9lqjoIVmiGUIKNHNjJQnBtoMfBiYHdgtzVQbls9soz7ADG3ZM09XjX3dFFVHw0YD7C9KO-9mVLm52WZjx4DN2WejJrjruE_z9Ggt9XPeD3woczjIdtctjKykDrc-TFgPODHgJfnAH9uD_V1UicZf90OezvZZ6_bYzZ5zvX2aqMi0RvZu4b7fomWJ7_EOUq30uv2djkfJmi-HH0dPuwf6tzdGefFXaTLxlDjaT7WkDozeyQoSBrpI0UbjVRd_Bj9Ay79XV4",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=_rVvd3icVVPbjqM4FHzZX6Gferq5dkKk1soEnEDAJICPE14iAgkEzCWXHpK8zb_sV-3XLBtNr7SSy1Wu0vGxLJ1ff_FjU_39h19cr91l8v7e9_1b3rY537-l7VvZvSeXe5O-H1p-PPy55-f0c3r2TG9mScCre6JwK8XFnbBbEjOHepKxiM2NGOLuThlsUo4jrxblFPPD5gElW1fXRATOGrB3slO4DCDD8TSRg_tOxI-0XvUrFpO9JWms0m2gRenJZJnNHBOwLkcP7K6U4AHztM8YhtVRlGOmasmD85h2h01Z-EkDbWZSNZN1ThR03ymGEWFcE4jPLOIXkDHzlK4lYMuRaRxWoihDnRWxDG5cXyRCg2sqwUdccZHigFGuX3agR3swpLS6VWDdbiHrFhFu5bgkp1XtcFbjaagYJgHeBQ04Ljj2rgIlw12dlbkYReQQza2rS1uFlKRkHNtDD5fwTN2JXRMojkolAuFR0oCB4uNAcelttqe3EsTOgTl2d-tM2onOOW34htTZ8O68j7gTQGRfSVPEYaUDYLiB1XlxlT-SR-BvFOi9hzON6_buQiBTqYCU0bs_d2bp3HE3a6Crhp_2lB92c6K5zDmHLNdINfSTYbOqRMmP-NGzOh6axWVvcTPh4GZNZlMeTCPT8YN1PPOt7osM_8PMQqWMxy6stHjtkJDqRSDjJqxuwBq-8B5YSXDcZwoQq8jEkOJ2E_Evr5JEKoNCLbxKqX4K6szY3FoX1sTy552dSQEJqPhy-hQsVTDGAjKfAgloKliKMB6W-FsY_zljaSyK9fMkC4by_3xw9KeQBGQJ1kgY609HEwxLMNTvCD_7mIKufTuj30L_Lh8bgoJf6n9HA9lqjoIVmiGUIKNHNjJQnBtoMfBiYHdgtzVQbls9soz7ADG3ZM09XjX3dFFVHw0YD7C9KO-9mVLm52WZjx4DN2WejJrjruE_z9Ggt9XPeD3woczjIdtctjKykDrc-TFgPODHgJfnAH9uD_V1UicZf90OezvZZ6_bYzZ5zvX2aqMi0RvZu4b7fomWJ7_EOUq30uv2djkfJmi-HH0dPuwf6tzdGefFXaTLxlDjaT7WkDozeyQoSBrpI0UbjVRd_Bj9Ay79XV4",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpFdEhYemwzWkVkVWRYVkdjek10U2xsakxVaHlRMFpsTlZWUGJIQTBlRE40WjE5c1pYcDJkWFJUVEdVM2RsVnlUbFpEWjBSSVVsTkNXRVJoVUV3dE9VSmlhR0ZQZEd3elUyWmhUVFpvYkV0NFIybHJORU01TVd4dVp4SVhkRWxCYUdFNWJqSk5kRk5sZDFCQlVIRlBha1puUVdNYUlrRklUakJGTjBkRFoybG9NVUkwYTFOQmFFMTRjVFJwUzJ0Sk5ITkxjM0Z2Y0VFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoM2t1SzNsc2JFZzQ0T0E0NE84NDRPSUlERTRNREJ0SU9XQ3Z1V1FrUkFJZlRaZXdENCIsInF1ZXN0aW9uIjoi5Lit5Lqs44OA44O844OIMTgwMG3jgrPjg7zjgrnjga7nibnlvrTjga/kvZXjgafjgZnjgYs/IiwibGsiOiJHaDNrdUsza3Vxd2dNVGd3TUcwZzQ0T0E0NE84NDRPSUlPZUp1ZVctdEEiLCJicyI6ImMtTks1Yko5c21QdDA0MGJuNl9lOW5MWm1xY0x0anh1WFBlNHVlRng4NTdIelIyUG16YURHRTA3Z1lMUE8zYy0zUWVVWGY5azc5VEhqY3NmTjg1ODNOaHRiNlFpcFFReFFBRmlnZ0xRQ0FXNEFRb1FYVnlSWEdaQVZVOTJyWUhMR0ZvWUdPUVNZYjY4bEN4RXB3SllCNmJSS1Z3Mm1ENTQwVFdYV0F1d2VnQ29IMm9mMUpaaUxqLUlNN0NHRTdwZDZ4ODNyZ1RKTjNVOGJteDczTGdLU1FwdXI2S1VQTlJqQ0MtQnpGR0FLeFpnQkFBIiwiaWQiOiJmY190SUFoYTluMk10U2V3UEFQcU9qRmdBY18xIn0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpFdEhYemwzWkVkVWRYVkdjek10U2xsakxVaHlRMFpsTlZWUGJIQTBlRE40WjE5c1pYcDJkWFJUVEdVM2RsVnlUbFpEWjBSSVVsTkNXRVJoVUV3dE9VSmlhR0ZQZEd3elUyWmhUVFpvYkV0NFIybHJORU01TVd4dVp4SVhkRWxCYUdFNWJqSk5kRk5sZDFCQlVIRlBha1puUVdNYUlrRklUakJGTjBkRFoybG9NVUkwYTFOQmFFMTRjVFJwUzJ0Sk5ITkxjM0Z2Y0VFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoM2t1SzNsc2JFZzQ0T0E0NE84NDRPSUlERTRNREJ0SU9XQ3Z1V1FrUkFJZlRaZXdENCIsInF1ZXN0aW9uIjoi5Lit5Lqs44OA44O844OIMTgwMG3jgrPjg7zjgrnjga7nibnlvrTjga%2FkvZXjgafjgZnjgYs%2FIiwibGsiOiJHaDNrdUsza3Vxd2dNVGd3TUcwZzQ0T0E0NE84NDRPSUlPZUp1ZVctdEEiLCJicyI6ImMtTks1Yko5c21QdDA0MGJuNl9lOW5MWm1xY0x0anh1WFBlNHVlRng4NTdIelIyUG16YURHRTA3Z1lMUE8zYy0zUWVVWGY5azc5VEhqY3NmTjg1ODNOaHRiNlFpcFFReFFBRmlnZ0xRQ0FXNEFRb1FYVnlSWEdaQVZVOTJyWUhMR0ZvWUdPUVNZYjY4bEN4RXB3SllCNmJSS1Z3Mm1ENTQwVFdYV0F1d2VnQ29IMm9mMUpaaUxqLUlNN0NHRTdwZDZ4ODNyZ1RKTjNVOGJteDczTGdLU1FwdXI2S1VQTlJqQ0MtQnpGR0FLeFpnQkFBIiwiaWQiOiJmY190SUFoYTluMk10U2V3UEFQcU9qRmdBY18xIn0%3D"
+  },
+  {
+   "question": "中山競馬場の芝1800mコースの特徴は何ですか?",
+   "type": "ai_overview",
+   "page_token": "0QpPknicTVPbbuo4FH2Z5_kL96mnzf1SqRrZYKcJEEhInOAXlAsk5EaAtAHe5l_mq-ZrxkVT6UheXlvL2tvbS95__9McuvrfP_4sh6G_vL2-juP4UhyPRbN7yY4vVf-aXG5d9ro_Nof9X7vmnL1PPo3JwsICFZshkUqcW87VjcqatQ4NCJqx6UZYk_4WRnSTNSRYtIKUkWa_udMqiushEWgTddROJaecR5TmhE0Syb-lArlnrTd6EXN3WFSj2ozDyKnSWlznHQmioKySoFyGtfpF5XKSR_0piJ3Tph5Wu4CWDB9vuwrZaSQGLu0pjf3TJiDaEottEPYs78rKt4ZNHpMwFojiUufgE0OlpLklka1k09LLGrdOa-pt6iZiFYq9NhvmMVLWApmxSLhnMhOy1j0tPpyYdqWfhXnsxjlXTSWUaL-RHLaImnlg9TO_Ns-xxDyXNrInUi9rrzULsOwGzjKLrhoNc-5XnwSWe1-09IthJ44s95zGzn45DeVA8uNQzq_0jg7U8oRNaEbZd59CcV9iIucSI8k09_225A_ye68hlPu2T-rLMF-Le_dOx3U93sLaP68jU-M-fWZtuUqFHMWSa-06xwklMfJah2UWC0JrsANSjNyvr6xt-nXYT1xkxzluUGJhNa0cNyduk4sIhR9kldSs86JFMhGIlXW-x6rmvrPU89PpHWAFIAPAKcAqQOL3wjqACCANYBNADcDJ9xEUAFIAloEhAogBNoABgTkVDUFoH7IEkPwIZIAmP4r5W4YODPOh8Hvwb8XIo4UpMNUfRf8_MH_SDQRk8tR-_2hoKwX0PWhBmEA0QhsiyAoEZ5xnnOec50cECxuPEKMbh1BgQ50fBjW1rqr2KWlJclG5F4pifWr2KV8Exbiw5Ko4r6pCv3PuqiLRu0PaNV_ngMfb-ovFnPdVwfjZ5rKVIIYKr61xGBy_OJ4e8_e-3bfDW5vkzfOW78e3Xf68PeRvj7HcDjYsE7OTFsN6N67g6rSsSAGzrfy8vV7O-zf4sdI_95r9S_mYp-g8uwnhqkMKmxSGChVrOkIgQ1E3dVnVdcUUNP0_MQRHLQ",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=0QpPknicTVPbbuo4FH2Z5_kL96mnzf1SqRrZYKcJEEhInOAXlAsk5EaAtAHe5l_mq-ZrxkVT6UheXlvL2tvbS95__9McuvrfP_4sh6G_vL2-juP4UhyPRbN7yY4vVf-aXG5d9ro_Nof9X7vmnL1PPo3JwsICFZshkUqcW87VjcqatQ4NCJqx6UZYk_4WRnSTNSRYtIKUkWa_udMqiushEWgTddROJaecR5TmhE0Syb-lArlnrTd6EXN3WFSj2ozDyKnSWlznHQmioKySoFyGtfpF5XKSR_0piJ3Tph5Wu4CWDB9vuwrZaSQGLu0pjf3TJiDaEottEPYs78rKt4ZNHpMwFojiUufgE0OlpLklka1k09LLGrdOa-pt6iZiFYq9NhvmMVLWApmxSLhnMhOy1j0tPpyYdqWfhXnsxjlXTSWUaL-RHLaImnlg9TO_Ns-xxDyXNrInUi9rrzULsOwGzjKLrhoNc-5XnwSWe1-09IthJ44s95zGzn45DeVA8uNQzq_0jg7U8oRNaEbZd59CcV9iIucSI8k09_225A_ye68hlPu2T-rLMF-Le_dOx3U93sLaP68jU-M-fWZtuUqFHMWSa-06xwklMfJah2UWC0JrsANSjNyvr6xt-nXYT1xkxzluUGJhNa0cNyduk4sIhR9kldSs86JFMhGIlXW-x6rmvrPU89PpHWAFIAPAKcAqQOL3wjqACCANYBNADcDJ9xEUAFIAloEhAogBNoABgTkVDUFoH7IEkPwIZIAmP4r5W4YODPOh8Hvwb8XIo4UpMNUfRf8_MH_SDQRk8tR-_2hoKwX0PWhBmEA0QhsiyAoEZ5xnnOec50cECxuPEKMbh1BgQ50fBjW1rqr2KWlJclG5F4pifWr2KV8Exbiw5Ko4r6pCv3PuqiLRu0PaNV_ngMfb-ovFnPdVwfjZ5rKVIIYKr61xGBy_OJ4e8_e-3bfDW5vkzfOW78e3Xf68PeRvj7HcDjYsE7OTFsN6N67g6rSsSAGzrfy8vV7O-zf4sdI_95r9S_mYp-g8uwnhqkMKmxSGChVrOkIgQ1E3dVnVdcUUNP0_MQRHLQ",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpFdEhYemwzWkVkVWRYVkdjek10U2xsakxVaHlRMFpsTlZWUGJIQTBlRE40WjE5c1pYcDJkWFJUVEdVM2RsVnlUbFpEWjBSSVVsTkNXRVJoVUV3dE9VSmlhR0ZQZEd3elUyWmhUVFpvYkV0NFIybHJORU01TVd4dVp4SVhkRWxCYUdFNWJqSk5kRk5sZDFCQlVIRlBha1puUVdNYUlrRklUakJGTjBkRFoybG9NVUkwYTFOQmFFMTRjVFJwUzJ0Sk5ITkxjM0Z2Y0VFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoM2t1SzNsc2JFZzQ0T0E0NE84NDRPSUlERTRNREJ0SU9XQ3Z1V1FrUkFJZlRaZXdENCIsInF1ZXN0aW9uIjoi5Lit5bGx56u26aas5aC044Gu6IqdMTgwMG3jgrPjg7zjgrnjga7nibnlvrTjga/kvZXjgafjgZnjgYs/IiwibGsiOiJHaUxrdUszbHNiRWc1NnUyNmFhc0lPV2d0Q0RvaXAwZ01UZ3dNRzBnNTRtNTViNjAiLCJicyI6ImMtTks1Yko5c21QdDA0MGJuNl9lOW5MWm1xY0x0anh1WFBlNHVlRng4NTdIelIyUG16YURHRTA3Z1lMUE8zYy0zUWVVWGY5azc5VEhqY3NmTjg1ODNOaHRiNlFpcFFReFFBRmlnZ0xRQ0FXNEFRb1FYVnlSWEdaQVZVOTJyWUhMR0ZvWUdPUVNZYjY4bEN4RXB3SllCNmJSS1Z3Mm1ENTQwVFdYV0F1d2VnQ29IMm9mMUpaaUxqLUlNN0NHRTdwZDZ4ODNyZ1RKTjNVOGJteDczTGdLU1FwdXI2S1VQTlJqQ0MtQnpGR0FLeFpnQkFBIiwiaWQiOiJmY190SUFoYTluMk10U2V3UEFQcU9qRmdBY18xIn0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpFdEhYemwzWkVkVWRYVkdjek10U2xsakxVaHlRMFpsTlZWUGJIQTBlRE40WjE5c1pYcDJkWFJUVEdVM2RsVnlUbFpEWjBSSVVsTkNXRVJoVUV3dE9VSmlhR0ZQZEd3elUyWmhUVFpvYkV0NFIybHJORU01TVd4dVp4SVhkRWxCYUdFNWJqSk5kRk5sZDFCQlVIRlBha1puUVdNYUlrRklUakJGTjBkRFoybG9NVUkwYTFOQmFFMTRjVFJwUzJ0Sk5ITkxjM0Z2Y0VFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoM2t1SzNsc2JFZzQ0T0E0NE84NDRPSUlERTRNREJ0SU9XQ3Z1V1FrUkFJZlRaZXdENCIsInF1ZXN0aW9uIjoi5Lit5bGx56u26aas5aC044Gu6IqdMTgwMG3jgrPjg7zjgrnjga7nibnlvrTjga%2FkvZXjgafjgZnjgYs%2FIiwibGsiOiJHaUxrdUszbHNiRWc1NnUyNmFhc0lPV2d0Q0RvaXAwZ01UZ3dNRzBnNTRtNTViNjAiLCJicyI6ImMtTks1Yko5c21QdDA0MGJuNl9lOW5MWm1xY0x0anh1WFBlNHVlRng4NTdIelIyUG16YURHRTA3Z1lMUE8zYy0zUWVVWGY5azc5VEhqY3NmTjg1ODNOaHRiNlFpcFFReFFBRmlnZ0xRQ0FXNEFRb1FYVnlSWEdaQVZVOTJyWUhMR0ZvWUdPUVNZYjY4bEN4RXB3SllCNmJSS1Z3Mm1ENTQwVFdYV0F1d2VnQ29IMm9mMUpaaUxqLUlNN0NHRTdwZDZ4ODNyZ1RKTjNVOGJteDczTGdLU1FwdXI2S1VQTlJqQ0MtQnpGR0FLeFpnQkFBIiwiaWQiOiJmY190SUFoYTluMk10U2V3UEFQcU9qRmdBY18xIn0%3D"
+  },
+  {
+   "question": "中京競馬場のダート1800mコースはどのようなコースですか?",
+   "type": "ai_overview",
+   "page_token": "Mr_dbHicjVTNjqs2GN30VZjV3Bnzl5-RRpUdMJAEEhIwwZsIcIAB8zMJUxJ2fY8u-1R9mnKjyeJ2VcnH5_h81rFs2f7zb_5Rl__89lfede3l7fW17_uXrGkyfnpJmpeifY0utzp5TRv-kf5-4ufkfdHONNvQRZeXt0jOdRaoNyfgKxosfVtEK6qFYI_bmx-QMOHYsysgJZin4UCK4FB2ESA8qIkVS8t8HRDCMF1E0u4WAzwkldu7AXVOuqgG5dwifl7YkrNlxlIjeC55A1678m4gZtIzPyfeB5BooKjRkG-p33SsyDdRTVdM8xUmqVtHhrdYRsjDuHIIPQcevxAJB7bcNg6xJE9DqQuARILklgS0T2pnFen6dWOIng2cPK5ay_acdSTRcOO3dMzXXJDJe7ktKbCATbhy8sjCK9gfvskNUrfirmSLU9Aae52ovkHcpM5kDzPfrYkbEVfyTIrDgPlMdztWOmfmU3Pc247q9GCTrNtJ4oJKV-By9HXymRmT9kZ0UbSLJaeAtYl0lamcXAO_xV7V7UhAOqfKKQH55ADYPjZbl5i5SYNmPPewP-nXy37AZoKXqQdwyDCq4soWT6auHAB3bImc7QPsiIctWl6HfZ1rtswOO3FHfG51yZAfmMa2wYF-McC1nZYXsVEOnp_dXOBgYvKa8Xm6L0PRM-E1KtjE4bbqB9fBRtaB6RxFhq7GxdJh2OFMRMg38TYqae0GdrQQw2Gj4TTSm84WS-Xp813QFQHNBKjdBRTgQtCnAkQCmgj6XICTu6MKEAhIEXRZmIkC1O9ibOBboMXDmYkzAKr7SBKQ_Gt9dOaPDPwQ819TpTHj25lNHiX4PwKn32L-cGZIkPFT9fMdQUvJ4M6FBoQRRD20III0Q3A18mrk9cjrBsHM0nuoo9sIkOGNuv7o1PXnRZ18SZMouqjRAiiK8aUoGzhiNmK8s1lvG3KRnbdFNh1GrossOo74ydMia4oiC-NRn_8zJy0yOnJ4OUpQh8q45mTEbMSPEU_33-D9mFbdWxUx_nwc--btxJ6PH-zt_kkcOwvm0byW7G5_6rdw-7kpcAaTo_J8vF7O6Rs0t9OvdGL9UMx1jM6rG_C3NVLoIpupUDG0HgoyFKfzqaxOp8ocTKb_AkOQbhU",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Mr_dbHicjVTNjqs2GN30VZjV3Bnzl5-RRpUdMJAEEhIwwZsIcIAB8zMJUxJ2fY8u-1R9mnKjyeJ2VcnH5_h81rFs2f7zb_5Rl__89lfede3l7fW17_uXrGkyfnpJmpeifY0utzp5TRv-kf5-4ufkfdHONNvQRZeXt0jOdRaoNyfgKxosfVtEK6qFYI_bmx-QMOHYsysgJZin4UCK4FB2ESA8qIkVS8t8HRDCMF1E0u4WAzwkldu7AXVOuqgG5dwifl7YkrNlxlIjeC55A1678m4gZtIzPyfeB5BooKjRkG-p33SsyDdRTVdM8xUmqVtHhrdYRsjDuHIIPQcevxAJB7bcNg6xJE9DqQuARILklgS0T2pnFen6dWOIng2cPK5ay_acdSTRcOO3dMzXXJDJe7ktKbCATbhy8sjCK9gfvskNUrfirmSLU9Aae52ovkHcpM5kDzPfrYkbEVfyTIrDgPlMdztWOmfmU3Pc247q9GCTrNtJ4oJKV-By9HXymRmT9kZ0UbSLJaeAtYl0lamcXAO_xV7V7UhAOqfKKQH55ADYPjZbl5i5SYNmPPewP-nXy37AZoKXqQdwyDCq4soWT6auHAB3bImc7QPsiIctWl6HfZ1rtswOO3FHfG51yZAfmMa2wYF-McC1nZYXsVEOnp_dXOBgYvKa8Xm6L0PRM-E1KtjE4bbqB9fBRtaB6RxFhq7GxdJh2OFMRMg38TYqae0GdrQQw2Gj4TTSm84WS-Xp813QFQHNBKjdBRTgQtCnAkQCmgj6XICTu6MKEAhIEXRZmIkC1O9ibOBboMXDmYkzAKr7SBKQ_Gt9dOaPDPwQ819TpTHj25lNHiX4PwKn32L-cGZIkPFT9fMdQUvJ4M6FBoQRRD20III0Q3A18mrk9cjrBsHM0nuoo9sIkOGNuv7o1PXnRZ18SZMouqjRAiiK8aUoGzhiNmK8s1lvG3KRnbdFNh1GrossOo74ydMia4oiC-NRn_8zJy0yOnJ4OUpQh8q45mTEbMSPEU_33-D9mFbdWxUx_nwc--btxJ6PH-zt_kkcOwvm0byW7G5_6rdw-7kpcAaTo_J8vF7O6Rs0t9OvdGL9UMx1jM6rG_C3NVLoIpupUDG0HgoyFKfzqaxOp8ocTKb_AkOQbhU",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpFdEhYemwzWkVkVWRYVkdjek10U2xsakxVaHlRMFpsTlZWUGJIQTBlRE40WjE5c1pYcDJkWFJUVEdVM2RsVnlUbFpEWjBSSVVsTkNXRVJoVUV3dE9VSmlhR0ZQZEd3elUyWmhUVFpvYkV0NFIybHJORU01TVd4dVp4SVhkRWxCYUdFNWJqSk5kRk5sZDFCQlVIRlBha1puUVdNYUlrRklUakJGTjBkRFoybG9NVUkwYTFOQmFFMTRjVFJwUzJ0Sk5ITkxjM0Z2Y0VFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoM2t1SzNsc2JFZzQ0T0E0NE84NDRPSUlERTRNREJ0SU9XQ3Z1V1FrUkFJZlRaZXdENCIsInF1ZXN0aW9uIjoi5Lit5Lqs56u26aas5aC044Gu44OA44O844OIMTgwMG3jgrPjg7zjgrnjga/jganjga7jgojjgYbjgarjgrPjg7zjgrnjgafjgZnjgYs/IiwibGsiOiJHaF9rdUsza3Vxd2c0NE9BNDRPODQ0T0lJREU0TURBZzQ0S3o0NE84NDRLNSIsImJzIjoiYy1OSzViSjlzbVB0MDQwYm42X2U5bkxabXFjTHRqeHVYUGU0dWVGeDg1N0h6UjJQbXphREdFMDdnWUxQTzNjLTNRZVVYZjlrNzlUSGpjc2ZOODU4M05odGI2UWlwUVF4UUFGaWdnTFFDQVc0QVFvUVhWeVJYR1pBVlU5MnJZSExHRm9ZR09RU1liNjhsQ3hFcHdKWUI2YlJLVncybUQ1NDBUV1hXQXV3ZWdDb0gyb2YxSlppTGotSU03Q0dFN3BkNng4M3JnVEpOM1U4Ym14NzNMZ0tTUXB1cjZLVVBOUmpDQy1CekZHQUt4WmdCQUEiLCJpZCI6ImZjX3RJQWhhOW4yTXRTZXdQQVBxT2pGZ0FjXzEifQ==",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVpFdEhYemwzWkVkVWRYVkdjek10U2xsakxVaHlRMFpsTlZWUGJIQTBlRE40WjE5c1pYcDJkWFJUVEdVM2RsVnlUbFpEWjBSSVVsTkNXRVJoVUV3dE9VSmlhR0ZQZEd3elUyWmhUVFpvYkV0NFIybHJORU01TVd4dVp4SVhkRWxCYUdFNWJqSk5kRk5sZDFCQlVIRlBha1puUVdNYUlrRklUakJGTjBkRFoybG9NVUkwYTFOQmFFMTRjVFJwUzJ0Sk5ITkxjM0Z2Y0VFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoM2t1SzNsc2JFZzQ0T0E0NE84NDRPSUlERTRNREJ0SU9XQ3Z1V1FrUkFJZlRaZXdENCIsInF1ZXN0aW9uIjoi5Lit5Lqs56u26aas5aC044Gu44OA44O844OIMTgwMG3jgrPjg7zjgrnjga%2Fjganjga7jgojjgYbjgarjgrPjg7zjgrnjgafjgZnjgYs%2FIiwibGsiOiJHaF9rdUsza3Vxd2c0NE9BNDRPODQ0T0lJREU0TURBZzQ0S3o0NE84NDRLNSIsImJzIjoiYy1OSzViSjlzbVB0MDQwYm42X2U5bkxabXFjTHRqeHVYUGU0dWVGeDg1N0h6UjJQbXphREdFMDdnWUxQTzNjLTNRZVVYZjlrNzlUSGpjc2ZOODU4M05odGI2UWlwUVF4UUFGaWdnTFFDQVc0QVFvUVhWeVJYR1pBVlU5MnJZSExHRm9ZR09RU1liNjhsQ3hFcHdKWUI2YlJLVncybUQ1NDBUV1hXQXV3ZWdDb0gyb2YxSlppTGotSU03Q0dFN3BkNng4M3JnVEpOM1U4Ym14NzNMZ0tTUXB1cjZLVVBOUmpDQy1CekZHQUt4WmdCQUEiLCJpZCI6ImZjX3RJQWhhOW4yTXRTZXdQQVBxT2pGZ0FjXzEifQ%3D%3D"
+  }
+ ]
+}

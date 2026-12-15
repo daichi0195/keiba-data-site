@@ -114,11 +114,63 @@ export function straightLabel(m: number | undefined): string | null {
 /**
  * ダートの直線の長さが JRA 全10場のうち何番目か（長い順。1＝最も長い）
  * ダートは各場1コースで、10場すべてに公式の記載値があるため順位を出せる。
- * 芝は内回り・外回りで直線が異なる場があるため、ここでは扱わない。
+ * 芝は内回り・外回りで直線が異なる場があるため、turfStraightRank で別に扱う。
  */
 export function dirtStraightRank(venue: string): { rank: number; total: number } | null {
   const own = FACTS[venue]?.dirt?.straight;
   const all = Object.values(FACTS).map((v) => v.dirt?.straight);
   if (!own || all.some((m) => !m)) return null;
   return { rank: all.filter((m) => (m as number) > own).length + 1, total: all.length };
+}
+
+const VENUE_JA: Record<string, string> = {
+  sapporo: '札幌', hakodate: '函館', fukushima: '福島', niigata: '新潟', tokyo: '東京',
+  nakayama: '中山', chukyo: '中京', kyoto: '京都', hanshin: '阪神', kokura: '小倉',
+};
+
+export interface TurfStraightRank {
+  /** 'long'＝長い側、'short'＝短い側 */
+  side: 'long' | 'short';
+  /** 自分より長い（短い）直線。空なら最も長い（短い）。長い側は長い順、短い側は短い順 */
+  beyond: { name: string; straight: number }[];
+}
+
+/**
+ * 芝の直線の長さが JRA の芝の中でどの位置か（JRA 公式の記載値・Aコース使用時どうしの比較）
+ * - 内回りと外回りで直線が違う場（新潟・京都・阪神）は別々に数え、同じ場（中山）は1つに数える（全13通り）
+ * - 言い切れるものだけ返す：長い側・短い側それぞれ4番目まで。それより中ほどは null（「◯番目」と書くと数え方の説明が要るため）
+ * - 隣の順位との差が 2m 未満のときも null（福島292m と小倉293m。B・Cコースでは入れ替わりうる）
+ * - 新潟の直線1000mは対象外（呼び出し側で除く）
+ */
+export function turfStraightRank(venue: string, variant?: string | null): TurfStraightRank | null {
+  const list: { key: string; name: string; straight: number }[] = [];
+  for (const [v, f] of Object.entries(FACTS)) {
+    const ja = VENUE_JA[v];
+    if (f.turfInner?.straight && f.turfOuter?.straight) {
+      if (f.turfInner.straight === f.turfOuter.straight) {
+        list.push({ key: `${v}:内`, name: ja, straight: f.turfInner.straight });
+      } else {
+        list.push({ key: `${v}:内`, name: `${ja}内回り`, straight: f.turfInner.straight });
+        list.push({ key: `${v}:外`, name: `${ja}外回り`, straight: f.turfOuter.straight });
+      }
+    } else if (f.turf?.straight) {
+      list.push({ key: `${v}:`, name: ja, straight: f.turf.straight });
+    }
+  }
+  list.sort((a, b) => b.straight - a.straight);
+  const f = FACTS[venue];
+  if (!f) return null;
+  const key = f.turfInner
+    ? `${venue}:${variant === '外' && f.turfInner.straight !== f.turfOuter?.straight ? '外' : '内'}`
+    : `${venue}:`;
+  const i = list.findIndex((e) => e.key === key);
+  if (i < 0) return null;
+  const MIN_GAP = 2;
+  const near = [list[i - 1], list[i + 1]].some((e) => e && Math.abs(e.straight - list[i].straight) < MIN_GAP);
+  if (near) return null;
+  const pick = (xs: typeof list) => xs.map((e) => ({ name: e.name, straight: e.straight }));
+  const TOP = 4;
+  if (i < TOP) return { side: 'long', beyond: pick(list.slice(0, i)) };
+  if (i >= list.length - TOP) return { side: 'short', beyond: pick(list.slice(i + 1).reverse()) };
+  return null;
 }

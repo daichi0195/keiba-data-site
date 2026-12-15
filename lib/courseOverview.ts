@@ -5,7 +5,7 @@
  * - 文の組み立ては lib/dataPageText.ts と同じ方針：数値が欠けた要素は省く、言い切りは判定がある場合だけ
  */
 
-import { dirtStraightRank, getTrackFacts, hasTurfVariants, isDirtTurfStart, straightLabel } from './courseFacts';
+import { dirtStraightRank, getTrackFacts, hasTurfVariants, isDirtTurfStart, straightLabel, turfStraightRank } from './courseFacts';
 
 export interface CourseProfile {
   direction?: string | null;
@@ -27,6 +27,26 @@ export interface OverviewItem {
   label: string;
   value: string;
   sub?: string;
+}
+
+/**
+ * 冠（スポンサー名）の有無だけが違う同じ重賞を1つにまとめる。
+ * 例：「東海テレビ杯金鯱賞」と「金鯱賞」→「金鯱賞」。名前の末尾が別の重賞名と一致し、格付けも同じときだけまとめる
+ * （「アイルランドトロフィー府中牝馬ステークス（G2）」と「府中牝馬ステークス（G3）」は別のレースなのでまとめない）。
+ * 冠なしの名前が一覧に無い重賞（「農林水産省賞典 小倉記念」だけのとき）は、そのまま出す。
+ */
+export function mergeGradedRaces<T extends { race_name: string; grade: string }>(list: T[]): T[] {
+  const base = (g: T) => list.find((o) => o !== g && o.grade === g.grade && o.race_name.length >= 3 && o.race_name.length < g.race_name.length && g.race_name.endsWith(o.race_name));
+  const seen = new Set<string>();
+  const out: T[] = [];
+  for (const g of list) {
+    const b = base(g);
+    const name = b ? b.race_name : g.race_name;
+    if (seen.has(`${g.grade}:${name}`)) continue;
+    seen.add(`${g.grade}:${name}`);
+    out.push(b ? { ...g, race_name: name } : g); // 並び順は元の一覧（格付け→新しい順）のまま、名前だけ冠なしにする
+  }
+  return out;
 }
 
 /** 秒 → 1:33.9 */
@@ -66,7 +86,18 @@ export function buildCourseOverview(args: {
     ? sRank.rank === 1 ? '最も長い' : sRank.rank === sRank.total ? '最も短い'
       : sRank.rank <= sRank.total / 2 ? `${sRank.rank}番目に長い` : `${sRank.total - sRank.rank + 1}番目に短い`
     : null;
-  const straightRankText = sRank ? `ダート${sRank.total}場で${rankWord}` : null; // Q&A 用
+  // 芝は「新潟外回り、東京に次いで長い」のように、より長い（短い）直線の名前で書く（言い切れる上位・下位だけ）
+  const tRank = surface === 'turf' && facts?.straight && !straightCourse ? turfStraightRank(venue, profile?.track_variant) : null;
+  const tSide = tRank?.side === 'long' ? '長い' : '短い';
+  const tNames = (withLength: boolean) => (tRank?.beyond ?? []).map((b) => (withLength ? `${b.name}（${b.straight.toLocaleString()}m）` : b.name)).join('、');
+  // Q&A の括弧内用（短い形）
+  const straightRankText = sRank
+    ? `JRAのダート${sRank.total}場で${rankWord}`
+    : tRank ? (tRank.beyond.length ? `JRAの芝では${tNames(false)}に次いで${tSide}` : `JRAの芝で最も${tSide}`) : null;
+  // データ概要の冒頭用（1文）
+  const straightRankLead = sRank
+    ? `JRAのダート${sRank.total}場の中では${rankWord}直線です。`
+    : tRank ? (tRank.beyond.length ? `JRAの芝では${tNames(true)}に次いで${tSide}直線です。` : `JRAの芝で最も${tSide}直線です。`) : null;
   // 概要の枠の補足には足さない（2列組みの幅で補足が途中で折れるため）。順位はデータ概要の冒頭の文と Q&A に出す
   if (facts?.straight) items.push({ label: '直線の長さ', value: `${facts.straight.toLocaleString()}m`, sub: straightCourse ? undefined : straightLabel(facts.straight) ?? undefined });
   if (facts?.lap && !straightCourse) items.push({ label: '1周の距離', value: `${facts.lap.toLocaleString()}m` });
@@ -86,10 +117,10 @@ export function buildCourseOverview(args: {
     });
   }
 
-  const graded = profile?.graded_races ?? [];
+  const graded = mergeGradedRaces(profile?.graded_races ?? []);
   const gradedText = graded.length > 0 ? graded.map((g) => `${g.race_name}（${g.grade}）`).join('、') : null; // 集計期間に行われた重賞（直近の格付け）
 
-  return { items, direction, variant, straight: facts?.straight, straightText: straightLabel(facts?.straight), straightRankText, slope: facts?.slope, elevation: facts?.elevation, turfStart, gradedText, finish: enoughFinish ? finish : null };
+  return { items, direction, variant, straight: facts?.straight, straightText: straightLabel(facts?.straight), straightRankText, straightRankLead, slope: facts?.slope, elevation: facts?.elevation, turfStart, gradedText, finish: enoughFinish ? finish : null };
 }
 
 export type CourseOverview = NonNullable<ReturnType<typeof buildCourseOverview>>;
@@ -109,7 +140,8 @@ export function buildCourseLeadText(args: {
     ? [overview.direction + (overview.variant ? `（${overview.variant}）` : ''), overview.straight ? `直線${overview.straight.toLocaleString()}m` : null].filter(Boolean).join('・')
     : null;
   const straightAdj: Record<string, string> = { '直線が長い': '直線が長い', '直線は標準的': '直線の長さが標準的な', '直線が短い': '直線が短い' };
-  const adj = overview?.straightText && overview.direction !== '直線コース' ? straightAdj[overview.straightText] : null;
+  // 直線の順位の文を続けるときは、長い・短いの形容を省く（「直線」が3回続いてくどくなるため。順位の文が同じことを言う）
+  const adj = overview?.straightText && overview.direction !== '直線コース' && !overview.straightRankLead ? straightAdj[overview.straightText] : null;
   const first = overview?.direction === '直線コース' && overview.straight
     ? `${courseName}は**直線${overview.straight.toLocaleString()}m**のみのコースです。`
     : shape ? `${courseName}は**${shape}**の${adj ? `、${adj}` : ''}コースです。` : null;
@@ -126,8 +158,8 @@ export function buildCourseLeadText(args: {
   };
   const vol = labels.volatility ? volatilityPhrase[labels.volatility] : null;
   const second = vol ? `直近${periodYears}年のデータでは${trendText}${vol}` : trendText ? `直近${periodYears}年のデータでは${trendText.replace(/で、$/, 'です。')}` : null;
-  // ダートは直線の長さの順位を1文で添える（例：「JRAのダート10場の中では2番目に長い直線です。」）
-  const rank = first && overview?.straightRankText ? `JRAの${overview.straightRankText.replace('場で', '場の中では')}直線です。` : null;
+  // 直線の長さの順位を1文で添える（例：「JRAのダート10場の中では2番目に長い直線です。」「JRAの芝では新潟外回り（658.7m）、東京（525.9m）に次いで長い直線です。」）
+  const rank = first && overview?.straightRankLead ? overview.straightRankLead : null;
   const text = [first, rank, second].filter(Boolean).join('');
   return text || null;
 }
@@ -137,12 +169,16 @@ export function buildCourseShapeAnswer(courseName: string, overview: CourseOverv
   if (!overview || overview.items.length === 0) return null;
   const parts: string[] = [];
   if (overview.direction) parts.push(`${overview.direction}${overview.variant ? `（${overview.variant}）` : ''}`);
-  const straightNotes = overview.direction !== '直線コース' ? [overview.straightText, overview.straightRankText ? `JRAの${overview.straightRankText}` : null].filter(Boolean).join('、') : '';
+  // 括弧内は、順位があれば順位だけ（「直線が長い、…で最も長い」と重ねない）
+  const straightNotes = overview.direction !== '直線コース' ? (overview.straightRankText ?? overview.straightText ?? '') : '';
   if (overview.straight) parts.push(`直線は**${overview.straight.toLocaleString()}m**${straightNotes ? `（${straightNotes}）` : ''}`);
   if (overview.elevation) parts.push(`高低差${overview.elevation}m`);
   if (overview.slope) parts.push(overview.slope);
   if (overview.turfStart) parts.push('芝スタート');
-  const lines = [`${courseName}は${parts.join('、')}のコースです。`];
+  // 直線コース（新潟芝1000m）は「直線コース、直線は1,000m、直線のみのコースのコースです」と重なるので、1文にする
+  const lines = [overview.direction === '直線コース' && overview.straight
+    ? `${courseName}は直線**${overview.straight.toLocaleString()}m**のみのコースです。`
+    : `${courseName}は${parts.join('、')}のコースです。`];
   if (overview.finish && typeof overview.finish.fastest_place_rate === 'number') {
     lines.push(`上がり3Fが最速だった馬の複勝率は**${overview.finish.fastest_place_rate.toFixed(1)}%**、勝ち馬の上がり3Fは平均${overview.finish.winner_avg_last3f?.toFixed(1)}秒です。`);
   }

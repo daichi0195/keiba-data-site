@@ -15,7 +15,7 @@ import { evaluateHighlights } from '@/lib/courseHighlights';
 import { courseDescription } from '@/lib/metaDescriptions';
 import {
   buildCourseOverview, buildCourseLeadText, buildCourseShapeAnswer, buildBadGateAnswer, buildClassTimeAnswer, buildCourseDistanceChangeAnswer,
-  buildGradedWinnersAnswer, buildHorseWeightAnswer, buildRunningStyleWinText, buildTrackConditionAnswer, formatRaceTime, jaYmd,
+  buildGradedWinnersAnswer, buildHorseWeightAnswer, buildRunningStyleWinText, buildTrackConditionAnswer, formatRaceTime, jaYmd, mergeGradedRaces,
   type ClassTime, type CourseProfile, type DistanceChangeRow, type FastestTime, type FinishStats, type GradedWinner, type TrackConditionRow,
 } from '@/lib/courseOverview';
 import { buildAimAnswer, pickAim, type AimRow } from '@/lib/entityExtras';
@@ -1029,7 +1029,7 @@ export default async function CoursePage({ params }: Props) {
 
   const trend = course_info.characteristics;
   const hasRunningStyleTrend = Boolean(running_style_trends && running_style_trends.length > 0 && trend.running_style_trend_position);
-  const gradedRaces = courseProfile?.graded_races ?? [];
+  const gradedRaces = mergeGradedRaces(courseProfile?.graded_races ?? []); // 冠の有無だけが違う同じ重賞は1つに
 
   // ページ内の移動（チップ）。表示している節だけを、ページの並び順で
   const chipItems = [
@@ -1330,7 +1330,21 @@ export default async function CoursePage({ params }: Props) {
         )}
         <section id="running-style" className={s.sc} aria-label="脚質別データ">
           <Head title={<Nb parts={[NAME, '脚質別データ']} sep=" " />} />
-          <Cond rows={styleRows} keyLabel="脚質" extra={<p className={s['cp-f']}><More anchor="running-style" label="脚質の定義を見る" /></p>} />
+          <Cond
+            rows={styleRows}
+            keyLabel="脚質"
+            extra={
+              <p className={s['cp-f']}>
+                {/* 「特徴」の脚質傾向（2区分）と、この表（4区分）で最も高い脚質が食い違って見えるのを防ぐため、判定に使った2区分の数字を添える。判定を出さないページ（30レース未満）では出さない */}
+                {enoughRaces && hasRunningStyleTrend && frontRunner && closer && (
+                  <span>
+                    逃げ・先行を合わせた複勝率は<span className={s.num}>{frontRunner.place_rate.toFixed(1)}%</span>、差し・追込は<span className={s.num}>{closer.place_rate.toFixed(1)}%</span>。「特徴」の脚質傾向はこの2つの比較で判定しています
+                  </span>
+                )}
+                <More anchor="running-style" label="脚質の定義を見る" />
+              </p>
+            }
+          />
         </section>
 
         {trackCondRows.length > 0 && (

@@ -1,0 +1,397 @@
+{
+ "q": "中京芝2000m 傾向",
+ "fetched_at": "2026-12-15T18:02:26.754Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "中京競馬場の芝2000mは、スタート直後の急坂とゴール前の急坂・長い直線（412.5m）が特徴で、全体としてはスロー〜ミドルペースになりやすく、内〜中枠の先行・好位勢が中心になりやすいコースです。",
+    "reference_indexes": [
+     0,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "コースの特徴"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "スタート〜コーナー：スタンド前の急坂途中からスタートし、最初の1コーナーまでは約300m超。"
+     },
+     {
+      "snippet": "高低差と直線：高低差3.5m。4コーナーを回ってから残り340m〜240m付近に急坂があり、直線の長さは412.5m。"
+     },
+     {
+      "snippet": "求められる適性：坂を2度越えるスタミナ・パワーと、長い直線で脚を伸ばす持続力・瞬発力の両方が問われます。",
+      "reference_indexes": [
+       0,
+       1,
+       3,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "枠順・脚質の傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "枠順：基本的には1〜4枠など内〜中枠がやや有利。外枠は距離ロスが出やすく、極端な外枠は割引になりがちです。"
+     },
+     {
+      "snippet": "脚質：ペースが落ち着きやすいため、逃げ・先行〜好位（中団前目）が安定しています。重賞（中日新聞杯・金鯱賞など）では残り4ハロン付近からペースが上がり、中団から鋭い末脚を使える馬や持続力のある差し馬が台頭するケースもあります。"
+     },
+     {
+      "snippet": "人気：上位人気（特に1番人気）の信頼度は比較的高めですが、重賞や条件戦の展開次第で中穴が絡むこともあります。",
+      "reference_indexes": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "血統・騎手のポイント"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "血統：エピファネイア、キズナ、ドゥラメンテ、ハービンジャー、キタサンブラックなどの産駒が好成績を残しやすい傾向があります。"
+     },
+     {
+      "snippet": "騎手：川田将雅、松山弘平、坂井瑠星、岩田望来など、中京芝や関西圏で実績のある騎手が上位に来やすいです。",
+      "reference_indexes": [
+       0,
+       3,
+       4,
+       7
+      ]
+     }
+    ]
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "中京芝2000mのコース傾向とデータ分析｜競馬サプリ｜競馬予想のウマニティ",
+    "link": "https://umanity.jp/keibasapuri/view.php?id=64",
+    "snippet": "中京芝2000m: 高低差3.5m、4コーナーからゴール板まで412.5m、残り340mから240mに急な上り坂、レコード1分56秒5（リフレーミング）、金鯱賞・中日新聞杯実施。 傾向: 1～5番人気信頼性高く本命党向き、逃げ複勝率やや高めでマクり決まりにくい、1～4枠やや有利（2枠突出、7枠低め）。 注目: ハービンジャー...",
+    "source": "競馬予想のウマニティ",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://umanity.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzb3yPrePZQeA_8vzZzz0Exh0K9KZeqLq0FxLeZAc-eTWrYgRZ4L-ZKw9rB5ysq4ap9K_pmavXRhDqjYyQGhu3Le1SBHqlu4_etOYn"
+   },
+   {
+    "index": 1,
+    "title": "中京芝2000mのコース解析【2026年8月29日中京5R】 | 競馬ラボ",
+    "link": "https://www.keibalab.jp/db/race/202608290705/course.html",
+    "snippet": "コース解析 * 12/5(土) 12/6(日) 12/12(土) 12/13(日) 12/20(日) * 中京5R. ... 3歳未勝利 ...",
+    "source": "競馬ラボ",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.keibalab.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaRJYek3ENgeuVU2YfA67bCAfYQpR_v4HEkYqEBgJnzByu_9UegYSymVAIPBgJQ8jUTPcvK10a1Y71BgszO5O2qPETGL0Cfgclqxdm"
+   },
+   {
+    "index": 2,
+    "title": "第1455回 中京芝2000m重賞の脚質傾向と平均ラップタイムを分析｜データde出～た｜競馬情報ならJRA-VAN",
+    "link": "https://jra-van.jp/fun/ddd/20200914.html",
+    "snippet": "中京芝2000m重賞（2012年以降・24レース）: 中団14勝（勝率8.6%）、上がり3ハロン1位複勝率51.7%・単回収率290%・複回収率169%で後半の鋭い末脚が有利。 個別重賞: 金鯱賞は中団好成績・3F1位回収率100%未満、中日新聞杯は中団7勝・3F1位単回収率405%、愛知杯は3F1位連対・複勝率71.4%。",
+    "source": "JRA-VAN",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://jra-van.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyJRCsavlqWbPrMTgaDuyAcgP9BbyxKuPikbk90ydedi-Qvq6aXs5XAbIL-IHdEgnBuKY34EkvN9WCVUEQ8aqfSd_zC45J9FuIBLlt"
+   },
+   {
+    "index": 3,
+    "title": "コースを学ぼう！-part43-【中京芝2000m】｜碧馬らいむ@競馬はRPG",
+    "link": "https://note.com/limekeiba/n/n3ced4c966d79",
+    "snippet": "中京芝2000m: 急坂途中スタート・約300mで初角・直線412.5mと急坂加速; スローペースになりやすく内枠・逃げ先行有利、瞬発力とパワーが必要; 注目種牡馬はエピファネイア、キタサンブラック、シルバーステート。 重賞傾向: 愛知杯は差し有利・速い上がり; 金鯱賞は逃げ先行有利・前走GI好走馬安定; 中日新聞杯はやや内...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkapSussylrXcfGs1DmaKmslgEg-RibTRGa0E6mFpInfUDWCUImDA8IzUaMqhdjHpIgvuNm_Vqd-dKY-h-EWPXpiZXW0vCgpFoEvQL"
+   },
+   {
+    "index": 4,
+    "title": "中京芝2000m特徴と傾向・強い血統 得意騎手 枠有利 脚質 重馬場 | 競馬場特徴と傾向",
+    "link": "https://www.umameshi.com/info/keibajou/chukyo-t2000.html",
+    "snippet": "中京競馬場芝2000m: 1周コース、最初のコーナーまで314m、坂道スタートで向こう正面中間まで上り坂、直線序盤まで下り坂。中日新聞杯・金鯱賞・愛知杯などの重賞が行われるが、大半は下級条件。 枠順・脚質: 逃げ・先行が好成績、2桁ポジションの追い込みは厳しい。 人気・騎手・血統: 1番人気複勝率68%。川田将雅、松山弘平、",
+    "source": "うまめし.com 競馬必勝法",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.umameshi.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA28vwHbFdh64KBKsqfdkYs4OIPVJDdIN9-KuhIOVLlOGFZ_JBA94cHgviBnlHi6oo9_Eia1JgPRPmW0D1iTpVQJqBVHUUmfaPw681"
+   },
+   {
+    "index": 5,
+    "title": "中京競馬場 芝2000mはこの馬を狙え！有利な枠・脚質、傾向を徹底分析 | 調教タイム理論 - 調教タイム理論 – 危険な人気馬・激走する穴馬を無料公開",
+    "link": "https://speedkeiba.com/chukyo/ckturf2000/",
+    "snippet": "中京競馬場 芝2000m: 左回り、ゴール前直線半ばスタート、一周約1,700m、スタート直後に急坂。主なレースは金鯱賞(GII)、愛知杯(GIII)、中日新聞杯(GIII)（2歳戦・新馬戦・未出走戦除外）。 枠番: 有利な枠番はあまりないが、1枠は勝率4.1%・連対率7.5%・3着内率14%で不利。 脚質: 先行が勝率9.",
+    "source": "調教タイム理論",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://speedkeiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCSfRi98au6cFyitmlHUrpgc6FTlFIyZ52jWwDb312EYs791nyd_0x6UjOh_e89F2tyZ9ZPhZAYPwULmGLLcjNi-8lQvHPJgN9TMDv"
+   },
+   {
+    "index": 6,
+    "title": "中京芝2000mの傾向と特徴｜血統や枠順別のデータ分析 - 重賞ナビ",
+    "link": "https://navi-keiba.com/coursedata/chukyo/t2000",
+    "snippet": "良馬場では1～2枠の複勝率が高く、7枠は若干成績は落ちますが人気との比較・回収値では内外でそこまで差はなくフラットに近いコースです。 牡馬は1～4枠の勝率が11％前後・5～8枠は8％前後と勝率では内寄り優勢ですが複勝率では大きな差はありません。牝馬は1枠・6枠が勝率10％前後・複勝率28％前後と成績が良く、7～8枠はやや割引...",
+    "source": "重賞ナビ",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://navi-keiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWVqMTNGZe1lIWwz8Ce51SN3gmONcsybI4rC5lAONI0_TVEWLXkeH4pmvZw5jselX_8fWEvOjCq7LC0-0F1cdFYUV4A8GGLFjfQ1JN"
+   },
+   {
+    "index": 7,
+    "title": "中京競馬場 芝2000mの特徴と攻略情報まとめ｜コースを初心者向けに ...",
+    "link": "https://umasiru.com/archives/674",
+    "snippet": "中京競馬場 芝2000mの特徴と攻略情報まとめ｜コースを初心者向けにわかりやすく解説！ 2026 3/10. 中京競馬場｜コースの特徴. 2026年3月10日 13:47 · 中京の芝2,000mはここをチェック！ 逃げや先行馬が好走する; 内枠優勢; 関西騎手の調子がいい; 芝の上位リーディング血統はここでも強い · 逃げ...",
+    "source": "うましる",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://umasiru.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPFVceR8tY-FzQWQvOrG_63WErjyjW5kabgvWJDjB5KuRRKrKHKEXnejrVq99Q9-yj8TXrR82rpCYHYnz-uEJSy6wyX_f3lAqeTeNF"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "中京芝2000mのコース解析【2026年8月29日中京5R】",
+   "link": "https://www.keibalab.jp/db/race/202608290705/course.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/race/202608290705/course.html&sa=U&ved=2ahUKEwjG5P2v_9WYAxWtMlkFHfZdF78QFnoECBAQAQ&usg=AOvVaw3jSnbu34PfDsnmSfXdXU98",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b2180b14e12bd5ea2e40387/images/NUS1mqaJhG42w_n7jeZhjMpisrlaPIOMWR6K9YaA-KE.png",
+   "date": "2026/08/29",
+   "snippet": "スタンド前、直線の上がり坂の中間からスタートするため、比較的ペースは落ち着きやすく、逃げ・先行馬が残るケースが目立つ。",
+   "about_this_result": {
+    "source": {
+     "description": "スタンド前、直線の上がり坂の中間からスタートするため、比較的ペースは落ち着きやすく、逃げ・先行馬が残るケースが目立つ。",
+     "source_info_link": "https://www.keibalab.jp/db/race/202608290705/course.html",
+     "icon": "https://serpapi.com/searches/6b2180b14e12bd5ea2e40387/images/NUS1mqaJhG42w_n7jeZhjAH9CYP1gYk9EVVBotHAsDZhXtPbq-TwiEVHPsN78u56.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjYwODI5MDcwNS9jb3Vyc2UuaHRtbBIEGgIIABrLAxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCnAwgIEAAYACAAKg0KBuS4reS6rBX4q4pAKhIKA-iKnRXArFlAGgbjgrfjg5AqHwoFMjAwMG0VwKxZQBoRMjAwMCDjg6Hjg7zjg4jjg6sqFQoG5YK-5ZCRFSu0mT4aBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDI2MDgyOTA3MDUvY291cnNlLmh0bWw6VDxiPuS4reS6rOiKnTIwMDBtPC9iPuOBruOCs-ODvOOCueino-aekOOAkDIwMjblubQ45pyIMjnml6XkuK3kuqw1UuOAkSAtIOertummrOODqeODnEKxAeOCueOCv-ODs-ODieWJjeOAgeebtOe3muOBruS4iuOBjOOCiuWdguOBruS4remWk-OBi-OCieOCueOCv-ODvOODiOOBmeOCi-OBn-OCgeOAgeavlOi8g-eahOODmuODvOOCueOBr-iQveOBoeedgOOBjeOChOOBmeOBj-OAgemAg-OBkuODu-WFiOihjOmmrOOBjOaui-OCi-OCseODvOOCueOBjOebrueri-OBpOOAgiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjYwODI5MDcwNS9jb3Vyc2UuaHRtbBIEGgIIABrLAxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCnAwgIEAAYACAAKg0KBuS4reS6rBX4q4pAKhIKA-iKnRXArFlAGgbjgrfjg5AqHwoFMjAwMG0VwKxZQBoRMjAwMCDjg6Hjg7zjg4jjg6sqFQoG5YK-5ZCRFSu0mT4aBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDI2MDgyOTA3MDUvY291cnNlLmh0bWw6VDxiPuS4reS6rOiKnTIwMDBtPC9iPuOBruOCs-ODvOOCueino-aekOOAkDIwMjblubQ45pyIMjnml6XkuK3kuqw1UuOAkSAtIOertummrOODqeODnEKxAeOCueOCv-ODs-ODieWJjeOAgeebtOe3muOBruS4iuOBjOOCiuWdguOBruS4remWk-OBi-OCieOCueOCv-ODvOODiOOBmeOCi-OBn-OCgeOAgeavlOi8g-eahOODmuODvOOCueOBr-iQveOBoeedgOOBjeOChOOBmeOBj-OAgemAg-OBkuODu-WFiOihjOmmrOOBjOaui-OCi-OCseODvOOCueOBjOebrueri-OBpOOAgiICEAFIAFgAaAA",
+   "source": "競馬ラボ"
+  },
+  {
+   "position": 2,
+   "title": "中京芝2000mの傾向と特徴｜血統や枠順別のデータ分析",
+   "link": "https://navi-keiba.com/coursedata/chukyo/t2000",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://navi-keiba.com/coursedata/chukyo/t2000&sa=U&ved=2ahUKEwjG5P2v_9WYAxWtMlkFHfZdF78QFnoECCYQAQ&usg=AOvVaw1k-ei7Rs-9UjScK6Bnei94",
+   "displayed_link": "https://navi-keiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACttl6nAAAADnRSTlMAzJcr1sFfdeQSPvesTWL_T4oAAACfSURBVCiRzZFLDgMhDEMhCX_G9z9ugQKiMNNlVW-C9BTHCUr9g8wXlmEfWQT0I0wA3B2whglVdGeYA946QmlA-Q7hN0iIDlMpfEBj1PBsk-MkTBpKuiXrVue-5X1ZbBo0YZiu6tBDmYO1yCES7HU2cmWlympK1KK1K3J1z9sotnFEdbw2rtu7Mjlto8b6xT_QwmS9mogLoqfkOv7rp3oBV4kNXOywbmAAAAAASUVORK5CYII.png",
+   "snippet": "牡馬は1～4枠の勝率が11％前後・5～8枠は8％前後と勝率では内寄り優勢ですが複勝率では大きな差はありません。牝馬は1枠・6枠が勝率10％前後・複勝率28％前後と成績が良く ...",
+   "about_this_result": {
+    "source": {
+     "description": "牡馬は1～4枠の勝率が11％前後・5～8枠は8％前後と勝率では内寄り優勢ですが複勝率では大きな差はありません。牝馬は1枠・6枠が勝率10％前後・複勝率28％前後と成績が良く ...",
+     "source_info_link": "https://navi-keiba.com/coursedata/chukyo/t2000",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACttl6nAAAADnRSTlMAzJcr1sFfdeQSPvesTWL_T4oAAACfSURBVCiRzZFLDgMhDEMhCX_G9z9ugQKiMNNlVW-C9BTHCUr9g8wXlmEfWQT0I0wA3B2whglVdGeYA946QmlA-Q7hN0iIDlMpfEBj1PBsk-MkTBpKuiXrVue-5X1ZbBo0YZiu6tBDmYO1yCES7HU2cmWlympK1KK1K3J1z9sotnFEdbw2rtu7Mjlto8b6xT_QwmS9mogLoqfkOv7rp3oBV4kNXOywbmAAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Ci5odHRwczovL25hdmkta2VpYmEuY29tL2NvdXJzZWRhdGEvY2h1a3lvL3QyMDAwEgQaAggAGpMEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA7QMICBAAGAAgACoNCgbkuK3kuqwVRNzTQCoSCgPoip0Vj3vJQBoG44K344OQKh8KBTIwMDBtFU3VyEAaETIwMDAg44Oh44O844OI44OrKhUKBuWCvuWQkRVJcKRAGgbnibnlvrQyLmh0dHBzOi8vbmF2aS1rZWliYS5jb20vY291cnNlZGF0YS9jaHVreW8vdDIwMDA6ZDxiPuS4reS6rOiKnTIwMDBtPC9iPuOBrjxiPuWCvuWQkTwvYj7jgajnibnlvrTvvZzooYDntbHjgoTmnqDpoIbliKXjga7jg4fjg7zjgr_liIbmnpAgLSDph43os57jg4rjg5NC8QHniaHppqzjga8x772eNOaeoOOBruWLneeOh-OBjDEx77yF5YmN5b6M44O7Ne-9njjmnqDjga8477yF5YmN5b6M44Go5Yud546H44Gn44Gv5YaF5a-E44KK5YSq5Yui44Gn44GZ44GM6KSH5Yud546H44Gn44Gv5aSn44GN44Gq5beu44Gv44GC44KK44G-44Gb44KT44CC54md6aas44GvMeaeoOODuzbmnqDjgYzli53njocxMO-8heWJjeW-jOODu-ikh-WLneeOhzI477yF5YmN5b6M44Go5oiQ57i-44GM6Imv44GPJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Ci5odHRwczovL25hdmkta2VpYmEuY29tL2NvdXJzZWRhdGEvY2h1a3lvL3QyMDAwEgQaAggAGpMEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA7QMICBAAGAAgACoNCgbkuK3kuqwVRNzTQCoSCgPoip0Vj3vJQBoG44K344OQKh8KBTIwMDBtFU3VyEAaETIwMDAg44Oh44O844OI44OrKhUKBuWCvuWQkRVJcKRAGgbnibnlvrQyLmh0dHBzOi8vbmF2aS1rZWliYS5jb20vY291cnNlZGF0YS9jaHVreW8vdDIwMDA6ZDxiPuS4reS6rOiKnTIwMDBtPC9iPuOBrjxiPuWCvuWQkTwvYj7jgajnibnlvrTvvZzooYDntbHjgoTmnqDpoIbliKXjga7jg4fjg7zjgr_liIbmnpAgLSDph43os57jg4rjg5NC8QHniaHppqzjga8x772eNOaeoOOBruWLneeOh-OBjDEx77yF5YmN5b6M44O7Ne-9njjmnqDjga8477yF5YmN5b6M44Go5Yud546H44Gn44Gv5YaF5a-E44KK5YSq5Yui44Gn44GZ44GM6KSH5Yud546H44Gn44Gv5aSn44GN44Gq5beu44Gv44GC44KK44G-44Gb44KT44CC54md6aas44GvMeaeoOODuzbmnqDjgYzli53njocxMO-8heWJjeW-jOODu-ikh-WLneeOhzI477yF5YmN5b6M44Go5oiQ57i-44GM6Imv44GPJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "重賞ナビ"
+  },
+  {
+   "position": 3,
+   "title": "中京競馬場 芝2000mの特徴と攻略情報まとめ｜コースを初心者向けにわかりやすく解説！",
+   "link": "https://umasiru.com/archives/674",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://umasiru.com/archives/674&sa=U&ved=2ahUKEwjG5P2v_9WYAxWtMlkFHfZdF78QFnoECEYQAQ&usg=AOvVaw1N8Y3hD1A5Y8HNzJRQnIby",
+   "displayed_link": "https://umasiru.com",
+   "favicon": "https://serpapi.com/searches/6b2180b14e12bd5ea2e40387/images/NUS1mqaJhG42w_n7jeZhjKrqVrySEo9MWrZ0siYb2us.png",
+   "date": "2026/03/10",
+   "snippet": "中京競馬場 芝2000mの特徴と攻略情報まとめ｜コースを初心者向けにわかりやすく解説！ · 逃げや先行馬が好走する · 内枠優勢 · 関西騎手の調子がいい · 芝 ...",
+   "about_this_result": {
+    "source": {
+     "description": "中京競馬場 芝2000mの特徴と攻略情報まとめ｜コースを初心者向けにわかりやすく解説！ · 逃げや先行馬が好走する · 内枠優勢 · 関西騎手の調子がいい · 芝 ...",
+     "source_info_link": "https://umasiru.com/archives/674",
+     "icon": "https://serpapi.com/searches/6b2180b14e12bd5ea2e40387/images/NUS1mqaJhG42w_n7jeZhjPEf54arKM15C6HP6zI9G6hZWPoxXCrsMKcPMuV3Ztt2.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CiBodHRwczovL3VtYXNpcnUuY29tL2FyY2hpdmVzLzY3NBIEGgIIABqoBBICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQIIECAgQABgAIAAqDQoG5Lit5LqsFahmrUAqEgoD6IqdFSYyqEAaBuOCt-ODkCofCgUyMDAwbRVOp4VAGhEyMDAwIOODoeODvOODiOODqyoVCgblgr7lkJEVuOXJPhoG54m55b60MiBodHRwczovL3VtYXNpcnUuY29tL2FyY2hpdmVzLzY3NDqDATxiPuS4reS6rDwvYj7nq7bppqzloLQgPGI-6IqdMjAwMG08L2I-44Gu54m55b6044Go5pS755Wl5oOF5aCx44G-44Go44KB772c44Kz44O844K544KS5Yid5b-D6ICF5ZCR44GR44Gr44KP44GL44KK44KE44GZ44GP6Kej6Kqs77yBQvQB5Lit5Lqs56u26aas5aC0IOiKnTIwMDBt44Gu54m55b6044Go5pS755Wl5oOF5aCx44G-44Go44KB772c44Kz44O844K544KS5Yid5b-D6ICF5ZCR44GR44Gr44KP44GL44KK44KE44GZ44GP6Kej6Kqs77yBICZtaWRkb3Q7IOmAg-OBkuOChOWFiOihjOmmrOOBjOWlvei1sOOBmeOCiyAmbWlkZG90OyDlhoXmnqDlhKrli6IgJm1pZGRvdDsg6Zai6KW_6aiO5omL44Gu6Kq_5a2Q44GM44GE44GEICZtaWRkb3Q7IOiKnSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CiBodHRwczovL3VtYXNpcnUuY29tL2FyY2hpdmVzLzY3NBIEGgIIABqoBBICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQIIECAgQABgAIAAqDQoG5Lit5LqsFahmrUAqEgoD6IqdFSYyqEAaBuOCt-ODkCofCgUyMDAwbRVOp4VAGhEyMDAwIOODoeODvOODiOODqyoVCgblgr7lkJEVuOXJPhoG54m55b60MiBodHRwczovL3VtYXNpcnUuY29tL2FyY2hpdmVzLzY3NDqDATxiPuS4reS6rDwvYj7nq7bppqzloLQgPGI-6IqdMjAwMG08L2I-44Gu54m55b6044Go5pS755Wl5oOF5aCx44G-44Go44KB772c44Kz44O844K544KS5Yid5b-D6ICF5ZCR44GR44Gr44KP44GL44KK44KE44GZ44GP6Kej6Kqs77yBQvQB5Lit5Lqs56u26aas5aC0IOiKnTIwMDBt44Gu54m55b6044Go5pS755Wl5oOF5aCx44G-44Go44KB772c44Kz44O844K544KS5Yid5b-D6ICF5ZCR44GR44Gr44KP44GL44KK44KE44GZ44GP6Kej6Kqs77yBICZtaWRkb3Q7IOmAg-OBkuOChOWFiOihjOmmrOOBjOWlvei1sOOBmeOCiyAmbWlkZG90OyDlhoXmnqDlhKrli6IgJm1pZGRvdDsg6Zai6KW_6aiO5omL44Gu6Kq_5a2Q44GM44GE44GEICZtaWRkb3Q7IOiKnSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "うましる"
+  },
+  {
+   "position": 4,
+   "title": "コースを学ぼう！-part43-【中京芝2000m】｜碧馬らいむ@競馬はRPG",
+   "link": "https://note.com/limekeiba/n/n3ced4c966d79",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://note.com/limekeiba/n/n3ced4c966d79&sa=U&ved=2ahUKEwjG5P2v_9WYAxWtMlkFHfZdF78QFnoECEIQAQ&usg=AOvVaw0x3y38MVZVXKWRVvUZrdSp",
+   "displayed_link": "70 件以上の高評価",
+   "date": "4 年前",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB1YMir7Oz8C_BQJfCNhxh-kvOCGNMAoqH4OK2KfqW&usqp=CAE&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+   "snippet": "中京芝2000mはスローペースになりやすいため元々前有利な傾向がありますが、それに加えてこのレースは少頭数になることも多く開幕週に行われます。芝 ...",
+   "about_this_result": {
+    "source": {
+     "description": "中京芝2000mはスローペースになりやすいため元々前有利な傾向がありますが、それに加えてこのレースは少頭数になることも多く開幕週に行われます。芝 ...",
+     "source_info_link": "https://note.com/limekeiba/n/n3ced4c966d79",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CipodHRwczovL25vdGUuY29tL2xpbWVrZWliYS9uL24zY2VkNGM5NjZkNzkSBBoCCAAa8gMSABoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDMAwgIEAAYACAAKg0KBuS4reS6rBVPs4xAKhIKA-iKnRUVGYpAGgbjgrfjg5AqHwoFMjAwMG0Vfo6GQBoRMjAwMCDjg6Hjg7zjg4jjg6sqFQoG5YK-5ZCRFV-LOj8aBueJueW-tDIqaHR0cHM6Ly9ub3RlLmNvbS9saW1la2VpYmEvbi9uM2NlZDRjOTY2ZDc5OmHjgrPjg7zjgrnjgpLlrabjgbzjgYbvvIEtcGFydDQzLeOAkDxiPuS4reS6rOiKnTIwMDBtPC9iPuOAke-9nOeip-mmrOOCieOBhOOCgEDnq7bppqzjga9SUEcgLSBub3RlQtcB5Lit5Lqs6IqdMjAwMG3jga_jgrnjg63jg7zjg5rjg7zjgrnjgavjgarjgorjgoTjgZnjgYTjgZ_jgoHlhYPjgIXliY3mnInliKnjgarlgr7lkJHjgYzjgYLjgorjgb7jgZnjgYzjgIHjgZ3jgozjgavliqDjgYjjgabjgZPjga7jg6zjg7zjgrnjga_lsJHpoK3mlbDjgavjgarjgovjgZPjgajjgoLlpJrjgY_plovluZXpgLHjgavooYzjgo_jgozjgb7jgZnjgILoip0mbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CipodHRwczovL25vdGUuY29tL2xpbWVrZWliYS9uL24zY2VkNGM5NjZkNzkSBBoCCAAa8gMSABoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDMAwgIEAAYACAAKg0KBuS4reS6rBVPs4xAKhIKA-iKnRUVGYpAGgbjgrfjg5AqHwoFMjAwMG0Vfo6GQBoRMjAwMCDjg6Hjg7zjg4jjg6sqFQoG5YK-5ZCRFV-LOj8aBueJueW-tDIqaHR0cHM6Ly9ub3RlLmNvbS9saW1la2VpYmEvbi9uM2NlZDRjOTY2ZDc5OmHjgrPjg7zjgrnjgpLlrabjgbzjgYbvvIEtcGFydDQzLeOAkDxiPuS4reS6rOiKnTIwMDBtPC9iPuOAke-9nOeip-mmrOOCieOBhOOCgEDnq7bppqzjga9SUEcgLSBub3RlQtcB5Lit5Lqs6IqdMjAwMG3jga_jgrnjg63jg7zjg5rjg7zjgrnjgavjgarjgorjgoTjgZnjgYTjgZ_jgoHlhYPjgIXliY3mnInliKnjgarlgr7lkJHjgYzjgYLjgorjgb7jgZnjgYzjgIHjgZ3jgozjgavliqDjgYjjgabjgZPjga7jg6zjg7zjgrnjga_lsJHpoK3mlbDjgavjgarjgovjgZPjgajjgoLlpJrjgY_plovluZXpgLHjgavooYzjgo_jgozjgb7jgZnjgILoip0mbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "note · 碧馬らいむ@競馬はRPG"
+  },
+  {
+   "position": 5,
+   "title": "中京芝2000m特徴と傾向・強い血統 得意騎手 枠有利 脚質 重馬場",
+   "link": "https://www.umameshi.com/info/keibajou/chukyo-t2000.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.umameshi.com/info/keibajou/chukyo-t2000.html&sa=U&ved=2ahUKEwjG5P2v_9WYAxWtMlkFHfZdF78QFnoECEEQAQ&usg=AOvVaw1HIvml28FL2hyeLRzqafYR",
+   "displayed_link": "https://www.umameshi.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEUAAACUWgFzRgIXDgBPMAFcNwGZ2paFAAAAAXRSTlMAQObYZgAAAF1JREFUeAE1yNENgCAMhOESHcDiAuaEd6UMAMD-M1lKvNzDl590h13nyV0GEf6RxHBmyDND9bg1bffbNWlhTrLgEdGJnGJM1IZYMWjPGYUVrrVAjEAOYYHQisGm-AA78A0HL9YmxgAAAABJRU5ErkJggg.png",
+   "snippet": "中京芝2000m 騎手傾向 · 吉田 隼人騎手の成績は2-3-4-28で、1~4番人気での成績は1-1-3-8で、5番人気以下の人気薄での騎乗成績は1-2-1-20でした。 · 吉村 誠之助騎手 · 荻野 ...",
+   "about_this_result": {
+    "source": {
+     "description": "中京芝2000m 騎手傾向 · 吉田 隼人騎手の成績は2-3-4-28で、1~4番人気での成績は1-1-3-8で、5番人気以下の人気薄での騎乗成績は1-2-1-20でした。 · 吉村 誠之助騎手 · 荻野 ...",
+     "source_info_link": "https://www.umameshi.com/info/keibajou/chukyo-t2000.html",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEUAAACUWgFzRgIXDgBPMAFcNwGZ2paFAAAAAXRSTlMAQObYZgAAAF1JREFUeAE1yNENgCAMhOESHcDiAuaEd6UMAMD-M1lKvNzDl590h13nyV0GEf6RxHBmyDND9bg1bffbNWlhTrLgEdGJnGJM1IZYMWjPGYUVrrVAjEAOYYHQisGm-AA78A0HL9YmxgAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3d3dy51bWFtZXNoaS5jb20vaW5mby9rZWliYWpvdS9jaHVreW8tdDIwMDAuaHRtbBIEGgIIABqgBBIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD8AwgIEAAYACAAKg0KBuS4reS6rBUa_6JAKhIKA-iKnRUQ5p9AGgbjgrfjg5AqHwoFMjAwMG0VogOUQBoRMjAwMCDjg6Hjg7zjg4jjg6sqFQoG5YK-5ZCRFQsKokAaBueJueW-tDI4aHR0cHM6Ly93d3cudW1hbWVzaGkuY29tL2luZm8va2VpYmFqb3UvY2h1a3lvLXQyMDAwLmh0bWw6YjxiPuS4reS6rOiKnTIwMDBtPC9iPueJueW-tOOBqDxiPuWCvuWQkTwvYj7jg7vlvLfjgYTooYDntbEg5b6X5oSP6aiO5omLIOaeoOacieWIqSDohJros6og6YeN6aas5aC0QvgB5Lit5Lqs6IqdMjAwMG0g6aiO5omL5YK-5ZCRICZtaWRkb3Q7IOWQieeUsCDpmrzkurrpqI7miYvjga7miJDnuL7jga8yLTMtNC0yOOOBp-OAgTF-NOeVquS6uuawl-OBp-OBruaIkOe4vuOBrzEtMS0zLTjjgafjgIE155Wq5Lq65rCX5Lul5LiL44Gu5Lq65rCX6JaE44Gn44Gu6aiO5LmX5oiQ57i-44GvMS0yLTEtMjDjgafjgZfjgZ_jgIIgJm1pZGRvdDsg5ZCJ5p2RIOiqoOS5i-WKqemojuaJiyAmbWlkZG90OyDojbvph44mbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjhodHRwczovL3d3dy51bWFtZXNoaS5jb20vaW5mby9rZWliYWpvdS9jaHVreW8tdDIwMDAuaHRtbBIEGgIIABqgBBIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD8AwgIEAAYACAAKg0KBuS4reS6rBUa_6JAKhIKA-iKnRUQ5p9AGgbjgrfjg5AqHwoFMjAwMG0VogOUQBoRMjAwMCDjg6Hjg7zjg4jjg6sqFQoG5YK-5ZCRFQsKokAaBueJueW-tDI4aHR0cHM6Ly93d3cudW1hbWVzaGkuY29tL2luZm8va2VpYmFqb3UvY2h1a3lvLXQyMDAwLmh0bWw6YjxiPuS4reS6rOiKnTIwMDBtPC9iPueJueW-tOOBqDxiPuWCvuWQkTwvYj7jg7vlvLfjgYTooYDntbEg5b6X5oSP6aiO5omLIOaeoOacieWIqSDohJros6og6YeN6aas5aC0QvgB5Lit5Lqs6IqdMjAwMG0g6aiO5omL5YK-5ZCRICZtaWRkb3Q7IOWQieeUsCDpmrzkurrpqI7miYvjga7miJDnuL7jga8yLTMtNC0yOOOBp-OAgTF-NOeVquS6uuawl-OBp-OBruaIkOe4vuOBrzEtMS0zLTjjgafjgIE155Wq5Lq65rCX5Lul5LiL44Gu5Lq65rCX6JaE44Gn44Gu6aiO5LmX5oiQ57i-44GvMS0yLTEtMjDjgafjgZfjgZ_jgIIgJm1pZGRvdDsg5ZCJ5p2RIOiqoOS5i-WKqemojuaJiyAmbWlkZG90OyDojbvph44mbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "うまめし.com 競馬必勝法"
+  },
+  {
+   "position": 6,
+   "title": "中京芝2000mのコース傾向とデータ分析｜競馬サプリ",
+   "link": "https://umanity.jp/sp/keibasapuri/view.php?id=64",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://umanity.jp/sp/keibasapuri/view.php%3Fid%3D64&sa=U&ved=2ahUKEwjG5P2v_9WYAxWtMlkFHfZdF78QFnoECFYQAQ&usg=AOvVaw0Dbt2LD1LV320mCY5wE1nW",
+   "displayed_link": "https://umanity.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAaVBMVEX8_vzM3tTc6uSMtpwEmiQEjiREoly80sRUpmwUijR0viyswiwEriSsxrwEpiQUkjRUriysuiwEkiTs9vRkriw0mkwEtixEsix0toR8poz8yjREuixUtiyMspxkqnRkonQEoiScwqy8viwE-tAcAAAAn0lEQVR4AUWOBQLCQBADUwhX37p7__9IGnRO1gUXHj7c3uLOh_MvdxDyDhFEcZICqcVRAJHlRVkBFYs6k-0xsUZKYwnVzm-7pJejt671AQzdOA2QMo2zlIGTAkqd-Ha0tsixWEs50jaeVzm2OW5TrVcWXekBXtkVvCnirCW3oNxbcxA-mVg3W0L6gDj2xM7TbD_wwXclWToffyrfr97aE11cCNaTj1UZAAAAAElFTkSuQmCC.png",
+   "snippet": "コースの特徴. 中京芝2000mはスタンド前の直線に設けられた坂の途中からスタートする。ゴール板を通過し、1～2コーナーから向正面にかけて緩い上り坂が続く。",
+   "about_this_result": {
+    "source": {
+     "description": "コースの特徴. 中京芝2000mはスタンド前の直線に設けられた坂の途中からスタートする。ゴール板を通過し、1～2コーナーから向正面にかけて緩い上り坂が続く。",
+     "source_info_link": "https://umanity.jp/sp/keibasapuri/view.php?id=64",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAaVBMVEX8_vzM3tTc6uSMtpwEmiQEjiREoly80sRUpmwUijR0viyswiwEriSsxrwEpiQUkjRUriysuiwEkiTs9vRkriw0mkwEtixEsix0toR8poz8yjREuixUtiyMspxkqnRkonQEoiScwqy8viwE-tAcAAAAn0lEQVR4AUWOBQLCQBADUwhX37p7__9IGnRO1gUXHj7c3uLOh_MvdxDyDhFEcZICqcVRAJHlRVkBFYs6k-0xsUZKYwnVzm-7pJejt671AQzdOA2QMo2zlIGTAkqd-Ha0tsixWEs50jaeVzm2OW5TrVcWXekBXtkVvCnirCW3oNxbcxA-mVg3W0L6gDj2xM7TbD_wwXclWToffyrfr97aE11cCNaTj1UZAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL3VtYW5pdHkuanAvc3Ava2VpYmFzYXB1cmkvdmlldy5waHA_aWQ9NjQSBBoCCAAa-gMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA1gMICBAAGAAgACoNCgbkuK3kuqwVKF2eQCoSCgPoip0Vw4ScQBoG44K344OQKh8KBTIwMDBtFf4ijkAaETIwMDAg44Oh44O844OI44OrKhUKBuWCvuWQkRWKepxAGgbnibnlvrQyMGh0dHBzOi8vdW1hbml0eS5qcC9zcC9rZWliYXNhcHVyaS92aWV3LnBocD9pZD02NDpkPGI-5Lit5Lqs6IqdMjAwMG08L2I-44Gu44Kz44O844K5PGI-5YK-5ZCRPC9iPuOBqOODh-ODvOOCv-WIhuaekO-9nOertummrOOCteODl-ODqiAtIOOCpuODnuODi-ODhuOCo0LYAeOCs-ODvOOCueOBrueJueW-tC4g5Lit5Lqs6IqdMjAwMG3jga_jgrnjgr_jg7Pjg4nliY3jga7nm7Tnt5rjgavoqK3jgZHjgonjgozjgZ_lnYLjga7pgJTkuK3jgYvjgonjgrnjgr_jg7zjg4jjgZnjgovjgILjgrTjg7zjg6vmnb_jgpLpgJrpgY7jgZfjgIEx772eMuOCs-ODvOODiuODvOOBi-OCieWQkeato-mdouOBq-OBi-OBkeOBpue3qeOBhOS4iuOCiuWdguOBjOe2muOBj-OAgiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjBodHRwczovL3VtYW5pdHkuanAvc3Ava2VpYmFzYXB1cmkvdmlldy5waHA_aWQ9NjQSBBoCCAAa-gMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA1gMICBAAGAAgACoNCgbkuK3kuqwVKF2eQCoSCgPoip0Vw4ScQBoG44K344OQKh8KBTIwMDBtFf4ijkAaETIwMDAg44Oh44O844OI44OrKhUKBuWCvuWQkRWKepxAGgbnibnlvrQyMGh0dHBzOi8vdW1hbml0eS5qcC9zcC9rZWliYXNhcHVyaS92aWV3LnBocD9pZD02NDpkPGI-5Lit5Lqs6IqdMjAwMG08L2I-44Gu44Kz44O844K5PGI-5YK-5ZCRPC9iPuOBqOODh-ODvOOCv-WIhuaekO-9nOertummrOOCteODl-ODqiAtIOOCpuODnuODi-ODhuOCo0LYAeOCs-ODvOOCueOBrueJueW-tC4g5Lit5Lqs6IqdMjAwMG3jga_jgrnjgr_jg7Pjg4nliY3jga7nm7Tnt5rjgavoqK3jgZHjgonjgozjgZ_lnYLjga7pgJTkuK3jgYvjgonjgrnjgr_jg7zjg4jjgZnjgovjgILjgrTjg7zjg6vmnb_jgpLpgJrpgY7jgZfjgIEx772eMuOCs-ODvOODiuODvOOBi-OCieWQkeato-mdouOBq-OBi-OBkeOBpue3qeOBhOS4iuOCiuWdguOBjOe2muOBj-OAgiICEAFIAFgAaAA",
+   "source": "競馬予想のウマニティ"
+  },
+  {
+   "position": 7,
+   "title": "中京競馬場 芝2000mはこの馬を狙え！有利な枠・脚質、傾向を徹底分析",
+   "link": "https://speedkeiba.com/chukyo/ckturf2000/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://speedkeiba.com/chukyo/ckturf2000/&sa=U&ved=2ahUKEwjG5P2v_9WYAxWtMlkFHfZdF78QFnoECFkQAQ&usg=AOvVaw3mYjg6s6fnzIz0SMxiWtTz",
+   "displayed_link": "https://speedkeiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEVmmQBkmABhlgBdlAB6pTd3ozKlwX_1-O9-qD9rnBLS3790oSmauXTL27e5zpq80aH___-wyI1VkABRjQCHrVBomwBZkgCXt2_y9uvM3LLH2at9qC_h6tNUjwC2zJy7z6Saum78_fns8uSpxIXZ5cfm7dtxoCS2zJZIiQCUtmWOsljvrfyZAAABH0lEQVR4AWIYMABggyy0GIRhKEobJuhCoMGtMP3_D1zm-uq9J6pEGpQDct7ub8x13cVytfZ8uQRyDyP1hDreiOJQoRwoDx8T_YBAonSZKTTgIDPlRfpgqqwuKooaPXaQsiAv-AEdEDGlZLCuKowRk4I_Eqqbxhj0tEHNbfgGddf3fdetDRpWSMHw7tYhotYb2GAURWNk0bdvlqV8FjgpsQQC4g9LZoCUwKAzV5tq633EDNee6T21w9TugwwX7xAiG8fjzBke7MQLhE8YtakdeLICIfiBwHYgv7-5_WdJ6JKdN-U3tFU1DsctcxGyN7X5t2Vxsq5SrlZBMs32Dfo-qGCfgLRZ5rrBPbzqHMRmHfPj6R2FvejFQD9e54GYtAQAxasY9Knz904AAAAASUVORK5CYII.png",
+   "snippet": "このページでは、中京競馬場 芝2000mの過去5年間分ものレース傾向を徹底分析し、有利な枠や有利な脚質があるかどうか？狙うは人気馬か穴馬か、それとも？",
+   "about_this_result": {
+    "source": {
+     "description": "このページでは、中京競馬場 芝2000mの過去5年間分ものレース傾向を徹底分析し、有利な枠や有利な脚質があるかどうか？狙うは人気馬か穴馬か、それとも？",
+     "source_info_link": "https://speedkeiba.com/chukyo/ckturf2000/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEVmmQBkmABhlgBdlAB6pTd3ozKlwX_1-O9-qD9rnBLS3790oSmauXTL27e5zpq80aH___-wyI1VkABRjQCHrVBomwBZkgCXt2_y9uvM3LLH2at9qC_h6tNUjwC2zJy7z6Saum78_fns8uSpxIXZ5cfm7dtxoCS2zJZIiQCUtmWOsljvrfyZAAABH0lEQVR4AWIYMABggyy0GIRhKEobJuhCoMGtMP3_D1zm-uq9J6pEGpQDct7ub8x13cVytfZ8uQRyDyP1hDreiOJQoRwoDx8T_YBAonSZKTTgIDPlRfpgqqwuKooaPXaQsiAv-AEdEDGlZLCuKowRk4I_Eqqbxhj0tEHNbfgGddf3fdetDRpWSMHw7tYhotYb2GAURWNk0bdvlqV8FjgpsQQC4g9LZoCUwKAzV5tq633EDNee6T21w9TugwwX7xAiG8fjzBke7MQLhE8YtakdeLICIfiBwHYgv7-5_WdJ6JKdN-U3tFU1DsctcxGyN7X5t2Vxsq5SrlZBMs32Dfo-qGCfgLRZ5rrBPbzqHMRmHfPj6R2FvejFQD9e54GYtAQAxasY9Knz904AAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CilodHRwczovL3NwZWVka2VpYmEuY29tL2NodWt5by9ja3R1cmYyMDAwLxIEGgIIABrnAxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDDAwgIEAAYACAAKg0KBuS4reS6rBVUVrpAKhIKA-iKnRWpCrtAGgbjgrfjg5AqHwoFMjAwMG0V7Q64QBoRMjAwMCDjg6Hjg7zjg4jjg6sqFQoG5YK-5ZCRFXQXjUAaBueJueW-tDIpaHR0cHM6Ly9zcGVlZGtlaWJhLmNvbS9jaHVreW8vY2t0dXJmMjAwMC86XTxiPuS4reS6rDwvYj7nq7bppqzloLQgPGI-6IqdMjAwMG08L2I-44GuPGI-5YK-5ZCRPC9iPuOChOacieWIqeS4jeWIqSAtIOiqv-aVmeOCv-OCpOODoOeQhuirlkLTAeOBk-OBruODmuODvOOCuOOBp-OBr-OAgeS4reS6rOertummrOWgtCDoip0yMDAwbeOBrumBjuWOuzXlubTplpPliIbjgoLjga7jg6zjg7zjgrnlgr7lkJHjgpLlvrnlupXliIbmnpDjgZfjgIHmnInliKnjgarmnqDjgoTmnInliKnjgarohJros6rjgYzjgYLjgovjgYvjganjgYbjgYvvvJ_ni5njgYbjga_kurrmsJfppqzjgYvnqbTppqzjgYvjgIHjgZ3jgozjgajjgoLvvJ8iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CilodHRwczovL3NwZWVka2VpYmEuY29tL2NodWt5by9ja3R1cmYyMDAwLxIEGgIIABrnAxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDDAwgIEAAYACAAKg0KBuS4reS6rBVUVrpAKhIKA-iKnRWpCrtAGgbjgrfjg5AqHwoFMjAwMG0V7Q64QBoRMjAwMCDjg6Hjg7zjg4jjg6sqFQoG5YK-5ZCRFXQXjUAaBueJueW-tDIpaHR0cHM6Ly9zcGVlZGtlaWJhLmNvbS9jaHVreW8vY2t0dXJmMjAwMC86XTxiPuS4reS6rDwvYj7nq7bppqzloLQgPGI-6IqdMjAwMG08L2I-44GuPGI-5YK-5ZCRPC9iPuOChOacieWIqeS4jeWIqSAtIOiqv-aVmeOCv-OCpOODoOeQhuirlkLTAeOBk-OBruODmuODvOOCuOOBp-OBr-OAgeS4reS6rOertummrOWgtCDoip0yMDAwbeOBrumBjuWOuzXlubTplpPliIbjgoLjga7jg6zjg7zjgrnlgr7lkJHjgpLlvrnlupXliIbmnpDjgZfjgIHmnInliKnjgarmnqDjgoTmnInliKnjgarohJros6rjgYzjgYLjgovjgYvjganjgYbjgYvvvJ_ni5njgYbjga_kurrmsJfppqzjgYvnqbTppqzjgYvjgIHjgZ3jgozjgajjgoLvvJ8iAhABSABYAGgA",
+   "source": "調教タイム理論"
+  },
+  {
+   "position": 8,
+   "title": "第1455回 中京芝2000m重賞の脚質傾向と平均ラップタイムを分析｜データde出～た",
+   "link": "https://jra-van.jp/fun/ddd/20200914.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://jra-van.jp/fun/ddd/20200914.html&sa=U&ved=2ahUKEwjG5P2v_9WYAxWtMlkFHfZdF78QFnoECEgQAQ&usg=AOvVaw0rKbfg0sClVvFBXfWfEhf9",
+   "displayed_link": "https://jra-van.jp",
+   "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Kzc3Nzc3Nzc3Nzc3NzctNzc3Nzc3Nzc3Nzc3Nzc3Nzc3NTUrN__AABEIABwAHAMBIgACEQEDEQH_xAAbAAACAgMBAAAAAAAAAAAAAAAEBgMFAQIHAP_EACwQAAIBAwMEAAMJAAAAAAAAAAECAwQFEQASMRMhUZEGYXEVIjI0QUJSU4H_xAAZAQACAwEAAAAAAAAAAAAAAAACBAEDBQD_xAAdEQACAgMAAwAAAAAAAAAAAAABAgADERIhBDFh_9oADAMBAAIRAxEAPwAt5337VZixOAATknRF0tl1ttJHVVcMiRPjJyTszxu8Z002e32f4bp4rleK6lSokXckk0yoiZH7cnue_PrVot4t1_oJ0o6jrUrqUaZI8ow4OGZdrfrnGcaztFC5YxKvxCw6ezkstY_9je9By1blvxt70bJZKp7hU01EXmpoD-cmXpIU_kSe3rnkDBGquoe2xStH9pddlOGemi3pn5EspPrVIPcRY1uvsSGrp4aiq608YkkUbFL98DPGONM1n-MGsdkFFHbnqnRm6YSQIoB798_PPHnSy0h3HsOdY3nwNcy7DDQq7HrbZZNc7hdr--681O2DOVoqf7sa_Xz_ALn66hCLGoSNQqgdgBgDXt58DWrOc8DU_BBZmc5af__Z.jpg",
+   "date": "2020/09/14",
+   "snippet": "勝率は中団が8.6％と高く、連対率は先行が17.9％、複勝率は逃げが28.0％で最も高かった。また、上がり3ハロン1位の馬は【10.4.1.14】で、複勝率は51.7％ ...",
+   "about_this_result": {
+    "source": {
+     "description": "勝率は中団が8.6％と高く、連対率は先行が17.9％、複勝率は逃げが28.0％で最も高かった。また、上がり３ハロン１位の馬は【10.4.1.14】で、複勝率は51.7％ ...",
+     "source_info_link": "https://jra-van.jp/fun/ddd/20200914.html",
+     "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Kzc3Nzc3Nzc3Nzc3NzctNzc3Nzc3Nzc3Nzc3Nzc3Nzc3NTUrN__AABEIABwAHAMBIgACEQEDEQH_xAAbAAACAgMBAAAAAAAAAAAAAAAEBgMFAQIHAP_EACwQAAIBAwMEAAMJAAAAAAAAAAECAwQFEQASMRMhUZEGYXEVIjI0QUJSU4H_xAAZAQACAwEAAAAAAAAAAAAAAAACBAEDBQD_xAAdEQACAgMAAwAAAAAAAAAAAAABAgADERIhBDFh_9oADAMBAAIRAxEAPwAt5337VZixOAATknRF0tl1ttJHVVcMiRPjJyTszxu8Z002e32f4bp4rleK6lSokXckk0yoiZH7cnue_PrVot4t1_oJ0o6jrUrqUaZI8ow4OGZdrfrnGcaztFC5YxKvxCw6ezkstY_9je9By1blvxt70bJZKp7hU01EXmpoD-cmXpIU_kSe3rnkDBGquoe2xStH9pddlOGemi3pn5EspPrVIPcRY1uvsSGrp4aiq608YkkUbFL98DPGONM1n-MGsdkFFHbnqnRm6YSQIoB798_PPHnSy0h3HsOdY3nwNcy7DDQq7HrbZZNc7hdr--681O2DOVoqf7sa_Xz_ALn66hCLGoSNQqgdgBgDXt58DWrOc8DU_BBZmc5af__Z.jpg"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CihodHRwczovL2pyYS12YW4uanAvZnVuL2RkZC8yMDIwMDkxNC5odG1sEgQaAggAGvcDEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA0QMICBAAGAAgACoNCgbkuK3kuqwV2A6aQCoSCgPoip0ViAeXQBoG44K344OQKh8KBTIwMDBtFYk1kUAaETIwMDAg44Oh44O844OI44OrKhUKBuWCvuWQkRUYPYRAGgbnibnlvrQyKGh0dHBzOi8vanJhLXZhbi5qcC9mdW4vZGRkLzIwMjAwOTE0Lmh0bWw6auesrDE0NTXlm54gPGI-5Lit5Lqs6IqdMjAwMG08L2I-6YeN6LOe44Gu6ISa6LOqPGI-5YK-5ZCRPC9iPuOBqOW5s-Wdh-ODqeODg-ODl-OCv-OCpOODoOOCkuWIhuaekCAtIEpSQS1WQU5C1QHli53njofjga_kuK3lm6PjgYw4LjbvvIXjgajpq5jjgY_jgIHpgKPlr77njofjga_lhYjooYzjgYwxNy4577yF44CB6KSH5Yud546H44Gv6YCD44GS44GMMjguMO-8heOBp-acgOOCgumrmOOBi-OBo-OBn-OAguOBvuOBn-OAgeS4iuOBjOOCiu-8k-ODj-ODreODs--8keS9jeOBrummrOOBr-OAkDEwLjQuMS4xNOOAkeOBp-OAgeikh-WLneeOh-OBrzUxLjfvvIUmbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CihodHRwczovL2pyYS12YW4uanAvZnVuL2RkZC8yMDIwMDkxNC5odG1sEgQaAggAGvcDEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA0QMICBAAGAAgACoNCgbkuK3kuqwV2A6aQCoSCgPoip0ViAeXQBoG44K344OQKh8KBTIwMDBtFYk1kUAaETIwMDAg44Oh44O844OI44OrKhUKBuWCvuWQkRUYPYRAGgbnibnlvrQyKGh0dHBzOi8vanJhLXZhbi5qcC9mdW4vZGRkLzIwMjAwOTE0Lmh0bWw6auesrDE0NTXlm54gPGI-5Lit5Lqs6IqdMjAwMG08L2I-6YeN6LOe44Gu6ISa6LOqPGI-5YK-5ZCRPC9iPuOBqOW5s-Wdh-ODqeODg-ODl-OCv-OCpOODoOOCkuWIhuaekCAtIEpSQS1WQU5C1QHli53njofjga_kuK3lm6PjgYw4LjbvvIXjgajpq5jjgY_jgIHpgKPlr77njofjga_lhYjooYzjgYwxNy4577yF44CB6KSH5Yud546H44Gv6YCD44GS44GMMjguMO-8heOBp-acgOOCgumrmOOBi-OBo-OBn-OAguOBvuOBn-OAgeS4iuOBjOOCiu-8k-ODj-ODreODs--8keS9jeOBrummrOOBr-OAkDEwLjQuMS4xNOOAkeOBp-OAgeikh-WLneeOh-OBrzUxLjfvvIUmbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "JRA-VAN"
+  },
+  {
+   "position": 9,
+   "title": "【中京競馬場・冬芝】コース特徴と距離別傾向｜枠順・脚質・血統を徹底解説",
+   "link": "https://note.com/rea_keiba/n/nd3c23499ef31",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://note.com/rea_keiba/n/nd3c23499ef31&sa=U&ved=2ahUKEwjG5P2v_9WYAxWtMlkFHfZdF78QFnoECEAQAQ&usg=AOvVaw0lhy5uBz9dXq2JkvQv5G9Q",
+   "displayed_link": "4 日前",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTsOb0q0Y_aJbsnXOYVqA2JkOmvq-GDdO49L9JP2fIloAhRoKZQ4ih5-0&usqp=CAE&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+   "snippet": "このコースの結論要約（3秒でわかる特徴） 中京芝2000mは、スタンド前の急坂途中からスタートしてコースを1周し、ゴール前でもう一度急坂を登る「急坂2回 ...",
+   "about_this_result": {
+    "source": {
+     "description": "このコースの結論要約（3秒でわかる特徴） 中京芝2000mは、スタンド前の急坂途中からスタートしてコースを1周し、ゴール前でもう一度急坂を登る「急坂2回 ...",
+     "source_info_link": "https://note.com/rea_keiba/n/nd3c23499ef31",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CipodHRwczovL25vdGUuY29tL3JlYV9rZWliYS9uL25kM2MyMzQ5OWVmMzESBBoCCAAalQQSABoCCAEiAggBKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQO0DCAgQABgAIAAqDQoG5Lit5LqsFd4-n0AqEgoD6IqdFbtKoEAaBuOCt-ODkCofCgUyMDAwbRV6NsQ_GhEyMDAwIOODoeODvOODiOODqyoVCgblgr7lkJEVFHaQQBoG54m55b60MipodHRwczovL25vdGUuY29tL3JlYV9rZWliYS9uL25kM2MyMzQ5OWVmMzE6fuOAkDxiPuS4reS6rDwvYj7nq7bppqzloLTjg7vlhqzoip3jgJHjgrPjg7zjgrnnibnlvrTjgajot53pm6LliKU8Yj7lgr7lkJE8L2I-772c5p6g6aCG44O76ISa6LOq44O76KGA57Wx44KS5b655bqV6Kej6KqsIC0gbm90ZULbAeOBk-OBruOCs-ODvOOCueOBrue1kOirluimgee0hO-8iDPnp5Ljgafjgo_jgYvjgovnibnlvrTvvIkg5Lit5Lqs6IqdMjAwMG3jga_jgIHjgrnjgr_jg7Pjg4nliY3jga7mgKXlnYLpgJTkuK3jgYvjgonjgrnjgr_jg7zjg4jjgZfjgabjgrPjg7zjgrnjgpIx5ZGo44GX44CB44K044O844Or5YmN44Gn44KC44GG5LiA5bqm5oCl5Z2C44KS55m744KL44CM5oCl5Z2CMuWbniZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CipodHRwczovL25vdGUuY29tL3JlYV9rZWliYS9uL25kM2MyMzQ5OWVmMzESBBoCCAAalQQSABoCCAEiAggBKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQO0DCAgQABgAIAAqDQoG5Lit5LqsFd4-n0AqEgoD6IqdFbtKoEAaBuOCt-ODkCofCgUyMDAwbRV6NsQ_GhEyMDAwIOODoeODvOODiOODqyoVCgblgr7lkJEVFHaQQBoG54m55b60MipodHRwczovL25vdGUuY29tL3JlYV9rZWliYS9uL25kM2MyMzQ5OWVmMzE6fuOAkDxiPuS4reS6rDwvYj7nq7bppqzloLTjg7vlhqzoip3jgJHjgrPjg7zjgrnnibnlvrTjgajot53pm6LliKU8Yj7lgr7lkJE8L2I-772c5p6g6aCG44O76ISa6LOq44O76KGA57Wx44KS5b655bqV6Kej6KqsIC0gbm90ZULbAeOBk-OBruOCs-ODvOOCueOBrue1kOirluimgee0hO-8iDPnp5Ljgafjgo_jgYvjgovnibnlvrTvvIkg5Lit5Lqs6IqdMjAwMG3jga_jgIHjgrnjgr_jg7Pjg4nliY3jga7mgKXlnYLpgJTkuK3jgYvjgonjgrnjgr_jg7zjg4jjgZfjgabjgrPjg7zjgrnjgpIx5ZGo44GX44CB44K044O844Or5YmN44Gn44KC44GG5LiA5bqm5oCl5Z2C44KS55m744KL44CM5oCl5Z2CMuWbniZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "note · 玲蒼【PADDOCK SQUAD】"
+  }
+ ]
+}

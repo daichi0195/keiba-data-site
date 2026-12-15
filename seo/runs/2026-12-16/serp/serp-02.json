@@ -1,0 +1,430 @@
+{
+ "q": "阪神芝1800m 傾向",
+ "fetched_at": "2026-12-15T18:02:28.179Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "阪神芝1800mは外回りコースを使い、スタートから3コーナーまで約665mの長い直線があるため、スローペースからの瞬発力勝負になりやすいコースです。最後の直線（約473〜476m）では残り200m付近から高低差1.8mの急坂が待ち構えており、スピードと坂をこなすパワーの両方が求められます。",
+    "reference_indexes": [
+     0,
+     1,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "コースとペースの傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "流れ：前半は落ち着きやすく、3〜4コーナーの緩やかな下りから加速して直線で脚を伸ばす後傾ラップになりがちです。"
+     },
+     {
+      "snippet": "主力重賞：毎日杯、ローズステークス、鳴尾記念などが行われます。",
+      "reference_indexes": [
+       1,
+       3,
+       4,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "脚質・枠順・血統のポイント"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "脚質：好位〜中団で折り合いをつけつつ、直線でしっかり伸びる先行〜差しが中心です。逃げ馬もスローに落とせれば粘り込みがあり、後方からでも外回りの直線を活かせる末脚があれば届きます。"
+     },
+     {
+      "snippet": "枠順：最初のコーナーまで距離があるため極端な偏りは出にくい一方、全体的には内〜中枠が立ち回りやすく、道悪では内寄り優勢になりやすい傾向です。"
+     },
+     {
+      "snippet": "血統・人気：ロードカナロア、キズナ、エピファネイアなどの産駒や、人気上位馬・ノーザンファーム系生産馬の信頼度が高めです。より詳しいデータや傾向は重賞ナビやうましるも参考になります。",
+      "snippet_links": [
+       {
+        "text": "重賞ナビ",
+        "link": "https://navi-keiba.com/coursedata/hanshin/t1800"
+       },
+       {
+        "text": "うましる",
+        "link": "https://umasiru.com/archives/944"
+       }
+      ],
+      "reference_indexes": [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "特定の対象レースや、馬場状態（良・稍重・重など）、狙いたい穴馬・人気馬のスタンスを教えていただければ、それに合わせた見方を整理できます。"
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "阪神芝1800mのコース解析【2025年9月14日阪神11R】 | 競馬ラボ",
+    "link": "https://www.keibalab.jp/db/race/202509140911/course.html",
+    "snippet": "阪神芝1800m: 2コーナーポケット発、3コーナーまで665m、外回り直線長、前半1000m1分超ゆったり流れ、残り600m決め手・緩急対応・内回り重要。 買いの法則: 調教師 友道康夫; 枠 7枠; 種牡馬 ロードカナロア。 ベスト1: 騎手 岩田望来(勝率20.0%,複勝率44.0%); 調教師 友道康夫(勝率14.8...",
+    "source": "競馬ラボ",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.keibalab.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKYkwyzGAyYLXeWp-FgAXCuxNHjucLYPJq9ReNTl1aFtYy8yDMv2MPigiIQVakNjpHmknpMDz9fcHuHV2ECk2Tl2Xg8MMimnge6xNG"
+   },
+   {
+    "index": 1,
+    "title": "阪神芝1800mのコース傾向とデータ分析｜競馬サプリ - ウマニティ",
+    "link": "https://umanity.jp/keibasapuri/view.php?id=15",
+    "snippet": "コースの特徴. 阪神芝1800ｍは2コーナー奥の引き込み線から合流地点の少し手前がスタート地点。内回りコースを使用する芝1400m戦と同じ場所からスタートする。この距離設定は外回りコースを使用。コーナーの緩い3～4コーナーを回り、4コーナーからゴール板まではAコース使用時が473.6m、Bコース使用時が476.3mとなってい...",
+    "source": "競馬予想のウマニティ",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://umanity.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1wm8zKdt0lCgdOAW0G1EA78ZzSaFm6qgqDkTRalT9khcJEtjne2K0mwQmqRDeBbWPCT7ShTrvjTUl32_qbySeAIPLjekY7sZMxKm9"
+   },
+   {
+    "index": 2,
+    "title": "阪神芝 1800mで“儲かる血統”とは？ 亀谷敬正の動画番組「血統の教室」",
+    "link": "https://news.sp.netkeiba.com/?cid=42868&pid=column_view",
+    "snippet": "阪神芝1800mは単勝10倍以内の人気馬が3着以内に入る確率が80%と高く、人気馬を狙うのに適したコースである。 特に、単勝10倍以内で勝利する馬の70%はノーザンファーム関係の育成馬である。",
+    "source": "競馬ニュース",
+    "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____6-v2Ml8_O0uotSbLo6vUaPK8qRrJDWbiuttza3e-Vn9MhQLBic8H09fpIXbkzTbRpeMM5UbXCyOXv8Phaa74NNq0dPq97iMm7weIAHqgAL6yao9SosNr41dX87u7rg4PsiorjNzff4vH76Ojxq6vwo6P0wcHpcnLnZmb-9_fKz-hufsWlrdn3zs7mU1OEks8R8dpgAAAAsElEQVR4AWIYpgDQ3TgkMBBDATROObZt3f90tb3tS74F0esaJoS-qiHGZ2z-tLSYcbaEq9VaeKxRKkoLIEuKxNW7kqYb233qSlK2mNZNzd5mV2u4kIiyg0iLqzmHbOGGDSxG9q6LLlV16W1Z4q3nHVj64AcCsD9Fta25EEZxGMdBEiI_9Tyc6kvNX8JjMcuLsqqbCBhqizobL7Hay_RSHKocjOE04UlVF-sJd5YA_ooN7lAMmuWg664AAAAASUVORK5CYII.png",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHFFJS6dVrbERV3CI6sJVdA37R-b6jVZeDScs41tLG5WTY_la0o_wxkRk1Ow02sbwVUObz6ZVrrUOZWqz2T5_VqlQNWSPeuAVchVMD"
+   },
+   {
+    "index": 3,
+    "title": "阪神芝1800mの傾向【2025年】｜回収率100%超えの条件、枠は？｜渾身@回収率競馬",
+    "link": "https://note.com/mlkeiba/n/n3bd3d1139446",
+    "snippet": "阪神芝1800m: 外回り右回り、スタートから3コーナーまで665m、直線約473m、高低差2.4m、ラスト200m付近に高低差1.8mの急坂、後傾ラップになりやすい。 回収率傾向: 全体は内枠ほど高い傾向。馬体重430kg以下や前走最終コーナー9位以下は回収率が低い。ハンデ戦の5～8枠は回収率100%超、開催日1～4日目の...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4jY2qSsfEPtcKBvPyUe2usbvCaVtNWMs0mVCqnHguQkeNRcAmBiHmbewS1mBo6MiiQVekeUuxsxj0ZDT64EftAIH2C3h7ckbTv4H8"
+   },
+   {
+    "index": 4,
+    "title": "阪神競馬場 芝1800mの特徴と攻略情報まとめ - うましる",
+    "link": "https://umasiru.com/archives/944",
+    "snippet": "全国の競馬場の中でも直線の長い部類に入ることから、各馬はトップスピードを維持しながら本線に入ります。 最後の直線は前半こそ下り傾斜なので各馬は最高速度を引き上げながら駆けることができます。 しかし、ラスト200m付近で阪神名物の急な勾配が待ち構えています。 距離にしたら120mほどですが高低差は1.8mもあるので急傾斜となり...",
+    "source": "うましる",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://umasiru.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSznZSDRYEL3sxtXpUS8E0WaDK7wPURRicVwJhZctBTXj2N1KdQNSuGQang1MFzWH_BdBnixRK83cCFqUg1frRUPvtQeJY9JAqNfNJ7"
+   },
+   {
+    "index": 5,
+    "title": "【阪神・芝1800mのコース解説】特徴と傾向は？ 脚質・馬番・種牡馬 ...",
+    "link": "https://keibachannel.jp/column/38577/",
+    "snippet": "基本的には、道中で好位から中団までに収まり、3～4コーナーの下りからスムーズに加速できる馬を狙いたい。逃げ・先行の複勝率はともに34％以上で、後方一辺倒のタイプより安定している。 後ろから進める馬なら、阪神外回りで速い上がりを使えるかを重視。逆に先行馬なら、下りからペースが上がっても最後の急坂を越えるまで脚を残せることが条件...",
+    "source": "競馬チャンネル",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://keibachannel.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_b4dbmMuvDExNV7tQWS_syl4j5oD0RaanZJjUZMBT87E50zsV15Awyx0So6O3u_kl-LWBXIka25h0hOrdw3CEmNbYQO1-u4ET4rGJ"
+   },
+   {
+    "index": 6,
+    "title": "阪神芝1800m特徴と傾向・強い血統 得意騎手 枠有利 脚質 重馬場 | 競馬場特徴と傾向",
+    "link": "https://www.umameshi.com/info/keibajou/hanshin-t1800.html",
+    "snippet": "阪神競馬場芝1800m: スタートから最初のコーナーまで600m超で縦長になり、3〜4コーナーは緩やかな下り坂。逃げ勝率20%・複勝率40%、先行勝率10%・複勝率33%。1番人気複勝率72%、5番人気単勝回収率推測値125%。騎手は岩田望来、松山弘平、川田将雅らが上位。種牡馬はディープインパクト、ロードカナロア、キズナ、エ...",
+    "source": "うまめし.com 競馬必勝法",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.umameshi.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIIDCmnC_Fr461dh8A6nnfbRM0xzaPH2IttRE5OMRYiBNg7accH39ziNFIERsdS2Ip5S66pDoPZSbn4T7SzAC-4dm6vZrz82H05QUa"
+   },
+   {
+    "index": 7,
+    "title": "阪神芝1800mの傾向と特徴｜血統や枠順別のデータ分析 - 重賞ナビ",
+    "link": "https://navi-keiba.com/coursedata/hanshin/t1800",
+    "snippet": "阪神芝1800m 傾向まとめ · 人気, 1番人気は堅実、良馬場の方が人気馬優勢【牡馬】中穴狙いなら逃げ・先行馬【牝馬】7番人気以下△. 脚質, 脚質不問逃げ・先行馬：下級条件○. 枠順 (良), 枠順不問【牡馬】6枠・8枠の単回値が高い【牝馬】3枠○、7～8枠△. 枠順 (道悪), 内寄り優勢【牡馬】2枠・4枠・6枠○、5...",
+    "source": "重賞ナビ",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://navi-keiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6RKWPv19dkjf1cHAj_gMYS5BDv0pBVem045jAPDWYAW5de85kkkjtTCd1pv8DouWhIVBwCQF0TLNRETW0h1P40k4nzuMwtS36X5UU"
+   },
+   {
+    "index": 8,
+    "title": "【阪神芝1800m】折り合って伸びろー‼️下り加速と急坂が生む「トップ ...",
+    "link": "https://note.com/yasu1095/n/nc72698102f8e",
+    "snippet": "枠順傾向. ・1枠:勝率7%/連対率16% ・2枠:勝率8%/連対率16% ・3枠:勝率9%/連対率22% ・4枠:勝率10%/連対率20% ・5枠:勝率7%/連対率15% ・6枠:勝率11%/連対率18% ・7枠:勝率8%/連対率14% ・8枠:勝率8%/連対率14% 3~4枠、6枠あたりが連対率・勝率ともにやや高めで、7...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8Z9Y0ddXffGUxQIydcQW3A_yelZJNJTOV9QUZCFAYroiymHQ6jbxVZOtdLqWZx1CQfOt8WNaLpt89q0rI2JCpcVvm"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "阪神芝1800mのコース解析【2026年12月5日阪神11R】",
+   "link": "https://www.keibalab.jp/db/race/202612050911/course.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/race/202612050911/course.html&sa=U&ved=2ahUKEwjhltKw_9WYAxX5nWoFHa8uMiIQFnoECCYQAQ&usg=AOvVaw2bUp2lLOYOLOWTCYdb-Svo",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b2180b234d37e7df3e24c74/images/-42NxOZh6b3Eh1J1apT37k388BFeQXcJNDjDYj5sr7s.png",
+   "date": "2026/12/05",
+   "snippet": "3コーナーまで665mとたっぷり距離があり、枠順の有利不利は比較的少ない。芝1600mと傾向はだいたい同じだが、外回りで直線が長いため、OPクラスでも前半 ...",
+   "about_this_result": {
+    "source": {
+     "description": "3コーナーまで665ｍとたっぷり距離があり、枠順の有利不利は比較的少ない。芝1600mと傾向はだいたい同じだが、外回りで直線が長いため、OPクラスでも前半 ...",
+     "source_info_link": "https://www.keibalab.jp/db/race/202612050911/course.html",
+     "icon": "https://serpapi.com/searches/6b2180b234d37e7df3e24c74/images/-42NxOZh6b3Eh1J1apT37j4saC8cSEqc1SbQn3VNX9rWYyjy4Bh-a-UOgZvGGvVM.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjYxMjA1MDkxMS9jb3Vyc2UuaHRtbBIEGgIIABraAxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC2AwgIEAAYACAAKg0KBumYquelnhWMM45AKgoKA-iKnRVqGWNAKgwKBTE4MDBtFcggVEAqFQoG5YK-5ZCRFenXEz8aBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDI2MTIwNTA5MTEvY291cnNlLmh0bWw6VTxiPumYquelnuiKnTE4MDBtPC9iPuOBruOCs-ODvOOCueino-aekOOAkDIwMjblubQxMuaciDXml6XpmKrnpZ4xMVLjgJEgLSDnq7bppqzjg6njg5xC2gEz44Kz44O844OK44O844G-44GnNjY1772N44Go44Gf44Gj44G344KK6Led6Zui44GM44GC44KK44CB5p6g6aCG44Gu5pyJ5Yip5LiN5Yip44Gv5q-U6LyD55qE5bCR44Gq44GE44CC6IqdMTYwMG3jgajlgr7lkJHjga_jgaDjgYTjgZ_jgYTlkIzjgZjjgaDjgYzjgIHlpJblm57jgorjgafnm7Tnt5rjgYzplbfjgYTjgZ_jgoHjgIFPUOOCr-ODqeOCueOBp-OCguWJjeWNiiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjYxMjA1MDkxMS9jb3Vyc2UuaHRtbBIEGgIIABraAxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC2AwgIEAAYACAAKg0KBumYquelnhWMM45AKgoKA-iKnRVqGWNAKgwKBTE4MDBtFcggVEAqFQoG5YK-5ZCRFenXEz8aBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDI2MTIwNTA5MTEvY291cnNlLmh0bWw6VTxiPumYquelnuiKnTE4MDBtPC9iPuOBruOCs-ODvOOCueino-aekOOAkDIwMjblubQxMuaciDXml6XpmKrnpZ4xMVLjgJEgLSDnq7bppqzjg6njg5xC2gEz44Kz44O844OK44O844G-44GnNjY1772N44Go44Gf44Gj44G344KK6Led6Zui44GM44GC44KK44CB5p6g6aCG44Gu5pyJ5Yip5LiN5Yip44Gv5q-U6LyD55qE5bCR44Gq44GE44CC6IqdMTYwMG3jgajlgr7lkJHjga_jgaDjgYTjgZ_jgYTlkIzjgZjjgaDjgYzjgIHlpJblm57jgorjgafnm7Tnt5rjgYzplbfjgYTjgZ_jgoHjgIFPUOOCr-ODqeOCueOBp-OCguWJjeWNiiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "競馬ラボ"
+  },
+  {
+   "position": 2,
+   "title": "阪神芝1800mのコース傾向とデータ分析｜競馬サプリ",
+   "link": "https://umanity.jp/sp/keibasapuri/view.php?id=15",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://umanity.jp/sp/keibasapuri/view.php%3Fid%3D15&sa=U&ved=2ahUKEwjhltKw_9WYAxX5nWoFHa8uMiIQFnoECCkQAQ&usg=AOvVaw2GDYbaHdVi8dY3qq9la5Oc",
+   "displayed_link": "https://umanity.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAaVBMVEX8_vzM3tTc6uSMtpwEmiQEjiREoly80sRUpmwUijR0viyswiwEriSsxrwEpiQUkjRUriysuiwEkiTs9vRkriw0mkwEtixEsix0toR8poz8yjREuixUtiyMspxkqnRkonQEoiScwqy8viwE-tAcAAAAn0lEQVR4AUWOBQLCQBADUwhX37p7__9IGnRO1gUXHj7c3uLOh_MvdxDyDhFEcZICqcVRAJHlRVkBFYs6k-0xsUZKYwnVzm-7pJejt671AQzdOA2QMo2zlIGTAkqd-Ha0tsixWEs50jaeVzm2OW5TrVcWXekBXtkVvCnirCW3oNxbcxA-mVg3W0L6gDj2xM7TbD_wwXclWToffyrfr97aE11cCNaTj1UZAAAAAElFTkSuQmCC.png",
+   "snippet": "このコースで勝ち星が最も多いのは川田将雅騎手。勝率は他のコースを若干下回るが、連対率と複勝率は上回っており信頼できるジョッキーと言えるだろう。他では松山弘平、 ...",
+   "about_this_result": {
+    "source": {
+     "description": "このコースで勝ち星が最も多いのは川田将雅騎手。勝率は他のコースを若干下回るが、連対率と複勝率は上回っており信頼できるジョッキーと言えるだろう。他では松山弘平、 ...",
+     "source_info_link": "https://umanity.jp/sp/keibasapuri/view.php?id=15",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAaVBMVEX8_vzM3tTc6uSMtpwEmiQEjiREoly80sRUpmwUijR0viyswiwEriSsxrwEpiQUkjRUriysuiwEkiTs9vRkriw0mkwEtixEsix0toR8poz8yjREuixUtiyMspxkqnRkonQEoiScwqy8viwE-tAcAAAAn0lEQVR4AUWOBQLCQBADUwhX37p7__9IGnRO1gUXHj7c3uLOh_MvdxDyDhFEcZICqcVRAJHlRVkBFYs6k-0xsUZKYwnVzm-7pJejt671AQzdOA2QMo2zlIGTAkqd-Ha0tsixWEs50jaeVzm2OW5TrVcWXekBXtkVvCnirCW3oNxbcxA-mVg3W0L6gDj2xM7TbD_wwXclWToffyrfr97aE11cCNaTj1UZAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL3VtYW5pdHkuanAvc3Ava2VpYmFzYXB1cmkvdmlldy5waHA_aWQ9MTUSBBoCCAAa_QMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA2QMICBAAGAAgACoNCgbpmKrnpZ4VLKGkQCoKCgPoip0VHo6iQCoMCgUxODAwbRW6T49AKhUKBuWCvuWQkRUfSZhAGgbnibnlvrQyMGh0dHBzOi8vdW1hbml0eS5qcC9zcC9rZWliYXNhcHVyaS92aWV3LnBocD9pZD0xNTpkPGI-6Ziq56We6IqdMTgwMG08L2I-44Gu44Kz44O844K5PGI-5YK-5ZCRPC9iPuOBqOODh-ODvOOCv-WIhuaekO-9nOertummrOOCteODl-ODqiAtIOOCpuODnuODi-ODhuOCo0L2AeOBk-OBruOCs-ODvOOCueOBp-WLneOBoeaYn-OBjOacgOOCguWkmuOBhOOBruOBr-W3neeUsOWwhumbhemojuaJi-OAguWLneeOh-OBr-S7luOBruOCs-ODvOOCueOCkuiLpeW5suS4i-WbnuOCi-OBjOOAgemAo-WvvueOh-OBqOikh-WLneeOh-OBr-S4iuWbnuOBo-OBpuOBiuOCiuS_oemgvOOBp-OBjeOCi-OCuOODp-ODg-OCreODvOOBqOiogOOBiOOCi-OBoOOCjeOBhuOAguS7luOBp-OBr-advuWxseW8mOW5s-OAgSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjBodHRwczovL3VtYW5pdHkuanAvc3Ava2VpYmFzYXB1cmkvdmlldy5waHA_aWQ9MTUSBBoCCAAa_QMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA2QMICBAAGAAgACoNCgbpmKrnpZ4VLKGkQCoKCgPoip0VHo6iQCoMCgUxODAwbRW6T49AKhUKBuWCvuWQkRUfSZhAGgbnibnlvrQyMGh0dHBzOi8vdW1hbml0eS5qcC9zcC9rZWliYXNhcHVyaS92aWV3LnBocD9pZD0xNTpkPGI-6Ziq56We6IqdMTgwMG08L2I-44Gu44Kz44O844K5PGI-5YK-5ZCRPC9iPuOBqOODh-ODvOOCv-WIhuaekO-9nOertummrOOCteODl-ODqiAtIOOCpuODnuODi-ODhuOCo0L2AeOBk-OBruOCs-ODvOOCueOBp-WLneOBoeaYn-OBjOacgOOCguWkmuOBhOOBruOBr-W3neeUsOWwhumbhemojuaJi-OAguWLneeOh-OBr-S7luOBruOCs-ODvOOCueOCkuiLpeW5suS4i-WbnuOCi-OBjOOAgemAo-WvvueOh-OBqOikh-WLneeOh-OBr-S4iuWbnuOBo-OBpuOBiuOCiuS_oemgvOOBp-OBjeOCi-OCuOODp-ODg-OCreODvOOBqOiogOOBiOOCi-OBoOOCjeOBhuOAguS7luOBp-OBr-advuWxseW8mOW5s-OAgSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "競馬予想のウマニティ"
+  },
+  {
+   "position": 3,
+   "title": "【阪神・芝1800mのコース解説】特徴と傾向は？ 脚質・馬番・種牡馬データを分析",
+   "link": "https://keibachannel.jp/column/38577/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://keibachannel.jp/column/38577/&sa=U&ved=2ahUKEwjhltKw_9WYAxX5nWoFHa8uMiIQFnoECCUQAQ&usg=AOvVaw2SLPA4A4Gn6ITrnGnh5-Hu",
+   "displayed_link": "https://keibachannel.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAllBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABbW1sAAAAAAAAIAABBQUH___8FAAAAAAAJAAAAAAAMDAznABEAAADoABK6urrj4-MAAADsABKVAAvqAAwGAADnARLtABIAAADvAAztAAnrUVfrTFLmAAAAAADtZmvxh4y9AA_yi5BKAAYAAAAjIyOenp4AAADk5OQb_GTHAAAAMXRSTlMAG0djVjMNu_j___CvbP__l9Ki2v-nxmb__3X_bceB_-clFUH___-O__-Z_5sG___oQV-bbQAAAUtJREFUeAHN0oVhwzAQQNGL-RtSQ5jUMNP-y9WCcgfoM4hZ8s90PN_3gzCSPwVxAqS0srz4ValI0LovXSghowpq-RQ1OD3I-vFgCJRfxk4YjYF44oVeUUxn8z51Jp8y6KYsxBqqVzXL61A-1LSSpRiruVJqWhN4nwOgdcRYb7Y7pV5jKOTdntbClR9aO9XPSKpYnIaW63933Kn2PdHa52LRqsRY9NX52E7hglYultK6kr70bOWYwXynp5BjVF5hKtzu5DrSAOVUKdVPcIIyskM0Zre0U1vhhOW280HresW6TPUuvJtIq6S1F4xsMRyuc2gmDWRL0UK08AGPid6uq8iA-LGnESe2NYLg83TzmGzxmcQclp6wtSwToJYPIYyeQFMWgb_IEyxPPiwznBvv4u93c8_nldPypfxUDHi_tIPiKn9aen5RBEv5d94AD4EcqH0oFTIAAAAASUVORK5CYII.png",
+   "date": "2026/12/02",
+   "snippet": "阪神芝1800mで狙いたい馬. 基本的には、道中で好位から中団までに収まり、3～4コーナーの下りからスムーズに加速できる馬を狙いたい。逃げ・先行の複勝率 ...",
+   "about_this_result": {
+    "source": {
+     "description": "阪神芝1800mで狙いたい馬. 基本的には、道中で好位から中団までに収まり、3～4コーナーの下りからスムーズに加速できる馬を狙いたい。逃げ・先行の複勝率 ...",
+     "source_info_link": "https://keibachannel.jp/column/38577/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAllBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABbW1sAAAAAAAAIAABBQUH___8FAAAAAAAJAAAAAAAMDAznABEAAADoABK6urrj4-MAAADsABKVAAvqAAwGAADnARLtABIAAADvAAztAAnrUVfrTFLmAAAAAADtZmvxh4y9AA_yi5BKAAYAAAAjIyOenp4AAADk5OQb_GTHAAAAMXRSTlMAG0djVjMNu_j___CvbP__l9Ki2v-nxmb__3X_bceB_-clFUH___-O__-Z_5sG___oQV-bbQAAAUtJREFUeAHN0oVhwzAQQNGL-RtSQ5jUMNP-y9WCcgfoM4hZ8s90PN_3gzCSPwVxAqS0srz4ValI0LovXSghowpq-RQ1OD3I-vFgCJRfxk4YjYF44oVeUUxn8z51Jp8y6KYsxBqqVzXL61A-1LSSpRiruVJqWhN4nwOgdcRYb7Y7pV5jKOTdntbClR9aO9XPSKpYnIaW63933Kn2PdHa52LRqsRY9NX52E7hglYultK6kr70bOWYwXynp5BjVF5hKtzu5DrSAOVUKdVPcIIyskM0Zre0U1vhhOW280HresW6TPUuvJtIq6S1F4xsMRyuc2gmDWRL0UK08AGPid6uq8iA-LGnESe2NYLg83TzmGzxmcQclp6wtSwToJYPIYyeQFMWgb_IEyxPPiwznBvv4u93c8_nldPypfxUDHi_tIPiKn9aen5RBEv5d94AD4EcqH0oFTIAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CiVodHRwczovL2tlaWJhY2hhbm5lbC5qcC9jb2x1bW4vMzg1NzcvEgQaAggAGo0EEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOkDCAgQABgAIAAqDQoG6Ziq56WeFeoZnEAqCgoD6IqdFewZnkAqDAoFMTgwMG0VgBmRQCoVCgblgr7lkJEVBteEQBoG54m55b60MiVodHRwczovL2tlaWJhY2hhbm5lbC5qcC9jb2x1bW4vMzg1NzcvOpkB44CQPGI-6Ziq56WePC9iPuODuzxiPuiKnTE4MDBtPC9iPuOBruOCs-ODvOOCueino-iqrOOAkeeJueW-tOOBqDxiPuWCvuWQkTwvYj7jga_vvJ8g6ISa6LOq44O76aas55Wq44O756iu54mh6aas44OH44O844K_44KS5YiG5p6QIC0g56u26aas44OB44Oj44Oz44ON44OrQtsB6Ziq56We6IqdMTgwMG3jgafni5njgYTjgZ_jgYTppqwuIOWfuuacrOeahOOBq-OBr-OAgemBk-S4reOBp-WlveS9jeOBi-OCieS4reWbo-OBvuOBp-OBq-WPjuOBvuOCiuOAgTPvvZ4044Kz44O844OK44O844Gu5LiL44KK44GL44KJ44K544Og44O844K644Gr5Yqg6YCf44Gn44GN44KL6aas44KS54uZ44GE44Gf44GE44CC6YCD44GS44O75YWI6KGM44Gu6KSH5Yud546HJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CiVodHRwczovL2tlaWJhY2hhbm5lbC5qcC9jb2x1bW4vMzg1NzcvEgQaAggAGo0EEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOkDCAgQABgAIAAqDQoG6Ziq56WeFeoZnEAqCgoD6IqdFewZnkAqDAoFMTgwMG0VgBmRQCoVCgblgr7lkJEVBteEQBoG54m55b60MiVodHRwczovL2tlaWJhY2hhbm5lbC5qcC9jb2x1bW4vMzg1NzcvOpkB44CQPGI-6Ziq56WePC9iPuODuzxiPuiKnTE4MDBtPC9iPuOBruOCs-ODvOOCueino-iqrOOAkeeJueW-tOOBqDxiPuWCvuWQkTwvYj7jga_vvJ8g6ISa6LOq44O76aas55Wq44O756iu54mh6aas44OH44O844K_44KS5YiG5p6QIC0g56u26aas44OB44Oj44Oz44ON44OrQtsB6Ziq56We6IqdMTgwMG3jgafni5njgYTjgZ_jgYTppqwuIOWfuuacrOeahOOBq-OBr-OAgemBk-S4reOBp-WlveS9jeOBi-OCieS4reWbo-OBvuOBp-OBq-WPjuOBvuOCiuOAgTPvvZ4044Kz44O844OK44O844Gu5LiL44KK44GL44KJ44K544Og44O844K644Gr5Yqg6YCf44Gn44GN44KL6aas44KS54uZ44GE44Gf44GE44CC6YCD44GS44O75YWI6KGM44Gu6KSH5Yud546HJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "競馬チャンネル"
+  },
+  {
+   "position": 4,
+   "title": "阪神芝1800mの傾向と特徴｜血統や枠順別のデータ分析",
+   "link": "https://navi-keiba.com/coursedata/hanshin/t1800",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://navi-keiba.com/coursedata/hanshin/t1800&sa=U&ved=2ahUKEwjhltKw_9WYAxX5nWoFHa8uMiIQFnoECCcQAQ&usg=AOvVaw0YkZ7pbz_nt6-tj-QbYhAE",
+   "displayed_link": "https://navi-keiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACttl6nAAAADnRSTlMAzJcr1sFfdeQSPvesTWL_T4oAAACfSURBVCiRzZFLDgMhDEMhCX_G9z9ugQKiMNNlVW-C9BTHCUr9g8wXlmEfWQT0I0wA3B2whglVdGeYA946QmlA-Q7hN0iIDlMpfEBj1PBsk-MkTBpKuiXrVue-5X1ZbBo0YZiu6tBDmYO1yCES7HU2cmWlympK1KK1K3J1z9sotnFEdbw2rtu7Mjlto8b6xT_QwmS9mogLoqfkOv7rp3oBV4kNXOywbmAAAAAASUVORK5CYII.png",
+   "snippet": "道悪では内寄りの2～4枠の勝率が10％台で並ぶなど、1着馬は真ん中から内に多いのが特徴です。外寄りでは6枠は複勝率は高いものの3着が多く、良馬場よりも内寄り優勢 ...",
+   "about_this_result": {
+    "source": {
+     "description": "道悪では内寄りの2～4枠の勝率が10％台で並ぶなど、1着馬は真ん中から内に多いのが特徴です。外寄りでは6枠は複勝率は高いものの3着が多く、良馬場よりも内寄り優勢 ...",
+     "source_info_link": "https://navi-keiba.com/coursedata/hanshin/t1800",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAALVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACttl6nAAAADnRSTlMAzJcr1sFfdeQSPvesTWL_T4oAAACfSURBVCiRzZFLDgMhDEMhCX_G9z9ugQKiMNNlVW-C9BTHCUr9g8wXlmEfWQT0I0wA3B2whglVdGeYA946QmlA-Q7hN0iIDlMpfEBj1PBsk-MkTBpKuiXrVue-5X1ZbBo0YZiu6tBDmYO1yCES7HU2cmWlympK1KK1K3J1z9sotnFEdbw2rtu7Mjlto8b6xT_QwmS9mogLoqfkOv7rp3oBV4kNXOywbmAAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL25hdmkta2VpYmEuY29tL2NvdXJzZWRhdGEvaGFuc2hpbi90MTgwMBIEGgIIABrxAxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDNAwgIEAAYACAAKg0KBumYquelnhWU3tNAKgoKA-iKnRWckMlAKgwKBTE4MDBtFYn2yEAqFQoG5YK-5ZCRFaKYpEAaBueJueW-tDIvaHR0cHM6Ly9uYXZpLWtlaWJhLmNvbS9jb3Vyc2VkYXRhL2hhbnNoaW4vdDE4MDA6ZDxiPumYquelnuiKnTE4MDBtPC9iPuOBrjxiPuWCvuWQkTwvYj7jgajnibnlvrTvvZzooYDntbHjgoTmnqDpoIbliKXjga7jg4fjg7zjgr_liIbmnpAgLSDph43os57jg4rjg5NC6wHpgZPmgqrjgafjga_lhoXlr4Tjgorjga4y772eNOaeoOOBruWLneeOh-OBjDEw77yF5Y-w44Gn5Lim44G244Gq44Gp44CBMeedgOmmrOOBr-ecn-OCk-S4reOBi-OCieWGheOBq-WkmuOBhOOBruOBjOeJueW-tOOBp-OBmeOAguWkluWvhOOCiuOBp-OBrzbmnqDjga_opIfli53njofjga_pq5jjgYTjgoLjga7jga4z552A44GM5aSa44GP44CB6Imv6aas5aC044KI44KK44KC5YaF5a-E44KK5YSq5YuiJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Ci9odHRwczovL25hdmkta2VpYmEuY29tL2NvdXJzZWRhdGEvaGFuc2hpbi90MTgwMBIEGgIIABrxAxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDNAwgIEAAYACAAKg0KBumYquelnhWU3tNAKgoKA-iKnRWckMlAKgwKBTE4MDBtFYn2yEAqFQoG5YK-5ZCRFaKYpEAaBueJueW-tDIvaHR0cHM6Ly9uYXZpLWtlaWJhLmNvbS9jb3Vyc2VkYXRhL2hhbnNoaW4vdDE4MDA6ZDxiPumYquelnuiKnTE4MDBtPC9iPuOBrjxiPuWCvuWQkTwvYj7jgajnibnlvrTvvZzooYDntbHjgoTmnqDpoIbliKXjga7jg4fjg7zjgr_liIbmnpAgLSDph43os57jg4rjg5NC6wHpgZPmgqrjgafjga_lhoXlr4Tjgorjga4y772eNOaeoOOBruWLneeOh-OBjDEw77yF5Y-w44Gn5Lim44G244Gq44Gp44CBMeedgOmmrOOBr-ecn-OCk-S4reOBi-OCieWGheOBq-WkmuOBhOOBruOBjOeJueW-tOOBp-OBmeOAguWkluWvhOOCiuOBp-OBrzbmnqDjga_opIfli53njofjga_pq5jjgYTjgoLjga7jga4z552A44GM5aSa44GP44CB6Imv6aas5aC044KI44KK44KC5YaF5a-E44KK5YSq5YuiJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "重賞ナビ"
+  },
+  {
+   "position": 5,
+   "title": "阪神競馬場 芝1800mの特徴と攻略情報まとめ｜初心者向けにわかりやすく解説！",
+   "link": "https://umasiru.com/archives/944",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://umasiru.com/archives/944&sa=U&ved=2ahUKEwjhltKw_9WYAxX5nWoFHa8uMiIQFnoECGIQAQ&usg=AOvVaw2wQz34TuuIFqXIT8YmeA-B",
+   "displayed_link": "https://umasiru.com",
+   "favicon": "https://serpapi.com/searches/6b2180b234d37e7df3e24c74/images/-42NxOZh6b3Eh1J1apT37v9KtEMB9O6LFGgeJ34AMIQ.png",
+   "date": "2026/03/22",
+   "snippet": "阪神芝1,800mは最後の直線でトップスピードをいかんなく発揮できることから、後傾ラップになりやすいです。 そのため、前半に ...",
+   "about_this_result": {
+    "source": {
+     "description": "阪神芝1,800mは最後の直線でトップスピードをいかんなく発揮できることから、後傾ラップになりやすいです。 そのため、前半に ...",
+     "source_info_link": "https://umasiru.com/archives/944",
+     "icon": "https://serpapi.com/searches/6b2180b234d37e7df3e24c74/images/-42NxOZh6b3Eh1J1apT37odzGwnmkYIcSUnDuq9zDasGvrtCAyTnFoyhTzD2AirG.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CiBodHRwczovL3VtYXNpcnUuY29tL2FyY2hpdmVzLzk0NBIEGgIIABrBAxICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQJsDCAgQABgAIAAqDQoG6Ziq56WeFQw_r0AqCgoD6IqdFdqFpkAqDAoFMTgwMG0VhgCHQCoVCgblgr7lkJEVAAAAABoG54m55b60MiBodHRwczovL3VtYXNpcnUuY29tL2FyY2hpdmVzLzk0NDp3PGI-6Ziq56WePC9iPuertummrOWgtCA8Yj7oip0xODAwbTwvYj7jga7nibnlvrTjgajmlLvnlaXmg4XloLHjgb7jgajjgoHvvZzliJ3lv4PogIXlkJHjgZHjgavjgo_jgYvjgorjgoTjgZnjgY_op6PoqqzvvIFCtQHpmKrnpZ7oip0xLDgwMG3jga_mnIDlvozjga7nm7Tnt5rjgafjg4jjg4Pjg5fjgrnjg5Tjg7zjg4njgpLjgYTjgYvjgpPjgarjgY_nmbrmj67jgafjgY3jgovjgZPjgajjgYvjgonjgIHlvozlgr7jg6njg4Pjg5fjgavjgarjgorjgoTjgZnjgYTjgafjgZnjgIIg44Gd44Gu44Gf44KB44CB5YmN5Y2K44GrJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CiBodHRwczovL3VtYXNpcnUuY29tL2FyY2hpdmVzLzk0NBIEGgIIABrBAxICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQJsDCAgQABgAIAAqDQoG6Ziq56WeFQw_r0AqCgoD6IqdFdqFpkAqDAoFMTgwMG0VhgCHQCoVCgblgr7lkJEVAAAAABoG54m55b60MiBodHRwczovL3VtYXNpcnUuY29tL2FyY2hpdmVzLzk0NDp3PGI-6Ziq56WePC9iPuertummrOWgtCA8Yj7oip0xODAwbTwvYj7jga7nibnlvrTjgajmlLvnlaXmg4XloLHjgb7jgajjgoHvvZzliJ3lv4PogIXlkJHjgZHjgavjgo_jgYvjgorjgoTjgZnjgY_op6PoqqzvvIFCtQHpmKrnpZ7oip0xLDgwMG3jga_mnIDlvozjga7nm7Tnt5rjgafjg4jjg4Pjg5fjgrnjg5Tjg7zjg4njgpLjgYTjgYvjgpPjgarjgY_nmbrmj67jgafjgY3jgovjgZPjgajjgYvjgonjgIHlvozlgr7jg6njg4Pjg5fjgavjgarjgorjgoTjgZnjgYTjgafjgZnjgIIg44Gd44Gu44Gf44KB44CB5YmN5Y2K44GrJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "うましる"
+  },
+  {
+   "position": 6,
+   "title": "阪神芝1800m特徴と傾向・強い血統 得意騎手 枠有利 脚質 重馬場",
+   "link": "https://www.umameshi.com/info/keibajou/hanshin-t1800.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.umameshi.com/info/keibajou/hanshin-t1800.html&sa=U&ved=2ahUKEwjhltKw_9WYAxX5nWoFHa8uMiIQFnoECHMQAQ&usg=AOvVaw34FCpX-W-WuMQMcyDY1tki",
+   "displayed_link": "https://www.umameshi.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEUAAACUWgFzRgIXDgBPMAFcNwGZ2paFAAAAAXRSTlMAQObYZgAAAF1JREFUeAE1yNENgCAMhOESHcDiAuaEd6UMAMD-M1lKvNzDl590h13nyV0GEf6RxHBmyDND9bg1bffbNWlhTrLgEdGJnGJM1IZYMWjPGYUVrrVAjEAOYYHQisGm-AA78A0HL9YmxgAAAABJRU5ErkJggg.png",
+   "snippet": "阪神芝1800m 騎手傾向 · 鷲頭 虎太騎手の成績は0-0-0-7で、1~4番人気での成績は0-0-0-0で、5番人気以下の人気薄での騎乗成績は0-0-0-7でした。 · 和田 竜二騎手 · 和田 翼 ...",
+   "about_this_result": {
+    "source": {
+     "description": "阪神芝1800m 騎手傾向 · 鷲頭 虎太騎手の成績は0-0-0-7で、1~4番人気での成績は0-0-0-0で、5番人気以下の人気薄での騎乗成績は0-0-0-7でした。 · 和田 竜二騎手 · 和田 翼 ...",
+     "source_info_link": "https://www.umameshi.com/info/keibajou/hanshin-t1800.html",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEUAAACUWgFzRgIXDgBPMAFcNwGZ2paFAAAAAXRSTlMAQObYZgAAAF1JREFUeAE1yNENgCAMhOESHcDiAuaEd6UMAMD-M1lKvNzDl590h13nyV0GEf6RxHBmyDND9bg1bffbNWlhTrLgEdGJnGJM1IZYMWjPGYUVrrVAjEAOYYHQisGm-AA78A0HL9YmxgAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjlodHRwczovL3d3dy51bWFtZXNoaS5jb20vaW5mby9rZWliYWpvdS9oYW5zaGluLXQxODAwLmh0bWwSBBoCCAAahQQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA4QMICBAAGAAgACoNCgbpmKrnpZ4VIASgQCoKCgPoip0VHsObQCoMCgUxODAwbRXgCI9AKhUKBuWCvuWQkRXyqKVAGgbnibnlvrQyOWh0dHBzOi8vd3d3LnVtYW1lc2hpLmNvbS9pbmZvL2tlaWJham91L2hhbnNoaW4tdDE4MDAuaHRtbDpiPGI-6Ziq56We6IqdMTgwMG08L2I-54m55b6044GoPGI-5YK-5ZCRPC9iPuODu-W8t-OBhOihgOe1sSDlvpfmhI_pqI7miYsg5p6g5pyJ5YipIOiEmuizqiDph43ppqzloLRC9wHpmKrnpZ7oip0xODAwbSDpqI7miYvlgr7lkJEgJm1pZGRvdDsg6bey6aCtIOiZjuWkqumojuaJi-OBruaIkOe4vuOBrzAtMC0wLTfjgafjgIExfjTnlarkurrmsJfjgafjga7miJDnuL7jga8wLTAtMC0w44Gn44CBNeeVquS6uuawl-S7peS4i-OBruS6uuawl-iWhOOBp-OBrumojuS5l-aIkOe4vuOBrzAtMC0wLTfjgafjgZfjgZ_jgIIgJm1pZGRvdDsg5ZKM55SwIOernOS6jOmojuaJiyAmbWlkZG90OyDlkoznlLAg57-8Jm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjlodHRwczovL3d3dy51bWFtZXNoaS5jb20vaW5mby9rZWliYWpvdS9oYW5zaGluLXQxODAwLmh0bWwSBBoCCAAahQQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA4QMICBAAGAAgACoNCgbpmKrnpZ4VIASgQCoKCgPoip0VHsObQCoMCgUxODAwbRXgCI9AKhUKBuWCvuWQkRXyqKVAGgbnibnlvrQyOWh0dHBzOi8vd3d3LnVtYW1lc2hpLmNvbS9pbmZvL2tlaWJham91L2hhbnNoaW4tdDE4MDAuaHRtbDpiPGI-6Ziq56We6IqdMTgwMG08L2I-54m55b6044GoPGI-5YK-5ZCRPC9iPuODu-W8t-OBhOihgOe1sSDlvpfmhI_pqI7miYsg5p6g5pyJ5YipIOiEmuizqiDph43ppqzloLRC9wHpmKrnpZ7oip0xODAwbSDpqI7miYvlgr7lkJEgJm1pZGRvdDsg6bey6aCtIOiZjuWkqumojuaJi-OBruaIkOe4vuOBrzAtMC0wLTfjgafjgIExfjTnlarkurrmsJfjgafjga7miJDnuL7jga8wLTAtMC0w44Gn44CBNeeVquS6uuawl-S7peS4i-OBruS6uuawl-iWhOOBp-OBrumojuS5l-aIkOe4vuOBrzAtMC0wLTfjgafjgZfjgZ_jgIIgJm1pZGRvdDsg5ZKM55SwIOernOS6jOmojuaJiyAmbWlkZG90OyDlkoznlLAg57-8Jm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "うまめし.com 競馬必勝法"
+  },
+  {
+   "position": 7,
+   "title": "阪神芝1800mコース傾向、特徴を徹底分析！外枠有利はホント？",
+   "link": "https://speedkeiba.com/hanshin/hsturf1800/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://speedkeiba.com/hanshin/hsturf1800/&sa=U&ved=2ahUKEwjhltKw_9WYAxX5nWoFHa8uMiIQFnoECGMQAQ&usg=AOvVaw3JOhYxzwfw_5i9YTPrCkm-",
+   "displayed_link": "https://speedkeiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEVmmQBkmABhlgBdlAB6pTd3ozKlwX_1-O9-qD9rnBLS3790oSmauXTL27e5zpq80aH___-wyI1VkABRjQCHrVBomwBZkgCXt2_y9uvM3LLH2at9qC_h6tNUjwC2zJy7z6Saum78_fns8uSpxIXZ5cfm7dtxoCS2zJZIiQCUtmWOsljvrfyZAAABH0lEQVR4AWIYMABggyy0GIRhKEobJuhCoMGtMP3_D1zm-uq9J6pEGpQDct7ub8x13cVytfZ8uQRyDyP1hDreiOJQoRwoDx8T_YBAonSZKTTgIDPlRfpgqqwuKooaPXaQsiAv-AEdEDGlZLCuKowRk4I_Eqqbxhj0tEHNbfgGddf3fdetDRpWSMHw7tYhotYb2GAURWNk0bdvlqV8FjgpsQQC4g9LZoCUwKAzV5tq633EDNee6T21w9TugwwX7xAiG8fjzBke7MQLhE8YtakdeLICIfiBwHYgv7-5_WdJ6JKdN-U3tFU1DsctcxGyN7X5t2Vxsq5SrlZBMs32Dfo-qGCfgLRZ5rrBPbzqHMRmHfPj6R2FvejFQD9e54GYtAQAxasY9Knz904AAAAASUVORK5CYII.png",
+   "snippet": "細かく見てみると5枠の成績がいいですね。1,2,4,5枠が全体的に良い結果です。こうしてみると内枠が有利というよりもむしろ、「阪神芝1800mは外枠が不利」なだけかもしれ ...",
+   "about_this_result": {
+    "source": {
+     "description": "細かく見てみると5枠の成績がいいですね。1,2,4,5枠が全体的に良い結果です。こうしてみると内枠が有利というよりもむしろ、「阪神芝1800mは外枠が不利」なだけかもしれ ...",
+     "source_info_link": "https://speedkeiba.com/hanshin/hsturf1800/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEVmmQBkmABhlgBdlAB6pTd3ozKlwX_1-O9-qD9rnBLS3790oSmauXTL27e5zpq80aH___-wyI1VkABRjQCHrVBomwBZkgCXt2_y9uvM3LLH2at9qC_h6tNUjwC2zJy7z6Saum78_fns8uSpxIXZ5cfm7dtxoCS2zJZIiQCUtmWOsljvrfyZAAABH0lEQVR4AWIYMABggyy0GIRhKEobJuhCoMGtMP3_D1zm-uq9J6pEGpQDct7ub8x13cVytfZ8uQRyDyP1hDreiOJQoRwoDx8T_YBAonSZKTTgIDPlRfpgqqwuKooaPXaQsiAv-AEdEDGlZLCuKowRk4I_Eqqbxhj0tEHNbfgGddf3fdetDRpWSMHw7tYhotYb2GAURWNk0bdvlqV8FjgpsQQC4g9LZoCUwKAzV5tq633EDNee6T21w9TugwwX7xAiG8fjzBke7MQLhE8YtakdeLICIfiBwHYgv7-5_WdJ6JKdN-U3tFU1DsctcxGyN7X5t2Vxsq5SrlZBMs32Dfo-qGCfgLRZ5rrBPbzqHMRmHfPj6R2FvejFQD9e54GYtAQAxasY9Knz904AAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CipodHRwczovL3NwZWVka2VpYmEuY29tL2hhbnNoaW4vaHN0dXJmMTgwMC8SBBoCCAAahAQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA4AMICBAAGAAgACoNCgbpmKrnpZ4VK47HQCoKCgPoip0VoS_IQCoMCgUxODAwbRXUU8dAKhUKBuWCvuWQkRUAYKdAGgbnibnlvrQyKmh0dHBzOi8vc3BlZWRrZWliYS5jb20vaGFuc2hpbi9oc3R1cmYxODAwLzp5PGI-6Ziq56We6IqdMTgwMG08L2I-44Kz44O844K5PGI-5YK-5ZCRPC9iPuOAgeeJueW-tOOCkuW-ueW6leWIhuaekO-8geWkluaeoOacieWIqeOBr-ODm-ODs-ODiO-8nyB8IOiqv-aVmeOCv-OCpOODoOeQhuirlkLuAee0sOOBi-OBj-imi-OBpuOBv-OCi-OBqDXmnqDjga7miJDnuL7jgYzjgYTjgYTjgafjgZnjga3jgIIxLDIsNCw15p6g44GM5YWo5L2T55qE44Gr6Imv44GE57WQ5p6c44Gn44GZ44CC44GT44GG44GX44Gm44G_44KL44Go5YaF5p6g44GM5pyJ5Yip44Go44GE44GG44KI44KK44KC44KA44GX44KN44CB44CM6Ziq56We6IqdMTgwMG3jga_lpJbmnqDjgYzkuI3liKnjgI3jgarjgaDjgZHjgYvjgoLjgZfjgowmbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CipodHRwczovL3NwZWVka2VpYmEuY29tL2hhbnNoaW4vaHN0dXJmMTgwMC8SBBoCCAAahAQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA4AMICBAAGAAgACoNCgbpmKrnpZ4VK47HQCoKCgPoip0VoS_IQCoMCgUxODAwbRXUU8dAKhUKBuWCvuWQkRUAYKdAGgbnibnlvrQyKmh0dHBzOi8vc3BlZWRrZWliYS5jb20vaGFuc2hpbi9oc3R1cmYxODAwLzp5PGI-6Ziq56We6IqdMTgwMG08L2I-44Kz44O844K5PGI-5YK-5ZCRPC9iPuOAgeeJueW-tOOCkuW-ueW6leWIhuaekO-8geWkluaeoOacieWIqeOBr-ODm-ODs-ODiO-8nyB8IOiqv-aVmeOCv-OCpOODoOeQhuirlkLuAee0sOOBi-OBj-imi-OBpuOBv-OCi-OBqDXmnqDjga7miJDnuL7jgYzjgYTjgYTjgafjgZnjga3jgIIxLDIsNCw15p6g44GM5YWo5L2T55qE44Gr6Imv44GE57WQ5p6c44Gn44GZ44CC44GT44GG44GX44Gm44G_44KL44Go5YaF5p6g44GM5pyJ5Yip44Go44GE44GG44KI44KK44KC44KA44GX44KN44CB44CM6Ziq56We6IqdMTgwMG3jga_lpJbmnqDjgYzkuI3liKnjgI3jgarjgaDjgZHjgYvjgoLjgZfjgowmbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "調教タイム理論"
+  },
+  {
+   "position": 8,
+   "title": "【鳴尾記念】新条件・阪神芝1800mのコース傾向から浮上 チャレンジC上位のオールナット＆グランヴィノスが中心",
+   "link": "https://spaia-keiba.com/news/detail/33846",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://spaia-keiba.com/news/detail/33846&sa=U&ved=2ahUKEwjhltKw_9WYAxX5nWoFHa8uMiIQFnoECGkQAQ&usg=AOvVaw0PPbn48OSi5N5zfRNUoI09",
+   "displayed_link": "https://spaia-keiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEwAAAAAAAAAAAAAAAAAAAAAoUsA9HIA_3kA5msA1GMAwFoADAUAORoATyUAkEMAHw4hJSadAAAABnRSTlMAKaT5_8NLIuKRAAAA00lEQVR4AY2SgQrDIAwFZ3szmXY2__-1CwYJsCE7gBaOxPjM40_KccJ5lF_ugOD4dk9YPH-5KqpS06aDl05a2nQ9nFykXe7too3R89x03C5x7K73O23cocZp0byvGxWgXbPSMNHJCyhRWFUwVTFAtKlTo_QEUe10AccMXAucLgFVHWAsRgyXkoWlXG1bNHSk01fbGMhpKjDHNWQNVDJWMcw_N1cDygqhTdnjrxLPmtF6aoYzK7_ChauP0VxmtGkv0UlPl7ZlrOn2a7JbsM1qbpZ6zwcFXgwA_ZtcxAAAAABJRU5ErkJggg.png",
+   "date": "2025/11/30",
+   "snippet": "前走距離では同距離1800mが【19-14-13-131】勝率10.7%、複勝率26.0%と高い。GⅠがない1800mは1400mと同じくスペシャリストが目標にする傾向が強い。1800m ...",
+   "about_this_result": {
+    "source": {
+     "description": "前走距離では同距離1800mが【19-14-13-131】勝率10.7%、複勝率26.0%と高い。GⅠがない1800mは1400mと同じくスペシャリストが目標にする傾向が強い。1800m ...",
+     "source_info_link": "https://spaia-keiba.com/news/detail/33846",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAM1BMVEVHcEwAAAAAAAAAAAAAAAAAAAAAoUsA9HIA_3kA5msA1GMAwFoADAUAORoATyUAkEMAHw4hJSadAAAABnRSTlMAKaT5_8NLIuKRAAAA00lEQVR4AY2SgQrDIAwFZ3szmXY2__-1CwYJsCE7gBaOxPjM40_KccJ5lF_ugOD4dk9YPH-5KqpS06aDl05a2nQ9nFykXe7too3R89x03C5x7K73O23cocZp0byvGxWgXbPSMNHJCyhRWFUwVTFAtKlTo_QEUe10AccMXAucLgFVHWAsRgyXkoWlXG1bNHSk01fbGMhpKjDHNWQNVDJWMcw_N1cDygqhTdnjrxLPmtF6aoYzK7_ChauP0VxmtGkv0UlPl7ZlrOn2a7JbsM1qbpZ6zwcFXgwA_ZtcxAAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CilodHRwczovL3NwYWlhLWtlaWJhLmNvbS9uZXdzL2RldGFpbC8zMzg0NhIEGgIIABqcBBICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQPYDCAgQABgAIAAqDQoG6Ziq56WeFSsFsUAqCgoD6IqdFQG-u0AqDAoFMTgwMG0VfGe1QCoVCgblgr7lkJEVSDd8QBoG54m55b60MilodHRwczovL3NwYWlhLWtlaWJhLmNvbS9uZXdzL2RldGFpbC8zMzg0NjqzAeOAkOmztOWwvuiomOW_teOAkeaWsOadoeS7tuODuzxiPumYquelnuiKnTE4MDBtPC9iPuOBruOCs-ODvOOCuTxiPuWCvuWQkTwvYj7jgYvjgonmta7kuIog44OB44Oj44Os44Oz44K4Q-S4iuS9jeOBruOCquODvOODq-ODiuODg-ODiO-8huOCsOODqeODs-ODtOOCo-ODjuOCueOBjOS4reW_gyAtIFNQQUlB56u26aasQsoB5YmN6LWw6Led6Zui44Gn44Gv5ZCM6Led6ZuiMTgwMG3jgYzjgJAxOS0xNC0xMy0xMzHjgJHli53njocxMC43JeOAgeikh-WLneeOhzI2LjAl44Go6auY44GE44CCR-KFoOOBjOOBquOBhDE4MDBt44GvMTQwMG3jgajlkIzjgZjjgY_jgrnjg5rjgrfjg6Pjg6rjgrnjg4jjgYznm67mqJnjgavjgZnjgovlgr7lkJHjgYzlvLfjgYTjgIIxODAwbSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CilodHRwczovL3NwYWlhLWtlaWJhLmNvbS9uZXdzL2RldGFpbC8zMzg0NhIEGgIIABqcBBICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQPYDCAgQABgAIAAqDQoG6Ziq56WeFSsFsUAqCgoD6IqdFQG-u0AqDAoFMTgwMG0VfGe1QCoVCgblgr7lkJEVSDd8QBoG54m55b60MilodHRwczovL3NwYWlhLWtlaWJhLmNvbS9uZXdzL2RldGFpbC8zMzg0NjqzAeOAkOmztOWwvuiomOW_teOAkeaWsOadoeS7tuODuzxiPumYquelnuiKnTE4MDBtPC9iPuOBruOCs-ODvOOCuTxiPuWCvuWQkTwvYj7jgYvjgonmta7kuIog44OB44Oj44Os44Oz44K4Q-S4iuS9jeOBruOCquODvOODq-ODiuODg-ODiO-8huOCsOODqeODs-ODtOOCo-ODjuOCueOBjOS4reW_gyAtIFNQQUlB56u26aasQsoB5YmN6LWw6Led6Zui44Gn44Gv5ZCM6Led6ZuiMTgwMG3jgYzjgJAxOS0xNC0xMy0xMzHjgJHli53njocxMC43JeOAgeikh-WLneeOhzI2LjAl44Go6auY44GE44CCR-KFoOOBjOOBquOBhDE4MDBt44GvMTQwMG3jgajlkIzjgZjjgY_jgrnjg5rjgrfjg6Pjg6rjgrnjg4jjgYznm67mqJnjgavjgZnjgovlgr7lkJHjgYzlvLfjgYTjgIIxODAwbSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "SPAIA競馬"
+  },
+  {
+   "position": 9,
+   "title": "鳴尾記念の傾向と予想 — 12月阪神芝1800m・開幕週のデータで見る枠・位置取り・ペース",
+   "link": "https://sonomamakeiba.com/races/naruo-kinen/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://sonomamakeiba.com/races/naruo-kinen/&sa=U&ved=2ahUKEwjhltKw_9WYAxX5nWoFHa8uMiIQFnoECHYQAQ&usg=AOvVaw2bUjyDJ_25tptI5YJS35cV",
+   "displayed_link": "https://sonomamakeiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEUcRDkLPzgAPTgAPDiAd0Oukkm_nUyGekQkRzoAOjd-dUPRqU7Pp07KpE2Zhkaii0dwbUHTqk6TgkVeYz8UQTlTXT4RQThMWj14ckIAOTenj0i2mEpoaEBaYT5YYD45UDuvj5hCAAAAsUlEQVR4Ad3PVQLDMAgA0Ka6NFB3vf8tB5lG_if8VB4afHOIMIpC4acgTtI0yS6hazJXAIgAKpO2RYXCe6jSUlHVSGVKAWsuzKa6pGnbhhWMsV2vyHo5DNHIb-3w3nWigmTWPRZAiIWNq8Y5QQs73ayiZsPGb3tnLJTyJPrVHYQYWafAfea8IEzmKdGKWI8dD6hpehTYbeuDZx6EqTRwaFW9RLrHUptnsgYnG-tJH38XV2jvCuGWej0yAAAAAElFTkSuQmCC.png",
+   "date": "2026/11/29",
+   "snippet": "鳴尾記念と同じ1800mだけで見ても1.41と同じ向きです。ほかの開催の開幕週では、1〜4番は1.04とほぼ人気どおりなので、内枠の有利は12月の開幕週で特に ...",
+   "about_this_result": {
+    "source": {
+     "description": "鳴尾記念と同じ1800mだけで見ても1.41と同じ向きです。ほかの開催の開幕週では、1〜4番は1.04とほぼ人気どおりなので、内枠の有利は12月の開幕週で特に ...",
+     "source_info_link": "https://sonomamakeiba.com/races/naruo-kinen/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEUcRDkLPzgAPTgAPDiAd0Oukkm_nUyGekQkRzoAOjd-dUPRqU7Pp07KpE2Zhkaii0dwbUHTqk6TgkVeYz8UQTlTXT4RQThMWj14ckIAOTenj0i2mEpoaEBaYT5YYD45UDuvj5hCAAAAsUlEQVR4Ad3PVQLDMAgA0Ka6NFB3vf8tB5lG_if8VB4afHOIMIpC4acgTtI0yS6hazJXAIgAKpO2RYXCe6jSUlHVSGVKAWsuzKa6pGnbhhWMsV2vyHo5DNHIb-3w3nWigmTWPRZAiIWNq8Y5QQs73ayiZsPGb3tnLJTyJPrVHYQYWafAfea8IEzmKdGKWI8dD6hpehTYbeuDZx6EqTRwaFW9RLrHUptnsgYnG-tJH38XV2jvCuGWej0yAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CixodHRwczovL3Nvbm9tYW1ha2VpYmEuY29tL3JhY2VzL25hcnVvLWtpbmVuLxIEGgIIABr3AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDTAwgIEAAYACAAKg0KBumYquelnhUE0adAKgoKA-iKnRVyvKlAKgwKBTE4MDBtFSiqn0AqFQoG5YK-5ZCRFc_wlkAaBueJueW-tDIsaHR0cHM6Ly9zb25vbWFtYWtlaWJhLmNvbS9yYWNlcy9uYXJ1by1raW5lbi86gwHps7TlsL7oqJjlv7Xjga48Yj7lgr7lkJE8L2I-44Go5LqI5oOzIOKAlCAxMuaciDxiPumYquelnuiKnTE4MDBtPC9iPuODu-mWi-W5lemAseOBruODh-ODvOOCv-OBp-imi-OCi-aeoOODu-S9jee9ruWPluOCiuODu-ODmuODvOOCuULUAemztOWwvuiomOW_teOBqOWQjOOBmDE4MDBt44Gg44GR44Gn6KaL44Gm44KCMS40MeOBqOWQjOOBmOWQkeOBjeOBp-OBmeOAguOBu-OBi-OBrumWi-WCrOOBrumWi-W5lemAseOBp-OBr-OAgTHjgJw055Wq44GvMS4wNOOBqOOBu-OBvOS6uuawl-OBqeOBiuOCiuOBquOBruOBp-OAgeWGheaeoOOBruacieWIqeOBrzEy5pyI44Gu6ZaL5bmV6YCx44Gn54m544GrJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CixodHRwczovL3Nvbm9tYW1ha2VpYmEuY29tL3JhY2VzL25hcnVvLWtpbmVuLxIEGgIIABr3AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDTAwgIEAAYACAAKg0KBumYquelnhUE0adAKgoKA-iKnRVyvKlAKgwKBTE4MDBtFSiqn0AqFQoG5YK-5ZCRFc_wlkAaBueJueW-tDIsaHR0cHM6Ly9zb25vbWFtYWtlaWJhLmNvbS9yYWNlcy9uYXJ1by1raW5lbi86gwHps7TlsL7oqJjlv7Xjga48Yj7lgr7lkJE8L2I-44Go5LqI5oOzIOKAlCAxMuaciDxiPumYquelnuiKnTE4MDBtPC9iPuODu-mWi-W5lemAseOBruODh-ODvOOCv-OBp-imi-OCi-aeoOODu-S9jee9ruWPluOCiuODu-ODmuODvOOCuULUAemztOWwvuiomOW_teOBqOWQjOOBmDE4MDBt44Gg44GR44Gn6KaL44Gm44KCMS40MeOBqOWQjOOBmOWQkeOBjeOBp-OBmeOAguOBu-OBi-OBrumWi-WCrOOBrumWi-W5lemAseOBp-OBr-OAgTHjgJw055Wq44GvMS4wNOOBqOOBu-OBvOS6uuawl-OBqeOBiuOCiuOBquOBruOBp-OAgeWGheaeoOOBruacieWIqeOBrzEy5pyI44Gu6ZaL5bmV6YCx44Gn54m544GrJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "sonomamakeiba.com"
+  }
+ ],
+ "related_questions": [
+  {
+   "question": "阪神芝1800mコースの平均タイムはどのくらいですか?",
+   "type": "ai_overview",
+   "page_token": "E97yFnicHdDNbpswAABg7VF66THhp2UjUlQpq6Ggxingn-BL5dgkEBvsNW6hnKY9y0477kH2AH2aTbt-x-_HT90N6uPT1DpnL6vlchzHxcmYk24WwizOdskv74NYCq71gQu1ij5H_t1RrMFrtvn6LdsUuAS1lpqq-J10_k3pJbe0txOrvKDCcYbV7YMMatcMwpMoGTFwrAT_LCGmCtnU9G0E04uHiJ4wlhk756byYVYO7I2nsUV7EtS9i6hihcSxB6m1j1gPDYifHpGsaQ_mpvcpVf50uCct0_lOIFbzWYUi0Fu0z88wkcdKEb_2NYM9mXcpMbXKAbtnkVTaHvBpxNTfS9CCQkMuw80AWjlDkJgasawBtjggOckHWIizmivqyqo0XYHb3RbgsKS6QynbcWJTSnJWDW237WFOAtJivXnl3hePjddH8bYOr_9_rp-PvVvZF3P6JV4a7hr5zN0fdfX9919ARoxw",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=E97yFnicHdDNbpswAABg7VF66THhp2UjUlQpq6Ggxingn-BL5dgkEBvsNW6hnKY9y0477kH2AH2aTbt-x-_HT90N6uPT1DpnL6vlchzHxcmYk24WwizOdskv74NYCq71gQu1ij5H_t1RrMFrtvn6LdsUuAS1lpqq-J10_k3pJbe0txOrvKDCcYbV7YMMatcMwpMoGTFwrAT_LCGmCtnU9G0E04uHiJ4wlhk756byYVYO7I2nsUV7EtS9i6hihcSxB6m1j1gPDYifHpGsaQ_mpvcpVf50uCct0_lOIFbzWYUi0Fu0z88wkcdKEb_2NYM9mXcpMbXKAbtnkVTaHvBpxNTfS9CCQkMuw80AWjlDkJgasawBtjggOckHWIizmivqyqo0XYHb3RbgsKS6QynbcWJTSnJWDW237WFOAtJivXnl3hePjddH8bYOr_9_rp-PvVvZF3P6JV4a7hr5zN0fdfX9919ARoxw",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE5sbFpTRVZaTjJac1p6ZFpXVGxJTW1KakxVZENlVVF4V1c1bFgxVnhTR1JDV1VWR1kzWXpOV2xMVkZNME5URmZkbTV4WW1OeE5uQlFhV2RYTjFkeVVWcDZaREkxYldkVFUzaFlMVmd0UWt0SE9IVlRSbnBzUmpGTFVSSVhjelJCYUdFMlNIaEtVRzAzY1hSelVISTVNMGxyVVVrYUlrRklUakJGTjBkMmJEQjBXR1ZZVGpCVlgzUjRNVzAxUnpGTWIzZG9USE5LZEhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZnBtS3JucFo0ZzZJcWRJREU0TURCdElPV0N2dVdRa1JBSWZUWmV3RDQiLCJxdWVzdGlvbiI6IumYquelnuiKnTE4MDBt44Kz44O844K544Gu5bmz5Z2H44K/44Kk44Og44Gv44Gp44Gu44GP44KJ44GE44Gn44GZ44GLPyIsImxrIjoiR2lIcG1Lcm5wWjRnNklxZElERTRNREJ0SU9XNXMtV2RoeURqZ3JfamdxVGpnNkEiLCJicyI6ImMyV09Pd3JDUUJDR3NkM0tRb0pzSVN0aUh5MUViRko1QTQtaGg1aFZFQjhZcmRRaWtzSm5GQlVVUVJBOXpMQjUzTUxOYmhEUmJwaF9fbTgtMGlUMWFPWUZxMFhZZDBwVjAyd2h2MkQ3Z2Z5T2NCVDNpM0M2eUZfSWw5aDJFVTRJTzdsSHNKSDNFRG9JRzRRNXdzQXFGMmhlZzVna01ZVml1czgtQUdLUm9qNEs5cmRvZlJEdVZkTDBITF9qVHpHZXlDOVcyYUNaaEtaVHBqUFNJT2FQTGd6RmMtcDNiQVF2Mm83ODNrRDJRLV84WmNabzd0OU1kWmh1a0JwSkxxUkVESzRvOExkUGxob0pJdzRWU0tmcDFCcyIsImlkIjoiZmNfczRBaGE2SHhKUG03cXRzUHI5M0lrUUlfNSJ9",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE5sbFpTRVZaTjJac1p6ZFpXVGxJTW1KakxVZENlVVF4V1c1bFgxVnhTR1JDV1VWR1kzWXpOV2xMVkZNME5URmZkbTV4WW1OeE5uQlFhV2RYTjFkeVVWcDZaREkxYldkVFUzaFlMVmd0UWt0SE9IVlRSbnBzUmpGTFVSSVhjelJCYUdFMlNIaEtVRzAzY1hSelVISTVNMGxyVVVrYUlrRklUakJGTjBkMmJEQjBXR1ZZVGpCVlgzUjRNVzAxUnpGTWIzZG9USE5LZEhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZnBtS3JucFo0ZzZJcWRJREU0TURCdElPV0N2dVdRa1JBSWZUWmV3RDQiLCJxdWVzdGlvbiI6IumYquelnuiKnTE4MDBt44Kz44O844K544Gu5bmz5Z2H44K%2F44Kk44Og44Gv44Gp44Gu44GP44KJ44GE44Gn44GZ44GLPyIsImxrIjoiR2lIcG1Lcm5wWjRnNklxZElERTRNREJ0SU9XNXMtV2RoeURqZ3JfamdxVGpnNkEiLCJicyI6ImMyV09Pd3JDUUJDR3NkM0tRb0pzSVN0aUh5MUViRko1QTQtaGg1aFZFQjhZcmRRaWtzSm5GQlVVUVJBOXpMQjUzTUxOYmhEUmJwaF9fbTgtMGlUMWFPWUZxMFhZZDBwVjAyd2h2MkQ3Z2Z5T2NCVDNpM0M2eUZfSWw5aDJFVTRJTzdsSHNKSDNFRG9JRzRRNXdzQXFGMmhlZzVna01ZVml1czgtQUdLUm9qNEs5cmRvZlJEdVZkTDBITF9qVHpHZXlDOVcyYUNaaEtaVHBqUFNJT2FQTGd6RmMtcDNiQVF2Mm83ODNrRDJRLV84WmNabzd0OU1kWmh1a0JwSkxxUkVESzRvOExkUGxob0pJdzRWU0tmcDFCcyIsImlkIjoiZmNfczRBaGE2SHhKUG03cXRzUHI5M0lrUUlfNSJ9"
+  },
+  {
+   "question": "阪神競馬場の競馬の傾向は?",
+   "type": "ai_overview",
+   "page_token": "AGXmKHicHdDNTsIwAADg-CheOMJ-GAYSYjLYxCYW1q4t7cWUFjZY9-NYLONkfBZPHn0QH8Cn0fgGX773D3Osip8bkXddc56NRtbaYVbXmdkPVT08NSN57is1UtKYnVTFbHI3ce8Pah6dbbiobZgQFHGjDWPBRLvcI15hUydIEwYqQSEkDwizVfiSkuyKts0YMgiV071gBrZPJD_hpSjFMnNl1Hi8PDtbFzFVUSOuuuYnuqAUbUWhj8ovrPB5z8ljsCuBk_q6QmR6pN40xd5lg8kUKGcqeWFdSZGfetCuiUhIdOkFA4Y7cZsw1e-IDiBBobhyHPtPTsLyHBb5GJuwg37sKDfs1ykE0o3BwxGEOBpblOp4HetSx3pDl4mVJ7BSS9NiGgV_3hatBMNREA4O6nXuD_7H5s-Hsps1bZ19qnYvu71-lt13cfv29Qtu438f",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=AGXmKHicHdDNTsIwAADg-CheOMJ-GAYSYjLYxCYW1q4t7cWUFjZY9-NYLONkfBZPHn0QH8Cn0fgGX773D3Osip8bkXddc56NRtbaYVbXmdkPVT08NSN57is1UtKYnVTFbHI3ce8Pah6dbbiobZgQFHGjDWPBRLvcI15hUydIEwYqQSEkDwizVfiSkuyKts0YMgiV071gBrZPJD_hpSjFMnNl1Hi8PDtbFzFVUSOuuuYnuqAUbUWhj8ovrPB5z8ljsCuBk_q6QmR6pN40xd5lg8kUKGcqeWFdSZGfetCuiUhIdOkFA4Y7cZsw1e-IDiBBobhyHPtPTsLyHBb5GJuwg37sKDfs1ykE0o3BwxGEOBpblOp4HetSx3pDl4mVJ7BSS9NiGgV_3hatBMNREA4O6nXuD_7H5s-Hsps1bZ19qnYvu71-lt13cfv29Qtu438f",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE5sbFpTRVZaTjJac1p6ZFpXVGxJTW1KakxVZENlVVF4V1c1bFgxVnhTR1JDV1VWR1kzWXpOV2xMVkZNME5URmZkbTV4WW1OeE5uQlFhV2RYTjFkeVVWcDZaREkxYldkVFUzaFlMVmd0UWt0SE9IVlRSbnBzUmpGTFVSSVhjelJCYUdFMlNIaEtVRzAzY1hSelVISTVNMGxyVVVrYUlrRklUakJGTjBkMmJEQjBXR1ZZVGpCVlgzUjRNVzAxUnpGTWIzZG9USE5LZEhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZnBtS3JucFo0ZzZJcWRJREU0TURCdElPV0N2dVdRa1JBSWZUWmV3RDQiLCJxdWVzdGlvbiI6IumYquelnuertummrOWgtOOBruertummrOOBruWCvuWQkeOBrz8iLCJsayI6IkdoVHBtS3JucFo0ZzU2dTI2YWFzSU9XQ3Z1V1FrUSIsImJzIjoiYzJXT093ckNRQkNHc2QzS1FvSnNJU3RpSHkxRWJGSjVBNC1oaDVoVkVCOFlyZFFpa3NKbkZCVVVRUkE5ekxCNTNNTE5iaERSYnBoX19tOC0waVQxYU9ZRnEwWFlkMHBWMDJ3aHYyRDdnZnlPY0JUM2kzQzZ5Rl9JbDloMkVVNElPN2xIc0pIM0VEb0lHNFE1d3NBcUYyaGVnNWdrTVlWaXVzOC1BR0tSb2o0SzlyZG9mUkR1VmRMMEhMX2pUekdleUM5VzJhQ1poS1pUcGpQU0lPYVBMZ3pGYy1wM2JBUXYybzc4M2tEMlEtXzhaY1pvN3Q5TWRaaHVrQnBKTHFSRURLNG84TGRQbGhvSkl3NFZTS2ZwMUJzIiwiaWQiOiJmY19zNEFoYTZIeEpQbTdxdHNQcjkzSWtRSV81In0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE5sbFpTRVZaTjJac1p6ZFpXVGxJTW1KakxVZENlVVF4V1c1bFgxVnhTR1JDV1VWR1kzWXpOV2xMVkZNME5URmZkbTV4WW1OeE5uQlFhV2RYTjFkeVVWcDZaREkxYldkVFUzaFlMVmd0UWt0SE9IVlRSbnBzUmpGTFVSSVhjelJCYUdFMlNIaEtVRzAzY1hSelVISTVNMGxyVVVrYUlrRklUakJGTjBkMmJEQjBXR1ZZVGpCVlgzUjRNVzAxUnpGTWIzZG9USE5LZEhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZnBtS3JucFo0ZzZJcWRJREU0TURCdElPV0N2dVdRa1JBSWZUWmV3RDQiLCJxdWVzdGlvbiI6IumYquelnuertummrOWgtOOBruertummrOOBruWCvuWQkeOBrz8iLCJsayI6IkdoVHBtS3JucFo0ZzU2dTI2YWFzSU9XQ3Z1V1FrUSIsImJzIjoiYzJXT093ckNRQkNHc2QzS1FvSnNJU3RpSHkxRWJGSjVBNC1oaDVoVkVCOFlyZFFpa3NKbkZCVVVRUkE5ekxCNTNNTE5iaERSYnBoX19tOC0waVQxYU9ZRnEwWFlkMHBWMDJ3aHYyRDdnZnlPY0JUM2kzQzZ5Rl9JbDloMkVVNElPN2xIc0pIM0VEb0lHNFE1d3NBcUYyaGVnNWdrTVlWaXVzOC1BR0tSb2o0SzlyZG9mUkR1VmRMMEhMX2pUekdleUM5VzJhQ1poS1pUcGpQU0lPYVBMZ3pGYy1wM2JBUXYybzc4M2tEMlEtXzhaY1pvN3Q5TWRaaHVrQnBKTHFSRURLNG84TGRQbGhvSkl3NFZTS2ZwMUJzIiwiaWQiOiJmY19zNEFoYTZIeEpQbTdxdHNQcjkzSWtRSV81In0%3D"
+  },
+  {
+   "question": "阪神芝1800mが得意な騎手は誰ですか?",
+   "type": "ai_overview",
+   "page_token": "Nk2u3XicHZBNbuIwGEA1R5lNlxAKoggJjUTHCaSNg53YSb1BzueEEDs_A6EJWY16lq667EF6gJ5m0Czf6j29t3dzrPT3jz5v2-a8HI-7rhsd6vpg0hHUo6IZy_O1gjFIYxIJejl_mE9-ZbBCl-368c92TRhFL0aZqBR1wvkrGMO8-4n2N9jxo9yKB5V5j9ZM3WMJpXGjAj8pRxXczgXYakendi03PPNKccFW66pKVEmELSjy2CvoGqZwhZLvgEOP0eTKBvcUlO6RWlYnuR6CWAjGGyORWANadL6zmAlNz8-RmnMtWFDQLuFmS0o2hJZBicbPKnZtFeo-qnLsIRz7jt1Ibi5RRQd260tDQ1GuBozs-iUU2xQ1JAlVrzaYQHFzRi0NaH0kLPc9xKY0dntS8gp-0x3nZAbOjS1vwgd1TULsBAYPhNxl8Lqa3v3_udpnZbtsTvXhA06pbFO1l-2X_vn38x_30o5M",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Nk2u3XicHZBNbuIwGEA1R5lNlxAKoggJjUTHCaSNg53YSb1BzueEEDs_A6EJWY16lq667EF6gJ5m0Czf6j29t3dzrPT3jz5v2-a8HI-7rhsd6vpg0hHUo6IZy_O1gjFIYxIJejl_mE9-ZbBCl-368c92TRhFL0aZqBR1wvkrGMO8-4n2N9jxo9yKB5V5j9ZM3WMJpXGjAj8pRxXczgXYakendi03PPNKccFW66pKVEmELSjy2CvoGqZwhZLvgEOP0eTKBvcUlO6RWlYnuR6CWAjGGyORWANadL6zmAlNz8-RmnMtWFDQLuFmS0o2hJZBicbPKnZtFeo-qnLsIRz7jt1Ibi5RRQd260tDQ1GuBozs-iUU2xQ1JAlVrzaYQHFzRi0NaH0kLPc9xKY0dntS8gp-0x3nZAbOjS1vwgd1TULsBAYPhNxl8Lqa3v3_udpnZbtsTvXhA06pbFO1l-2X_vn38x_30o5M",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE5sbFpTRVZaTjJac1p6ZFpXVGxJTW1KakxVZENlVVF4V1c1bFgxVnhTR1JDV1VWR1kzWXpOV2xMVkZNME5URmZkbTV4WW1OeE5uQlFhV2RYTjFkeVVWcDZaREkxYldkVFUzaFlMVmd0UWt0SE9IVlRSbnBzUmpGTFVSSVhjelJCYUdFMlNIaEtVRzAzY1hSelVISTVNMGxyVVVrYUlrRklUakJGTjBkMmJEQjBXR1ZZVGpCVlgzUjRNVzAxUnpGTWIzZG9USE5LZEhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZnBtS3JucFo0ZzZJcWRJREU0TURCdElPV0N2dVdRa1JBSWZUWmV3RDQiLCJxdWVzdGlvbiI6IumYquelnuiKnTE4MDBt44GM5b6X5oSP44Gq6aiO5omL44Gv6Kqw44Gn44GZ44GLPyIsImxrIjoiR2g3cG1Lcm5wWjRnNklxZElERTRNREJ0SU9XLWwtYUVqeURwcUk3bWlZcyIsImJzIjoiYzJXT093ckNRQkNHc2QzS1FvSnNJU3RpSHkxRWJGSjVBNC1oaDVoVkVCOFlyZFFpa3NKbkZCVVVRUkE5ekxCNTNNTE5iaERSYnBoX19tOC0waVQxYU9ZRnEwWFlkMHBWMDJ3aHYyRDdnZnlPY0JUM2kzQzZ5Rl9JbDloMkVVNElPN2xIc0pIM0VEb0lHNFE1d3NBcUYyaGVnNWdrTVlWaXVzOC1BR0tSb2o0SzlyZG9mUkR1VmRMMEhMX2pUekdleUM5VzJhQ1poS1pUcGpQU0lPYVBMZ3pGYy1wM2JBUXYybzc4M2tEMlEtXzhaY1pvN3Q5TWRaaHVrQnBKTHFSRURLNG84TGRQbGhvSkl3NFZTS2ZwMUJzIiwiaWQiOiJmY19zNEFoYTZIeEpQbTdxdHNQcjkzSWtRSV81In0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE5sbFpTRVZaTjJac1p6ZFpXVGxJTW1KakxVZENlVVF4V1c1bFgxVnhTR1JDV1VWR1kzWXpOV2xMVkZNME5URmZkbTV4WW1OeE5uQlFhV2RYTjFkeVVWcDZaREkxYldkVFUzaFlMVmd0UWt0SE9IVlRSbnBzUmpGTFVSSVhjelJCYUdFMlNIaEtVRzAzY1hSelVISTVNMGxyVVVrYUlrRklUakJGTjBkMmJEQjBXR1ZZVGpCVlgzUjRNVzAxUnpGTWIzZG9USE5LZEhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZnBtS3JucFo0ZzZJcWRJREU0TURCdElPV0N2dVdRa1JBSWZUWmV3RDQiLCJxdWVzdGlvbiI6IumYquelnuiKnTE4MDBt44GM5b6X5oSP44Gq6aiO5omL44Gv6Kqw44Gn44GZ44GLPyIsImxrIjoiR2g3cG1Lcm5wWjRnNklxZElERTRNREJ0SU9XLWwtYUVqeURwcUk3bWlZcyIsImJzIjoiYzJXT093ckNRQkNHc2QzS1FvSnNJU3RpSHkxRWJGSjVBNC1oaDVoVkVCOFlyZFFpa3NKbkZCVVVRUkE5ekxCNTNNTE5iaERSYnBoX19tOC0waVQxYU9ZRnEwWFlkMHBWMDJ3aHYyRDdnZnlPY0JUM2kzQzZ5Rl9JbDloMkVVNElPN2xIc0pIM0VEb0lHNFE1d3NBcUYyaGVnNWdrTVlWaXVzOC1BR0tSb2o0SzlyZG9mUkR1VmRMMEhMX2pUekdleUM5VzJhQ1poS1pUcGpQU0lPYVBMZ3pGYy1wM2JBUXYybzc4M2tEMlEtXzhaY1pvN3Q5TWRaaHVrQnBKTHFSRURLNG84TGRQbGhvSkl3NFZTS2ZwMUJzIiwiaWQiOiJmY19zNEFoYTZIeEpQbTdxdHNQcjkzSWtRSV81In0%3D"
+  },
+  {
+   "question": "阪神の芝1600mの傾向は?",
+   "type": "ai_overview",
+   "page_token": "UBc5a3icHdBLTsJAGADgeBQ3LKHTFowkxGSgBSqMmU6fbMgw0xfzt0VaaejKeBZXLj2IB_A0Ei_wLb6PTygq9Xu3y9v21ExHo67rhlldZ5AMRT08nka8uVZiJDjAgQs1nTxM0FMqZlbT4XndYeq7VgwSQoXKQO3syFiPhS5XW4s8uxZKxQoKYYHp6oF50FqfrPCcK3IlHm0jw-rCAhHeu0wC2SYV0GQpbw6ikWGnkf7Y0ALFpHT6QHPfEr-5JkDHmwhfKOT4oMPZC23m-uPAQ85LHOSL3UpWUo0bYsiOl8GSL8CNI6enfn6RNmGsBC2uMjNCgtnGVqNhnhOVmwxwSwxbEwhfXzzicGQ7y8LBzDI715NrPwTFbm5QKn2LyGXjBZO4z3quGo0q55UdCR6k4jIzBv9js31attPTuc6-xDnhbSL3vP1R9-_ff94JgHE",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=UBc5a3icHdBLTsJAGADgeBQ3LKHTFowkxGSgBSqMmU6fbMgw0xfzt0VaaejKeBZXLj2IB_A0Ei_wLb6PTygq9Xu3y9v21ExHo67rhlldZ5AMRT08nka8uVZiJDjAgQs1nTxM0FMqZlbT4XndYeq7VgwSQoXKQO3syFiPhS5XW4s8uxZKxQoKYYHp6oF50FqfrPCcK3IlHm0jw-rCAhHeu0wC2SYV0GQpbw6ikWGnkf7Y0ALFpHT6QHPfEr-5JkDHmwhfKOT4oMPZC23m-uPAQ85LHOSL3UpWUo0bYsiOl8GSL8CNI6enfn6RNmGsBC2uMjNCgtnGVqNhnhOVmwxwSwxbEwhfXzzicGQ7y8LBzDI715NrPwTFbm5QKn2LyGXjBZO4z3quGo0q55UdCR6k4jIzBv9js31attPTuc6-xDnhbSL3vP1R9-_ff94JgHE",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE5sbFpTRVZaTjJac1p6ZFpXVGxJTW1KakxVZENlVVF4V1c1bFgxVnhTR1JDV1VWR1kzWXpOV2xMVkZNME5URmZkbTV4WW1OeE5uQlFhV2RYTjFkeVVWcDZaREkxYldkVFUzaFlMVmd0UWt0SE9IVlRSbnBzUmpGTFVSSVhjelJCYUdFMlNIaEtVRzAzY1hSelVISTVNMGxyVVVrYUlrRklUakJGTjBkMmJEQjBXR1ZZVGpCVlgzUjRNVzAxUnpGTWIzZG9USE5LZEhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZnBtS3JucFo0ZzZJcWRJREU0TURCdElPV0N2dVdRa1JBSWZUWmV3RDQiLCJxdWVzdGlvbiI6IumYquelnuOBruiKnTE2MDBt44Gu5YK+5ZCR44GvPyIsImxrIjoiR2hicG1Lcm5wWjRnTVRZd01DRG9pcDBnNVlLLTVaQ1IiLCJicyI6ImMyV09Pd3JDUUJDR3NkM0tRb0pzSVN0aUh5MUViRko1QTQtaGg1aFZFQjhZcmRRaWtzSm5GQlVVUVJBOXpMQjUzTUxOYmhEUmJwaF9fbTgtMGlUMWFPWUZxMFhZZDBwVjAyd2h2MkQ3Z2Z5T2NCVDNpM0M2eUZfSWw5aDJFVTRJTzdsSHNKSDNFRG9JRzRRNXdzQXFGMmhlZzVna01ZVml1czgtQUdLUm9qNEs5cmRvZlJEdVZkTDBITF9qVHpHZXlDOVcyYUNaaEtaVHBqUFNJT2FQTGd6RmMtcDNiQVF2Mm83ODNrRDJRLV84WmNabzd0OU1kWmh1a0JwSkxxUkVESzRvOExkUGxob0pJdzRWU0tmcDFCcyIsImlkIjoiZmNfczRBaGE2SHhKUG03cXRzUHI5M0lrUUlfNSJ9",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaE5sbFpTRVZaTjJac1p6ZFpXVGxJTW1KakxVZENlVVF4V1c1bFgxVnhTR1JDV1VWR1kzWXpOV2xMVkZNME5URmZkbTV4WW1OeE5uQlFhV2RYTjFkeVVWcDZaREkxYldkVFUzaFlMVmd0UWt0SE9IVlRSbnBzUmpGTFVSSVhjelJCYUdFMlNIaEtVRzAzY1hSelVISTVNMGxyVVVrYUlrRklUakJGTjBkMmJEQjBXR1ZZVGpCVlgzUjRNVzAxUnpGTWIzZG9USE5LZEhjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoZnBtS3JucFo0ZzZJcWRJREU0TURCdElPV0N2dVdRa1JBSWZUWmV3RDQiLCJxdWVzdGlvbiI6IumYquelnuOBruiKnTE2MDBt44Gu5YK%2B5ZCR44GvPyIsImxrIjoiR2hicG1Lcm5wWjRnTVRZd01DRG9pcDBnNVlLLTVaQ1IiLCJicyI6ImMyV09Pd3JDUUJDR3NkM0tRb0pzSVN0aUh5MUViRko1QTQtaGg1aFZFQjhZcmRRaWtzSm5GQlVVUVJBOXpMQjUzTUxOYmhEUmJwaF9fbTgtMGlUMWFPWUZxMFhZZDBwVjAyd2h2MkQ3Z2Z5T2NCVDNpM0M2eUZfSWw5aDJFVTRJTzdsSHNKSDNFRG9JRzRRNXdzQXFGMmhlZzVna01ZVml1czgtQUdLUm9qNEs5cmRvZlJEdVZkTDBITF9qVHpHZXlDOVcyYUNaaEtaVHBqUFNJT2FQTGd6RmMtcDNiQVF2Mm83ODNrRDJRLV84WmNabzd0OU1kWmh1a0JwSkxxUkVESzRvOExkUGxob0pJdzRWU0tmcDFCcyIsImlkIjoiZmNfczRBaGE2SHhKUG03cXRzUHI5M0lrUUlfNSJ9"
+  }
+ ]
+}
