@@ -7,7 +7,7 @@ import { ALL_JOCKEYS } from '@/lib/jockeys';
 import { ALL_SIRES } from '@/lib/sires';
 import { ALL_TRAINERS } from '@/lib/trainers';
 import { RACES, getRaceData, getRaceDef, type RaceStat, type RaceRunner, type RaceEdition, type StatKey } from '@/lib/races';
-import { buildConditions, buildRaceFaq, buildRaceSummary, courseLabel, periodLabel, rec, winners } from '@/lib/raceText';
+import { buildConditions, buildRaceFaq, buildRaceSummary, buildTop3Summary, courseLabel, periodLabel, prevRaceTop3, rec, winners } from '@/lib/raceText';
 import { formatRaceTime } from '@/lib/courseOverview';
 import { getDataUpdatedAt, formatJaDate, toIsoDate, buildWebPageJsonLd } from '@/lib/dataDate';
 import s from '@/components/v6/course/course.module.css';
@@ -130,6 +130,9 @@ export default async function RacePage({ params }: Props) {
   const conds = buildConditions(d, MIN);
   const faq = buildRaceFaq(d, sum);
   const ws = winners(d);
+  // 1〜3着馬の表に添える要約（人気の内訳・2回以上3着以内に入った馬）と、前走レースごとの「前走3着以内だった馬」の成績
+  const top3 = buildTop3Summary(d);
+  const prevTop3 = prevRaceTop3(d);
   // 全頭の回収率（条件別の回収率を読むときの基準。人気馬が強いレースほど低い）
   const base = (() => {
     const n = S.popularity.reduce((a, x) => a + x.races, 0) || 1;
@@ -325,6 +328,12 @@ export default async function RacePage({ params }: Props) {
             table
             className={r.t3}
             label={`${NAME}の過去10年の1〜3着馬`}
+            before={top3 && (
+              <div className={r.t3s}>
+                <p><RichText text={top3.pop} /></p>
+                {top3.repeat && <p><RichText text={top3.repeat} /></p>}
+              </div>
+            )}
             cols={[{ label: '年', key: true }, { label: '1着' }, { label: '2着' }, { label: '3着' }, { label: '3連単', num: true }]}
             rows={d.editions.map((e) => [
               <><span className={r.y}>{e.year}</span>{!e.included && <span className={r.ex}>対象外</span>}</>,
@@ -373,11 +382,16 @@ export default async function RacePage({ params }: Props) {
                   <ListTable
             table
                     label={`${NAME}の前走レース別データ`}
-                    cols={[{ label: '前走レース', key: true }, { label: '成績', num: true }, { label: '勝率', num: true }, { label: '複勝率', num: true }, { label: '単勝回収率', num: true, ml: '単回' }, { label: '複勝回収率', num: true, ml: '複回' }]}
-                    rows={S.prev_race.map((x) => [
-                      x.label ?? '', rec(x), `${x.win_rate.toFixed(1)}%`, `${x.place_rate.toFixed(1)}%`, `${x.win_payback.toFixed(0)}%`, `${x.place_payback.toFixed(0)}%`,
-                    ])}
-                    note={baseNote}
+                    cols={[{ label: '前走レース', key: true }, { label: '成績', num: true }, { label: '勝率', num: true }, { label: '複勝率', num: true }, { label: '単勝回収率', num: true, ml: '単回' }, { label: '複勝回収率', num: true, ml: '複回' }, { label: '前走3着以内の馬', num: true, ml: '前走3着内' }, { label: 'その複勝率', num: true, ml: '複勝率' }]}
+                    rows={S.prev_race.map((x) => {
+                      // その前走レースで3着以内だった馬の成績（数えられない行と「その他」は「—」）
+                      const t3 = prevTop3[x.label ?? ''];
+                      return [
+                        x.label ?? '', rec(x), `${x.win_rate.toFixed(1)}%`, `${x.place_rate.toFixed(1)}%`, `${x.win_payback.toFixed(0)}%`, `${x.place_payback.toFixed(0)}%`,
+                        t3 ? rec(t3) : '—', t3 && t3.races > 0 ? `${t3.place_rate.toFixed(1)}%` : '—',
+                      ];
+                    })}
+                    note={`「前走3着以内の馬」は、その前走レースで3着以内だった馬に絞った${NAME}での成績です。${baseNote}`}
                   />
                 </section>
               </>

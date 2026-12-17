@@ -120,3 +120,9 @@
   .t3 .y{min-width:0}
   .t3.t3 td:first-child{min-width:4.2em}
 }
+
+/* 1〜3着馬の表の上の要約（人気の内訳・2回以上3着以内に入った馬）。傾向のポイントの本文と同じ大きさ */
+.t3s{padding:12px var(--c-pad);border-bottom:1px solid var(--c-rule)}
+.t3s p{font-size:14px;line-height:1.75}
+.t3s p + p{margin-top:4px}
+.t3s b{font-weight:700}

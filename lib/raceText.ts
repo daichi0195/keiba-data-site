@@ -2,7 +2,7 @@
  * レース別ページの文章（冒頭の要約・傾向ポイント・消去法・Q&A）をデータから組み立てる。
  * AI による概要が載せる「勝ち馬一覧＋人気・年齢・前走・枠・脚質・配当の傾向」に合わせる（docs/seo/race_serp_2026-11.md）。
  */
-import type { RaceData, RaceStat, StatKey } from './races';
+import type { RaceData, RaceRunner, RaceStat, StatKey } from './races';
 
 const SURF: Record<string, string> = { turf: '芝', dirt: 'ダート' };
 
@@ -83,6 +83,68 @@ function sumRows(rows: RaceStat[]): RaceStat {
   };
 }
 
+/** 出走馬の並びから成績（着度数と率）を作る。回収率などは持たない */
+function statOf(runners: RaceRunner[]): RaceStat {
+  const n = (k: number) => runners.filter((x) => x.fin === k).length;
+  return sumRows([{ races: runners.length, wins: n(1), places_2: n(2), places_3: n(3) } as RaceStat]);
+}
+
+/**
+ * 前走レース別の各行について「その前走で3着以内だった馬」の成績を、年度別の結果から数える。
+ * 前走レース名の表記が年によって違うなどで、行の出走数と数が合わないときは出さない（null）。
+ */
+export function prevRaceTop3(d: RaceData): Record<string, RaceStat | null> {
+  const all = d.editions.filter((e) => e.included).flatMap((e) => e.results);
+  const out: Record<string, RaceStat | null> = {};
+  for (const row of d.stats.prev_race) {
+    const label = row.label ?? '';
+    if (!label || label === 'その他') continue;
+    const same = all.filter((x) => x.prev?.name === label);
+    out[label] = same.length === row.races ? statOf(same.filter((x) => x.prev?.finish != null && x.prev.finish <= 3)) : null;
+  }
+  return out;
+}
+
+/** 1〜3着馬の表に添える要約を出す下限。集計が5回未満のレースは回数が少なく、内訳や「2回以上」を語れないので出さない（検索に出す下限 MIN_INDEX_COUNT と同じ） */
+const TOP3_SUMMARY_MIN = 5;
+
+/**
+ * 1〜3着馬の表に添える要約（集計対象の回だけ）。
+ * - 3着以内馬の人気の内訳（人気別データと同じ区切り：1番人気／2〜5番人気／6〜9番人気／10番人気以下）
+ * - 6番人気以下が3着以内に入った回数（人気薄が絡む頻度）
+ * - 2回以上3着以内に入った馬（リピーター）。年齢の区分が1つだけのレース（2歳・3歳限定）は起こりえないので触れない
+ */
+export function buildTop3Summary(d: RaceData) {
+  const eds = d.editions.filter((e) => e.included);
+  if (eds.length < TOP3_SUMMARY_MIN) return null;
+  const top3 = eds.flatMap((e) => e.results.filter((x) => x.fin >= 1 && x.fin <= 3).map((x) => ({ year: e.year, x })));
+  const withPop = top3.filter((t) => t.x.pop != null);
+  if (!withPop.length) return null;
+  const cnt = (lo: number, hi: number) => withPop.filter((t) => (t.x.pop as number) >= lo && (t.x.pop as number) <= hi).length;
+  const bands = [
+    { label: '1番人気', n: cnt(1, 1) },
+    { label: '2〜5番人気', n: cnt(2, 5) },
+    { label: '6〜9番人気', n: cnt(6, 9) },
+    { label: '10番人気以下', n: cnt(10, 99) },
+  ];
+  const upset = eds.filter((e) => e.results.some((x) => x.fin >= 1 && x.fin <= 3 && (x.pop ?? 0) >= 6)).length;
+  const pop = `3着以内${withPop.length}頭の人気は、${bands.map((b) => `${b.label}${b.n}頭`).join('、')}です。6番人気以下が3着以内に入ったのは**${eds.length}回のうち${upset}回**です。`;
+
+  const byHorse = new Map<string, { year: number; fin: number }[]>();
+  for (const t of top3) byHorse.set(t.x.horse, [...(byHorse.get(t.x.horse) ?? []), { year: t.year, fin: t.x.fin }]);
+  const repeaters = [...byHorse.entries()]
+    .filter(([, v]) => v.length >= 2)
+    .map(([horse, v]) => ({ horse, runs: v.sort((a, b) => a.year - b.year) }))
+    .sort((a, b) => b.runs.length - a.runs.length || b.runs[b.runs.length - 1].year - a.runs[a.runs.length - 1].year);
+  const ageLimited = d.stats.age.filter((r) => r.races > 0).length <= 1;
+  const repeat = repeaters.length
+    ? `2回以上3着以内に入った馬は**${repeaters.length}頭**です。${repeaters.map((r) => `${r.horse}（${r.runs.map((v) => `${v.year}年${v.fin}着`).join('・')}）`).join('、')}。`
+    : ageLimited
+      ? ''
+      : `${periodLabel(d)}で、2回以上3着以内に入った馬はいません。`;
+  return { pop, repeat, repeaters };
+}
+
 export function buildRaceSummary(d: RaceData) {
   const S = d.stats;
   const name = d.name;
@@ -161,12 +223,16 @@ export function buildRaceSummary(d: RaceData) {
     });
   }
   if (prevTop) {
+    // 最多勝の前走レースで3着以内だった馬（5頭以上いるときだけ。少ないと1頭で率が大きく動く）
+    const pt3 = prevRaceTop3(d)[prevTop.label ?? ''];
+    const prevTop3 = pt3 && pt3.races >= 5 ? pt3 : null;
     points.push({
       key: 'prev',
       title: `前走${prevTop.label}組が${prevTop.wins}勝`,
-      text: `前走${prevTop.label}組は**${rec(prevTop)}**。${prevG1 ? `前走G1組は${rec(prevG1)}（複勝率${pct(prevG1.place_rate)}）、` : ''}${prevWin ? `前走1着馬は${rec(prevWin)}（複勝率${pct(prevWin.place_rate)}）です。` : ''}`,
+      text: `前走${prevTop.label}組は**${rec(prevTop)}**。${prevTop3 ? `このうち${prevTop.label}で3着以内だった馬は${rec(prevTop3)}（複勝率${pct(prevTop3.place_rate)}）です。` : ''}${prevG1 ? `前走G1組は${rec(prevG1)}（複勝率${pct(prevG1.place_rate)}）、` : ''}${prevWin ? `前走1着馬は${rec(prevWin)}（複勝率${pct(prevWin.place_rate)}）です。` : ''}`,
       tbl: [
         { label: `前走${prevTop.label}`, r: prevTop },
+        ...(prevTop3 ? [{ label: `うち${prevTop.label}で3着以内`, r: prevTop3 }] : []),
         ...(prevG1 && prevTop.label !== 'G1' ? [{ label: '前走G1', r: prevG1 }] : []),
         ...(prevWin ? [{ label: '前走1着', r: prevWin }] : []),
       ],
@@ -257,7 +323,8 @@ export function buildRaceFaq(d: RaceData, summary: ReturnType<typeof buildRaceSu
   if (fav1) items.push({ q: `${name}の1番人気の成績は？`, a: `${periodLabel(d)}の1番人気は**${rec(fav1)}**で、勝率${pct(fav1.win_rate)}・複勝率${pct(fav1.place_rate)}です。` });
   const p = summary.points;
   const pt = (k: string) => p.find((x) => x.key === k);
-  if (pt('payout')) items.push({ q: `${name}は荒れる？`, a: `${pt('payout')!.text}` });
+  const top3 = buildTop3Summary(d);
+  if (pt('payout')) items.push({ q: `${name}は荒れる？`, a: `${pt('payout')!.text}${top3 ? top3.pop : ''}` });
   if (pt('frame')) items.push({ q: `${name}で有利な枠は？`, a: `**${pt('frame')!.title}**です。${pt('frame')!.text}` });
   if (pt('style')) items.push({ q: `${name}で有利な脚質は？`, a: `${pt('style')!.text}` });
   if (pt('age')) items.push({ q: `${name}は何歳が強い？`, a: `**${pt('age')!.title}**です。${pt('age')!.text}` });
@@ -269,6 +336,7 @@ export function buildRaceFaq(d: RaceData, summary: ReturnType<typeof buildRaceSu
       a: `${periodLabel(d)}で3着以内がない条件は、${conds.zero.slice(0, 6).map((r) => `${r.label}${rec(r)}`).join('、')}です。\n※出走10頭以上の条件が対象です。`,
     });
   }
+  if (top3?.repeaters.length) items.push({ q: `${name}で2回以上好走した馬（リピーター）は？`, a: top3.repeat });
   const j = S.jockey.slice(0, 3);
   if (j.length) items.push({ q: `${name}で好成績の騎手は？`, a: `勝利数の多い騎手は${j.map((r) => `${r.name}${rec(r)}`).join('、')}です。` });
   const s = S.sire.slice(0, 3);

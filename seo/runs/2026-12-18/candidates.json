@@ -1,0 +1,1626 @@
+{
+ "date": "2026-12-18",
+ "window": {
+  "from": "2026-12-02",
+  "to": "2026-12-15",
+  "days": 14
+ },
+ "focus": {
+  "type": "races",
+  "label": "レース",
+  "forced": false,
+  "samples": [
+   {
+    "path": "/races/arima-kinen",
+    "type": "races",
+    "clicks": 2,
+    "imp": 8,
+    "pos": 13.8,
+    "ctr": 25,
+    "prev": {
+     "clicks": 0,
+     "imp": 25,
+     "pos": 45.2,
+     "ctr": 0
+    },
+    "potential": 24,
+    "upcoming": {
+     "name": "有馬記念",
+     "grade": "G1",
+     "est_date": "2026-12-27",
+     "in_days": 9
+    },
+    "recently_touched": false,
+    "queries": [],
+    "title": "有馬記念 過去10年のデータと傾向｜人気・枠順・前走・血統【2016〜2025年】",
+    "description": "有馬記念（中山芝2500m）の過去10年（2016〜2025年）は、1番人気が5勝・複勝率60.0%。勝ち馬10頭はすべて5番人気以内で、3着以内30頭のうち22頭が5番人気以内です。7歳以上は3着以内がありません。"
+   },
+   {
+    "path": "/races/junior-cup",
+    "type": "races",
+    "clicks": 0,
+    "imp": 0,
+    "pos": null,
+    "ctr": null,
+    "prev": {
+     "clicks": 0,
+     "imp": 3,
+     "pos": 5.7,
+     "ctr": 0
+    },
+    "potential": 24,
+    "upcoming": {
+     "name": "ジュニアカップ",
+     "grade": "L",
+     "est_date": "2027-01-03",
+     "in_days": 16
+    },
+    "recently_touched": false,
+    "queries": [],
+    "title": "ジュニアカップ 過去10年のデータと傾向｜人気・枠順・前走・血統【2017〜2026年】",
+    "description": "ジュニアカップ（中山芝1600m）の過去10年（2017〜2026年）は、1番人気が5勝・複勝率80.0%。勝ち馬10頭はすべて3番人気以内で、3着以内30頭のうち26頭が5番人気以内です。"
+   },
+   {
+    "path": "/races/nakayama-kimpai",
+    "type": "races",
+    "clicks": 0,
+    "imp": 0,
+    "pos": null,
+    "ctr": null,
+    "prev": {
+     "clicks": 0,
+     "imp": 10,
+     "pos": 37.5,
+     "ctr": 0
+    },
+    "potential": 24,
+    "upcoming": {
+     "name": "中山金杯",
+     "grade": "G3",
+     "est_date": "2027-01-03",
+     "in_days": 16
+    },
+    "recently_touched": false,
+    "queries": [],
+    "title": "中山金杯 過去10年のデータと傾向｜人気・枠順・前走・血統【2017〜2026年】",
+    "description": "中山金杯（中山芝2000m）の過去10年（2017〜2026年）は、1番人気が4勝・複勝率60.0%。勝ち馬の最低人気は7番人気で、3着以内30頭のうち16頭が5番人気以内です。"
+   }
+  ]
+ },
+ "types": [
+  {
+   "type": "races",
+   "label": "レース",
+   "pages_shown": 114,
+   "clicks": 58,
+   "imp": 1979,
+   "pos": 21,
+   "ctr": 2.9,
+   "recent_runs": 1,
+   "open_backlog": 9,
+   "score": 60,
+   "candidates": [
+    {
+     "path": "/races/arima-kinen",
+     "type": "races",
+     "clicks": 2,
+     "imp": 8,
+     "pos": 13.8,
+     "ctr": 25,
+     "prev": {
+      "clicks": 0,
+      "imp": 25,
+      "pos": 45.2,
+      "ctr": 0
+     },
+     "potential": 24,
+     "upcoming": {
+      "name": "有馬記念",
+      "grade": "G1",
+      "est_date": "2026-12-27",
+      "in_days": 9
+     },
+     "recently_touched": false,
+     "title": "有馬記念 過去10年のデータと傾向｜人気・枠順・前走・血統【2016〜2025年】",
+     "description": "有馬記念（中山芝2500m）の過去10年（2016〜2025年）は、1番人気が5勝・複勝率60.0%。勝ち馬10頭はすべて5番人気以内で、3着以内30頭のうち22頭が5番人気以内です。7歳以上は3着以内がありません。",
+     "queries": []
+    },
+    {
+     "path": "/races/junior-cup",
+     "type": "races",
+     "clicks": 0,
+     "imp": 0,
+     "pos": null,
+     "ctr": null,
+     "prev": {
+      "clicks": 0,
+      "imp": 3,
+      "pos": 5.7,
+      "ctr": 0
+     },
+     "potential": 24,
+     "upcoming": {
+      "name": "ジュニアカップ",
+      "grade": "L",
+      "est_date": "2027-01-03",
+      "in_days": 16
+     },
+     "recently_touched": false,
+     "title": "ジュニアカップ 過去10年のデータと傾向｜人気・枠順・前走・血統【2017〜2026年】",
+     "description": "ジュニアカップ（中山芝1600m）の過去10年（2017〜2026年）は、1番人気が5勝・複勝率80.0%。勝ち馬10頭はすべて3番人気以内で、3着以内30頭のうち26頭が5番人気以内です。",
+     "queries": []
+    },
+    {
+     "path": "/races/nakayama-kimpai",
+     "type": "races",
+     "clicks": 0,
+     "imp": 0,
+     "pos": null,
+     "ctr": null,
+     "prev": {
+      "clicks": 0,
+      "imp": 10,
+      "pos": 37.5,
+      "ctr": 0
+     },
+     "potential": 24,
+     "upcoming": {
+      "name": "中山金杯",
+      "grade": "G3",
+      "est_date": "2027-01-03",
+      "in_days": 16
+     },
+     "recently_touched": false,
+     "title": "中山金杯 過去10年のデータと傾向｜人気・枠順・前走・血統【2017〜2026年】",
+     "description": "中山金杯（中山芝2000m）の過去10年（2017〜2026年）は、1番人気が4勝・複勝率60.0%。勝ち馬の最低人気は7番人気で、3着以内30頭のうち16頭が5番人気以内です。",
+     "queries": []
+    },
+    {
+     "path": "/races/new-year-stakes",
+     "type": "races",
+     "clicks": 0,
+     "imp": 12,
+     "pos": 7.3,
+     "ctr": 0,
+     "prev": {
+      "clicks": 0,
+      "imp": 5,
+      "pos": 7.6,
+      "ctr": 0
+     },
+     "potential": 24,
+     "upcoming": {
+      "name": "ニューイヤーステークス",
+      "grade": "L",
+      "est_date": "2027-01-11",
+      "in_days": 24
+     },
+     "recently_touched": false,
+     "queries": []
+    },
+    {
+     "path": "/races/fairy-stakes",
+     "type": "races",
+     "clicks": 0,
+     "imp": 0,
+     "pos": null,
+     "ctr": null,
+     "prev": {
+      "clicks": 0,
+      "imp": 6,
+      "pos": 28.3,
+      "ctr": 0
+     },
+     "potential": 24,
+     "upcoming": {
+      "name": "フェアリーステークス",
+      "grade": "G3",
+      "est_date": "2027-01-10",
+      "in_days": 23
+     },
+     "recently_touched": false,
+     "queries": []
+    },
+    {
+     "path": "/races/kyoto-kimpai",
+     "type": "races",
+     "clicks": 0,
+     "imp": 0,
+     "pos": null,
+     "ctr": null,
+     "prev": {
+      "clicks": 0,
+      "imp": 0,
+      "pos": null,
+      "ctr": null
+     },
+     "potential": 24,
+     "upcoming": {
+      "name": "京都金杯",
+      "grade": "G3",
+      "est_date": "2027-01-03",
+      "in_days": 16
+     },
+     "recently_touched": false,
+     "queries": []
+    },
+    {
+     "path": "/races/shinzan-kinen",
+     "type": "races",
+     "clicks": 0,
+     "imp": 0,
+     "pos": null,
+     "ctr": null,
+     "prev": {
+      "clicks": 0,
+      "imp": 0,
+      "pos": null,
+      "ctr": null
+     },
+     "potential": 24,
+     "upcoming": {
+      "name": "シンザン記念",
+      "grade": "G3",
+      "est_date": "2027-01-11",
+      "in_days": 24
+     },
+     "recently_touched": false,
+     "queries": []
+    },
+    {
+     "path": "/races/subaru-stakes",
+     "type": "races",
+     "clicks": 0,
+     "imp": 0,
+     "pos": null,
+     "ctr": null,
+     "prev": {
+      "clicks": 0,
+      "imp": 0,
+      "pos": null,
+      "ctr": null
+     },
+     "potential": 24,
+     "upcoming": {
+      "name": "すばるステークス",
+      "grade": "L",
+      "est_date": "2027-01-09",
+      "in_days": 22
+     },
+     "recently_touched": false,
+     "queries": []
+    }
+   ]
+  },
+  {
+   "type": "courses",
+   "label": "コース",
+   "pages_shown": 113,
+   "clicks": 200,
+   "imp": 7611,
+   "pos": 8.8,
+   "ctr": 2.6,
+   "recent_runs": 1,
+   "open_backlog": 20,
+   "score": 50.1,
+   "candidates": [
+    {
+     "path": "/courses/nakayama/dirt/1200-0",
+     "type": "courses",
+     "clicks": 5,
+     "imp": 322,
+     "pos": 7.1,
+     "ctr": 1.6,
+     "prev": {
+      "clicks": 0,
+      "imp": 0,
+      "pos": null,
+      "ctr": null
+     },
+     "potential": 22.5,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "中山ダート1200m",
+       "clicks": 0,
+       "imp": 9,
+       "pos": 31.2,
+       "ctr": 0
+      },
+      {
+       "query": "中山ダート1200m 重馬場",
+       "clicks": 0,
+       "imp": 4,
+       "pos": 9.8,
+       "ctr": 0
+      },
+      {
+       "query": "中山1200mダート",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 27.7,
+       "ctr": 0
+      },
+      {
+       "query": "有利枠",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 1,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/courses/chukyo/dirt/1400",
+     "type": "courses",
+     "clicks": 6,
+     "imp": 319,
+     "pos": 6.2,
+     "ctr": 1.9,
+     "prev": {
+      "clicks": 0,
+      "imp": 20,
+      "pos": 16.3,
+      "ctr": 0
+     },
+     "potential": 22.3,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "血統",
+       "clicks": 0,
+       "imp": 8,
+       "pos": 3,
+       "ctr": 0
+      },
+      {
+       "query": "中京ダート1400m",
+       "clicks": 1,
+       "imp": 4,
+       "pos": 28,
+       "ctr": 25
+      },
+      {
+       "query": "得意な騎手は？",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 15.7,
+       "ctr": 0
+      },
+      {
+       "query": "中京1400mダート",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 36.3,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/courses/hanshin/turf/1600-2",
+     "type": "courses",
+     "clicks": 15,
+     "imp": 247,
+     "pos": 12.3,
+     "ctr": 6.1,
+     "prev": {
+      "clicks": 0,
+      "imp": 0,
+      "pos": null,
+      "ctr": null
+     },
+     "potential": 22.2,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "阪神芝1600m",
+       "clicks": 3,
+       "imp": 9,
+       "pos": 35.9,
+       "ctr": 33.3
+      },
+      {
+       "query": "阪神1600",
+       "clicks": 3,
+       "imp": 6,
+       "pos": 46.3,
+       "ctr": 50
+      },
+      {
+       "query": "阪神 芝 1600m 血統",
+       "clicks": 0,
+       "imp": 4,
+       "pos": 44.8,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/courses/nakayama/dirt/1200",
+     "type": "courses",
+     "clicks": 13,
+     "imp": 184,
+     "pos": 11.3,
+     "ctr": 7.1,
+     "prev": {
+      "clicks": 0,
+      "imp": 0,
+      "pos": null,
+      "ctr": null
+     },
+     "potential": 16.6,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "中山ダート1200m",
+       "clicks": 4,
+       "imp": 14,
+       "pos": 34.8,
+       "ctr": 28.6
+      },
+      {
+       "query": "中山1200mダート",
+       "clicks": 1,
+       "imp": 5,
+       "pos": 32.6,
+       "ctr": 20
+      },
+      {
+       "query": "中山ダート1200",
+       "clicks": 1,
+       "imp": 3,
+       "pos": 29,
+       "ctr": 33.3
+      }
+     ]
+    },
+    {
+     "path": "/courses/hanshin/dirt/1800-3",
+     "type": "courses",
+     "clicks": 3,
+     "imp": 236,
+     "pos": 7,
+     "ctr": 1.3,
+     "prev": {
+      "clicks": 0,
+      "imp": 0,
+      "pos": null,
+      "ctr": null
+     },
+     "potential": 16.5,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "阪神ダート1800m タイム",
+       "clicks": 0,
+       "imp": 15,
+       "pos": 9.3,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/courses/nakayama/turf/1800",
+     "type": "courses",
+     "clicks": 4,
+     "imp": 218,
+     "pos": 8.4,
+     "ctr": 1.8,
+     "prev": {
+      "clicks": 0,
+      "imp": 36,
+      "pos": 11.1,
+      "ctr": 0
+     },
+     "potential": 15.3,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "中山芝1800",
+       "clicks": 1,
+       "imp": 8,
+       "pos": 12.6,
+       "ctr": 12.5
+      },
+      {
+       "query": "中山1800",
+       "clicks": 0,
+       "imp": 7,
+       "pos": 22.4,
+       "ctr": 0
+      },
+      {
+       "query": "中山 1800",
+       "clicks": 0,
+       "imp": 4,
+       "pos": 56.5,
+       "ctr": 0
+      },
+      {
+       "query": "中山芝 1800m",
+       "clicks": 0,
+       "imp": 4,
+       "pos": 28.3,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/courses/nakayama/turf/2500",
+     "type": "courses",
+     "clicks": 4,
+     "imp": 127,
+     "pos": 10.6,
+     "ctr": 3.1,
+     "prev": {
+      "clicks": 0,
+      "imp": 48,
+      "pos": 11.3,
+      "ctr": 0
+     },
+     "potential": 11.4,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "中山2500",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 38,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/courses/chukyo/turf/1400",
+     "type": "courses",
+     "clicks": 1,
+     "imp": 157,
+     "pos": 7.1,
+     "ctr": 0.6,
+     "prev": {
+      "clicks": 1,
+      "imp": 22,
+      "pos": 12.7,
+      "ctr": 4.5
+     },
+     "potential": 11,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "中京芝1400m タイム",
+       "clicks": 0,
+       "imp": 13,
+       "pos": 8.2,
+       "ctr": 0
+      },
+      {
+       "query": "中京1400m芝 タイム",
+       "clicks": 0,
+       "imp": 6,
+       "pos": 6,
+       "ctr": 0
+      },
+      {
+       "query": "中京 1400m 芝 タイム",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 8,
+       "ctr": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "sires",
+   "label": "種牡馬",
+   "pages_shown": 92,
+   "clicks": 269,
+   "imp": 8397,
+   "pos": 5.6,
+   "ctr": 3.2,
+   "recent_runs": 1,
+   "open_backlog": 13,
+   "score": 48.1,
+   "candidates": [
+    {
+     "path": "/sires/53562",
+     "type": "sires",
+     "clicks": 25,
+     "imp": 424,
+     "pos": 6,
+     "ctr": 5.9,
+     "prev": {
+      "clicks": 0,
+      "imp": 92,
+      "pos": 5.4,
+      "ctr": 0
+     },
+     "potential": 29.7,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "ロジャーバローズ産駒 特徴",
+       "clicks": 4,
+       "imp": 69,
+       "pos": 8.1,
+       "ctr": 5.8
+      },
+      {
+       "query": "ロジャーバローズ 産駒 特徴",
+       "clicks": 2,
+       "imp": 60,
+       "pos": 8.1,
+       "ctr": 3.3
+      },
+      {
+       "query": "ロジャーバローズ産駒 ダート",
+       "clicks": 0,
+       "imp": 11,
+       "pos": 8.1,
+       "ctr": 0
+      },
+      {
+       "query": "ロジャーバローズ産駒",
+       "clicks": 0,
+       "imp": 8,
+       "pos": 24.4,
+       "ctr": 0
+      },
+      {
+       "query": "ロジャーバローズ",
+       "clicks": 0,
+       "imp": 5,
+       "pos": 6.2,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/sires/66837",
+     "type": "sires",
+     "clicks": 14,
+     "imp": 277,
+     "pos": 5.2,
+     "ctr": 5.1,
+     "prev": {
+      "clicks": 7,
+      "imp": 188,
+      "pos": 5.4,
+      "ctr": 3.7
+     },
+     "potential": 19.4,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "モズアスコット 産駒 重馬場",
+       "clicks": 7,
+       "imp": 30,
+       "pos": 3,
+       "ctr": 23.3
+      },
+      {
+       "query": "モズアスコット 産駒 特徴",
+       "clicks": 0,
+       "imp": 10,
+       "pos": 7.7,
+       "ctr": 0
+      },
+      {
+       "query": "モズアスコット産駒 重馬場",
+       "clicks": 1,
+       "imp": 7,
+       "pos": 3.9,
+       "ctr": 14.3
+      },
+      {
+       "query": "モズアスコット",
+       "clicks": 0,
+       "imp": 7,
+       "pos": 14.9,
+       "ctr": 0
+      },
+      {
+       "query": "モズ アスコット 産駒 特徴",
+       "clicks": 0,
+       "imp": 5,
+       "pos": 9.8,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/sires/99571",
+     "type": "sires",
+     "clicks": 9,
+     "imp": 231,
+     "pos": 7.7,
+     "ctr": 3.9,
+     "prev": {
+      "clicks": 17,
+      "imp": 301,
+      "pos": 7.1,
+      "ctr": 5.6
+     },
+     "potential": 16.2,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "エフフォーリア産駒 重馬場",
+       "clicks": 2,
+       "imp": 15,
+       "pos": 3.1,
+       "ctr": 13.3
+      },
+      {
+       "query": "エフフォーリア 産駒 重馬場",
+       "clicks": 0,
+       "imp": 9,
+       "pos": 4,
+       "ctr": 0
+      },
+      {
+       "query": "エフフォーリア産駒",
+       "clicks": 0,
+       "imp": 7,
+       "pos": 29.7,
+       "ctr": 0
+      },
+      {
+       "query": "エフフォーリア産駒 道悪",
+       "clicks": 0,
+       "imp": 6,
+       "pos": 3.8,
+       "ctr": 0
+      },
+      {
+       "query": "エフフォーリア",
+       "clicks": 0,
+       "imp": 5,
+       "pos": 47.8,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/sires/53147",
+     "type": "sires",
+     "clicks": 9,
+     "imp": 228,
+     "pos": 5.8,
+     "ctr": 3.9,
+     "prev": {
+      "clicks": 2,
+      "imp": 192,
+      "pos": 6.9,
+      "ctr": 1
+     },
+     "potential": 16,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "リアルスティール産駒 重馬場",
+       "clicks": 0,
+       "imp": 15,
+       "pos": 3.7,
+       "ctr": 0
+      },
+      {
+       "query": "リアルスティール産駒",
+       "clicks": 2,
+       "imp": 8,
+       "pos": 3.6,
+       "ctr": 25
+      },
+      {
+       "query": "リアルスティール産駒 特徴",
+       "clicks": 0,
+       "imp": 7,
+       "pos": 8.1,
+       "ctr": 0
+      },
+      {
+       "query": "リアルスティール",
+       "clicks": 0,
+       "imp": 6,
+       "pos": 14.8,
+       "ctr": 0
+      },
+      {
+       "query": "リアルスティール 産駒 特徴",
+       "clicks": 0,
+       "imp": 6,
+       "pos": 9.7,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/sires/72149",
+     "type": "sires",
+     "clicks": 4,
+     "imp": 213,
+     "pos": 5.8,
+     "ctr": 1.9,
+     "prev": {
+      "clicks": 2,
+      "imp": 374,
+      "pos": 6,
+      "ctr": 0.5
+     },
+     "potential": 14.9,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "レイデオロ産駒 重馬場",
+       "clicks": 2,
+       "imp": 18,
+       "pos": 3.6,
+       "ctr": 11.1
+      },
+      {
+       "query": "レイデオロ 重馬場",
+       "clicks": 0,
+       "imp": 9,
+       "pos": 4.7,
+       "ctr": 0
+      },
+      {
+       "query": "レイデオロ産駒 道悪",
+       "clicks": 0,
+       "imp": 8,
+       "pos": 3.3,
+       "ctr": 0
+      },
+      {
+       "query": "レイデオロ",
+       "clicks": 0,
+       "imp": 6,
+       "pos": 34.7,
+       "ctr": 0
+      },
+      {
+       "query": "レイデオロ産駒",
+       "clicks": 0,
+       "imp": 6,
+       "pos": 8.2,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/sires/95190",
+     "type": "sires",
+     "clicks": 8,
+     "imp": 209,
+     "pos": 5.4,
+     "ctr": 3.8,
+     "prev": {
+      "clicks": 2,
+      "imp": 119,
+      "pos": 4.6,
+      "ctr": 1.7
+     },
+     "potential": 14.6,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "ホットロッドチャーリー産駒 特徴",
+       "clicks": 2,
+       "imp": 89,
+       "pos": 6.5,
+       "ctr": 2.2
+      },
+      {
+       "query": "ホットロッドチャーリー 産駒 特徴",
+       "clicks": 0,
+       "imp": 7,
+       "pos": 7.1,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/sires/36052",
+     "type": "sires",
+     "clicks": 14,
+     "imp": 344,
+     "pos": 4.9,
+     "ctr": 4.1,
+     "prev": {
+      "clicks": 0,
+      "imp": 75,
+      "pos": 5.1,
+      "ctr": 0
+     },
+     "potential": 13.8,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "タワーオブロンドン 重馬場",
+       "clicks": 2,
+       "imp": 13,
+       "pos": 3.2,
+       "ctr": 15.4
+      },
+      {
+       "query": "タワーオブロンドン 産駒",
+       "clicks": 2,
+       "imp": 8,
+       "pos": 10.3,
+       "ctr": 25
+      },
+      {
+       "query": "タワーオブロンドン 産駒 特徴",
+       "clicks": 0,
+       "imp": 8,
+       "pos": 12.4,
+       "ctr": 0
+      },
+      {
+       "query": "タワーオブロンドン 産駒 重馬場",
+       "clicks": 0,
+       "imp": 6,
+       "pos": 5.3,
+       "ctr": 0
+      },
+      {
+       "query": "タワーオブロンドン産駒 重 馬場",
+       "clicks": 0,
+       "imp": 6,
+       "pos": 6.5,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/sires/5462",
+     "type": "sires",
+     "clicks": 0,
+     "imp": 196,
+     "pos": 5.5,
+     "ctr": 0,
+     "prev": {
+      "clicks": 3,
+      "imp": 111,
+      "pos": 7.2,
+      "ctr": 2.7
+     },
+     "potential": 13.7,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "マジェスティック ウォリアー 産駒 特徴",
+       "clicks": 0,
+       "imp": 9,
+       "pos": 12.1,
+       "ctr": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "jockeys",
+   "label": "騎手",
+   "pages_shown": 62,
+   "clicks": 123,
+   "imp": 4504,
+   "pos": 6.5,
+   "ctr": 2.7,
+   "recent_runs": 1,
+   "open_backlog": 13,
+   "score": 44.4,
+   "candidates": [
+    {
+     "path": "/jockeys/1126",
+     "type": "jockeys",
+     "clicks": 12,
+     "imp": 365,
+     "pos": 5.4,
+     "ctr": 3.3,
+     "prev": {
+      "clicks": 4,
+      "imp": 277,
+      "pos": 5.4,
+      "ctr": 1.4
+     },
+     "potential": 25.6,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "松山弘平 得意 コース",
+       "clicks": 1,
+       "imp": 9,
+       "pos": 4.7,
+       "ctr": 11.1
+      },
+      {
+       "query": "松山弘平 特徴",
+       "clicks": 0,
+       "imp": 6,
+       "pos": 7.2,
+       "ctr": 0
+      },
+      {
+       "query": "松山弘平 ダート",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 3.7,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/jockeys/1170",
+     "type": "jockeys",
+     "clicks": 3,
+     "imp": 246,
+     "pos": 8.4,
+     "ctr": 1.2,
+     "prev": {
+      "clicks": 3,
+      "imp": 213,
+      "pos": 6.6,
+      "ctr": 1.4
+     },
+     "potential": 17.2,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "横山武史",
+       "clicks": 0,
+       "imp": 12,
+       "pos": 48.3,
+       "ctr": 0
+      },
+      {
+       "query": "横山武史 お手馬",
+       "clicks": 0,
+       "imp": 6,
+       "pos": 8.2,
+       "ctr": 0
+      },
+      {
+       "query": "横山武史 特徴",
+       "clicks": 0,
+       "imp": 4,
+       "pos": 4,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/jockeys/1163",
+     "type": "jockeys",
+     "clicks": 7,
+     "imp": 230,
+     "pos": 6.5,
+     "ctr": 3,
+     "prev": {
+      "clicks": 6,
+      "imp": 244,
+      "pos": 5.7,
+      "ctr": 2.5
+     },
+     "potential": 16.1,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "坂井瑠星 得意 コース",
+       "clicks": 0,
+       "imp": 7,
+       "pos": 8,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/jockeys/1220",
+     "type": "jockeys",
+     "clicks": 9,
+     "imp": 224,
+     "pos": 5.2,
+     "ctr": 4,
+     "prev": {
+      "clicks": 4,
+      "imp": 132,
+      "pos": 5.9,
+      "ctr": 3
+     },
+     "potential": 15.7,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "田山旺佑 上手い",
+       "clicks": 0,
+       "imp": 10,
+       "pos": 14.9,
+       "ctr": 0
+      },
+      {
+       "query": "田山旺佑 父",
+       "clicks": 0,
+       "imp": 9,
+       "pos": 9.4,
+       "ctr": 0
+      },
+      {
+       "query": "田山旺佑 特徴",
+       "clicks": 0,
+       "imp": 4,
+       "pos": 3.3,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/jockeys/1075",
+     "type": "jockeys",
+     "clicks": 5,
+     "imp": 203,
+     "pos": 6.1,
+     "ctr": 2.5,
+     "prev": {
+      "clicks": 6,
+      "imp": 145,
+      "pos": 6,
+      "ctr": 4.1
+     },
+     "potential": 14.2,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "田辺裕信 年齢",
+       "clicks": 0,
+       "imp": 5,
+       "pos": 10.4,
+       "ctr": 0
+      },
+      {
+       "query": "田辺裕信",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 54.7,
+       "ctr": 0
+      },
+      {
+       "query": "田辺裕信 上手い",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 12.3,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/jockeys/1122",
+     "type": "jockeys",
+     "clicks": 2,
+     "imp": 176,
+     "pos": 5.6,
+     "ctr": 1.1,
+     "prev": {
+      "clicks": 4,
+      "imp": 138,
+      "pos": 4.8,
+      "ctr": 2.9
+     },
+     "potential": 12.3,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "三浦 皇 成 得意 コース",
+       "clicks": 0,
+       "imp": 6,
+       "pos": 2,
+       "ctr": 0
+      },
+      {
+       "query": "三浦 皇成",
+       "clicks": 0,
+       "imp": 4,
+       "pos": 55.8,
+       "ctr": 0
+      },
+      {
+       "query": "三浦騎手",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 2,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/jockeys/1161",
+     "type": "jockeys",
+     "clicks": 3,
+     "imp": 119,
+     "pos": 6.1,
+     "ctr": 2.5,
+     "prev": {
+      "clicks": 3,
+      "imp": 129,
+      "pos": 5.8,
+      "ctr": 2.3
+     },
+     "potential": 8.3,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "菊沢一樹",
+       "clicks": 0,
+       "imp": 5,
+       "pos": 24.6,
+       "ctr": 0
+      },
+      {
+       "query": "菊沢",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 2,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/jockeys/689",
+     "type": "jockeys",
+     "clicks": 4,
+     "imp": 111,
+     "pos": 5.5,
+     "ctr": 3.6,
+     "prev": {
+      "clicks": 4,
+      "imp": 136,
+      "pos": 4.9,
+      "ctr": 2.9
+     },
+     "potential": 7.8,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "江田照男 単勝回収率",
+       "clicks": 0,
+       "imp": 8,
+       "pos": 4.3,
+       "ctr": 0
+      },
+      {
+       "query": "江田照男 回収率",
+       "clicks": 0,
+       "imp": 7,
+       "pos": 7.6,
+       "ctr": 0
+      },
+      {
+       "query": "江田照男 年齢",
+       "clicks": 0,
+       "imp": 4,
+       "pos": 9.5,
+       "ctr": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "trainers",
+   "label": "調教師",
+   "pages_shown": 81,
+   "clicks": 47,
+   "imp": 1560,
+   "pos": 8.7,
+   "ctr": 3,
+   "recent_runs": 0,
+   "open_backlog": 1,
+   "score": 27.7,
+   "candidates": [
+    {
+     "path": "/trainers/1203",
+     "type": "trainers",
+     "clicks": 6,
+     "imp": 136,
+     "pos": 6.9,
+     "ctr": 4.4,
+     "prev": {
+      "clicks": 4,
+      "imp": 110,
+      "pos": 8.6,
+      "ctr": 3.6
+     },
+     "potential": 9.5,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "福永厩舎 騎手 別",
+       "clicks": 0,
+       "imp": 9,
+       "pos": 4.4,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/trainers/1151",
+     "type": "trainers",
+     "clicks": 0,
+     "imp": 56,
+     "pos": 11,
+     "ctr": 0,
+     "prev": {
+      "clicks": 3,
+      "imp": 70,
+      "pos": 8.7,
+      "ctr": 4.3
+     },
+     "potential": 5,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "斉藤崇史厩舎 特徴",
+       "clicks": 0,
+       "imp": 7,
+       "pos": 5.9,
+       "ctr": 0
+      },
+      {
+       "query": "斉藤崇史 評判",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 8.7,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/trainers/1162",
+     "type": "trainers",
+     "clicks": 1,
+     "imp": 68,
+     "pos": 7.5,
+     "ctr": 1.5,
+     "prev": {
+      "clicks": 2,
+      "imp": 48,
+      "pos": 7.3,
+      "ctr": 4.2
+     },
+     "potential": 4.8,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "田中博康",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 23.3,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/trainers/1063",
+     "type": "trainers",
+     "clicks": 2,
+     "imp": 64,
+     "pos": 7.4,
+     "ctr": 3.1,
+     "prev": {
+      "clicks": 0,
+      "imp": 11,
+      "pos": 8.2,
+      "ctr": 0
+     },
+     "potential": 4.5,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "的場厩舎 弱い",
+       "clicks": 1,
+       "imp": 13,
+       "pos": 10.6,
+       "ctr": 7.7
+      }
+     ]
+    },
+    {
+     "path": "/trainers/1157",
+     "type": "trainers",
+     "clicks": 2,
+     "imp": 55,
+     "pos": 7.7,
+     "ctr": 3.6,
+     "prev": {
+      "clicks": 2,
+      "imp": 62,
+      "pos": 6.7,
+      "ctr": 3.2
+     },
+     "potential": 3.9,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "杉山厩舎 特徴",
+       "clicks": 0,
+       "imp": 7,
+       "pos": 2.3,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/trainers/1070",
+     "type": "trainers",
+     "clicks": 1,
+     "imp": 41,
+     "pos": 13.2,
+     "ctr": 2.4,
+     "prev": {
+      "clicks": 1,
+      "imp": 47,
+      "pos": 7.5,
+      "ctr": 2.1
+     },
+     "potential": 3.7,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "堀厩舎 特徴",
+       "clicks": 0,
+       "imp": 8,
+       "pos": 5.6,
+       "ctr": 0
+      },
+      {
+       "query": "堀 厩舎",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 47,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/trainers/1191",
+     "type": "trainers",
+     "clicks": 2,
+     "imp": 34,
+     "pos": 10.4,
+     "ctr": 5.9,
+     "prev": {
+      "clicks": 1,
+      "imp": 72,
+      "pos": 5.4,
+      "ctr": 1.4
+     },
+     "potential": 3.1,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "蛯名 厩舎 勝てない",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 1,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/trainers/1075",
+     "type": "trainers",
+     "clicks": 2,
+     "imp": 41,
+     "pos": 6.6,
+     "ctr": 4.9,
+     "prev": {
+      "clicks": 2,
+      "imp": 21,
+      "pos": 4.4,
+      "ctr": 9.5
+     },
+     "potential": 2.9,
+     "recently_touched": false,
+     "queries": []
+    }
+   ]
+  },
+  {
+   "type": "articles",
+   "label": "コラム",
+   "pages_shown": 4,
+   "clicks": 8,
+   "imp": 262,
+   "pos": 6.5,
+   "ctr": 3.1,
+   "recent_runs": 0,
+   "open_backlog": 0,
+   "score": 18.7,
+   "candidates": [
+    {
+     "path": "/articles/2",
+     "type": "articles",
+     "clicks": 7,
+     "imp": 203,
+     "pos": 5.6,
+     "ctr": 3.4,
+     "prev": {
+      "clicks": 14,
+      "imp": 393,
+      "pos": 6,
+      "ctr": 3.6
+     },
+     "potential": 14.2,
+     "recently_touched": false,
+     "queries": [
+      {
+       "query": "初仔",
+       "clicks": 0,
+       "imp": 32,
+       "pos": 7.2,
+       "ctr": 0
+      },
+      {
+       "query": "初仔 活躍馬",
+       "clicks": 0,
+       "imp": 3,
+       "pos": 7.7,
+       "ctr": 0
+      }
+     ]
+    },
+    {
+     "path": "/articles/1",
+     "type": "articles",
+     "clicks": 0,
+     "imp": 38,
+     "pos": 9.1,
+     "ctr": 0,
+     "prev": {
+      "clicks": 2,
+      "imp": 69,
+      "pos": 4.9,
+      "ctr": 2.9
+     },
+     "potential": 2.7,
+     "recently_touched": false,
+     "queries": []
+    },
+    {
+     "path": "/articles/3",
+     "type": "articles",
+     "clicks": 0,
+     "imp": 13,
+     "pos": 11.6,
+     "ctr": 0,
+     "prev": {
+      "clicks": 0,
+      "imp": 11,
+      "pos": 11.6,
+      "ctr": 0
+     },
+     "potential": 1.2,
+     "recently_touched": false,
+     "queries": []
+    },
+    {
+     "path": "/articles/6",
+     "type": "articles",
+     "clicks": 1,
+     "imp": 8,
+     "pos": 9.1,
+     "ctr": 12.5,
+     "prev": {
+      "clicks": 0,
+      "imp": 7,
+      "pos": 7.9,
+      "ctr": 0
+     },
+     "potential": 0.6,
+     "recently_touched": false,
+     "queries": []
+    }
+   ]
+  }
+ ]
+}

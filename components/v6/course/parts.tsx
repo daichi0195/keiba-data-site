@@ -292,12 +292,14 @@ export function Faq({ items }: { items: FaqItem[] }) {
 }
 
 /* ---------- 一覧の表（標準タイム・馬場状態別・重賞の勝ち馬・狙い目） ---------- */
-export function ListTable({ cols, rows, label, note, className = '', table = false }: {
+export function ListTable({ cols, rows, label, note, before, className = '', table = false }: {
   /** ml＝スマホで数値の前に付ける短いラベル（2列目より後ろの列）。table のときはスマホの見出しに使う */
   cols: { label: string; num?: boolean; key?: boolean; ml?: string }[];
   rows: React.ReactNode[][];
   label: string;
   note?: React.ReactNode;
+  /** 表の上に置く要約の文章（板の中、表の前） */
+  before?: React.ReactNode;
   className?: string;
   /** スマホでも行を崩さず表のまま見せる（横に送れる。1列目は固定、右に続きがあるあいだは右端に影）。列が同じ行が続く表向け */
   table?: boolean;
@@ -333,6 +335,7 @@ export function ListTable({ cols, rows, label, note, className = '', table = fal
   );
   return (
     <div className={`${s.cp} ${s.lt}${table ? ` ${s.ltt}` : ''} ${className}`}>
+      {before}
       {table ? (
         <TableScroll label={label}>{body}</TableScroll>
       ) : (
