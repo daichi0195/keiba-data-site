@@ -112,7 +112,7 @@ const TOP3_SUMMARY_MIN = 5;
  * 1〜3着馬の表に添える要約（集計対象の回だけ）。
  * - 3着以内馬の人気の内訳（人気別データと同じ区切り：1番人気／2〜5番人気／6〜9番人気／10番人気以下）
  * - 6番人気以下が3着以内に入った回数（人気薄が絡む頻度）
- * - 2回以上3着以内に入った馬（リピーター）。年齢の区分が1つだけのレース（2歳・3歳限定）は起こりえないので触れない
+ * - 2回以上3着以内に入った馬（リピーター。これだけは対象外の年も含めて数える）。年齢の区分が1つだけのレース（2歳・3歳限定）は起こりえないので触れない
  */
 export function buildTop3Summary(d: RaceData) {
   const eds = d.editions.filter((e) => e.included);
@@ -128,20 +128,31 @@ export function buildTop3Summary(d: RaceData) {
     { label: '10番人気以下', n: cnt(10, 99) },
   ];
   const upset = eds.filter((e) => e.results.some((x) => x.fin >= 1 && x.fin <= 3 && (x.pop ?? 0) >= 6)).length;
-  const pop = `3着以内${withPop.length}頭の人気は、${bands.map((b) => `${b.label}${b.n}頭`).join('、')}です。6番人気以下が3着以内に入ったのは**${upset === eds.length ? `${eds.length}回すべて` : `${eds.length}回のうち${upset}回`}**です。`;
+  // 対象外の年（代替開催など）があるレースは、下の表の行数と合わなくなるので「対象外の年を除く」と断る
+  const hasExcluded = d.editions.some((e) => !e.included);
+  const of = `${hasExcluded ? '対象外の年を除く' : ''}${eds.length}回`;
+  const pop = `3着以内${withPop.length}頭の人気は、${bands.map((b) => `${b.label}${b.n}頭`).join('、')}です。6番人気以下が3着以内に入ったのは**${upset === eds.length ? `${of}すべて` : `${of}のうち${upset}回`}**です。`;
 
-  const byHorse = new Map<string, { year: number; fin: number }[]>();
-  for (const t of top3) byHorse.set(t.x.horse, [...(byHorse.get(t.x.horse) ?? []), { year: t.year, fin: t.x.fin }]);
+  // 2回以上3着以内に入った馬は、表に載っている全ての年（対象外の年を含む）で数える。馬の実績であり、表と食い違わせないため。対象外の年には印を付ける
+  const byHorse = new Map<string, { year: number; fin: number; ex: boolean }[]>();
+  for (const e of d.editions) {
+    for (const x of e.results) {
+      if (x.fin < 1 || x.fin > 3) continue;
+      byHorse.set(x.horse, [...(byHorse.get(x.horse) ?? []), { year: e.year, fin: x.fin, ex: !e.included }]);
+    }
+  }
   const repeaters = [...byHorse.entries()]
     .filter(([, v]) => v.length >= 2)
     .map(([horse, v]) => ({ horse, runs: v.sort((a, b) => a.year - b.year) }))
     .sort((a, b) => b.runs.length - a.runs.length || b.runs[b.runs.length - 1].year - a.runs[a.runs.length - 1].year);
   const ageLimited = d.stats.age.filter((r) => r.races > 0).length <= 1;
+  const years = d.editions.map((e) => e.year);
+  const span = hasExcluded ? `${Math.min(...years)}〜${Math.max(...years)}年の${d.editions.length}回（対象外の年を含む）` : periodLabel(d);
   const repeat = repeaters.length
-    ? `${periodLabel(d)}で2回以上3着以内に入った馬は**${repeaters.length}頭**です。${repeaters.map((r) => `${r.horse}（${r.runs.map((v) => `${v.year}年${v.fin}着`).join('・')}）`).join('、')}。`
+    ? `${span}で2回以上3着以内に入った馬は**${repeaters.length}頭**です。${repeaters.map((r) => `${r.horse}（${r.runs.map((v) => `${v.year}年${v.fin}着${v.ex ? '・対象外' : ''}`).join('、')}）`).join('、')}。`
     : ageLimited
       ? ''
-      : `${periodLabel(d)}で2回以上3着以内に入った馬はいません。`;
+      : `${span}で2回以上3着以内に入った馬はいません。`;
   return { pop, repeat, repeaters };
 }
 
@@ -230,7 +241,7 @@ export function buildRaceSummary(d: RaceData) {
       key: 'prev',
       title: `前走${prevTop.label}組が${prevTop.wins}勝`,
       text: `前走${prevTop.label}組は**${rec(prevTop)}**。${prevTop3 ? `このうち${prevTop.label}で3着以内だった馬は${rec(prevTop3)}（複勝率${pct(prevTop3.place_rate)}）です。` : ''}${prevG1 ? `前走G1組は${rec(prevG1)}（複勝率${pct(prevG1.place_rate)}）、` : ''}${prevWin ? `前走1着馬は${rec(prevWin)}（複勝率${pct(prevWin.place_rate)}）です。` : ''}`,
-      note: prevTop3 ? `うち${prevTop.label}で3着以内だった馬は**${rec(prevTop3)}・複勝率${pct(prevTop3.place_rate)}**です。` : undefined,
+      note: prevTop3 ? `うち${prevTop.label}で3着以内だった馬は**${rec(prevTop3)}**（複勝率${pct(prevTop3.place_rate)}）です。` : undefined,
       tbl: [
         { label: `前走${prevTop.label}`, r: prevTop },
         ...(prevTop3 ? [{ label: 'うち前走3着以内', r: prevTop3 }] : []),

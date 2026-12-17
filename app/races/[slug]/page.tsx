@@ -133,8 +133,8 @@ export default async function RacePage({ params }: Props) {
   // 1〜3着馬の表に添える要約（人気の内訳・2回以上3着以内に入った馬）と、前走レースごとの「前走3着以内だった馬」の成績
   const top3 = buildTop3Summary(d);
   const prevTop3 = prevRaceTop3(d);
-  // 前走3着以内だった馬が1頭もいない（数えられる行がない）レースでは、列と注記を出さない
-  const showPrevTop3 = Object.values(prevTop3).some((x) => x && x.races > 0);
+  // 前走3着以内だった馬が5頭以上いる行（複勝率を添える行）が1つもないレースでは、列と注記を出さない
+  const showPrevTop3 = Object.values(prevTop3).some((x) => x && x.races >= 5);
   // 全頭の回収率（条件別の回収率を読むときの基準。人気馬が強いレースほど低い）
   const base = (() => {
     const n = S.popularity.reduce((a, x) => a + x.races, 0) || 1;
@@ -387,7 +387,7 @@ export default async function RacePage({ params }: Props) {
                     label={`${NAME}の前走レース別データ`}
                     cols={[
                       { label: '前走レース', key: true }, { label: '成績', num: true }, { label: '勝率', num: true }, { label: '複勝率', num: true }, { label: '単勝回収率', num: true, ml: '単回' }, { label: '複勝回収率', num: true, ml: '複回' },
-                      ...(showPrevTop3 ? [{ label: '前走3着以内の馬', num: true, ml: '前走3着内の馬' }] : []),
+                      ...(showPrevTop3 ? [{ label: '前走3着以内の馬', num: true }] : []),
                     ]}
                     rows={S.prev_race.map((x) => {
                       // その前走レースで3着以内だった馬の成績。複勝率は5頭以上のときだけ添える（少ないと1頭で率が大きく動く。傾向のポイントと同じ下限）
@@ -400,7 +400,7 @@ export default async function RacePage({ params }: Props) {
                         ...(showPrevTop3 ? [cell] : []),
                       ];
                     })}
-                    note={showPrevTop3 ? `「前走3着以内の馬」は、その前走レースで3着以内だった馬に絞った${NAME}での成績です（複勝率は5頭以上のとき。「—」は集計していない行）。${baseNote}` : baseNote}
+                    note={showPrevTop3 ? `「前走3着以内の馬」は、その前走レースで3着以内だった馬に絞った${NAME}での成績です（複勝率は5頭以上のとき。「—」は条件戦・その他など、前走の着順を集計していない行）。${baseNote}` : baseNote}
                   />
                 </section>
               </>

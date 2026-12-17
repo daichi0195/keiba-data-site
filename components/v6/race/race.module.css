@@ -136,3 +136,5 @@
 @media (min-width:700px){
   .pvT.pvT td:first-child{white-space:normal}
 }
+/* 傾向のポイントの本文：強調した成績（【1-1-1-3】）や数値を途中で折り返さない */
+.pt p b{white-space:nowrap}
