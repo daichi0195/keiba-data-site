@@ -128,7 +128,7 @@ export function buildTop3Summary(d: RaceData) {
     { label: '10番人気以下', n: cnt(10, 99) },
   ];
   const upset = eds.filter((e) => e.results.some((x) => x.fin >= 1 && x.fin <= 3 && (x.pop ?? 0) >= 6)).length;
-  const pop = `3着以内${withPop.length}頭の人気は、${bands.map((b) => `${b.label}${b.n}頭`).join('、')}です。6番人気以下が3着以内に入ったのは**${eds.length}回のうち${upset}回**です。`;
+  const pop = `3着以内${withPop.length}頭の人気は、${bands.map((b) => `${b.label}${b.n}頭`).join('、')}です。6番人気以下が3着以内に入ったのは**${upset === eds.length ? `${eds.length}回すべて` : `${eds.length}回のうち${upset}回`}**です。`;
 
   const byHorse = new Map<string, { year: number; fin: number }[]>();
   for (const t of top3) byHorse.set(t.x.horse, [...(byHorse.get(t.x.horse) ?? []), { year: t.year, fin: t.x.fin }]);
@@ -138,10 +138,10 @@ export function buildTop3Summary(d: RaceData) {
     .sort((a, b) => b.runs.length - a.runs.length || b.runs[b.runs.length - 1].year - a.runs[a.runs.length - 1].year);
   const ageLimited = d.stats.age.filter((r) => r.races > 0).length <= 1;
   const repeat = repeaters.length
-    ? `2回以上3着以内に入った馬は**${repeaters.length}頭**です。${repeaters.map((r) => `${r.horse}（${r.runs.map((v) => `${v.year}年${v.fin}着`).join('・')}）`).join('、')}。`
+    ? `${periodLabel(d)}で2回以上3着以内に入った馬は**${repeaters.length}頭**です。${repeaters.map((r) => `${r.horse}（${r.runs.map((v) => `${v.year}年${v.fin}着`).join('・')}）`).join('、')}。`
     : ageLimited
       ? ''
-      : `${periodLabel(d)}で、2回以上3着以内に入った馬はいません。`;
+      : `${periodLabel(d)}で2回以上3着以内に入った馬はいません。`;
   return { pop, repeat, repeaters };
 }
 
@@ -230,9 +230,10 @@ export function buildRaceSummary(d: RaceData) {
       key: 'prev',
       title: `前走${prevTop.label}組が${prevTop.wins}勝`,
       text: `前走${prevTop.label}組は**${rec(prevTop)}**。${prevTop3 ? `このうち${prevTop.label}で3着以内だった馬は${rec(prevTop3)}（複勝率${pct(prevTop3.place_rate)}）です。` : ''}${prevG1 ? `前走G1組は${rec(prevG1)}（複勝率${pct(prevG1.place_rate)}）、` : ''}${prevWin ? `前走1着馬は${rec(prevWin)}（複勝率${pct(prevWin.place_rate)}）です。` : ''}`,
+      note: prevTop3 ? `うち${prevTop.label}で3着以内だった馬は**${rec(prevTop3)}・複勝率${pct(prevTop3.place_rate)}**です。` : undefined,
       tbl: [
         { label: `前走${prevTop.label}`, r: prevTop },
-        ...(prevTop3 ? [{ label: `うち${prevTop.label}で3着以内`, r: prevTop3 }] : []),
+        ...(prevTop3 ? [{ label: 'うち前走3着以内', r: prevTop3 }] : []),
         ...(prevG1 && prevTop.label !== 'G1' ? [{ label: '前走G1', r: prevG1 }] : []),
         ...(prevWin ? [{ label: '前走1着', r: prevWin }] : []),
       ],

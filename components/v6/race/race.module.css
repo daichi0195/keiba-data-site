@@ -126,3 +126,13 @@
 .t3s p{font-size:14px;line-height:1.75}
 .t3s p + p{margin-top:4px}
 .t3s b{font-weight:700}
+
+/* 前走レース別の表：7列あるので、タブレット幅（700〜839px）では列の間を詰めて板の幅に収める（両端の余白はそのまま） */
+@media (min-width:700px) and (max-width:839.98px){
+  .pvT.pvT th:not(:first-child),.pvT.pvT td:not(:first-child){padding-left:6px}
+  .pvT.pvT th:not(:last-child),.pvT.pvT td:not(:last-child){padding-right:6px}
+}
+/* 長い前走レース名は折り返して、表を板の幅に収める（スマホと同じ扱い） */
+@media (min-width:700px){
+  .pvT.pvT td:first-child{white-space:normal}
+}
