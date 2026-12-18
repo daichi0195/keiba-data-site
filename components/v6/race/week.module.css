@@ -18,9 +18,10 @@
 /* 左向き（逆向き）にして、後ろ脚としっぽの側をカードの右端で切り落とす（カードの外には出さない） */
 .bn-art{position:absolute;right:-8%;bottom:10px;height:76%;width:auto;transform:scaleX(-1);color:rgba(255,255,255,.18);pointer-events:none}
 .bn-d{position:relative;font-size:12px;color:rgba(255,255,255,.9)}
-.bn .bn-n{position:relative;display:flex;align-items:center;align-self:flex-start;font-size:22px;font-weight:800;line-height:1.3;white-space:nowrap;color:#FFFFFF}
+.bn .bn-n{position:relative;display:flex;align-items:center;align-self:flex-start;max-width:100%;font-size:22px;font-weight:800;line-height:1.3;white-space:nowrap;color:#FFFFFF}
+.bn-t{min-width:0;overflow:hidden;text-overflow:ellipsis}
 .bn .bn-n:hover{text-decoration:underline}
-.bn-g{display:inline-flex;align-items:center;justify-content:center;height:22px;min-width:32px;margin-right:8px;padding:0 6px;border-radius:4px;background:#FFFFFF;font-family:var(--f-num);font-style:normal;font-size:12px;font-weight:800}
+.bn-g{display:inline-flex;align-items:center;justify-content:center;height:22px;min-width:32px;margin-right:8px;padding:0 6px;border-radius:4px;background:#FFFFFF;font-family:var(--f-num);font-style:normal;font-size:12px;font-weight:800;flex:none}
 .g1 .bn-g,.g1 .p{color:var(--c-g1)}.g2 .bn-g,.g2 .p{color:var(--c-g2)}.g3 .bn-g,.g3 .p{color:var(--c-g3)}
 .bn-b{position:relative;display:flex;gap:8px;margin-top:10px}
 .bn-b a{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:9999px;font-size:13px;font-weight:700;white-space:nowrap}

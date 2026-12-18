@@ -31,7 +31,7 @@ export function WeekBanners({ races: weekRaces }: { races: WeekRace[] }) {
           </span>
           <Link prefetch={false} href={`/races/${r.slug}`} className={w['bn-n']}>
             <i className={w['bn-g']}>{r.grade}</i>
-            {r.name}
+            <span className={w['bn-t']}>{r.name}</span>
           </Link>
           <div className={w['bn-b']}>
             <Link prefetch={false} href={`/races/${r.slug}`} className={w.p}>
