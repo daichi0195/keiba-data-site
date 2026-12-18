@@ -760,13 +760,12 @@ const raceCell = (x: { n: string; g?: string }) => <span key="n" className={cx('
 const partnerCols = (who: RideWho) => [...(who !== 'jockey' ? [{ label: '騎手', m: 'm1' }] : []), ...(who !== 'trainer' ? [{ label: '調教師', m: 'm1' }] : [])];
 const partnerCells = (who: RideWho, x: Run) => [...(who !== 'jockey' ? [jockeyCell(x)] : []), ...(who !== 'trainer' ? [trainerCell(x)] : [])];
 
-/** 今週の出走：開催日・競馬場ごとの表（1行＝1出走）。枠順・人気・着順は確定したら入る */
+/** 今週の出走：開催日・競馬場ごとの表（1行＝1出走）。枠順・人気・着順は確定したら入る。コンビ・間隔・前走は出さない（2026-12-18 オーナー） */
 export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v: string; rides: Run[] }[]; label: string; who?: RideWho }) {
   return (
     <>
       {days.map(({ d, v, rides }) => {
         const done = rides.filter((x) => x.fin);
-        const hasRes = rides.some((x) => x.fin || x.st);
         const hasGate = rides.some((x) => x.f);
         const top = [1, 2, 3].map((n) => done.filter((x) => x.fin === n).length);
         const cols = [
@@ -775,14 +774,11 @@ export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v
           { label: 'レース', m: 'm1' },
           { label: 'コース', m: 'm1' },
           ...(hasGate ? [{ label: '枠', m: 'm2 rd-c' }, { label: '馬番', m: 'm2', num: true }] : []),
-          ...(hasRes ? [{ label: '人気', m: 'm2', num: true }, { label: '着順', m: 'm2', num: true }] : []),
           { label: '性齢', m: 'm1' },
           { label: '斤量', m: 'm2', num: true },
           ...partnerCols(who),
-          { label: 'コンビ', m: 'm1' },
-          { label: '間隔', m: 'm1' },
-          { label: '前走', m: 'm1' },
-          { label: '前走結果', m: 'm1' },
+          { label: '人気', m: 'm2', num: true },
+          { label: '着順', m: 'm2', num: true },
         ];
         const rows = rides.map((x) => [
           <span key="r" className={cx('num')}>{x.r}R</span>,
@@ -790,14 +786,11 @@ export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v
           raceCell(x),
           <MaybeLink key="c" href={x.c}>{RIDE_SF[x.sf] ?? ''}{x.dist}</MaybeLink>,
           ...(hasGate ? [x.f ? <GateTag key="f" n={x.f} /> : <Dash key="f" />, x.no ?? <Dash key="no" />] : []),
-          ...(hasRes ? [x.pop ? `${x.pop}人気` : <Dash key="p" />, finCell(x)] : []),
           x.sa ?? '',
           x.w != null ? x.w.toFixed(1) : <Dash key="w" />,
           ...partnerCells(who, x),
-          x.cb && x.cb[0] > 0 ? `${x.cb[0]}戦${x.cb[1]}勝` : who === 'jockey' ? '初騎乗' : '初コンビ',
-          x.gap ?? '',
-          x.pv ? x.pv.n : <Dash key="pv" />,
-          x.pv && (x.pv.pop || x.pv.fin) ? [x.pv.pop ? `${x.pv.pop}人気` : '', x.pv.fin ? `${x.pv.fin}着` : ''].filter(Boolean).join(' ') : <Dash key="pp" />,
+          x.pop ? `${x.pop}人気` : <Dash key="p" />,
+          finCell(x),
         ]);
         return (
           <div key={`${d}${v}`} className={cx('rd-day')}>

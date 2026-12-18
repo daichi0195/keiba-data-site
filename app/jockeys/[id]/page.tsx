@@ -1290,7 +1290,7 @@ export default async function JockeyPage({
         />
         {!enoughRaces && <ThinNote totalRaces={jockey.total_races} minRaces={MIN_RACES_FOR_TRENDS} hiddenItems="「特徴」「狙い目・消し条件」" />}
         {weekDays.length > 0 && (
-          <Sec id="week-rides" head={<Head title="今週の騎乗馬" sub="枠順・人気・着順は確定すると入ります。コンビ・前走は中央のレースのみ" />}>
+          <Sec id="week-rides" head={<Head title="今週の騎乗馬" sub="枠順・人気・着順は確定すると入ります" />}>
             <RideDays days={weekDays} label="今週の騎乗馬" />
           </Sec>
         )}
