@@ -934,3 +934,7 @@
 .rd .es-lt .tt{display:inline-block;max-width:17em;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom}
 .rd .es-lt td a{color:var(--c-link,#1a56db)}
 @media (max-width:699.98px){.rd .es-lt .tt{max-width:12em}}
+
+/* 今週の出走：1列目＝競馬場＋レース番号 */
+.rd-r{white-space:nowrap;font-weight:700}
+.rd-r .num{margin-left:2px}

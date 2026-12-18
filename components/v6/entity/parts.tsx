@@ -769,16 +769,21 @@ const raceCell = (x: { n: string; g?: string }) => <span key="n" className={cx('
 const partnerCols = (who: RideWho) => [...(who !== 'jockey' ? [{ label: '騎手', m: 'm1' }] : []), ...(who !== 'trainer' ? [{ label: '調教師', m: 'm1' }] : [])];
 const partnerCells = (who: RideWho, x: Run) => [...(who !== 'jockey' ? [jockeyCell(x)] : []), ...(who !== 'trainer' ? [trainerCell(x)] : [])];
 
-/** 今週の出走：開催日・競馬場ごとの表（1行＝1出走）。枠順・人気・着順は確定したら入る。コンビ・間隔・前走は出さない（2026-12-18 オーナー） */
+/** 今週の出走：開催日ごとに1つの表（1行＝1出走。1列目＝競馬場とレース番号。2026-12-19 オーナー：日別にまとめる・見出し列はレース番号）。枠順・人気・着順は確定したら入る。コンビ・間隔・前走は出さない（2026-12-18 オーナー） */
 export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v: string; rides: Run[] }[]; label: string; who?: RideWho }) {
+  // 同じ日の競馬場をひとつにまとめる（競馬場の並びは元の順、その中はレース番号順）
+  const merged = [...new Set(days.map((x) => x.d))].map((d) => {
+    const same = days.filter((x) => x.d === d);
+    return { d, vs: same.map((x) => x.v), rides: same.flatMap((x) => x.rides) };
+  });
   return (
     <>
-      {days.map(({ d, v, rides }) => {
+      {merged.map(({ d, vs, rides }) => {
         const done = rides.filter((x) => x.fin);
         const top = [1, 2, 3].map((n) => done.filter((x) => x.fin === n).length);
         const cols = [
-          { label: '馬名', m: 'm1' },
           { label: 'R', m: 'm1' },
+          { label: '馬名', m: 'm1' },
           { label: 'レース', m: 'm1' },
           { label: 'コース', m: 'm1' },
           { label: '枠', m: 'm2 rd-c' },
@@ -790,8 +795,8 @@ export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v
           { label: '着順', m: 'm2', num: true },
         ];
         const rows = rides.map((x) => [
+          <b key="r" className={cx('rd-r')}>{x.v}<span className={cx('num')}>{x.r}R</span></b>,
           <b key="h">{x.h}</b>,
-          <span key="r" className={cx('num')}>{x.r}R</span>,
           raceCell(x),
           <MaybeLink key="c" href={x.c}>{RIDE_SF[x.sf] ?? ''}{x.dist}</MaybeLink>,
           x.f ? <GateTag key="f" n={x.f} /> : <Dash key="f" />,
@@ -803,14 +808,14 @@ export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v
           finCell(x),
         ]);
         return (
-          <div key={`${d}${v}`} className={cx('rd-day')}>
+          <div key={d} className={cx('rd-day')}>
             <h3 className={cx('rd-h')}>
-              {rideDate(d)}　{v}
+              {rideDate(d)}　{vs.join('・')}
               <span className={cx('rd-n', 'num')}>
                 {rides.length}{who === 'jockey' ? '鞍' : '頭'}{done.length > 0 ? `　${top[0]}-${top[1]}-${top[2]}-${done.length - top[0] - top[1] - top[2]}` : ''}
               </span>
             </h3>
-            <HorseList className="tbx rd" label={`${label} ${rideDate(d)} ${v}`} initial={999} cols={cols} rows={rows} />
+            <HorseList className="tbx rd" label={`${label} ${rideDate(d)}`} initial={999} cols={cols} rows={rows} />
           </div>
         );
       })}
