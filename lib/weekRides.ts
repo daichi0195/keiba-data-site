@@ -1,65 +1,86 @@
 /**
- * 騎手ページの「今週の騎乗馬」。
+ * データページ（騎手・調教師・種牡馬・コース）の「今週の出走」と「直近の成績（100件まで）」。
  * gcs/v2/export_week_rides.py が JRA-VAN の出馬表（keibaai-v2 の ops.entry）と確定成績（core.entry）から
- * gs://umadata/site/week_rides.json を作る。サイトは 10 分ごとに読み直す（再ビルド不要）。
+ * gs://umadata/site/rides/<kind>/<key>.json を作る。サイトは 10 分ごとに読み直す（再ビルド不要）。
  */
 
-export interface Ride {
+/** 1出走（騎手・調教師・種牡馬ページ） */
+export interface Run {
   d: string; // YYYY-MM-DD
   v: string; // 競馬場
   r: number; // レース番号
   n: string; // レース名（特別競走以外は「2歳未勝利」の形）
-  g?: 'G1' | 'G2' | 'G3' | 'L';
-  sf: 'turf' | 'dirt' | 'jump' | string;
+  g?: string; // G1 / G2 / G3 / L
+  sf: string; // turf / dirt / jump
   dist: number;
   c?: string; // コースデータのページ
   h: string; // 馬名
-  sa: string; // 性齢
-  w: number | null; // 斤量
+  j: string; // 騎手
+  jid?: number; // 騎手ページがある場合
   t: string; // 調教師
-  tid: number | null;
-  cb: [number, number]; // この騎手とのコンビ：騎乗数・勝利数（中央のみ）
-  gap: string; // 前走からの間隔
+  tid?: number;
+  s?: string; // 父
+  sid?: number;
   f?: number; // 枠（確定後）
   no?: number; // 馬番（確定後）
-  pv?: { n: string; pop: number | null; fin: number | null }; // 前走（中央のみ）
   pop?: number | null; // 人気（レース後）
   fin?: number; // 着順（レース後）
   st?: string; // 取消・除外・中止
+  // 今週の出走だけ
+  sa?: string; // 性齢
+  w?: number | null; // 斤量
+  cb?: [number, number]; // 騎手とのコンビ：騎乗数・勝利数（中央のみ）
+  gap?: string; // 前走からの間隔
+  pv?: { n: string; pop: number | null; fin: number | null }; // 前走（中央のみ）
 }
 
-export interface JockeyRides {
-  week: Ride[];
+/** 1レース（コースページ） */
+export interface CourseRace {
+  d: string;
+  v: string;
+  r: number;
+  n: string;
+  g?: string;
+  sf: string;
+  dist: number;
+  nr?: number | null; // 頭数
+  going?: string; // 馬場状態
+  win?: Pick<Run, 'h' | 'j' | 'jid' | 't' | 'tid' | 'f' | 'no' | 'pop'> & { time?: string | null };
 }
 
-const URL = process.env.WEEK_RIDES_URL ?? 'https://storage.googleapis.com/umadata/site/week_rides.json';
+type Kind = 'jockey' | 'trainer' | 'sire' | 'course';
+const BASE = process.env.WEEK_RIDES_BASE ?? 'https://storage.googleapis.com/umadata/site/rides';
 
 function todayJst() {
   return process.env.WEEK_RIDES_TODAY ?? new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
 }
 
 /**
- * 騎手1人分の今週の騎乗馬。開催が終わったら（最後の騎乗日が今日より前）出さない。取得できないときは空
+ * 今週の出走と直近の成績。今週の分は、開催が終わったら（最後の出走日が今日より前）出さない。
+ * 取得できないときは空（節ごと出ない）
  */
-export async function getJockeyRides(id: number | string): Promise<JockeyRides> {
+export async function getRides<T extends { d: string } = Run>(kind: Kind, key: string | number): Promise<{ week: T[]; recent: T[] }> {
   try {
-    const res = await fetch(URL, { next: { revalidate: 600 } });
-    if (!res.ok) return { week: [] };
-    const data = (await res.json()) as { jockeys?: Record<string, Partial<JockeyRides>> };
-    const j = data.jockeys?.[String(Number(id))];
-    const week = Array.isArray(j?.week) ? j.week : [];
+    const res = await fetch(`${BASE}/${kind}/${encodeURIComponent(String(key))}.json`, { next: { revalidate: 600 } });
+    if (!res.ok) return { week: [], recent: [] };
+    const data = (await res.json()) as { week?: T[]; recent?: T[] };
+    const week = Array.isArray(data.week) ? data.week : [];
+    const recent = Array.isArray(data.recent) ? data.recent : [];
     const last = week.reduce((m, r) => (r.d > m ? r.d : m), '');
-    return { week: last >= todayJst() ? week : [] };
+    return { week: last >= todayJst() ? week : [], recent };
   } catch {
-    return { week: [] };
+    return { week: [], recent: [] };
   }
 }
 
+/** コースページのキー（/courses/tokyo/turf/1600 → tokyo__turf__1600） */
+export const courseRidesKey = (racecourse: string, surface: string, distance: string) => `${racecourse}__${surface}__${distance}`;
+
 /** 開催日・競馬場ごとにまとめる */
-export function ridesByDay(rides: Ride[]) {
-  const keys = [...new Set(rides.map((r) => `${r.d}|${r.v}`))];
+export function byDay<T extends { d: string; v: string; r: number }>(rows: T[]) {
+  const keys = [...new Set(rows.map((r) => `${r.d}|${r.v}`))];
   return keys.map((k) => {
     const [d, v] = k.split('|');
-    return { d, v, rides: rides.filter((r) => r.d === d && r.v === v).sort((a, b) => a.r - b.r) };
+    return { d, v, rides: rows.filter((r) => r.d === d && r.v === v) };
   });
 }

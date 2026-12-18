@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { getJockeyDataFromGCS } from '@/lib/getJockeyDataFromGCS';
 import { ALL_JOCKEYS } from '@/lib/jockeys';
 import { ALL_TRAINERS } from '@/lib/trainers';
-import { getJockeyRides, ridesByDay } from '@/lib/weekRides';
+import { getRides, byDay } from '@/lib/weekRides';
 import { ALL_SIRES } from '@/lib/sires';
 import { resolveCourseUrl, courseLabel } from '@/lib/courseLinks';
 import { jaDateToIso, periodFromDataPeriod, buildWebPageJsonLd } from '@/lib/dataDate';
@@ -17,7 +17,7 @@ import {
   type AimRow, type G1Win, type GradedWin, type JockeyTrend, type JockeyTrends, type PersonProfile, type RideChangeRow,
 } from '@/lib/entityExtras';
 import {
-  About, Ad, Head, RideDays, Cnt, CourseAcc, DefLink, GTag, GradedWins, Hero, HorseList, InfoTable, MaybeLink, PageNav,
+  About, Ad, Head, RideDays, RecentRuns, Cnt, CourseAcc, DefLink, GTag, GradedWins, Hero, HorseList, InfoTable, MaybeLink, PageNav,
   Pn, Sec, SfTag, Stats, ThinNote, Titles, TrendRows, EntityRoot, gateRows as toGateRows, sfKey,
   type MeterItem, type TrendItem,
   type CourseRow, type NameLink,
@@ -1109,11 +1109,9 @@ export default async function JockeyPage({
   }
   const trainerIdByName = new Map(ALL_TRAINERS.map((x) => [x.name, x.id]));
   const trainerUrl = (name: string) => (trainerIdByName.has(name) ? `/trainers/${trainerIdByName.get(name)}` : undefined);
-  // 今週の騎乗馬（10分ごとに読み直す）
-  const trainerIds = new Set(ALL_TRAINERS.map((x) => x.id));
-  const jockeyRides = await getJockeyRides(id);
-  const rideDays = (rs: typeof jockeyRides.week) => ridesByDay(rs.map((x) => ({ ...x, tHref: x.tid && trainerIds.has(x.tid) ? `/trainers/${x.tid}` : undefined })));
-  const weekDays = rideDays(jockeyRides.week);
+  // 今週の騎乗馬・直近の成績（10分ごとに読み直す）
+  const rides = await getRides('jockey', Number(id));
+  const weekDays = byDay(rides.week);
   const courseRows = jockey.course_stats.filter((c) => c.surface_en !== 'obstacle') as unknown as CourseRow[];
   const summaryLinks: Partial<Record<string, NameLink[]>> = {
     racecourse: courseRows.map((c) => ({ name: c.name, href: resolveCourseUrl(c) ?? '' })).filter((l) => l.href),
@@ -1240,7 +1238,7 @@ export default async function JockeyPage({
   // ページ内の移動（対象レース数が少ないページは「特徴」「注目」「Q&A」を外す）
   const thinHidden = new Set(['characteristics', 'highlights-section', 'aim-section', 'faq-section']);
   const navItems = [
-    ...(weekDays.length ? [['week-rides', '今週の騎乗']] : []),
+    ...(weekDays.length ? [['week-rides', '今週の騎乗']] : []), ...(rides.recent.length ? [['recent-rides', '直近の成績']] : []),
     ['leading', '年度別'], ['characteristics', '特徴'], ...(aim.hi.length ? [['aim-section', '狙い目']] : []), ['class-stats', 'クラス別'], ['popularity-stats', '人気別'],
     ...(rideChange.length ? [['ride-change-stats', '乗り替わり']] : []), ['running-style-stats', '脚質別'],
     ['gate-stats', '枠順別'], ['distance-stats', '距離別'], ['gender-stats', '性別'], ['surface-stats', '芝・ダート'], ['track-condition-stats', '馬場状態'],
@@ -1297,6 +1295,11 @@ export default async function JockeyPage({
           </Sec>
         )}
         <Ad unit="dataTop" />
+        {rides.recent.length > 0 && (
+          <Sec id="recent-rides" head={<Head title="直近の成績" sub={`新しい順に${rides.recent.length}件`} />}>
+            <RecentRuns runs={rides.recent} label="直近の成績" />
+          </Sec>
+        )}
 
         <Sec id="leading" head={<Head title="年度別" />}>
           <YearCharts lead={leadYears} ystat={ystat} />
