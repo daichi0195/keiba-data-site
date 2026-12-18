@@ -458,3 +458,13 @@ thead .rno{font-size:12px;font-family:inherit}
   .ltt .lt-l{display:none}
   .ltt .lt-m{display:inline}
 }
+
+/* 件数の多い一覧（直近のレース結果）：最初の数件だけ見せ、「さらに表示」で残りを開く（CSS だけで開閉） */
+.lt tr.lt-x{display:none}
+.lt:has(.lt-ck:checked) tr.lt-x{display:table-row}
+.lt:has(.lt-ck:checked) .lt-mb{display:none}
+.lt-mb{display:flex;align-items:center;justify-content:center;min-height:48px;border-top:1px solid var(--c-rule);font-size:14px;font-weight:700;color:var(--c-link,#1a56db);cursor:pointer}
+.lt-ck{position:absolute;opacity:0;pointer-events:none}
+.lt-mb:has(.lt-ck:focus-visible){outline:2px solid currentColor;outline-offset:-2px}
+/* 一覧の表の見出し行は、13項目の表と同じ色にそろえる（2026-12-18 オーナー：背景と同化して見づらい） */
+.lt.lt th,.ltt.ltt thead th:first-child{background:var(--c-th);color:var(--c-th-text)}

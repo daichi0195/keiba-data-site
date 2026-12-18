@@ -19,6 +19,7 @@ import {
   type ClassTime, type CourseProfile, type DistanceChangeRow, type FastestTime, type FinishStats, type GradedWinner, type TrackConditionRow,
 } from '@/lib/courseOverview';
 import { buildAimAnswer, pickAim, type AimRow } from '@/lib/entityExtras';
+import { getRides, courseRidesKey, type CourseRace } from '@/lib/weekRides';
 import s from '@/components/v6/course/course.module.css';
 import CourseChips from '@/components/v6/course/CourseChips';
 import { CourseMotion } from '@/components/v6/course/motion';
@@ -1032,13 +1033,14 @@ export default async function CoursePage({ params }: Props) {
   const gradedRaces = mergeGradedRaces(courseProfile?.graded_races ?? []); // 冠の有無だけが違う同じ重賞は1つに
 
   // ページ内の移動（チップ）。表示している節だけを、ページの並び順で
+  // 今週のレース・直近のレース結果（10分ごとに読み直す）
+  const rides = await getRides<CourseRace>('course', courseRidesKey(resolvedParams.racecourse, resolvedParams.surface, resolvedParams.distance));
   const chipItems = [
+    ...(rides.week.length ? [{ id: 'week-races', label: '今週' }] : []),
     ...(enoughRaces ? [{ id: 'course-trend', label: '特徴' }] : []),
+    ...(rides.recent.length ? [{ id: 'recent-races', label: '直近の結果' }] : []),
     ...(hasOverview ? [{ id: 'course-overview', label: 'コース' }] : []),
     ...(classTimes.length ? [{ id: 'course-time', label: 'タイム' }] : []),
-    ...(gradedWinners.length ? [{ id: 'graded-winners', label: '重賞' }] : []),
-    { id: 'summary', label: '概要' },
-    ...(enoughRaces ? [{ id: 'highlights', label: '注目' }] : []),
     ...(enoughRaces && aim.hi.length ? [{ id: 'aim', label: '狙い目' }] : []),
     { id: 'popularity', label: '人気別' },
     { id: 'gate', label: '枠順別' },
@@ -1052,8 +1054,8 @@ export default async function CoursePage({ params }: Props) {
     { id: 'bloodline', label: '種牡馬' },
     { id: 'dam-sire', label: '母父' },
     { id: 'trainer', label: '調教師' },
+    ...(gradedWinners.length ? [{ id: 'graded-winners', label: '重賞' }] : []),
     { id: 'other-courses', label: '他コース' },
-    ...(enoughRaces ? [{ id: 'faq', label: 'Q&A' }] : []),
   ];
 
   const ad = (unit: 'dataTop' | 'dataMid' | 'dataBottom') => (
@@ -1062,6 +1064,13 @@ export default async function CoursePage({ params }: Props) {
     </div>
   );
   const NAME = seoPrefix;
+  const weekDone = rides.week.some((x) => x.win);
+  const mdw = (iso: string) => {
+    const [y, m, d] = iso.split('-').map(Number);
+    return `${m}/${d}（${'日月火水木金土'[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]}）`;
+  };
+  const raceName = (x: CourseRace) => <>{x.g && x.g !== 'L' ? <i className={`${s.gr} ${s[x.g.toLowerCase()] ?? s.gx}`}>{x.g}</i> : null}{x.n}</>;
+  const person = (name: string, pid: number | undefined, dir: string) => (pid ? <Link prefetch={false} href={`/${dir}/${pid}`}>{name}</Link> : name || '—');
 
   return (
     <>
@@ -1074,12 +1083,6 @@ export default async function CoursePage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
-      {enoughRaces && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-        />
-      )}
       <div key={currentCourseUrl} className={s.pg} data-course-page="">
         <CourseMotion />
         <CourseChips items={chipItems} />
@@ -1098,9 +1101,6 @@ export default async function CoursePage({ params }: Props) {
             <span className={s['hero-v']}>{racecourseJa}競馬場{variantText && `・${variantText}`}</span>
           </div>
           <h1>{seoPrefix}の傾向と特徴</h1>
-          <p className={s['hero-l']}>
-            {course_info.racecourse} {course_info.surface}{distanceDisplay}m{trackVariantLabel}のコースデータをまとめたページです。独自のデータベースで直近{periodYears}年間・{course_info.total_races}レースのデータを集計し、毎週更新しています。
-          </p>
           <dl className={s['hero-m']}>
             <div><dt>集計</dt><dd>{periodText}</dd></div>
             <div><dt>対象</dt><dd>{course_info.total_races}レース</dd></div>
@@ -1112,14 +1112,30 @@ export default async function CoursePage({ params }: Props) {
         {!enoughRaces && (
           <div className={`${s.cp} ${s.thin}`} role="note">
             <b>対象レース数が{Number(course_info.total_races ?? 0).toLocaleString('ja-JP')}レースと少ないページです。</b>
-            統計的な傾向を判定するには{MIN_RACES_FOR_TRENDS}レース以上が必要なため、「コースの特徴」「注目ポイント」「データQ&A」は表示していません。表の数値は偶然の影響を強く受けるため、参考程度にご覧ください。
+            統計的な傾向を判定するには{MIN_RACES_FOR_TRENDS}レース以上が必要なため、「特徴」「狙い目・消し条件」は表示していません。表の数値は偶然の影響を強く受けるため、参考程度にご覧ください。
           </div>
+        )}
+
+        {/* 今週このコースで行われるレース */}
+        {rides.week.length > 0 && (
+          <section id="week-races" className={`${s.sc} ${s.first}`} aria-label="今週のレース">
+            <Head title="今週のレース" sub="今週このコースで行われるレース" />
+            <ListTable
+              table
+              label={`${NAME}の今週のレース`}
+              cols={[{ label: 'レース', key: true }, { label: '日付' }, { label: 'R', num: true }, { label: '頭数', num: true }, ...(weekDone ? [{ label: '勝ち馬' }, { label: '人気', num: true }, { label: '騎手' }, { label: 'タイム', num: true }] : [])]}
+              rows={rides.week.map((x) => [
+                raceName(x), mdw(x.d), `${x.r}R`, x.nr ? `${x.nr}頭` : '—',
+                ...(weekDone ? [x.win ? <b key="h">{x.win.h}</b> : '—', x.win?.pop ? `${x.win.pop}` : '—', x.win ? person(x.win.j, x.win.jid, 'jockeys') : '—', x.win?.time ?? '—'] : []),
+              ])}
+            />
+          </section>
         )}
 
         {/* コースの特徴（判定のメーター＋根拠の数字） */}
         {enoughRaces && (
-          <section id="course-trend" className={`${s.sc} ${s.first} ${s.trend}`} aria-label="コースの特徴">
-            <Head title={<Nb parts={[`${NAME}の`, '特徴']} />} sub="判定と、その根拠になった数字" />
+          <section id="course-trend" className={`${s.sc} ${rides.week.length ? '' : s.first} ${s.trend}`} aria-label="コースの特徴">
+            <Head title="特徴" />
             <div className={`${s.cp} ${s.mt}`}>
               <div className={s['mt-g']}>
                 <Meter
@@ -1168,10 +1184,28 @@ export default async function CoursePage({ params }: Props) {
 
         {ad('dataTop')}
 
+        {/* 直近のレース結果（100件まで） */}
+        {rides.recent.length > 0 && (
+          <section id="recent-races" className={s.sc} aria-label="直近のレース結果">
+            <Head title="直近のレース結果" sub={`新しい順に${rides.recent.length}件（勝ち馬）`} />
+            <ListTable
+              table
+              initial={10}
+              label={`${NAME}の直近のレース結果`}
+              cols={[{ label: 'レース', key: true }, { label: '日付', num: true }, { label: '馬場' }, { label: '頭数', num: true }, { label: '勝ち馬' }, { label: '人気', num: true }, { label: '枠', num: true }, { label: '騎手' }, { label: '調教師' }, { label: 'タイム', num: true }]}
+              rows={rides.recent.map((x) => [
+                raceName(x), x.d.replace(/-/g, '/'), x.going ?? '—', x.nr ? `${x.nr}` : '—',
+                x.win ? <b key="h">{x.win.h}</b> : '—', x.win?.pop ? `${x.win.pop}` : '—', x.win?.f ? `${x.win.f}` : '—',
+                x.win ? person(x.win.j, x.win.jid, 'jockeys') : '—', x.win ? person(x.win.t, x.win.tid, 'trainers') : '—', x.win?.time ?? '—',
+              ])}
+            />
+          </section>
+        )}
+
         {/* コース概要（形状は JRA 公式の記載値、決め手はレースデータ） */}
         {hasOverview && overview && (
           <section id="course-overview" className={s.sc} aria-label="コース概要">
-            <Head title={<Nb parts={[`${NAME}の`, 'コース概要']} />} sub="コースの形状と、勝ち馬の決め手" />
+            <Head title="コース概要" sub="コースの形状と、勝ち馬の決め手" />
             <div className={`${s.cp} ${s.ov}`}>
               <dl className={s['ov-g']} style={{ '--rows': Math.ceil(overview.items.length / 2) } as React.CSSProperties}>
                 {overview.items.map((it, i) => (
@@ -1205,7 +1239,7 @@ export default async function CoursePage({ params }: Props) {
         {/* 標準タイム（クラス別・良馬場）と重賞の勝ち馬 */}
         {classTimes.length > 0 && (
           <section id="course-time" className={s.sc} aria-label="クラス別の標準タイム">
-            <Head title={<Nb parts={[`${NAME}の`, '平均タイム（クラス別）']} />} sub={`良馬場の勝ち馬の平均タイム・最速タイム・上がり3F（直近${periodYears}年間）`} />
+            <Head title="平均タイム（クラス別）" sub={`良馬場の勝ち馬の平均タイム・最速タイム・上がり3F（直近${periodYears}年間）`} />
             <ListTable
               label={`${NAME}のクラス別の平均タイム`}
               cols={[{ label: 'クラス', key: true }, { label: '平均タイム', num: true }, { label: '最速', num: true }, { label: '上がり3F', num: true }, { label: 'レース数', num: true, ml: 'レース' }]}
@@ -1214,94 +1248,18 @@ export default async function CoursePage({ params }: Props) {
             />
           </section>
         )}
-        {gradedWinners.length > 0 && (
-          <section id="graded-winners" className={s.sc} aria-label="重賞の勝ち馬">
-            <Head title={<Nb parts={[`${NAME}の`, '重賞の勝ち馬']} />} sub={`直近${periodYears}年間・新しい順`} />
-            <ListTable
-              label={`${NAME}の重賞の勝ち馬`}
-              cols={[{ label: 'レース', key: true }, { label: '日付', num: true }, { label: '勝ち馬' }, { label: '騎手' }, { label: '人気', num: true }, { label: 'タイム', num: true }]}
-              rows={gradedWinners.map((w) => [
-                <><i className={`${s.gr} ${s[w.grade.toLowerCase()] ?? s.gx}`}>{w.grade}</i>{w.race_name}</>,
-                w.date.slice(0, 10).replace(/-/g, '/'),
-                <b key="h">{w.horse_name}</b>,
-                w.jockey_name,
-                w.popularity ? `${w.popularity}` : '—',
-                <>{formatRaceTime(w.final_time) ?? '—'}{w.track_condition !== '良' ? <span className={s['lt-s']}>{w.track_condition === '稍' ? '稍重' : w.track_condition === '不' ? '不良' : w.track_condition}</span> : null}</>,
-              ])}
-            />
-          </section>
-        )}
 
-        {/* データ概要（固有解説文） */}
-        <section id="summary" className={s.sc} aria-label="データ概要">
-          <Head title={<Nb parts={[`${NAME}の`, 'データ概要']} />} />
-          <div className={`${s.cp} ${s.sm}`}>
-            {summaryLead.map((b) => (
-              <p key={b.key} className={s['sm-l']}><RichText text={b.text} links={summaryLinks[b.key]} /></p>
-            ))}
-            {summaryPlain.map((b) => (
-              <p key={b.key} className={s['sm-i']}><RichText text={b.text} links={summaryLinks[b.key]} /></p>
-            ))}
-            {summaryTopics.length > 0 && (
-              <div className={s['sm-g']}>
-                {summaryTopics.map((b) => (
-                  <div key={b.key}>
-                    <h3>{summaryTitles[b.key]}</h3>
-                    <p><RichText text={b.text} links={summaryLinks[b.key]} /></p>
-                  </div>
-                ))}
-              </div>
-            )}
-          </div>
-        </section>
-
-        {/* 注目ポイント */}
-        {enoughRaces && (
-          <section id="highlights" className={s.sc} aria-label="注目ポイント">
-            <Head title={<Nb parts={[`${NAME}の`, '注目ポイント']} />} sub="このコースで成績が目立つ騎手・血統・厩舎。名前をタップすると詳細へ" />
-            <div className={`${s.cp} ${s.pk}`}>
-              <p className={s['pk-lg']}>
-                <span><i className={`${s.tg} ${s.good}`}>得意</i>このコースが得意</span>
-                {hasUpset && <span><i className={`${s.tg} ${s.hole}`}>穴</i>よく穴をあける</span>}
-                <span><i className={`${s.tg} ${s.bad}`}>苦手</i>このコースが苦手</span>
-              </p>
-              <div className={s['pk-g']}>
-                {pickCards.map((c) => (
-                  <div key={c.title} className={s['pk-c']}>
-                    <h3>{c.title}</h3>
-                    {c.groups.map((g) => (
-                      <div key={g.kind} className={s['pk-r']}>
-                        <span className={`${s.tg} ${s[g.kind]}`} aria-label={g.label}>{g.tag}</span>
-                        {g.names.length > 0 ? (
-                          <div className={s['pk-n']}>
-                            {g.names.map((n) => (n.link ? <Link prefetch={false} key={n.name} href={n.link}>{n.name}</Link> : <span key={n.name}>{n.name}</span>))}
-                          </div>
-                        ) : (
-                          <span className={s['pk-0']}>該当なし</span>
-                        )}
-                      </div>
-                    ))}
-                  </div>
-                ))}
-              </div>
-              <p className={s['cp-f']}>
-                <More anchor="highlights" label="得意・苦手の基準を見る" />
-              </p>
-            </div>
-          </section>
-        )}
 
         {/* 狙い目・消し条件 */}
         {enoughRaces && aim.hi.length > 0 && (
           <section id="aim" className={s.sc} aria-label="狙い目・消し条件">
-            <Head title={<Nb parts={[`${NAME}の`, '狙い目・消し条件']} />} sub={`${AIM_MIN}走以上の条件のうち、複勝回収率が高い条件・低い条件`} />
+            <Head title="狙い目・消し条件" sub={`${AIM_MIN}走以上の条件のうち、複勝回収率が高い条件・低い条件`} />
             <ListTable
               label={`${NAME}の狙い目・消し条件`}
-              cols={[{ label: '条件', key: true }, { label: '複勝回収率', num: true }, { label: '単勝回収率', num: true, ml: '単回' }, { label: '複勝率', num: true }, { label: '出走数', num: true, ml: '出走' }]}
+              cols={[{ label: '条件', key: true }, { label: '複勝回収率', num: true }, { label: '複勝率', num: true }, { label: '出走数', num: true, ml: '出走' }]}
               rows={[...aim.hi.map((r) => ['狙い目', r] as const), ...aim.lo.map((r) => ['消し', r] as const)].map(([k, r]) => [
                 <><i className={`${s['lt-tg']} ${k === '消し' ? s.x : ''}`}>{k}</i>{r.label}</>,
                 `${r.place_payback.toFixed(0)}%`,
-                `${r.win_payback.toFixed(0)}%`,
                 `${r.place_rate.toFixed(1)}%`,
                 `${r.races.toLocaleString('ja-JP')}`,
               ])}
@@ -1312,35 +1270,29 @@ export default async function CoursePage({ params }: Props) {
 
         {/* 条件別 */}
         <section id="popularity" className={s.sc} aria-label="人気別データ">
-          <Head title={<Nb parts={[NAME, '人気別データ']} sep=" " />} />
+          <Head title="人気別" />
           <Cond rows={popularityRows} keyLabel="人気" />
         </section>
         <section id="gate" className={s.sc} aria-label="枠順別データ">
-          <Head title={<Nb parts={[NAME, '枠順別データ']} sep=" " />} />
+          <Head title="枠順別" />
           <Cond rows={gateRows} keyLabel="枠番" />
         </section>
         {showBadGate && (
           <section id="gate-bad" className={s.sc} aria-label="道悪の枠順別データ">
             <Head
-              title={<><Nb parts={[NAME, '道悪（重馬場）の']} sep=" " /><Nb parts={['枠順別データ']} /></>}
+              title="道悪の枠順別"
               sub={`稍重・重・不良の${badGateRaces.toLocaleString('ja-JP')}走`}
             />
             <Cond rows={badGateRows} keyLabel="枠番" />
           </section>
         )}
         <section id="running-style" className={s.sc} aria-label="脚質別データ">
-          <Head title={<Nb parts={[NAME, '脚質別データ']} sep=" " />} />
+          <Head title="脚質別" />
           <Cond
             rows={styleRows}
             keyLabel="脚質"
             extra={
               <p className={s['cp-f']}>
-                {/* 「特徴」の脚質傾向（2区分）と、この表（4区分）で最も高い脚質が食い違って見えるのを防ぐため、判定に使った2区分の数字を添える。判定を出さないページ（30レース未満）では出さない */}
-                {enoughRaces && hasRunningStyleTrend && frontRunner && closer && (
-                  <span>
-                    逃げ・先行を合わせた複勝率は<span className={s.num}>{frontRunner.place_rate.toFixed(1)}%</span>、差し・追込は<span className={s.num}>{closer.place_rate.toFixed(1)}%</span>。「特徴」の脚質傾向はこの2つの比較で判定しています
-                  </span>
-                )}
                 <More anchor="running-style" label="脚質の定義を見る" />
               </p>
             }
@@ -1349,7 +1301,7 @@ export default async function CoursePage({ params }: Props) {
 
         {trackCondRows.length > 0 && (
           <section id="track-condition" className={s.sc} aria-label="馬場状態別の傾向">
-            <Head title={<Nb parts={[`${NAME}の`, '馬場状態別の傾向']} />} sub={tcHasStyle ? '良・稍重・重・不良での勝ちタイムと脚質・1番人気の複勝率' : '良・稍重・重・不良での勝ちタイムと1番人気の複勝率'} />
+            <Head title="馬場状態別" sub={tcHasStyle ? '良・稍重・重・不良での勝ちタイムと脚質・1番人気の複勝率' : '良・稍重・重・不良での勝ちタイムと1番人気の複勝率'} />
             <ListTable
               label={`${NAME}の馬場状態別の傾向`}
               cols={[
@@ -1374,38 +1326,56 @@ export default async function CoursePage({ params }: Props) {
         {ad('dataMid')}
 
         <section id="gender" className={s.sc} aria-label="性別データ">
-          <Head title={<Nb parts={[NAME, '性別データ']} sep=" " />} />
+          <Head title="性別" />
           <Cond rows={genderRows} keyLabel="性別" />
         </section>
         <section id="horse-weight" className={s.sc} aria-label="馬体重別データ">
-          <Head title={<Nb parts={[NAME, '馬体重別データ']} sep=" " />} sub="馬体重（kg）別" />
+          <Head title="馬体重別" sub="馬体重（kg）別" />
           <Cond rows={weightRows} keyLabel="馬体重" />
         </section>
 
         {distRows.length > 0 && (
           <section id="distance-change" className={s.sc} aria-label="距離短縮・延長データ">
-            <Head title={<Nb parts={[NAME, '距離短縮・延長データ']} sep=" " />} sub="前走（平地）からの距離の変化" />
+            <Head title="距離短縮・延長" sub="前走（平地）からの距離の変化" />
             <Cond rows={distRows} keyLabel="前走比" />
           </section>
         )}
 
         {/* 騎手・血統・調教師（現行仕様：10件＋さらに表示で最大50件） */}
         <section id="jockey" className={s.sc} aria-label="騎手別データ">
-          <Head title={<Nb parts={[`${NAME}が`, '得意な騎手']} />} sub="騎手別データ・勝利数順" />
+          <Head title="騎手別" sub="勝利数順" />
           <Ranking rows={jockeyStatsWithLinks} nameLabel="騎手" note="最大50件まで表示/引退騎手を除く" />
         </section>
         <section id="bloodline" className={s.sc} aria-label="血統別（種牡馬）データ">
-          <Head title={<Nb parts={[`${NAME}が`, '得意な血統', '（種牡馬）']} />} sub="種牡馬別データ・勝利数順" />
+          <Head title="種牡馬別" sub="勝利数順" />
           <Ranking rows={pedigreeStatsWithLinks} nameLabel="種牡馬" note="最大50件まで表示" />
         </section>
         <section id="dam-sire" className={s.sc} aria-label="血統別（母父）データ">
-          <Head title={<Nb parts={[`${NAME}が`, '得意な血統', '（母父）']} />} sub="母父別データ・勝利数順" />
+          <Head title="母父別" sub="勝利数順" />
           <Ranking rows={damSireStatsWithLinks} nameLabel="母父" note="最大50件まで表示" />
         </section>
         <section id="trainer" className={s.sc} aria-label="調教師別データ">
-          <Head title={<Nb parts={[`${NAME}が`, '得意な調教師']} />} sub="調教師別データ・勝利数順" />
+          <Head title="調教師別" sub="勝利数順" />
           <Ranking rows={trainerStatsWithLinks} nameLabel="調教師" note="最大50件まで表示/引退調教師を除く" />
         </section>
+
+        {gradedWinners.length > 0 && (
+          <section id="graded-winners" className={s.sc} aria-label="重賞の勝ち馬">
+            <Head title="重賞の勝ち馬" sub={`直近${periodYears}年間・新しい順`} />
+            <ListTable
+              label={`${NAME}の重賞の勝ち馬`}
+              cols={[{ label: 'レース', key: true }, { label: '日付', num: true }, { label: '勝ち馬' }, { label: '騎手' }, { label: '人気', num: true }, { label: 'タイム', num: true }]}
+              rows={gradedWinners.map((w) => [
+                <><i className={`${s.gr} ${s[w.grade.toLowerCase()] ?? s.gx}`}>{w.grade}</i>{w.race_name}</>,
+                w.date.slice(0, 10).replace(/-/g, '/'),
+                <b key="h">{w.horse_name}</b>,
+                w.jockey_name,
+                w.popularity ? `${w.popularity}` : '—',
+                <>{formatRaceTime(w.final_time) ?? '—'}{w.track_condition !== '良' ? <span className={s['lt-s']}>{w.track_condition === '稍' ? '稍重' : w.track_condition === '不' ? '不良' : w.track_condition}</span> : null}</>,
+              ])}
+            />
+          </section>
+        )}
 
         {/* 同じ競馬場の他コース */}
         <section id="other-courses" className={s.sc} aria-label="他のコースデータ一覧">
@@ -1439,28 +1409,6 @@ export default async function CoursePage({ params }: Props) {
 
         {ad('dataBottom')}
 
-        {/* データQ&A */}
-        {enoughRaces && (
-          <section id="faq" className={s.sc} aria-label="データQ&A">
-            <Head title="データQ&A" />
-            <Faq items={[
-              ...(shapeAnswer ? [{ question: `${seoPrefix}はどんなコース？`, answer: shapeAnswer }] : []),
-              ...(classTimeAnswer ? [{ question: `${seoPrefix}の平均タイム（標準タイム）は？`, answer: classTimeAnswer }] : []),
-              { question: `${seoPrefix}は荒れやすい？`, answer: volatilityAnswer, boldFirstLine: true },
-              { question: `${seoPrefix}で有利な枠順は？`, answer: gateAnswer, boldFirstLine: true },
-              ...(badGateAnswer ? [{ question: `${seoPrefix}の道悪（重馬場）で有利な枠は？`, answer: badGateAnswer, boldFirstLine: true }] : []),
-              { question: `${seoPrefix}で有利な脚質は？`, answer: runningStyleAnswer, boldFirstLine: true },
-              ...(trackCondAnswer ? [{ question: `${seoPrefix}は道悪（重馬場）でどう変わる？`, answer: trackCondAnswer, boldFirstLine: true }] : []),
-              ...(distChangeAnswer ? [{ question: `${seoPrefix}は距離短縮と延長どちらが有利？`, answer: distChangeAnswer, boldFirstLine: true }] : []),
-              ...(horseWeightAnswer ? [{ question: `${seoPrefix}は馬体重の重い馬と軽い馬どちらが有利？`, answer: horseWeightAnswer, boldFirstLine: true }] : []),
-              ...(aimAnswer ? [{ question: `${seoPrefix}の狙い目の条件は？`, answer: aimAnswer }] : []),
-              ...(gradedWinnersAnswer ? [{ question: `${seoPrefix}の重賞の勝ち馬は？`, answer: gradedWinnersAnswer }] : []),
-              { question: `${seoPrefix}が得意な騎手は？`, answer: jockeyAnswer, links: jockeyLinks },
-              { question: `${seoPrefix}が得意な調教師は？`, answer: trainerAnswer, links: trainerLinks },
-              { question: `${seoPrefix}が得意な種牡馬・血統は？`, answer: sireAnswer, links: sireLinks },
-            ]} />
-          </section>
-        )}
 
         {/* データの出典・集計方法 */}
         <DataSourceNote periodText={periodText} lastUpdated={course_info.last_updated} className={`${s.cp} ${s.src}`} />

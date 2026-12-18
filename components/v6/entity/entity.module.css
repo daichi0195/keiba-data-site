@@ -925,3 +925,7 @@
 .rd .es-lt th.rd-c,.rd .es-lt td.rd-c{text-align:center}
 .rd .es-lt .rd-in{font-weight:700}
 .rd .es-lt .rd-w{color:var(--brand-deep,#12813E)}
+
+/* 一覧の表（お手馬・狙い目・今週の出走など）の見出し行は、13項目の表と同じ色にそろえる（2026-12-18 オーナー：背景と同化して見づらい） */
+.es-lt.es-lt thead th,.tbx .es-lt.es-lt thead th,.tbx .es-lt.es-lt thead th:first-child,.rd .es-lt.es-lt thead th{background:var(--c-th);color:var(--c-th-text)}
+.rd .es-lt th:has(+ th),.rd .es-lt th{white-space:nowrap}

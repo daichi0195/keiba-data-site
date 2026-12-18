@@ -56,7 +56,8 @@ export function More({ anchor, label }: { anchor: string; label: string }) {
 export type MeterPair = { label: string; value: number; dec: number; suf: string; ref?: boolean };
 
 export function Meter({ label, result, value, scale, pair, i }: { label: string; result: string; value: number; scale: string[]; pair?: MeterPair[]; i: number }) {
-  const max = pair && pair.length ? Math.max(...pair.map((p) => p.value)) : 0;
+  // 率（%）の棒は 0〜100% を全幅にする（2026-12-18 オーナー：相対の長さは分かりにくい）。それ以外は大きい方が全幅
+  const max = pair && pair.length ? (pair.every((p) => p.suf === '%') ? 100 : Math.max(...pair.map((p) => p.value))) : 0;
   return (
     <Reveal className={`${s['mt-c']} ${s.an}`} style={{ ['--i' as string]: i }}>
       <div className={s['mt-h']}>
@@ -129,7 +130,7 @@ export function Cond({ rows: all, keyLabel, extra, min: MIN = MIN_DEFAULT }: { r
   const max = maxOf(rows);
   const rate = (r: CondRow) => r.place_rate ?? 0;
   const races = (r: CondRow) => r.races ?? 0;
-  const hi = Math.max(...rows.map(rate)) || 1;
+  const hi = 100; // 複勝率の棒は 0〜100% を全幅にする（2026-12-18 オーナー）
   // 濃さは出走30以上の行の中で決める。出走30未満の行は灰色の棒にする
   const enough = rows.filter((r) => races(r) >= MIN);
   const eh = enough.length ? Math.max(...enough.map(rate)) : null;
@@ -162,7 +163,8 @@ export function Cond({ rows: all, keyLabel, extra, min: MIN = MIN_DEFAULT }: { r
     if (races(r) >= MIN && rate(r) === eh) o.b = 1;
     return o;
   });
-  return <CondView rows={packed} keyLabel={keyLabel} lead={lead} extra={extra} />;
+  void lead; // 「複勝率が最も高いのは…」の一文は出さない（2026-12-18：グラフの周りに文字を足さない）
+  return <CondView rows={packed} keyLabel={keyLabel} lead={null} extra={extra} />;
 }
 
 /* ---------- ランキング（騎手・種牡馬・母父・調教師）：10件＋さらに表示で最大50件 ---------- */
@@ -292,7 +294,9 @@ export function Faq({ items }: { items: FaqItem[] }) {
 }
 
 /* ---------- 一覧の表（標準タイム・馬場状態別・重賞の勝ち馬・狙い目） ---------- */
-export function ListTable({ cols, rows, label, note, before, className = '', table = false }: {
+export function ListTable({ cols, rows, label, note, before, className = '', table = false, initial }: {
+  /** 最初に見せる行数。残りは「さらに表示」で開く（CSS だけで開閉） */
+  initial?: number;
   /** ml＝スマホで数値の前に付ける短いラベル（2列目より後ろの列）。table のときはスマホの見出しに使う */
   cols: { label: string; num?: boolean; key?: boolean; ml?: string }[];
   rows: React.ReactNode[][];
@@ -324,7 +328,7 @@ export function ListTable({ cols, rows, label, note, before, className = '', tab
       </thead>
       <tbody>
         {rows.map((cells, i) => (
-          <tr key={i}>
+          <tr key={i} className={initial !== undefined && i >= initial ? s['lt-x'] : undefined}>
             {cells.map((cell, j) => (
               <td key={j} data-l={!table && j >= 2 ? (cols[j].ml ?? cols[j].label) : undefined} className={[cols[j].num ? s.r : '', cols[j].key ? s.k : ''].filter(Boolean).join(' ') || undefined}>{cell}</td>
             ))}
@@ -343,6 +347,12 @@ export function ListTable({ cols, rows, label, note, before, className = '', tab
           {body}
         </div>
       )}
+      {initial !== undefined && rows.length > initial ? (
+        <label className={s['lt-mb']}>
+          <input type="checkbox" className={s['lt-ck']} />
+          <span>さらに表示（残り{rows.length - initial}件）</span>
+        </label>
+      ) : null}
       {note ? <p className={s['cp-n']}>{note}</p> : null}
     </div>
   );

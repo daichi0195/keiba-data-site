@@ -46,6 +46,15 @@ export const GateTag = ({ n }: { n: number }) => (
     <span className={cx('vh')}>枠</span>
   </>
 );
+/** 馬番の札（枠の色。枠の札と同じ形） */
+export const HorseNoTag = ({ f, no }: { f: number; no: number }) => (
+  <>
+    <span className={cx('jk-gate', 'num', f === 1 && 'w')} style={{ background: GATE[f - 1], color: [1, 5, 7].includes(f) ? '#222222' : '#FFFFFF' }}>
+      {no}
+    </span>
+    <span className={cx('vh')}>番</span>
+  </>
+);
 /** 枠順別の8行（データがない枠は 0 で埋める） */
 export const gateRows = (stats: { gate: number | string }[] | undefined): Row[] =>
   [1, 2, 3, 4, 5, 6, 7, 8].map((n) => R((stats ?? []).find((x) => Number(x.gate) === n) as Partial<Stat> | undefined, <GateTag n={n} />, `${n}枠`));
@@ -719,7 +728,7 @@ export function HorseList({ cols, rows, initial = 5, note = '', label, className
           <thead>
             <tr>
               {cols.map((c) => (
-                <th key={c.label} scope="col" className={c.num ? cx('r') : undefined}>
+                <th key={c.label} scope="col" className={cx(c.num && 'r', c.m.includes('rd-c') && 'rd-c') || undefined}>
                   {c.label}
                 </th>
               ))}
@@ -773,7 +782,7 @@ export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v
           { label: '馬名', m: 'm1' },
           { label: 'レース', m: 'm1' },
           { label: 'コース', m: 'm1' },
-          ...(hasGate ? [{ label: '枠', m: 'm2 rd-c' }, { label: '馬番', m: 'm2', num: true }] : []),
+          ...(hasGate ? [{ label: '枠', m: 'm2 rd-c' }, { label: '馬番', m: 'm2 rd-c' }] : []),
           { label: '性齢', m: 'm1' },
           { label: '斤量', m: 'm2', num: true },
           ...partnerCols(who),
@@ -785,7 +794,7 @@ export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v
           <b key="h">{x.h}</b>,
           raceCell(x),
           <MaybeLink key="c" href={x.c}>{RIDE_SF[x.sf] ?? ''}{x.dist}</MaybeLink>,
-          ...(hasGate ? [x.f ? <GateTag key="f" n={x.f} /> : <Dash key="f" />, x.no ?? <Dash key="no" />] : []),
+          ...(hasGate ? [x.f ? <GateTag key="f" n={x.f} /> : <Dash key="f" />, x.f && x.no ? <HorseNoTag key="no" f={x.f} no={x.no} /> : <Dash key="no" />] : []),
           x.sa ?? '',
           x.w != null ? x.w.toFixed(1) : <Dash key="w" />,
           ...partnerCells(who, x),
@@ -818,7 +827,7 @@ export function RecentRuns({ runs, label, who = 'jockey', initial = 10 }: { runs
     { label: '開催', m: 'm1' },
     { label: 'レース', m: 'm1' },
     { label: 'コース', m: 'm1' },
-    { label: '馬番', m: 'm2', num: true },
+    { label: '馬番', m: 'm2 rd-c' },
     ...partnerCols(who),
   ];
   const rows = runs.map((x) => [
@@ -829,7 +838,7 @@ export function RecentRuns({ runs, label, who = 'jockey', initial = 10 }: { runs
     `${x.v}${x.r}R`,
     raceCell(x),
     <MaybeLink key="c" href={x.c}>{RIDE_SF[x.sf] ?? ''}{x.dist}</MaybeLink>,
-    x.no ?? <Dash key="no" />,
+    x.f && x.no ? <HorseNoTag key="no" f={x.f} no={x.no} /> : <Dash key="no" />,
     ...partnerCells(who, x),
   ]);
   return <HorseList className="tbx rd" label={label} initial={initial} cols={cols} rows={rows} />;
