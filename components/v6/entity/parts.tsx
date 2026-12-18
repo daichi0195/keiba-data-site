@@ -472,14 +472,14 @@ export function TrendRows({ items, note }: { items: TrendItem[]; note?: string }
   const shown = items
     .map((m) => ({ ...m, ev: m.ev.filter((e): e is [string, number, boolean?] => num(e[1]) !== undefined) }))
     .filter((m) => m.ev.length >= 2);
-  // 棒の長さは項目の中で大きい方を全幅にして測る（2本の差が見えるように。0〜100%だと複勝率が低い騎手の棒が点になる）。
+  // 棒の長さは 0〜100% を全幅にして測る。
   // 濃さは項目の中で高い方1・低い方0.55。判定が中立（標準・差分なし）のときは2本とも同じ濃さ
   return (
     <Pn>
       <div className={cx('jk-tr', shown.length % 3 === 0 ? 'c3' : 'c2')} data-anim="">
         {shown.map((m) => {
           const hi = Math.max(...m.ev.filter((e) => !e[2]).map((e) => e[1]));
-          const top = Math.max(...m.ev.map((e) => e[1])) || 1;
+          const top = 100; // 複勝率の棒は 0〜100% を全幅にする（2026-12-18 オーナー：相対の長さは分かりにくい）
           return (
             <div key={m.label}>
               <p className={cx('th')}>

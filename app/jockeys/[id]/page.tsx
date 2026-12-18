@@ -1326,11 +1326,10 @@ export default async function JockeyPage({
               className="es-aim tbx"
               initial={aim.hi.length + aim.lo.length}
               note="対象：競馬場・コース・距離・クラス・人気など10種"
-              cols={[{ label: '条件', m: 'm1' }, { label: '複勝回収率', m: 'm2', num: true }, { label: '単勝回収率', m: 'm4', ml: '単回', num: true }, { label: '複勝率', m: 'm4', ml: '複勝率', num: true }, { label: '騎乗数', m: 'm4', ml: '騎乗', num: true }]}
+              cols={[{ label: '条件', m: 'm1' }, { label: '複勝回収率', m: 'm2', num: true }, { label: '複勝率', m: 'm4', ml: '複勝率', num: true }, { label: '騎乗数', m: 'm4', ml: '騎乗', num: true }]}
               rows={[...aim.hi.map((r) => ['狙い目', r] as const), ...aim.lo.map((r) => ['消し', r] as const)].map(([k, r]) => [
                 <b key="c"><small className={cx('es-cp', k === '消し' && 'es-cpx')}>{k}</small>{r.label}</b>,
                 `${r.place_payback.toFixed(0)}%`,
-                `${r.win_payback.toFixed(0)}%`,
                 `${r.place_rate.toFixed(1)}%`,
                 `${r.races.toLocaleString('ja-JP')}回`,
               ])}

@@ -16,14 +16,15 @@ import {
   type AimRow, type CropStat, type G1Win, type GradedWin, type JockeyTrend, type NotableHorse, type PersonProfile, type RideChangeRow, type TrainerTrends,
 } from '@/lib/entityExtras';
 import {
-  About, Ad, BestNote, Cnt, CourseAcc, DefLink, EntityRoot, Faq, GTag, GradedWins, H, Head, Highlights, Hero, Hno, HorseList, InfoTable, MaybeLink, Meters,
-  Nb, PageNav, Pn, Sec, SfTag, Stats, Subs, Summary, ThinNote, Titles, sfKey,
-  type CourseRow, type MeterItem, type NameLink,
+  About, Ad, Cnt, CourseAcc, DefLink, EntityRoot, GTag, GradedWins, Head, Hero, HorseList, InfoTable, MaybeLink,
+  Nb, PageNav, Pn, RecentRuns, RideDays, Sec, SfTag, Stats, ThinNote, Titles, TrendRows, sfKey,
+  type CourseRow, type MeterItem, type NameLink, type TrendItem,
 } from '@/components/v6/entity/parts';
 import { YearCharts } from '@/components/v6/entity/charts';
 import { R, ZERO, fill, int, pct, slashDate, type Row } from '@/components/v6/entity/format';
 import type { StatsProps } from '@/components/v6/entity/Stats';
 import { cx } from '@/components/v6/entity/cx';
+import { getRides, byDay } from '@/lib/weekRides';
 
 // 旧部品の行の型（集計の途中で使う）
 type ConditionRow = any;
@@ -1225,12 +1226,12 @@ export default async function TrainerPage({
     w: string, id: string, title: string, rows: Row[], opt: Partial<StatsProps> & { keyLabel: string },
     { sub = '', note = true, markRows = null }: { sub?: string; note?: boolean; markRows?: Row[] | null } = {},
   ) => (
-    <Sec id={id} head={<H w={w} title={title} sub={sub || note ? <Subs sub={sub} note={note ? <BestNote rows={markRows ?? rows} /> : null} /> : undefined} />}>
-      <Pn><Stats rows={rows} mark={note} markRows={markRows} {...opt} /></Pn>
+    <Sec id={id} head={<Head title={title} sub={[sub, 'グラフは複勝率'].filter(Boolean).join('。')} />}>
+      <Pn><Stats rows={rows} {...opt} /></Pn>
     </Sec>
   );
   const rankSec = (id: string, title: string, rows: Row[], keyLabel: string) => (
-    <Sec id={id} head={<H w={W} title={title} sub={<Subs sub="勝利数順" />} />}>
+    <Sec id={id} head={<Head title={title} sub="勝利数順" />}>
       <Pn><Stats rows={rows} keyLabel={keyLabel} rank initial={10} bar="wins" barLabel={'勝利数\n（横棒）'} hint="最大50件まで表示" shrink /></Pn>
     </Sec>
   );
@@ -1239,14 +1240,17 @@ export default async function TrainerPage({
   const hasHighlights = courses.some((c) => c.races >= 10);
   const thinHidden = new Set(['characteristics', 'highlights-section', 'aim-section', 'faq-section']);
   const showChars = enoughRaces && ((Boolean(trainer.characteristics) && (hasS || hasD)) || shownTrends.length > 0);
+  // 今週の出走馬・直近の成績（10分ごとに読み直す）
+  const rides = await getRides('trainer', Number(id));
+  const weekDays = byDay(rides.week);
   const navItems = [
-    ['profile-section', '基本情報'], ...(summaryBlocks.length ? [['summary-section', '概要']] : []), ['leading', '年度別'],
-    ...(activeHorses.length ? [['active-horses-section', '管理馬']] : []), ...(notableHorses.length ? [['notable-horses-section', '代表馬']] : []),
-    ...(crops.length ? [['crop-section', '勝ち上がり']] : []), ...(trainerGradedWins.length ? [['graded-wins-section', '重賞勝ち']] : []),
-    ...(showChars ? [['characteristics', '特徴']] : []), ...(hasHighlights ? [['highlights-section', '注目']] : []), ...(aim.hi.length ? [['aim-section', '狙い目']] : []),
+    ...(weekDays.length ? [['week-rides', '今週の出走']] : []), ...(rides.recent.length ? [['recent-rides', '直近の成績']] : []), ['leading', '年度別'],
+    ...(showChars ? [['characteristics', '特徴']] : []), ...(aim.hi.length ? [['aim-section', '狙い目']] : []),
     ['class-stats', 'クラス別'], ['popularity-stats', '人気別'], ...(rideRows.length ? [['ride-change-stats', '乗り替わり']] : []),
     ['distance-stats', '距離別'], ['gender-stats', '性別'], ...(ageRows.length ? [['age-stats', '馬齢別']] : []), ['interval-stats', '間隔別'],
-    ['surface-stats', '芝ダート別'], ['racecourse-stats', '競馬場別'], ['course-stats', 'コース別'], ['jockey-stats', '騎手'], ['owner-stats', '馬主'], ['faq-section', 'Q&A'],
+    ['surface-stats', '芝・ダート'], ['racecourse-stats', '競馬場別'], ['course-stats', 'コース別'], ['jockey-stats', '騎手'], ['owner-stats', '馬主'],
+    ...(crops.length ? [['crop-section', '勝ち上がり']] : []), ...(trainerGradedWins.length ? [['graded-wins-section', '重賞勝ち']] : []),
+    ...(activeHorses.length ? [['active-horses-section', '管理馬']] : []), ...(notableHorses.length ? [['notable-horses-section', '代表馬']] : []),
   ].filter(([id]) => enoughRaces || !thinHidden.has(id)).map(([id, label]) => ({ id, label }));
 
   const faqItems = [
@@ -1272,7 +1276,6 @@ export default async function TrainerPage({
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }} />
-      {enoughRaces && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqTrainerJsonLd) }} />}
       <EntityRoot>
         <PageNav items={navItems} />
         <Hero
@@ -1280,38 +1283,104 @@ export default async function TrainerPage({
           name={n}
           h1={ST}
           h1s="（調教師）の傾向・成績データ"
-          lead={`${W}${stable || trainer.debut_year ? `（${[stable, trainer.debut_year ? `${trainer.debut_year}年開業` : ''].filter(Boolean).join('・')}）` : ''}の成績・データをまとめたページです。独自のデータベースで直近3年間・${int(trainer.total_races)}レースのデータを集計し、毎週更新しています。`}
-          kpi={[['出走数', ts.races, 0, ''], ['1着', ts.wins, 0, ''], ['勝率', ts.win_rate, 1, '%'], ['連対率', ts.quinella_rate, 1, '%'], ['複勝率', ts.place_rate, 1, '%']]}
-          kpiTable
+          lead={null}
+          kpi={[]}
           races={trainer.total_races}
           period={periodText}
           updated={trainer.last_updated}
           iso={dateIso}
           verdictTitle={`${W}の傾向`}
-          verdict={enoughRaces ? [
-            ...(hasS ? [{ label: '芝・ダート', pos: surfacePos, text: sText[surfacePos] }] : []),
-            ...(hasD ? [{ label: '距離', pos: distancePos, text: dText[distancePos] }] : []),
-            ...shownTrends.map((k) => ({ label: TREND_VIEW[k].verdict, pos: tt[k]!.pos, text: TREND_VIEW[k].short[tt[k]!.pos - 1] })),
-          ] : null}
+          verdict={null}
         />
-        {!enoughRaces && <ThinNote totalRaces={trainer.total_races} minRaces={MIN_RACES_FOR_TRENDS} hiddenItems="「調教師の傾向」「調教師の特徴」「注目ポイント」「データQ&A」" />}
-        <Ad unit="dataTop" />
-
-        <Sec id="profile-section" head={<Hno w={ST} title="基本情報" />}>
-          <InfoTable label={`${ST}の基本情報`} items={tiles.filter((x) => x[1])} />
-        </Sec>
-        {summaryBlocks.length > 0 && (
-          <Sec id="summary-section" head={<Hno w={W} title="データ概要" />}>
-            <Summary blocks={summaryBlocks} links={summaryLinks} />
+        {!enoughRaces && <ThinNote totalRaces={trainer.total_races} minRaces={MIN_RACES_FOR_TRENDS} hiddenItems="「特徴」「狙い目・消し条件」" />}
+        {weekDays.length > 0 && (
+          <Sec id="week-rides" head={<Head title="今週の出走馬" sub="枠順・人気・着順は確定すると入ります" />}>
+            <RideDays days={weekDays} label="今週の出走馬" who="trainer" />
           </Sec>
         )}
-        <Sec id="leading" head={<H w={W} title="年度別成績" sub="勝利数とリーディング順位（直近3年）" />}>
+        <Ad unit="dataTop" />
+        {rides.recent.length > 0 && (
+          <Sec id="recent-rides" head={<Head title="直近の成績" sub={`新しい順に${rides.recent.length}件`} />}>
+            <RecentRuns runs={rides.recent} label="直近の成績" who="trainer" />
+          </Sec>
+        )}
+
+        <Sec id="leading" head={<Head title="年度別" />}>
           <YearCharts lead={leadYears} ystat={ystat} />
         </Sec>
+        {showChars && (
+          <Sec id="characteristics" head={<Head title="特徴" sub="数値は複勝率" />}>
+            <TrendRows
+              note={shownTrends.length ? '※2歳戦・遠征・乗り替わり・人気薄は、管理馬の人気（単勝オッズ）の偏りを補正して判定' : undefined}
+              items={([
+                ...(hasS ? [{ label: '得意なコース傾向', pos: surfacePos, result: sText[surfacePos], ev: ev([['芝', turf], ['ダート', dirt]]) }] : []),
+                ...(hasD ? [{ label: '得意な距離傾向', pos: distancePos, result: dText[distancePos], ev: ev([['短距離〜マイル', md('短〜マ')], ['中距離〜長距離', md('中〜長')]]) }] : []),
+                ...shownTrends.map((k) => TREND_VIEW[k].meter(tt[k]!)),
+              ] as MeterItem[]).map((m): TrendItem => ({ label: m.label.replace(/傾向$/, '').replace(/^得意な/, ''), result: m.result, pos: m.pos, ev: m.ev.map(([l, v, r]) => [l.replace(/ 複勝率$/, ''), v, r] as [string, number | undefined, boolean?]) }))}
+            />
+          </Sec>
+        )}
+        {enoughRaces && aim.hi.length > 0 && (
+          <Sec id="aim-section" head={<Head title="狙い目・消し条件" sub={`${AIM_MIN}回以上の出走で、複勝回収率が高い・低い条件`} />}>
+            <HorseList
+              label={`${ST}の狙い目・消し条件`}
+              className="es-aim tbx"
+              initial={aim.hi.length + aim.lo.length}
+              note="対象：競馬場・コース・距離・クラス・人気など10種"
+              cols={[{ label: '条件', m: 'm1' }, { label: '複勝回収率', m: 'm2', num: true }, { label: '複勝率', m: 'm4', ml: '複勝率', num: true }, { label: '出走数', m: 'm4', ml: '出走', num: true }]}
+              rows={[...aim.hi.map((r) => ['狙い目', r] as const), ...aim.lo.map((r) => ['消し', r] as const)].map(([k, r]) => [
+                <b key="c"><small className={cx('es-cp', k === '消し' && 'es-cpx')}>{k}</small>{r.label}</b>,
+                `${r.place_payback.toFixed(0)}%`,
+                `${r.place_rate.toFixed(1)}%`,
+                `${r.races.toLocaleString('ja-JP')}回`,
+              ])}
+            />
+          </Sec>
+        )}
+        {cond(W, 'class-stats', 'クラス別', classRows, { keyLabel: 'クラス' })}
+        {cond(W, 'popularity-stats', '人気別', popRows, { keyLabel: '人気' }, { note: false })}
+        {rideRows.length > 0 && cond(ST, 'ride-change-stats', '乗り替わり別', rideRows, { keyLabel: '騎乗' }, { sub: '平地のみ。初騎乗＝その騎手が初めて乗る、再騎乗＝以前に乗った' })}
+        {cond(W, 'distance-stats', '距離別', distRows, { keyLabel: '距離', hint: <DefLink anchor="distance" /> })}
+        <Ad unit="dataMid" />
+        {cond(W, 'gender-stats', '性別', genderRows, { keyLabel: '性別' })}
+        {ageRows.length > 0 && cond(ST, 'age-stats', '馬齢別', ageRows, { keyLabel: '馬齢' }, { sub: '2歳戦（新馬・未勝利が中心）の成績も確認できます' })}
+        {cond(W, 'interval-stats', 'レース間隔別', intervalRows, { keyLabel: '間隔' })}
+        {cond(W, 'surface-stats', '芝・ダート・障害別', surfRows, { keyLabel: '区分' }, { markRows: surfRows.filter((r) => r.text !== '障害') })}
+        {cond(W, 'racecourse-stats', '競馬場別', rcRows, { keyLabel: '競馬場', summaryRows: rcSum })}
+        <Sec id="course-stats" head={<Head title="コース別" sub="競馬場をタップすると、コースごとの13項目を表示" />}>
+          <CourseAcc courses={courses} urlOf={(c) => resolveCourseUrl(c)} labelOf={(c) => courseLabel(c)} />
+        </Sec>
+        {rankSec('jockey-stats', '騎手別', jockeyList, '騎手')}
+        {rankSec('owner-stats', '馬主別', ownerList, '馬主')}
+        {crops.length > 0 && (
+          <Sec id="crop-section" head={<Head title="世代別の勝ち上がり率" sub="JRAでデビューした馬のうち、JRAで1勝以上した割合" />}>
+            <HorseList
+              label={`${ST}の世代別の勝ち上がり率`}
+              className="es-cr tbx"
+              initial={crops.length}
+              note="途中＝3歳の年が終わっていない世代"
+              cols={[{ label: '世代', m: 'm1' }, { label: '勝ち上がり率', m: 'm2', num: true }, { label: '全出走馬', m: 'm4', ml: '全体', num: true }, { label: '出走', m: 'm4', ml: '出走', num: true }, { label: '勝ち上がり', m: 'm4', ml: '勝ち上がり', num: true }, { label: '重賞勝ち馬', m: 'm4', ml: '重賞馬', num: true }]}
+              rows={crops.map((c) => [
+                <b key="c">{c.crop}年生{c.complete ? '' : <small className={cx('es-cp')}>途中</small>}</b>,
+                pct(c.rate),
+                c.all_rate === null ? '—' : pct(c.all_rate),
+                `${int(c.starters)}頭`,
+                `${int(c.winners)}頭`,
+                `${int(c.graded_winners)}頭`,
+              ])}
+            />
+          </Sec>
+        )}
+        {trainerGradedWins.length > 0 && (
+          <Sec id="graded-wins-section" head={<Head title="重賞勝ち" sub="直近3年間・平地・新しい順" />}>
+            <GradedWins wins={trainerGradedWins} classStats={trainer.class_stats} fourth={['騎手', (w) => w.jockey_name ?? '—']} />
+          </Sec>
+        )}
         {activeHorses.length > 0 && (
-          <Sec id="active-horses-section" head={<Hno w={ST} title="主な管理馬" sub="直近半年に出走した馬。集計期間の重賞勝ち→勝利数の順" />}>
+          <Sec id="active-horses-section" head={<Head title="主な管理馬" sub="直近半年に出走した馬（重賞勝ち→勝利数の順）" />}>
             <HorseList
               label={`${ST}の主な管理馬`}
+              className="tbx"
               note="成績は「1着-2着-3着-着外」。直近3年間・当厩舎での出走分"
               cols={[{ label: '馬名', m: 'm1' }, { label: '性齢', m: 'm1b' }, { label: '成績', m: 'm2', num: true }, { label: '主な勝ち鞍', m: 'm3' }, { label: '父', m: 'm4', ml: '父' }, { label: '最終出走', m: 'm4', ml: '最終出走' }]}
               rows={activeHorses.map((h: NotableHorse) => {
@@ -1329,9 +1398,10 @@ export default async function TrainerPage({
           </Sec>
         )}
         {notableHorses.length > 0 && (
-          <Sec id="notable-horses-section" head={<Hno w={ST} title="代表的な管理馬" sub="2019年以降に勝ち星を挙げた馬。G1の勝利数→重賞の勝利数→勝利数の順" />}>
+          <Sec id="notable-horses-section" head={<Head title="代表的な管理馬" sub="2019年以降に勝った馬（G1・重賞の勝利数が多い順）" />}>
             <HorseList
               label={`${ST}の代表的な管理馬`}
+              className="tbx"
               initial={10}
               note="成績は2019年以降・当厩舎での出走分（JRA）"
               cols={[{ label: '馬名', m: 'm1' }, { label: '性・生年', m: 'm1b' }, { label: '成績', m: 'm2', num: true }, { label: '主な勝ち鞍', m: 'm3' }, { label: '父', m: 'm4', ml: '父' }]}
@@ -1339,86 +1409,7 @@ export default async function TrainerPage({
             />
           </Sec>
         )}
-        {crops.length > 0 && (
-          <Sec id="crop-section" head={<Hno w={ST} title="世代別の勝ち上がり率" sub="この厩舎からJRAでデビューした馬のうち、JRAで1勝以上した割合" />}>
-            <HorseList
-              label={`${ST}の世代別の勝ち上がり率`}
-              className="es-cr"
-              initial={crops.length}
-              note="途中＝3歳の年が終わっていない世代"
-              cols={[{ label: '世代', m: 'm1' }, { label: '勝ち上がり率', m: 'm2', num: true }, { label: '全出走馬', m: 'm4', ml: '全体', num: true }, { label: '出走', m: 'm4', ml: '出走', num: true }, { label: '勝ち上がり', m: 'm4', ml: '勝ち上がり', num: true }, { label: '重賞勝ち馬', m: 'm4', ml: '重賞馬', num: true }]}
-              rows={crops.map((c) => [
-                <b key="c">{c.crop}年生{c.complete ? '' : <small className={cx('es-cp')}>途中</small>}</b>,
-                pct(c.rate),
-                c.all_rate === null ? '—' : pct(c.all_rate),
-                `${int(c.starters)}頭`,
-                `${int(c.winners)}頭`,
-                `${int(c.graded_winners)}頭`,
-              ])}
-            />
-          </Sec>
-        )}
-        {trainerGradedWins.length > 0 && (
-          <Sec id="graded-wins-section" head={<Hno w={ST} title="重賞勝ち" sub="直近3年間・平地・新しい順" />}>
-            <GradedWins wins={trainerGradedWins} classStats={trainer.class_stats} fourth={['騎手', (w) => w.jockey_name ?? '—']} />
-          </Sec>
-        )}
-        {showChars && (
-          <Sec id="characteristics" head={<Hno w={W} title="特徴" sub="判定と、その根拠になった数字" />}>
-            <Meters
-              note={shownTrends.length ? '※2歳戦・遠征・乗り替わり・人気薄は、管理馬の人気（単勝オッズ）の偏りを補正して判定' : undefined}
-              items={[
-                ...(hasS ? [{ label: '得意なコース傾向', pos: surfacePos, result: sText[surfacePos], scale: ['芝が得意', '差分なし', 'ダートが得意'] as [string, string, string], ev: ev([['芝', turf], ['ダート', dirt]]) }] : []),
-                ...(hasD ? [{ label: '得意な距離傾向', pos: distancePos, result: dText[distancePos], scale: ['短距離が得意', '差分なし', '長距離が得意'] as [string, string, string], ev: ev([['短距離〜マイル', md('短〜マ')], ['中距離〜長距離', md('中〜長')]]) }] : []),
-                ...shownTrends.map((k) => TREND_VIEW[k].meter(tt[k]!)),
-              ]}
-            />
-          </Sec>
-        )}
-        {enoughRaces && hasHighlights && (
-          <Sec id="highlights-section" head={<Hno w={W} title="注目ポイント" sub="管理馬が得意・苦手なコース。コース名をタップすると詳細へ" />}>
-            <Highlights courses={courses} urlOf={(c) => resolveCourseUrl(c)} shortOf={(c) => courseLabel(c, { withRacecourse: true, shortDirt: true })} />
-          </Sec>
-        )}
-        {enoughRaces && aim.hi.length > 0 && (
-          <Sec id="aim-section" head={<Hno w={ST} title="狙い目・消し条件" sub={`直近3年間で${AIM_MIN}回以上出走した条件のうち、複勝回収率が高い条件・低い条件`} />}>
-            <HorseList
-              label={`${ST}の狙い目・消し条件`}
-              className="es-aim"
-              initial={aim.hi.length + aim.lo.length}
-              note="条件：競馬場・コース・距離・クラス・人気・枠・性別・馬齢・レース間隔・騎手"
-              cols={[{ label: '条件', m: 'm1' }, { label: '複勝回収率', m: 'm2', num: true }, { label: '単勝回収率', m: 'm4', ml: '単回', num: true }, { label: '複勝率', m: 'm4', ml: '複勝率', num: true }, { label: '出走数', m: 'm4', ml: '出走', num: true }]}
-              rows={[...aim.hi.map((r) => ['狙い目', r] as const), ...aim.lo.map((r) => ['消し', r] as const)].map(([k, r]) => [
-                <b key="c"><small className={cx('es-cp', k === '消し' && 'es-cpx')}>{k}</small>{r.label}</b>,
-                `${r.place_payback.toFixed(0)}%`,
-                `${r.win_payback.toFixed(0)}%`,
-                `${r.place_rate.toFixed(1)}%`,
-                `${r.races.toLocaleString('ja-JP')}回`,
-              ])}
-            />
-          </Sec>
-        )}
-        {cond(W, 'class-stats', 'クラス別データ', classRows, { keyLabel: 'クラス' })}
-        {cond(W, 'popularity-stats', '人気別データ', popRows, { keyLabel: '人気' }, { note: false })}
-        {rideRows.length > 0 && cond(ST, 'ride-change-stats', '継続騎乗・乗り替わり別データ', rideRows, { keyLabel: '騎乗' }, { sub: '前走と同じ騎手か（平地のみ）。初騎乗＝その騎手が初めて乗る、再騎乗＝以前に乗ったことがある' })}
-        {cond(W, 'distance-stats', '距離別データ', distRows, { keyLabel: '距離', hint: <DefLink anchor="distance" /> })}
-        <Ad unit="dataMid" />
-        {cond(W, 'gender-stats', '性別データ', genderRows, { keyLabel: '性別' })}
-        {ageRows.length > 0 && cond(ST, 'age-stats', '馬齢別データ', ageRows, { keyLabel: '馬齢' }, { sub: '2歳戦（新馬・未勝利が中心）の成績も確認できます' })}
-        {cond(W, 'interval-stats', 'レース間隔別データ', intervalRows, { keyLabel: '間隔' })}
-        {cond(W, 'surface-stats', 'コース区分別データ', surfRows, { keyLabel: '区分' }, { markRows: surfRows.filter((r) => r.text !== '障害') })}
-        {cond(W, 'racecourse-stats', '競馬場別成績', rcRows, { keyLabel: '競馬場', summaryRows: rcSum })}
-        <Sec id="course-stats" head={<H w={W} title="コース別成績" sub="競馬場をタップすると、コースごとの13項目を表示" />}>
-          <CourseAcc courses={courses} urlOf={(c) => resolveCourseUrl(c)} labelOf={(c) => courseLabel(c)} />
-        </Sec>
-        {rankSec('jockey-stats', '騎手別データ', jockeyList, '騎手')}
-        {rankSec('owner-stats', '馬主別データ', ownerList, '馬主')}
         <Ad unit="dataBottom" />
-        {enoughRaces && (
-          <Sec id="faq-section" head={<Head title="データQ&A" />}>
-            <Faq items={faqItems} />
-          </Sec>
-        )}
         <About period={periodFromDataPeriod(trainer.data_period)} updated={trainer.last_updated} />
       </EntityRoot>
     </>

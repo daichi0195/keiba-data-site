@@ -223,7 +223,7 @@ export function LineChart({ title, x, series, label }: { title: string; x: [stri
 export type BfRow = { label: string; l?: number; ln?: number; r?: number; rn?: number };
 export function Butterfly({ title, rows, label, foot = '' }: { title: string; rows: BfRow[]; label: string; foot?: string }) {
   const vs = rows.flatMap((r) => [r.l, r.r]).filter((v): v is number => num(v) !== undefined);
-  const mx = Math.max(...vs, 1);
+  const mx = 100; // 複勝率の棒は 0〜100% を全幅にする（2026-12-18 オーナー：相対の長さは分かりにくい）
   const side = (v: number | undefined, n: number | undefined, win: boolean, cls: string, tag: string) =>
     num(v) !== undefined ? (
       <span className={cx('es-bf-s', cls, win && 'win')}>
@@ -282,7 +282,7 @@ export function Butterfly({ title, rows, label, foot = '' }: { title: string; ro
 
 /* ---------- 図：良馬場と道悪（稍重〜不良）の複勝率を、芝・ダートで比べる横棒。0始まり・出走数つき ---------- */
 export function CondBars({ title, groups, label }: { title: string; groups: { sf: 'turf' | 'dirt'; cls: string; rows: { label: string; v: number; n: number }[] }[]; label: string }) {
-  const mx = Math.max(...groups.flatMap((g) => g.rows.map((r) => r.v)), 1);
+  const mx = 100; // 複勝率の棒は 0〜100% を全幅にする（2026-12-18 オーナー：相対の長さは分かりにくい）
   let i = 0;
   return (
     <figure className={cx('jk-ch', 'es-cb')} data-anim="" role="img" aria-label={label}>

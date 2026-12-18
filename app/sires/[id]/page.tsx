@@ -11,14 +11,15 @@ import { buildSireSummaryBlocks } from '@/lib/sireSummaryBlocks';
 import { sireDescription } from '@/lib/metaDescriptions';
 import { bestBand, buildSireLead, formatTitles, buildSireBandAnswer, buildSireGrowthAnswer, buildProgenyAnswer, buildSireFemaleAnswer, buildDistanceChangeAnswer, buildCropAnswer, buildDamSireAnswer, buildSireConditionAnswer, sireConditionTrend, cropTotals, sireLineText, gradedTotals, thisYearOf, type NotableHorse, type SireProfile, type GrowthRate, type GrowthTrend, type GenderTrend, type CropStat } from '@/lib/entityExtras';
 import {
-  About, Ad, BestNote, Cnt, CourseAcc, DefLink, EntityRoot, Faq, GTag, H, Head, Highlights, Hero, Hno, HorseList, InfoTable, MaybeLink, Meters,
-  PageNav, Pn, Sec, SfTag, Stats, Subs, Summary, ThinNote, Titles, gateRows as toGateRows, sfKey,
-  type CourseRow, type NameLink,
+  About, Ad, Cnt, CourseAcc, DefLink, EntityRoot, GTag, Head, Hero, HorseList, InfoTable, MaybeLink,
+  PageNav, Pn, RecentRuns, RideDays, Sec, SfTag, Stats, ThinNote, Titles, TrendRows, gateRows as toGateRows, sfKey,
+  type CourseRow, type MeterItem, type NameLink, type TrendItem,
 } from '@/components/v6/entity/parts';
 import { Butterfly, CondBars, FigRow, LineChart, YearCharts } from '@/components/v6/entity/charts';
 import { R, ZERO, fill, int, pct, type Row } from '@/components/v6/entity/format';
 import type { StatsProps } from '@/components/v6/entity/Stats';
 import { cx } from '@/components/v6/entity/cx';
+import { getRides, byDay } from '@/lib/weekRides';
 
 // 旧部品の行の型（集計の途中で使う）
 type ConditionRow = any;
@@ -1149,10 +1150,9 @@ export default async function SirePage({
     id: string, title: string, rows: Row[], opt: Partial<StatsProps> & { keyLabel: string },
     { sub = '', note = true, markRows = null, before = null, own = false }: { sub?: string; note?: boolean; markRows?: Row[] | null; before?: ReactNode; own?: boolean } = {},
   ) => {
-    const Hd = own ? Hno : H;
     return (
-      <Sec id={id} head={<Hd w={W} title={title} sub={sub || note ? <Subs sub={sub} note={note ? <BestNote rows={markRows ?? rows} /> : null} /> : undefined} />}>
-        <Pn>{before}<Stats rows={rows} mark={note} markRows={markRows} {...opt} /></Pn>
+      <Sec id={id} head={<Head title={title} sub={[sub, 'グラフは複勝率'].filter(Boolean).join('。')} />}>
+        <Pn>{before}<Stats rows={rows} {...opt} /></Pn>
       </Sec>
     );
   };
@@ -1162,20 +1162,22 @@ export default async function SirePage({
   const hasHighlights = highlightPool.length > 0;
   const hasBands = turfBand.length > 0 || dirtBand.length > 0;
   const thinHidden = new Set(['characteristics', 'highlights-section', 'faq-section']);
+  // 今週の出走馬・直近の成績（10分ごとに読み直す）
+  const rides = await getRides('sire', Number(id));
+  const weekDays = byDay(rides.week);
   const navItems = [
-    ...(hasProfileTiles ? [['profile-section', '基本情報']] : []), ['summary-section', '概要'], ['leading', '年度別'], ...(notableProgeny.length ? [['progeny-section', '代表産駒']] : []),
-    ...(crops.length ? [['crop-section', '勝ち上がり']] : []), ['characteristics', '特徴'], ...(hasHighlights ? [['highlights-section', '注目']] : []), ['class-stats', 'クラス別'], ['running-style-stats', '脚質別'], ['gate-stats', '枠順別'],
+    ...(weekDays.length ? [['week-rides', '今週の出走']] : []), ...(rides.recent.length ? [['recent-rides', '直近の成績']] : []), ['leading', '年度別'],
+    ['characteristics', '特徴'], ['class-stats', 'クラス別'], ['running-style-stats', '脚質別'], ['gate-stats', '枠順別'],
     ['distance-stats', '距離別'], ...(hasBands ? [['distance-surface-stats', '芝ダ距離']] : []), ...(hasSexBands ? [['distance-sex-stats', '牡牝距離']] : []),
     ...(distanceChange.length ? [['distance-change-stats', '短縮・延長']] : []), ['gender-stats', '性別'], ['age-stats', '馬齢別'], ['horse-weight-stats', '馬体重別'],
-    ['surface-stats', '芝・ダ別'], ...(changeRows.length ? [['surface-change-stats', '芝ダ変わり']] : []), ['track-condition-stats', '馬場状態'], ['racecourse-stats', '競馬場別'],
-    ['course-stats', 'コース別'], ['dam-sire-stats', '母父別'], ['faq-section', 'Q&A'],
+    ['surface-stats', '芝・ダート'], ...(changeRows.length ? [['surface-change-stats', '芝ダ変わり']] : []), ['track-condition-stats', '馬場状態'], ['racecourse-stats', '競馬場別'],
+    ['course-stats', 'コース別'], ['dam-sire-stats', '母父別'], ...(crops.length ? [['crop-section', '勝ち上がり']] : []), ...(notableProgeny.length ? [['progeny-section', '代表産駒']] : []),
   ].filter(([id]) => enoughRaces || !thinHidden.has(id)).map(([id, label]) => ({ id, label }));
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }} />
-      {enoughRaces && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSireJsonLd) }} />}
       <EntityRoot>
         <PageNav items={navItems} className="es-n11" />
         <Hero
@@ -1183,74 +1185,37 @@ export default async function SirePage({
           name={n}
           h1={W}
           h1s="の特徴・傾向"
-          lead={`${W}の成績・データをまとめたページです。独自のデータベースで直近3年間・${int(sire.total_races)}レースのデータを集計し、毎週更新しています。`}
-          kpi={[['出走数', sire.total_stats.races, 0, ''], ['1着', sire.total_stats.wins, 0, ''], ['勝率', sire.total_stats.win_rate, 1, '%'], ['連対率', sire.total_stats.quinella_rate, 1, '%'], ['複勝率', sire.total_stats.place_rate, 1, '%']]}
+          lead={null}
+          kpi={[]}
           races={sire.total_races}
           period={periodText}
           updated={sire.last_updated}
           iso={dateIso}
           kpiTable
           verdictTitle={`${W}の傾向`}
-          verdict={enoughRaces ? [
-            { label: '芝・ダート', pos: surfacePos, text: surfaceTrendText },
-            { label: '距離', pos: distancePos, text: distanceTrendText },
-            { label: '芝の馬場', pos: turfSeg, text: turfCondText },
-            { label: <><span className={cx('es-s')}>ダ</span><span className={cx('es-lg')}>ダート</span>の馬場</>, pos: dirtSeg, text: dirtCondText },
-            ...(growthTrend && genderTrend ? [
-              { label: '成長', pos: growthTrend.pos, text: growthTrend.label },
-              { label: '性別', pos: genderTrend.pos, text: genderTrend.label },
-            ] : []),
-          ] : null}
+          verdict={null}
         />
-        {!enoughRaces && <ThinNote totalRaces={sire.total_races} minRaces={MIN_RACES_FOR_TRENDS} hiddenItems="「産駒の傾向」「産駒の特徴」「注目ポイント」「データQ&A」" />}
-        <Ad unit="dataTop" />
-
-        {hasProfileTiles && (
-          <Sec id="profile-section" head={<Hno w={n} title="基本情報" />}>
-            <InfoTable label={`${n}の基本情報`} items={tiles.filter((x) => x[1])} />
+        {!enoughRaces && <ThinNote totalRaces={sire.total_races} minRaces={MIN_RACES_FOR_TRENDS} hiddenItems="「特徴」" />}
+        {weekDays.length > 0 && (
+          <Sec id="week-rides" head={<Head title="今週の出走馬" sub="今週出走する産駒。枠順・人気・着順は確定すると入ります" />}>
+            <RideDays days={weekDays} label="今週の出走馬" who="sire" />
           </Sec>
         )}
-        <Sec id="summary-section" head={<Hno w={W} title="データ概要" />}>
-          <Summary blocks={summaryBlocks} links={summaryLinks} />
-        </Sec>
-        <Sec id="leading" head={<H w={W} title="年度別成績" sub="勝利数とリーディング順位（直近3年）" />}>
+        <Ad unit="dataTop" />
+        {rides.recent.length > 0 && (
+          <Sec id="recent-rides" head={<Head title="直近の成績" sub={`産駒の出走を新しい順に${rides.recent.length}件`} />}>
+            <RecentRuns runs={rides.recent} label="直近の成績" who="sire" />
+          </Sec>
+        )}
+
+        <Sec id="leading" head={<Head title="年度別" />}>
           <YearCharts lead={leadYears} ystat={ystat} />
         </Sec>
-        {notableProgeny.length > 0 && (
-          <Sec id="progeny-section" head={<Hno w={n} title="代表産駒" sub="2019年以降に勝ち星を挙げた産駒。G1の勝利数→重賞の勝利数→勝利数の順" />}>
-            <HorseList
-              label={`${n}の代表産駒`}
-              initial={10}
-              note="成績は2019年以降のJRAのレース"
-              cols={[{ label: '馬名', m: 'm1' }, { label: '性・生年', m: 'm1b' }, { label: '成績', m: 'm2', num: true }, { label: '主な勝ち鞍', m: 'm3' }, { label: '母父', m: 'm4', ml: '母父' }]}
-              rows={notableProgeny.map((h: NotableHorse) => [<b key="n">{h.horse_name}</b>, `${h.sex}・${h.birth_year ? `${h.birth_year}年生` : ''}`, `${h.races}戦${h.wins}勝`, <Titles key="t" list={formatTitles(h.titles)} />, h.damsire ?? '—'])}
-            />
-          </Sec>
-        )}
-        {crops.length > 0 && (
-          <Sec id="crop-section" head={<Hno w={W} title="世代別の勝ち上がり率" sub="JRAで出走した産駒のうち、JRAで1勝以上した割合" />}>
-            <HorseList
-              label={`${W}の世代別の勝ち上がり率`}
-              className="es-cr"
-              initial={crops.length}
-              note="途中＝3歳の年が終わっていない世代"
-              cols={[{ label: '世代', m: 'm1' }, { label: '勝ち上がり率', m: 'm2', num: true }, { label: '全出走馬', m: 'm4', ml: '全体', num: true }, { label: '出走', m: 'm4', ml: '出走', num: true }, { label: '勝ち上がり', m: 'm4', ml: '勝ち上がり', num: true }, { label: '重賞勝ち馬', m: 'm4', ml: '重賞馬', num: true }]}
-              rows={crops.map((c) => [
-                <b key="c">{c.crop}年生{c.complete ? '' : <small className={cx('es-cp')}>途中</small>}</b>,
-                pct(c.rate),
-                c.all_rate === null ? '—' : pct(c.all_rate),
-                `${int(c.starters)}頭`,
-                `${int(c.winners)}頭`,
-                `${int(c.graded_winners)}頭`,
-              ])}
-            />
-          </Sec>
-        )}
         {enoughRaces && (
-          <Sec id="characteristics" head={<Hno w={W} title="特徴" sub="判定と、その根拠になった複勝率" />}>
-            <Meters
+          <Sec id="characteristics" head={<Head title="特徴" sub="数値は複勝率" />}>
+            <TrendRows
               note={growthTrend && genderTrend ? '※成長曲線は、2歳戦の偏り（成績上位の種牡馬ほど2歳の数値が高く出る）を補正し、全体の成績水準が近い種牡馬と比べて判定' : undefined}
-              items={[
+              items={([
                 { label: '得意なコース傾向', pos: surfacePos, result: surfaceTrendText, scale: ['芝が得意', '差分なし', 'ダートが得意'], ev: ev([['芝', turf], ['ダート', dirt]]) },
                 { label: '得意な距離傾向', pos: distancePos, result: distanceTrendText, scale: ['短距離が得意', '差分なし', '長距離が得意'], ev: ev([['短距離〜マイル', md('短〜マ')], ['中距離〜長距離', md('中〜長')]]) },
                 { label: '得意な馬場傾向 - 芝', pos: turfSeg, result: turfCondText, scale: ['良馬場が得意', '差分なし', '重馬場が得意'], ev: ev([['良', turfCond.good], ['稍重〜不良', turfCond.bad]]) },
@@ -1278,32 +1243,27 @@ export default async function SirePage({
                     ),
                   },
                 ] : []),
-              ]}
+              ] as MeterItem[]).map((m): TrendItem => ({ label: m.label.replace(/^得意な/, '').replace(/傾向/, '').replace(/の$/, ''), result: m.result, pos: m.pos, ev: m.ev.map(([l, v, r]) => [l.replace(/ 複勝率$/, ''), v, r] as [string, number | undefined, boolean?]) }))}
             />
           </Sec>
         )}
-        {enoughRaces && hasHighlights && (
-          <Sec id="highlights-section" head={<Hno w={W} title="注目ポイント" sub="成績が目立つコース。コース名をタップすると詳細へ" />}>
-            <Highlights courses={allCourses} urlOf={(c) => resolveCourseUrl(c)} shortOf={(c) => courseLabel(c, { withRacecourse: true, shortDirt: true })} />
-          </Sec>
-        )}
-        {cond('class-stats', 'クラス別データ', classRows, { keyLabel: 'クラス' })}
-        {cond('running-style-stats', '脚質別データ', styleRows, { keyLabel: '脚質', hint: <DefLink anchor="running-style" /> })}
-        {cond('gate-stats', '枠順別データ', gRows, { keyLabel: '枠番' })}
-        {cond('distance-stats', '距離別データ', distRows, { keyLabel: '距離', hint: <DefLink anchor="distance" /> })}
+        {cond('class-stats', 'クラス別', classRows, { keyLabel: 'クラス' })}
+        {cond('running-style-stats', '脚質別', styleRows, { keyLabel: '脚質', hint: <DefLink anchor="running-style" /> })}
+        {cond('gate-stats', '枠順別', gRows, { keyLabel: '枠番' })}
+        {cond('distance-stats', '距離別', distRows, { keyLabel: '距離', hint: <DefLink anchor="distance" /> })}
         {hasBands && (
-          <Sec id="distance-surface-stats" head={<Hno w={W} title="芝・ダート別の得意距離" sub={<Subs sub="芝とダートそれぞれの距離帯別" />} />}>
+          <Sec id="distance-surface-stats" head={<Head title="芝・ダート別の距離" sub="芝とダートそれぞれの距離帯別" />}>
             <Pn>
               {figBands}
               {turfBand.length > 0 && (
                 <>
-                  <p className={cx('es-sub')}><SfTag sf="turf" /><span><BestNote rows={turfBand} /></span></p>
+                  <p className={cx('es-sub')}><SfTag sf="turf" /></p>
                   <Stats rows={turfBand} keyLabel="距離" extra="es-nol" />
                 </>
               )}
               {dirtBand.length > 0 && (
                 <>
-                  <p className={cx('es-sub')}><SfTag sf="dirt" /><span><BestNote rows={dirtBand} /></span></p>
+                  <p className={cx('es-sub')}><SfTag sf="dirt" /></p>
                   <Stats rows={dirtBand} keyLabel="距離" extra="es-nol" />
                 </>
               )}
@@ -1311,35 +1271,61 @@ export default async function SirePage({
           </Sec>
         )}
         {hasSexBands && (
-          <Sec id="distance-sex-stats" head={<Hno w={W} title="牡馬・牝馬別の得意距離" sub="芝とダートそれぞれの距離帯別。牡馬はセン馬を含む" />}>
+          <Sec id="distance-sex-stats" head={<Head title="牡馬・牝馬別の距離" sub="芝とダートそれぞれの距離帯別。牡馬はセン馬を含む" />}>
             <Pn>
               {sexFigs.map(([key, fig, text]) => (
-                <FigRow key={key} figure={fig} lines={text} />
+                <div key={key}>{fig}</div>
               ))}
             </Pn>
           </Sec>
         )}
-        {changeRows2.length > 0 && cond('distance-change-stats', '距離短縮・延長データ', changeRows2, { keyLabel: '前走比' }, { sub: '前走（平地）からの距離の変化' })}
+        {changeRows2.length > 0 && cond('distance-change-stats', '距離短縮・延長別', changeRows2, { keyLabel: '前走比' }, { sub: '前走（平地）からの距離の変化' })}
         <Ad unit="dataMid" />
-        {cond('gender-stats', '性別データ', genderRows, { keyLabel: '性別' })}
-        {cond('age-stats', '馬齢別データ', ageRows, { keyLabel: '馬齢' }, { before: figGrowth ? <FigRow figure={figGrowth} lines={lines(sireGrowthAnswer)} /> : null })}
-        {cond('horse-weight-stats', '馬体重別データ', weightRows, { keyLabel: '馬体重' }, { sub: '馬体重（kg）別' })}
-        {cond('surface-stats', '芝・ダート別データ', surfRows, { keyLabel: '馬場' }, { markRows: flat(surfRows) })}
-        {changeRows.length > 0 && cond('surface-change-stats', '芝・ダート変わりデータ', changeRows, { keyLabel: '区分', hint: <>※芝→ダ：芝デビュー後、初めてダートに挑戦した際の成績<br />※ダ→芝：ダートデビュー後、初めて芝に挑戦した際の成績</> }, { note: false })}
-        {cond('track-condition-stats', '重馬場・道悪成績', trackRows, { keyLabel: '馬場状態' }, { own: true, sub: '馬場状態別：芝・ダート・障害 × 良・稍重・重・不良', markRows: flat(trackRows), before: <FigRow figure={figTrack} lines={lines(sireTrackConditionFaqAnswer)} /> })}
-        {cond('racecourse-stats', '競馬場別データ', rcRows, { keyLabel: '競馬場', summaryRows: rcSum }, { sub: '表の最後に右回り・左回り・中央・ローカルの集計' })}
-        <Sec id="course-stats" head={<H w={W} title="コース別データ" sub="競馬場をタップすると、コースごとの13項目を表示" />}>
+        {cond('gender-stats', '性別', genderRows, { keyLabel: '性別' })}
+        {cond('age-stats', '馬齢別', ageRows, { keyLabel: '馬齢' }, { before: figGrowth })}
+        {cond('horse-weight-stats', '馬体重別', weightRows, { keyLabel: '馬体重' }, {})}
+        {cond('surface-stats', '芝・ダート・障害別', surfRows, { keyLabel: '馬場' }, { markRows: flat(surfRows) })}
+        {changeRows.length > 0 && cond('surface-change-stats', '芝・ダート変わり', changeRows, { keyLabel: '区分', hint: <>※芝→ダ：芝デビュー後、初めてダートに挑戦した際の成績<br />※ダ→芝：ダートデビュー後、初めて芝に挑戦した際の成績</> }, { note: false })}
+        {cond('track-condition-stats', '馬場状態別', trackRows, { keyLabel: '馬場状態' }, { own: true, markRows: flat(trackRows), before: figTrack })}
+        {cond('racecourse-stats', '競馬場別', rcRows, { keyLabel: '競馬場', summaryRows: rcSum }, { sub: '表の最後に右回り・左回り・中央・ローカルの集計' })}
+        <Sec id="course-stats" head={<Head title="コース別" sub="競馬場をタップすると、コースごとの13項目を表示" />}>
           <CourseAcc courses={allCourses} urlOf={(c) => resolveCourseUrl(c)} labelOf={(c) => courseLabel(c)} />
         </Sec>
-        <Sec id="dam-sire-stats" head={<H w={W} title="母父別データ" sub={<Subs sub="勝利数順" />} />}>
+        <Sec id="dam-sire-stats" head={<Head title="母父別" sub="勝利数順" />}>
           <Pn><Stats rows={damRows} keyLabel="母父" rank initial={10} bar="wins" barLabel={'勝利数\n（横棒）'} hint="最大50件まで表示" shrink /></Pn>
         </Sec>
-        <Ad unit="dataBottom" />
-        {enoughRaces && (
-          <Sec id="faq-section" head={<Head title="データQ&A" />}>
-            <Faq items={faqItems} />
+        {crops.length > 0 && (
+          <Sec id="crop-section" head={<Head title="世代別の勝ち上がり率" sub="JRAで出走した産駒のうち、JRAで1勝以上した割合" />}>
+            <HorseList
+              label={`${W}の世代別の勝ち上がり率`}
+              className="es-cr tbx"
+              initial={crops.length}
+              note="途中＝3歳の年が終わっていない世代"
+              cols={[{ label: '世代', m: 'm1' }, { label: '勝ち上がり率', m: 'm2', num: true }, { label: '全出走馬', m: 'm4', ml: '全体', num: true }, { label: '出走', m: 'm4', ml: '出走', num: true }, { label: '勝ち上がり', m: 'm4', ml: '勝ち上がり', num: true }, { label: '重賞勝ち馬', m: 'm4', ml: '重賞馬', num: true }]}
+              rows={crops.map((c) => [
+                <b key="c">{c.crop}年生{c.complete ? '' : <small className={cx('es-cp')}>途中</small>}</b>,
+                pct(c.rate),
+                c.all_rate === null ? '—' : pct(c.all_rate),
+                `${int(c.starters)}頭`,
+                `${int(c.winners)}頭`,
+                `${int(c.graded_winners)}頭`,
+              ])}
+            />
           </Sec>
         )}
+        {notableProgeny.length > 0 && (
+          <Sec id="progeny-section" head={<Head title="代表産駒" sub="2019年以降に勝った産駒（G1・重賞の勝利数が多い順）" />}>
+            <HorseList
+              label={`${n}の代表産駒`}
+              className="tbx"
+              initial={10}
+              note="成績は2019年以降のJRAのレース"
+              cols={[{ label: '馬名', m: 'm1' }, { label: '性・生年', m: 'm1b' }, { label: '成績', m: 'm2', num: true }, { label: '主な勝ち鞍', m: 'm3' }, { label: '母父', m: 'm4', ml: '母父' }]}
+              rows={notableProgeny.map((h: NotableHorse) => [<b key="n">{h.horse_name}</b>, `${h.sex}・${h.birth_year ? `${h.birth_year}年生` : ''}`, `${h.races}戦${h.wins}勝`, <Titles key="t" list={formatTitles(h.titles)} />, h.damsire ?? '—'])}
+            />
+          </Sec>
+        )}
+        <Ad unit="dataBottom" />
         <About period={periodFromDataPeriod(sire.data_period)} updated={sire.last_updated} />
       </EntityRoot>
     </>

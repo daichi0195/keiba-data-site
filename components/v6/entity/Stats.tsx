@@ -73,7 +73,8 @@ export default function Stats({
   const base = (cond && enough.length ? enough : rows).map((r) => num(r[bar]) ?? 0);
   const hi = Math.max(...base, 0);
   const low = Math.min(...base);
-  const top = abs ? 100 : Math.max(...all, 0) || 1;
+  // 率の棒は 0〜100% を全幅にする（相対の長さだと実際の高さが分かりにくい。2026-12-18 オーナー）。勝利数などの件数は最大値が全幅
+  const top = abs || /_rate$/.test(String(bar)) ? 100 : Math.max(...all, 0) || 1;
   const isFew = (r: Row) => cond && (r.races ?? 0) < MIN_BAR;
   const w = (r: Row) => Math.min(100, ((num(r[bar]) ?? 0) / top) * 100).toFixed(2);
   const op = (r: Row) => (hi === low ? 1 : Math.min(1, Math.max(0.55, 0.55 + (0.45 * ((num(r[bar]) ?? 0) - low)) / (hi - low)))).toFixed(2);
