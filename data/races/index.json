@@ -139,7 +139,7 @@
 "surface": "turf",
 "distance": 1600,
 "course": "/courses/hanshin/turf/1600",
-"last_date": "2025-12-14",
+"last_date": "2026-12-13",
 "count": 10
 },
 {
@@ -161,7 +161,7 @@
 "surface": "turf",
 "distance": 2400,
 "course": "/courses/tokyo/turf/2400",
-"last_date": "2025-11-30",
+"last_date": "2026-11-29",
 "count": 10
 },
 {
@@ -359,8 +359,8 @@
 "surface": "turf",
 "distance": 1800,
 "course": "/courses/hanshin/turf/1800",
-"last_date": "2025-12-06",
-"count": 1
+"last_date": "2026-12-05",
+"count": 2
 },
 {
 "slug": "osaka-hai",
@@ -546,7 +546,7 @@
 "surface": "turf",
 "distance": 3600,
 "course": "/courses/nakayama/turf/3600",
-"last_date": "2025-12-06",
+"last_date": "2026-12-05",
 "count": 10
 },
 {
@@ -590,7 +590,7 @@
 "surface": "turf",
 "distance": 1200,
 "course": "/courses/kyoto/turf/1200",
-"last_date": "2025-11-30",
+"last_date": "2026-11-29",
 "count": 10
 },
 {
@@ -656,7 +656,7 @@
 "surface": "turf",
 "distance": 2000,
 "course": "/courses/chukyo/turf/2000",
-"last_date": "2025-12-13",
+"last_date": "2026-12-12",
 "count": 10
 },
 {
@@ -1294,7 +1294,7 @@
 "surface": "dirt",
 "distance": 1200,
 "course": "/courses/nakayama/dirt/1200",
-"last_date": "2025-12-14",
+"last_date": "2026-12-13",
 "count": 10
 },
 {
@@ -1305,7 +1305,7 @@
 "surface": "dirt",
 "distance": 1800,
 "course": "/courses/chukyo/dirt/1800",
-"last_date": "2025-12-07",
+"last_date": "2026-12-06",
 "count": 10
 },
 {
@@ -1349,8 +1349,8 @@
 "surface": "turf",
 "distance": 2000,
 "course": "/courses/kyoto/turf/2000",
-"last_date": "2025-11-29",
-"count": 9
+"last_date": "2026-11-28",
+"count": 10
 },
 {
 "slug": "turquoise-stakes",
@@ -1525,8 +1525,8 @@
 "surface": "dirt",
 "distance": 1200,
 "course": "/courses/hanshin/dirt/1200",
-"last_date": "2025-12-07",
-"count": 5
+"last_date": "2026-12-06",
+"count": 6
 },
 {
 "slug": "ivy-stakes",
@@ -1657,8 +1657,8 @@
 "surface": "dirt",
 "distance": 1400,
 "course": "/courses/kyoto/dirt/1400",
-"last_date": "2025-11-30",
-"count": 5
+"last_date": "2026-11-29",
+"count": 6
 },
 {
 "slug": "oro-cup",
@@ -1690,8 +1690,8 @@
 "surface": "dirt",
 "distance": 1600,
 "course": "/courses/tokyo/dirt/1600",
-"last_date": "2025-11-29",
-"count": 6
+"last_date": "2026-11-29",
+"count": 7
 },
 {
 "slug": "canopus-stakes",
@@ -1734,7 +1734,7 @@
 "surface": "turf",
 "distance": 1600,
 "course": "/courses/tokyo/turf/1600",
-"last_date": "2025-11-29",
+"last_date": "2026-11-28",
 "count": 10
 },
 {
@@ -2141,7 +2141,7 @@
 "surface": "turf",
 "distance": 1200,
 "course": "/courses/nakayama/turf/1200",
-"last_date": "2025-12-07",
+"last_date": "2026-12-06",
 "count": 10
 },
 {
@@ -2152,7 +2152,7 @@
 "surface": "turf",
 "distance": 1600,
 "course": "/courses/hanshin/turf/1600",
-"last_date": "2025-12-13",
+"last_date": "2026-12-12",
 "count": 10
 },
 {
@@ -2471,7 +2471,7 @@
 "surface": "dirt",
 "distance": 1800,
 "course": "/courses/nakayama/dirt/1800",
-"last_date": "2025-12-14",
+"last_date": "2026-12-13",
 "count": 10
 },
 {

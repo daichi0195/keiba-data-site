@@ -2,7 +2,7 @@
  * 全騎手のIDリスト
  * 
  * 過去3年間に出走記録のある騎手 (既存ページは維持し、現役で30レース以上の騎手を追加)
- * gcs/v2/generate_lists.py が JRA-VAN 由来のデータから自動生成（2026-11-24時点: 160騎手）
+ * gcs/v2/generate_lists.py が JRA-VAN 由来のデータから自動生成（2026-12-18時点: 161騎手）
  */
 
 export interface JockeyInfo {
@@ -172,4 +172,5 @@ export const ALL_JOCKEYS: JockeyInfo[] = [
   { id: 5691, name: 'J.コレット', kana: 'これっと' },
   { id: 5680, name: 'F.ジェルー', kana: 'じぇるー' },
   { id: 5586, name: 'M.ミシェル', kana: 'みしぇる' },
+  { id: 5504, name: 'M.バルザローナ', kana: 'ばるざろーな' },
 ];

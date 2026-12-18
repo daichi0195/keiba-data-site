@@ -1,86 +1,86 @@
 {
   "year": 2026,
-  "last_updated": "2026-11-24T20:24:28.150320+09:00",
+  "last_updated": "2026-12-18T21:35:38.824148+09:00",
   "jockey_leading": [
     {
       "rank": 1,
       "id": 5339,
       "name": "C.ルメール",
-      "wins": 159,
-      "rides": 541,
-      "winRate": 29.4
+      "wins": 168,
+      "rides": 587,
+      "winRate": 28.6
     },
     {
       "rank": 2,
       "id": 1174,
       "name": "岩田望来",
-      "wins": 130,
-      "rides": 718,
-      "winRate": 18.1
+      "wins": 137,
+      "rides": 763,
+      "winRate": 18.0
     },
     {
       "rank": 3,
       "id": 1126,
       "name": "松山弘平",
-      "wins": 129,
-      "rides": 774,
-      "winRate": 16.7
+      "wins": 134,
+      "rides": 820,
+      "winRate": 16.3
     },
     {
       "rank": 4,
       "id": 1170,
       "name": "横山武史",
-      "wins": 108,
-      "rides": 715,
-      "winRate": 15.1
+      "wins": 114,
+      "rides": 761,
+      "winRate": 15.0
     },
     {
       "rank": 5,
       "id": 1088,
       "name": "川田将雅",
-      "wins": 99,
-      "rides": 460,
-      "winRate": 21.5
+      "wins": 103,
+      "rides": 489,
+      "winRate": 21.1
     },
     {
       "rank": 6,
       "id": 1171,
       "name": "西村淳也",
-      "wins": 95,
-      "rides": 722,
+      "wins": 102,
+      "rides": 770,
       "winRate": 13.2
     },
     {
       "rank": 7,
       "id": 1163,
       "name": "坂井瑠星",
-      "wins": 92,
-      "rides": 584,
-      "winRate": 15.8
+      "wins": 95,
+      "rides": 624,
+      "winRate": 15.2
     },
     {
       "rank": 8,
-      "id": 1140,
-      "name": "横山和生",
-      "wins": 77,
-      "rides": 548,
-      "winRate": 14.1
+      "id": 5386,
+      "name": "戸崎圭太",
+      "wins": 85,
+      "rides": 644,
+      "winRate": 13.2
     },
     {
       "rank": 9,
-      "id": 5386,
-      "name": "戸崎圭太",
-      "wins": 76,
-      "rides": 601,
-      "winRate": 12.6
+      "id": 1140,
+      "name": "横山和生",
+      "wins": 82,
+      "rides": 581,
+      "winRate": 14.1
     },
     {
       "rank": 10,
       "id": 1091,
       "name": "丹内祐次",
-      "wins": 75,
-      "rides": 857,
-      "winRate": 8.8
+      "wins": 77,
+      "rides": 919,
+      "winRate": 8.4
     }
   ],
   "trainer_leading": [
@@ -88,81 +88,81 @@
       "rank": 1,
       "id": 1157,
       "name": "杉山晴紀",
-      "wins": 60,
-      "rides": 364,
-      "winRate": 16.5
+      "wins": 62,
+      "rides": 388,
+      "winRate": 16.0
     },
     {
       "rank": 2,
-      "id": 1075,
-      "name": "矢作芳人",
-      "wins": 45,
-      "rides": 467,
-      "winRate": 9.6
+      "id": 1086,
+      "name": "斎藤誠",
+      "wins": 50,
+      "rides": 395,
+      "winRate": 12.7
     },
     {
       "rank": 3,
-      "id": 1086,
-      "name": "斎藤誠",
-      "wins": 44,
-      "rides": 371,
-      "winRate": 11.9
+      "id": 1075,
+      "name": "矢作芳人",
+      "wins": 49,
+      "rides": 499,
+      "winRate": 9.8
     },
     {
       "rank": 4,
       "id": 1071,
       "name": "池江泰寿",
-      "wins": 40,
-      "rides": 287,
-      "winRate": 13.9
+      "wins": 43,
+      "rides": 307,
+      "winRate": 14.0
     },
     {
       "rank": 5,
-      "id": 1151,
-      "name": "斉藤崇史",
-      "wins": 37,
-      "rides": 299,
-      "winRate": 12.4
+      "id": 1162,
+      "name": "田中博康",
+      "wins": 40,
+      "rides": 205,
+      "winRate": 19.5
     },
     {
       "rank": 6,
-      "id": 1153,
-      "name": "中舘英二",
-      "wins": 37,
-      "rides": 337,
-      "winRate": 11.0
+      "id": 1151,
+      "name": "斉藤崇史",
+      "wins": 39,
+      "rides": 317,
+      "winRate": 12.3
     },
     {
       "rank": 7,
-      "id": 1102,
-      "name": "大竹正博",
-      "wins": 36,
-      "rides": 272,
-      "winRate": 13.2
+      "id": 1153,
+      "name": "中舘英二",
+      "wins": 39,
+      "rides": 350,
+      "winRate": 11.1
     },
     {
       "rank": 8,
-      "id": 1175,
-      "name": "宮田敬介",
-      "wins": 36,
-      "rides": 212,
-      "winRate": 17.0
+      "id": 1158,
+      "name": "寺島良",
+      "wins": 38,
+      "rides": 329,
+      "winRate": 11.6
     },
     {
       "rank": 9,
-      "id": 1038,
-      "name": "手塚貴久",
-      "wins": 36,
-      "rides": 288,
-      "winRate": 12.5
+      "id": 1102,
+      "name": "大竹正博",
+      "wins": 38,
+      "rides": 285,
+      "winRate": 13.3
     },
     {
       "rank": 10,
-      "id": 1158,
-      "name": "寺島良",
-      "wins": 35,
-      "rides": 308,
-      "winRate": 11.4
+      "id": 1061,
+      "name": "友道康夫",
+      "wins": 38,
+      "rides": 280,
+      "winRate": 13.6
     }
   ],
   "sire_leading": [
@@ -170,80 +170,80 @@
       "rank": 1,
       "id": 99556,
       "name": "キズナ",
-      "wins": 140,
-      "rides": 1152,
-      "winRate": 12.2
+      "wins": 145,
+      "rides": 1221,
+      "winRate": 11.9
     },
     {
       "rank": 2,
       "id": 37724,
       "name": "エピファネイア",
-      "wins": 108,
-      "rides": 1026,
-      "winRate": 10.5
+      "wins": 112,
+      "rides": 1074,
+      "winRate": 10.4
     },
     {
       "rank": 3,
       "id": 62458,
       "name": "キタサンブラック",
-      "wins": 95,
-      "rides": 817,
-      "winRate": 11.6
+      "wins": 103,
+      "rides": 879,
+      "winRate": 11.7
     },
     {
       "rank": 4,
       "id": 88034,
       "name": "ロードカナロア",
-      "wins": 90,
-      "rides": 1021,
-      "winRate": 8.8
+      "wins": 98,
+      "rides": 1090,
+      "winRate": 9.0
     },
     {
       "rank": 5,
       "id": 52183,
       "name": "サートゥルナーリア",
-      "wins": 87,
-      "rides": 870,
+      "wins": 92,
+      "rides": 923,
       "winRate": 10.0
     },
     {
       "rank": 6,
       "id": 87469,
       "name": "ドレフォン",
-      "wins": 82,
-      "rides": 977,
-      "winRate": 8.4
+      "wins": 91,
+      "rides": 1035,
+      "winRate": 8.8
     },
     {
       "rank": 7,
       "id": 48441,
       "name": "ルヴァンスレーヴ",
-      "wins": 77,
-      "rides": 715,
-      "winRate": 10.8
+      "wins": 83,
+      "rides": 760,
+      "winRate": 10.9
     },
     {
       "rank": 8,
       "id": 42800,
       "name": "コントレイル",
-      "wins": 74,
-      "rides": 671,
-      "winRate": 11.0
+      "wins": 81,
+      "rides": 730,
+      "winRate": 11.1
     },
     {
       "rank": 9,
-      "id": 36694,
-      "name": "モーリス",
-      "wins": 71,
-      "rides": 838,
-      "winRate": 8.5
+      "id": 12916,
+      "name": "シルバーステート",
+      "wins": 77,
+      "rides": 920,
+      "winRate": 8.4
     },
     {
       "rank": 10,
-      "id": 12916,
-      "name": "シルバーステート",
-      "wins": 71,
-      "rides": 872,
+      "id": 36694,
+      "name": "モーリス",
+      "wins": 73,
+      "rides": 898,
       "winRate": 8.1
     }
   ]
