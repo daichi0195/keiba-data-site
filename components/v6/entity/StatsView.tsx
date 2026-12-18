@@ -19,6 +19,8 @@ type Opt = {
   deferMore?: boolean;
   /** 閉じた開閉（details）の中の表：開くまで13項目と棒を描かない（名前とリンクは描く） */
   closed?: boolean;
+  /** どの幅でも表を最初から出す（「全項目を見る」を出さない） */
+  always?: boolean;
 };
 
 export const br = (text: string): ReactNode =>
@@ -28,7 +30,7 @@ const BI = COLS.findIndex((c) => c[0] === 'wins');
 const RI = COLS.findIndex((c) => c[0] === 'races');
 
 export default function StatsView({ rows, sums = [], keyLabel, o }: { rows: VRow[]; sums?: VRow[]; keyLabel: string; o: Opt }) {
-  const { rank, medal, initial, bar, barLabel, tone, hint, list, listAlways, sub, extra, lm, bcCol, deferMore, closed } = o;
+  const { rank, medal, initial, bar, barLabel, tone, hint, list, listAlways, sub, extra, lm, bcCol, deferMore, closed, always } = o;
   // 隠れている行のセルは、見せる直前（さらに表示を押した・開閉を開いた）に描く。最初の HTML には名前とリンクだけを載せる
   const [full, setFull] = useState(false);
   // 条件別（.lm）の〜899px：「全項目を見る」を開いても横棒は残し、その下に表を出す。棒の一覧は開いたときに初めて描く
@@ -69,9 +71,11 @@ export default function StatsView({ rows, sums = [], keyLabel, o }: { rows: VRow
   const few = (r: VRow) => (r.f !== undefined ? <small className={cx('num')}>出走{r.f}</small> : null);
   const ii = (i: number) => (initial ? i % initial : i);
 
-  const listEl = list && (listAlways || (lm && bars)) ? (
-    <ul className={cx('jk-bl', tone, rank && 'rkl', sub && 'has-sub', !listAlways && 'lmb')} data-anim={listAlways ? '' : undefined}>
-      {rows.map((r, i) => (
+  // グラフと表を分けて見せる版（always）では、出走0の行はグラフに出さない（表にだけ残す）
+  const gRows = always ? rows.filter((r) => (r.v[RI] ?? 0) > 0) : rows;
+  const listEl = list && (listAlways || always || (lm && bars)) ? (
+    <ul className={cx('jk-bl', tone, rank && 'rkl', sub && 'has-sub', !listAlways && !always && 'lmb', always && gRows.length >= 4 && 'two')} data-anim={listAlways || always ? '' : undefined}>
+      {gRows.map((r, i) => (
         <li key={i} className={initial && i >= initial ? cx('more') : undefined} style={iv(ii(i))}>
           {rk(i)}
           <span className={cx('l')}>
@@ -101,7 +105,7 @@ export default function StatsView({ rows, sums = [], keyLabel, o }: { rows: VRow
           <span className={cx('nm')}>{r.k}</span>
         )}
         {lm && r.ls ? <small className={cx('num', 'lsub')}>{r.ls}</small> : null}
-        {sum ? null : few(r)}
+        {sum || always ? null : few(r)}
       </td>
       {bcCol && !p ? <td className={cx('bc')}>{barEl(r, sum)}</td> : null}
       {p ? null : COLS.map(([k, , f], j) => {
@@ -138,15 +142,16 @@ export default function StatsView({ rows, sums = [], keyLabel, o }: { rows: VRow
 
   const rest = initial ? rows.length - initial : 0;
   const onlyT = !(rest > 0) && !listAlways;
+  const tg = list && !always;
   return (
     <Box
       className={cx('jk-st', listAlways && 'lst', !list && 'tbl', lm && 'lm', extra)}
-      foot={Boolean(list || rest > 0 || hint)}
+      foot={Boolean(tg || rest > 0 || hint)}
       ftClass={cx('jk-ft', !hint && onlyT && 'only-t')}
       bsClass={cx('jk-bs', onlyT && 'only-t')}
       hint={hint ? <span key="hint" className={cx('jk-hint')}>{hint}</span> : undefined}
       more={rest > 0 ? { rest, initial } : undefined}
-      table={list}
+      table={tg}
       onOpen={(k) => {
         if (deferMore || closed) setFull(true);
         if (k === 't' && lm) setBars(true);

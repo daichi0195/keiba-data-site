@@ -814,3 +814,114 @@
 .es-aim .es-cp{margin:0 8px 0 0;background:var(--jk-hl);color:var(--jk-k)}
 .es-aim .es-cp.es-cpx{background:var(--chip);color:var(--ink-sub)}
 @media (max-width:899.98px){.es-aim .es-lt td.m1{flex:0 0 calc(100% - 64px);min-width:0}.es-aim .es-lt td.m2{flex:0 0 56px;margin-left:0;text-align:right}}
+
+/* ===== 2026-12-18 データ主役の方針（騎手ページで試行。.tbx を付けた板だけに効く） ===== */
+/* 条件別：どの幅でも グラフ（名前｜棒｜複勝率）→ 13項目の表 を縦に並べる（2026-12-18 オーナー：グラフと表は分けて見せる） */
+.jk-st.tbx > .jk-bl{margin-bottom:12px;padding-bottom:0}
+.jk-st.tbx > .jk-full{margin-top:0}
+/* 板の先頭が表のときの「上端に付ける」指定は、グラフが先頭のこの形には効かせない（グラフの上とグラフ・表の間の余白をそろえる） */
+.jk-pn > .jk-st.tbx.tbx:first-child:not(.lst){margin-top:0}
+@media (min-width:1100px){
+  .jk-pn:has(> .jk-st.tbx:first-child){padding-top:20px}
+  .jk-st.tbx > .jk-bl{margin-bottom:20px}
+  /* PC：4行以上のグラフは2列に分ける（上から下へ流す）。棒が横に長くなりすぎないように */
+  .jk-st.tbx > .jk-bl.two{display:block;columns:2;column-gap:48px}
+  .jk-st.tbx > .jk-bl.two li{display:grid;grid-template-columns:9.5em minmax(0,1fr) 4.2em;column-gap:14px;break-inside:avoid}
+  .jk-st.tbx > .jk-bl.two .v{text-align:right}
+}
+
+/* 馬の一覧・狙い目：スマホでもカードにせず表（1列目固定の横スクロール） */
+@media (max-width:899.98px){
+  .tbx .es-lt{overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+  .tbx .es-lt thead{position:static;width:auto;height:auto;overflow:visible;clip-path:none;display:table-header-group}
+  .tbx .es-lt table{display:table;width:100%}
+  .tbx .es-lt tbody{display:table-row-group}
+  .tbx .es-lt tr,.tbx .es-lt tbody tr:first-child{display:table-row;padding:0}
+  .tbx .es-lt tr.more{display:none}
+  .tbx.open-m .es-lt tr.more{display:table-row}
+  .tbx .es-lt th,.tbx .es-lt td,.tbx .es-lt td.m1,.tbx .es-lt td.m1b,.tbx .es-lt td.m2,.tbx .es-lt td.m3,.tbx .es-lt td.m4{display:table-cell;flex:none;height:var(--row);margin:0;padding:4px 8px;border-top:0;border-bottom:1px solid var(--line);text-align:left;font-size:14px;font-weight:400;color:var(--ink);vertical-align:middle;white-space:nowrap}
+  .tbx .es-lt thead th{height:40px;background:var(--chip);font-size:12px;font-weight:700;color:var(--ink-sub)}
+  .tbx .es-lt th:first-child,.tbx .es-lt td:first-child{position:sticky;left:0;z-index:1;padding-left:var(--jk-pad);background:var(--panel)}
+  .tbx .es-lt thead th:first-child{z-index:2;background:var(--chip)}
+  .tbx .es-lt th:last-child,.tbx .es-lt td:last-child{padding-right:var(--jk-pad)}
+  .tbx .es-lt th.r,.tbx .es-lt td.r{text-align:right}
+  .tbx .es-lt td.m2{font-weight:500}
+  .tbx .es-lt td.m3:has(.none){display:table-cell}
+  .tbx .es-lt td.m4[data-l]::before{content:none}
+  .tbx .es-lt tbody tr:last-child > td{border-bottom:0}
+  .jk-pn.tbx > .es-lt:first-child{margin-top:-14px}
+}
+@media (min-width:700px) and (max-width:899.98px){.jk-pn.tbx > .es-lt:first-child{margin-top:-16px}}
+/* 狙い目・消しの札：色の面に白い文字 */
+.tbx.es-aim .es-cp{margin:0 8px 0 0;background:var(--brand);color:#FFFFFF}
+.tbx.es-aim .es-cp.es-cpx{background:#5E5E5E;color:#FFFFFF}
+
+/* 特徴（1項目＝見出し1行＋比べる2本の棒）。目盛りの文字・言い換え・補足は出さない */
+.jk-tr{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.jk-tr > div{padding:12px 0;border-top:1px solid var(--line)}
+.jk-tr > div:first-child{border-top:0;padding-top:2px}
+.jk-tr .th{display:flex;align-items:baseline;gap:10px;margin-bottom:6px;line-height:22px}
+.jk-tr .th span{font-size:13px;color:var(--ink-sub);white-space:nowrap}
+.jk-tr .th b{font-size:16px;font-weight:700}
+.jk-tr .th b.n{font-weight:500;color:var(--ink-sub)}
+.jk-tr ul{list-style:none;display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.6em;gap:4px 10px;align-items:center}
+.jk-tr li{display:grid;grid-template-columns:subgrid;grid-column:1 / -1;align-items:center;height:24px}
+.jk-tr li > span:first-child{font-size:13px;color:var(--ink-sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.jk-tr li b{font-size:15px;font-weight:700;text-align:right}
+.jk-tr li b.ref{font-weight:500;color:var(--ink-sub)}
+.jk-trh{display:flex;justify-content:flex-end;margin:-4px 0 4px;font-size:12px;color:var(--ink-sub)}
+@media (min-width:700px){
+  .jk-tr{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+  .jk-tr > div:nth-child(2){border-top:0;padding-top:2px}
+}
+@media (min-width:1280px){
+  .jk-tr{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .jk-tr > div:nth-child(3){border-top:0;padding-top:2px}
+  .jk-tr .th b{font-size:17px}
+}
+/* 表で終わる板（下端にボタン・補足がない）は、表の最後の行を板の下端に付ける */
+.jk-pn:has(> .jk-st.tbx:last-child > .jk-full:last-child){padding-bottom:0}
+/* 冒頭に傾向を出さないページ：名前と主要数値を幅いっぱいに（右の空きを作らない） */
+@media (min-width:1280px){.jk-hero.nov{grid-template-columns:minmax(0,1fr)}}
+/* --- レビュー反映 --- */
+/* 特徴：列の数は項目数で決める（3の倍数は3列、それ以外は2列。段の途中に穴を空けない）。高さを詰める */
+.jk-tr > div{padding:10px 0}
+.jk-tr .th{margin-bottom:4px}
+.jk-tr li{height:22px}
+@media (min-width:1280px){
+  .jk-tr.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .jk-tr.c2 > div:nth-child(3){border-top:1px solid var(--line);padding-top:10px}
+}
+/* 狙い目：札の幅を揃えて条件名の書き出しを合わせる。スマホは条件名を2行まで折り返して1列目を細く */
+.tbx.es-aim .es-cp{box-sizing:border-box;min-width:calc(3em + 12px);text-align:center;white-space:nowrap}
+@media (max-width:699.98px){
+  .tbx.es-aim .es-lt td.m1{white-space:normal;min-width:0;min-width:180px;max-width:180px;font-size:14px;line-height:1.35}
+  .tbx.es-aim .es-lt td.m1 b{display:flex;align-items:center}
+  .tbx.es-aim .es-lt td.m1 .es-cp{flex:none}
+}
+/* お手馬：700〜899は勝ち鞍を折り返して横送りを減らす */
+@media (min-width:700px) and (max-width:899.98px){.tbx .es-lt td.m3{white-space:normal}}
+/* 横に送れる表の右端の影（13項目の表と同じ合図）。送り切ると消える */
+@media (max-width:899.98px){
+  .tbx .es-lt{background:linear-gradient(to left,var(--panel) 40%,rgba(255,255,255,0)) right center / 20px 100% no-repeat local,linear-gradient(to left,rgba(16,24,40,.16),rgba(16,24,40,0)) right center / 12px 100% no-repeat scroll}
+  .tbx .es-lt tbody td:not(:first-child){background:transparent}
+}
+/* 勝ち鞍は1つずつ（札＋名前）で折り返さない。折り返すのは勝ち鞍と勝ち鞍の間だけ */
+.tbx .es-lt .tt{white-space:nowrap}
+@media (max-width:899.98px){
+  .tbx .es-lt td.m4{max-width:140px;overflow:hidden;text-overflow:ellipsis}
+  /* 固定した1列目の右に境目（横に送った文字が突然切れて見えないように） */
+  .tbx .es-lt tbody td:first-child,.tbx .es-lt thead th:first-child{box-shadow:6px 0 8px -6px rgba(16,24,40,.22)}
+}
+
+/* ---------- 今週の騎乗馬・直近の騎乗成績（開催日ごとの表） ---------- */
+.rd-day + .rd-day{margin-top:20px}
+.rd-h{display:flex;align-items:baseline;gap:12px;margin:0 var(--pad-r) 8px var(--pad);font-size:15px;font-weight:700;line-height:1.4}
+.rd-n{font-size:13px;font-weight:500;color:var(--ink-sub)}
+.rd .es-lt{position:relative;overflow-x:auto;overscroll-behavior-x:contain}
+.rd .es-lt th,.rd .es-lt td,.rd .es-lt td.m1,.rd .es-lt td.m2{font-size:14px;white-space:nowrap;color:var(--ink)}
+.rd .es-lt thead th{font-size:12px;color:var(--ink-sub)}
+.rd .es-lt .tt{margin:0}
+.rd .es-lt th.rd-c,.rd .es-lt td.rd-c{text-align:center}
+.rd .es-lt .rd-in{font-weight:700}
+.rd .es-lt .rd-w{color:var(--brand-deep,#12813E)}

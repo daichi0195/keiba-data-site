@@ -36,6 +36,8 @@ export type StatsProps = {
   extra?: string;
   /** 閉じた開閉（details）の中に置く表：開くまで13項目と棒を描かない */
   closed?: boolean;
+  /** どの幅でも最初から「横棒のグラフ（名前｜棒｜複勝率）→13項目の表」を縦に並べて出す。表に横棒の列は入れない、「全項目を見る」も出さない（騎手ページで試行中） */
+  always?: boolean;
 };
 
 export default function Stats({
@@ -59,6 +61,7 @@ export default function Stats({
   abs = false,
   extra = '',
   closed = false,
+  always = false,
 }: StatsProps) {
   const max: Record<string, number> = Object.fromEntries(
     COLS.filter((c) => c[3]).map(([k]) => [k, Math.max(...rows.map((r) => num(r[k])).filter((v): v is number => v !== undefined), -Infinity)]),
@@ -76,10 +79,10 @@ export default function Stats({
   const op = (r: Row) => (hi === low ? 1 : Math.min(1, Math.max(0.55, 0.55 + (0.45 * ((num(r[bar]) ?? 0) - low)) / (hi - low)))).toFixed(2);
   const best = cond && mark ? bestOf(markRows ?? rows) : null;
   // 〜899pxで表を1件1行の横棒として見せる（.lm）。上の図と同じ数字の表（es-nol）は棒を見せない
-  const lm = list && !rank && !listAlways && !extra.split(' ').includes('es-nol');
+  const lm = list && !always && !rank && !listAlways && !extra.split(' ').includes('es-nol');
   // 横棒の列（900px以上の条件別の表）。順位つきの表（.rkt）では見せないので描かない（ランキングは棒の一覧も描かない）
-  const bcCol = list && !rank;
-  const bars = bcCol || (list && listAlways);
+  const bcCol = list && !rank && !always;
+  const bars = bcCol || (list && (listAlways || always));
   const pack = (r: Row, sum: boolean): VRow => {
     const v = COLS.map(([k]) => num(r[k]) ?? null);
     let h = 0;
@@ -91,7 +94,7 @@ export default function Stats({
       if (!sum && !isFew(r)) out.o = op(r);
     }
     if (!sum && isFew(r)) out.f = r.races ?? 0;
-    if (r.listSub && (lm || listAlways) && !sum) out.ls = r.listSub;
+    if (r.listSub && (lm || listAlways || always) && !sum) out.ls = r.listSub;
     if (shrink && r.text.length > 5) out.t = r.text;
     if (best === r) out.b = 1;
     return out;
@@ -101,7 +104,7 @@ export default function Stats({
       rows={rows.map((r) => pack(r, false))}
       sums={summaryRows.length ? summaryRows.map((r) => pack(r, true)) : undefined}
       keyLabel={keyLabel}
-      o={{ rank, medal, initial, bar, barLabel, tone, hint, list, listAlways, sub, extra, lm, bcCol, deferMore: rank && !listAlways && initial > 0, closed }}
+      o={{ rank, medal, initial, bar, barLabel, tone, hint, list, listAlways, sub, extra: always ? `${extra} tbx`.trim() : extra, lm, bcCol, deferMore: rank && !listAlways && initial > 0, closed, always }}
     />
   );
 }
