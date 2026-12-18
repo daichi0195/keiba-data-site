@@ -67,7 +67,10 @@ export async function getRides<T extends { d: string } = Run>(kind: Kind, key: s
     const week = Array.isArray(data.week) ? data.week : [];
     const recent = Array.isArray(data.recent) ? data.recent : [];
     const last = week.reduce((m, r) => (r.d > m ? r.d : m), '');
-    return { week: last >= todayJst() ? week : [], recent };
+    if (last >= todayJst()) return { week, recent };
+    // 今週の開催が終わったら「今週」は出さず、結果が入っている分を「直近」の先頭に回す（火曜の週次更新までの穴を埋める）
+    const done = week.filter((r) => { const x = r as { fin?: number; st?: string; win?: unknown }; return Boolean(x.fin || x.st || x.win); }).reverse();
+    return { week: [], recent: [...done, ...recent].slice(0, 100) };
   } catch {
     return { week: [], recent: [] };
   }

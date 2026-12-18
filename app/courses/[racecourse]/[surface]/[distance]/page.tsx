@@ -1037,8 +1037,8 @@ export default async function CoursePage({ params }: Props) {
   const rides = await getRides<CourseRace>('course', courseRidesKey(resolvedParams.racecourse, resolvedParams.surface, resolvedParams.distance));
   const chipItems = [
     ...(rides.week.length ? [{ id: 'week-races', label: '今週' }] : []),
-    ...(enoughRaces ? [{ id: 'course-trend', label: '特徴' }] : []),
     ...(rides.recent.length ? [{ id: 'recent-races', label: '直近の結果' }] : []),
+    ...(enoughRaces ? [{ id: 'course-trend', label: '特徴' }] : []),
     ...(hasOverview ? [{ id: 'course-overview', label: 'コース' }] : []),
     ...(classTimes.length ? [{ id: 'course-time', label: 'タイム' }] : []),
     ...(enoughRaces && aim.hi.length ? [{ id: 'aim', label: '狙い目' }] : []),
@@ -1132,9 +1132,29 @@ export default async function CoursePage({ params }: Props) {
           </section>
         )}
 
+        {ad('dataTop')}
+
+        {/* 直近のレース結果（100件まで） */}
+        {rides.recent.length > 0 && (
+          <section id="recent-races" className={s.sc} aria-label="直近のレース結果">
+            <Head title="直近のレース結果" sub={`新しい順に${rides.recent.length}件（勝ち馬）`} />
+            <ListTable
+              table
+              initial={10}
+              label={`${NAME}の直近のレース結果`}
+              cols={[{ label: '日付', key: true }, { label: 'レース' }, { label: '馬場' }, { label: '頭数', num: true }, { label: '勝ち馬' }, { label: '人気', num: true }, { label: '枠', num: true }, { label: '騎手' }, { label: '調教師' }, { label: 'タイム', num: true }]}
+              rows={rides.recent.map((x) => [
+                `${x.d.slice(2, 4)}/${Number(x.d.slice(5, 7))}/${Number(x.d.slice(8, 10))}`, <span key="n" className={s['lt-nm']}>{raceName(x)}</span>, x.going ?? '—', x.nr ? `${x.nr}` : '—',
+                x.win ? <b key="h">{x.win.h}</b> : '—', x.win?.pop ? `${x.win.pop}` : '—', x.win?.f ? `${x.win.f}` : '—',
+                x.win ? person(x.win.j, x.win.jid, 'jockeys') : '—', x.win ? person(x.win.t, x.win.tid, 'trainers') : '—', x.win?.time ?? '—',
+              ])}
+            />
+          </section>
+        )}
+
         {/* コースの特徴（判定のメーター＋根拠の数字） */}
         {enoughRaces && (
-          <section id="course-trend" className={`${s.sc} ${rides.week.length ? '' : s.first} ${s.trend}`} aria-label="コースの特徴">
+          <section id="course-trend" className={`${s.sc} ${s.trend}`} aria-label="コースの特徴">
             <Head title="特徴" />
             <div className={`${s.cp} ${s.mt}`}>
               <div className={s['mt-g']}>
@@ -1179,26 +1199,6 @@ export default async function CoursePage({ params }: Props) {
                 <More anchor="criteria" label="判定の基準を見る" />
               </p>
             </div>
-          </section>
-        )}
-
-        {ad('dataTop')}
-
-        {/* 直近のレース結果（100件まで） */}
-        {rides.recent.length > 0 && (
-          <section id="recent-races" className={s.sc} aria-label="直近のレース結果">
-            <Head title="直近のレース結果" sub={`新しい順に${rides.recent.length}件（勝ち馬）`} />
-            <ListTable
-              table
-              initial={10}
-              label={`${NAME}の直近のレース結果`}
-              cols={[{ label: 'レース', key: true }, { label: '日付', num: true }, { label: '馬場' }, { label: '頭数', num: true }, { label: '勝ち馬' }, { label: '人気', num: true }, { label: '枠', num: true }, { label: '騎手' }, { label: '調教師' }, { label: 'タイム', num: true }]}
-              rows={rides.recent.map((x) => [
-                raceName(x), x.d.replace(/-/g, '/'), x.going ?? '—', x.nr ? `${x.nr}` : '—',
-                x.win ? <b key="h">{x.win.h}</b> : '—', x.win?.pop ? `${x.win.pop}` : '—', x.win?.f ? `${x.win.f}` : '—',
-                x.win ? person(x.win.j, x.win.jid, 'jockeys') : '—', x.win ? person(x.win.t, x.win.tid, 'trainers') : '—', x.win?.time ?? '—',
-              ])}
-            />
           </section>
         )}
 

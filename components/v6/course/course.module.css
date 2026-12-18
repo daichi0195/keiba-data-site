@@ -468,3 +468,4 @@ thead .rno{font-size:12px;font-family:inherit}
 .lt-mb:has(.lt-ck:focus-visible){outline:2px solid currentColor;outline-offset:-2px}
 /* 一覧の表の見出し行は、13項目の表と同じ色にそろえる（2026-12-18 オーナー：背景と同化して見づらい） */
 .lt.lt th,.ltt.ltt thead th:first-child{background:var(--c-th);color:var(--c-th-text)}
+.lt-nm{display:inline-block;max-width:14em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}

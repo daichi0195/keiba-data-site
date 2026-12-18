@@ -1,6 +1,6 @@
 // 騎手詳細・種牡馬詳細・調教師詳細の共通部品（見本 pages/jockey.mjs・pages/_entity-st.mjs の HTML と同じ形）。
 // サーバーコンポーネント。開閉だけ Box（クライアント）、ページ全体の動きは EntityEffects（クライアント）。
-import type { Run, CourseRace } from '@/lib/weekRides';
+import type { Run } from '@/lib/weekRides';
 import Link from '@/components/HardLink';
 import type { CSSProperties, ReactNode } from 'react';
 import AdSlot from '@/components/AdSlot';
@@ -775,14 +775,14 @@ export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v
     <>
       {days.map(({ d, v, rides }) => {
         const done = rides.filter((x) => x.fin);
-        const hasGate = rides.some((x) => x.f);
         const top = [1, 2, 3].map((n) => done.filter((x) => x.fin === n).length);
         const cols = [
-          { label: 'R', m: 'm1' },
           { label: '馬名', m: 'm1' },
+          { label: 'R', m: 'm1' },
           { label: 'レース', m: 'm1' },
           { label: 'コース', m: 'm1' },
-          ...(hasGate ? [{ label: '枠', m: 'm2 rd-c' }, { label: '馬番', m: 'm2 rd-c' }] : []),
+          { label: '枠', m: 'm2 rd-c' },
+          { label: '馬番', m: 'm2 rd-c' },
           { label: '性齢', m: 'm1' },
           { label: '斤量', m: 'm2', num: true },
           ...partnerCols(who),
@@ -790,11 +790,12 @@ export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v
           { label: '着順', m: 'm2', num: true },
         ];
         const rows = rides.map((x) => [
-          <span key="r" className={cx('num')}>{x.r}R</span>,
           <b key="h">{x.h}</b>,
+          <span key="r" className={cx('num')}>{x.r}R</span>,
           raceCell(x),
           <MaybeLink key="c" href={x.c}>{RIDE_SF[x.sf] ?? ''}{x.dist}</MaybeLink>,
-          ...(hasGate ? [x.f ? <GateTag key="f" n={x.f} /> : <Dash key="f" />, x.f && x.no ? <HorseNoTag key="no" f={x.f} no={x.no} /> : <Dash key="no" />] : []),
+          x.f ? <GateTag key="f" n={x.f} /> : <Dash key="f" />,
+          x.f && x.no ? <HorseNoTag key="no" f={x.f} no={x.no} /> : <Dash key="no" />,
           x.sa ?? '',
           x.w != null ? x.w.toFixed(1) : <Dash key="w" />,
           ...partnerCells(who, x),
@@ -820,8 +821,8 @@ export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v
 /** 直近の成績：新しい順に100件まで（1行＝1出走）。10件を見せ、残りは「さらに表示」 */
 export function RecentRuns({ runs, label, who = 'jockey', initial = 10 }: { runs: Run[]; label: string; who?: RideWho; initial?: number }) {
   const cols = [
-    { label: '日付', m: 'm1' },
     { label: '馬名', m: 'm1' },
+    { label: '日付', m: 'm1' },
     { label: '人気', m: 'm2', num: true },
     { label: '着順', m: 'm2', num: true },
     { label: '開催', m: 'm1' },
@@ -831,8 +832,8 @@ export function RecentRuns({ runs, label, who = 'jockey', initial = 10 }: { runs
     ...partnerCols(who),
   ];
   const rows = runs.map((x) => [
-    <span key="d" className={cx('num')}>{shortDate(x.d)}</span>,
     <b key="h">{x.h}</b>,
+    <span key="d" className={cx('num')}>{shortDate(x.d)}</span>,
     x.pop ? `${x.pop}人気` : <Dash key="p" />,
     finCell(x),
     `${x.v}${x.r}R`,
@@ -840,55 +841,6 @@ export function RecentRuns({ runs, label, who = 'jockey', initial = 10 }: { runs
     <MaybeLink key="c" href={x.c}>{RIDE_SF[x.sf] ?? ''}{x.dist}</MaybeLink>,
     x.f && x.no ? <HorseNoTag key="no" f={x.f} no={x.no} /> : <Dash key="no" />,
     ...partnerCells(who, x),
-  ]);
-  return <HorseList className="tbx rd" label={label} initial={initial} cols={cols} rows={rows} />;
-}
-
-/** コースページ：今週このコースで行われるレース */
-export function CourseWeek({ races, label }: { races: CourseRace[]; label: string }) {
-  const hasRes = races.some((x) => x.win);
-  const cols = [
-    { label: '日付', m: 'm1' },
-    { label: 'R', m: 'm1' },
-    { label: 'レース', m: 'm1' },
-    { label: '頭数', m: 'm2', num: true },
-    ...(hasRes ? [{ label: '勝ち馬', m: 'm1' }, { label: '人気', m: 'm2', num: true }, { label: '騎手', m: 'm1' }, { label: 'タイム', m: 'm2', num: true }] : []),
-  ];
-  const rows = races.map((x) => [
-    rideDate(x.d),
-    <span key="r" className={cx('num')}>{x.r}R</span>,
-    raceCell(x),
-    x.nr ? `${x.nr}頭` : <Dash key="nr" />,
-    ...(hasRes ? [x.win ? <b key="h">{x.win.h}</b> : <Dash key="h" />, x.win?.pop ? `${x.win.pop}人気` : <Dash key="p" />, x.win ? jockeyCell(x.win) : <Dash key="j" />, x.win?.time ?? <Dash key="tm" />] : []),
-  ]);
-  return <HorseList className="tbx rd" label={label} initial={999} cols={cols} rows={rows} />;
-}
-
-/** コースページ：直近のレース結果（新しい順に100件まで、1行＝1レースの勝ち馬） */
-export function CourseRecent({ races, label, initial = 10 }: { races: CourseRace[]; label: string; initial?: number }) {
-  const cols = [
-    { label: '日付', m: 'm1' },
-    { label: 'レース', m: 'm1' },
-    { label: '馬場', m: 'm1' },
-    { label: '頭数', m: 'm2', num: true },
-    { label: '勝ち馬', m: 'm1' },
-    { label: '人気', m: 'm2', num: true },
-    { label: '枠', m: 'm2 rd-c' },
-    { label: '騎手', m: 'm1' },
-    { label: '調教師', m: 'm1' },
-    { label: 'タイム', m: 'm2', num: true },
-  ];
-  const rows = races.map((x) => [
-    <span key="d" className={cx('num')}>{shortDate(x.d)}</span>,
-    raceCell(x),
-    x.going ?? <Dash key="g" />,
-    x.nr ? `${x.nr}頭` : <Dash key="nr" />,
-    x.win ? <b key="h">{x.win.h}</b> : <Dash key="h" />,
-    x.win?.pop ? `${x.win.pop}人気` : <Dash key="p" />,
-    x.win?.f ? <GateTag key="f" n={x.win.f} /> : <Dash key="f" />,
-    x.win ? jockeyCell(x.win) : <Dash key="j" />,
-    x.win ? trainerCell(x.win) : <Dash key="t" />,
-    x.win?.time ?? <Dash key="tm" />,
   ]);
   return <HorseList className="tbx rd" label={label} initial={initial} cols={cols} rows={rows} />;
 }
