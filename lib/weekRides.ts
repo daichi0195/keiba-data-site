@@ -51,7 +51,7 @@ export interface CourseRace {
   win?: Pick<Run, 'h' | 'j' | 'jid' | 't' | 'tid' | 'f' | 'no' | 'pop'> & { time?: string | null };
 }
 
-type Kind = 'jockey' | 'trainer' | 'sire' | 'course';
+type Kind = 'jockey' | 'trainer' | 'sire' | 'course' | 'race';
 const BASE = process.env.WEEK_RIDES_BASE ?? 'https://storage.googleapis.com/umadata/site/rides';
 
 function todayJst() {
@@ -76,6 +76,24 @@ export async function getRides<T extends { d: string } = Run>(kind: Kind, key: s
     return { week: [], recent: [...done, ...recent].slice(0, 100) };
   } catch {
     return { week: [], recent: [] };
+  }
+}
+
+/**
+ * レース別ページ（/races/<slug>）の今週の出走馬（馬番順）。そのレースが今週あるときだけ入っている。
+ * レースの2日後まで出す（火曜の週次更新で「年度別の結果」に入るまでのつなぎ）
+ */
+export async function getRaceEntries(slug: string): Promise<Run[]> {
+  try {
+    const res = await fetch(`${BASE}/race/${encodeURIComponent(slug)}.json`, { next: { revalidate: 600 } });
+    if (!res.ok) return [];
+    const data = (await res.json()) as { week?: Run[] };
+    const week = Array.isArray(data.week) ? data.week : [];
+    if (!week.length) return [];
+    const until = new Date(Date.parse(`${week[0].d}T00:00:00Z`) + 2 * 86400000).toISOString().slice(0, 10);
+    return until >= todayJst() ? week : [];
+  } catch {
+    return [];
   }
 }
 

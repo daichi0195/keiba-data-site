@@ -30,7 +30,7 @@ export function Nb({ parts, sep = '' }: { parts: string[]; sep?: string }) {
 }
 
 /** 節の見出し（地の上） */
-export function Head({ title, sub }: { title: React.ReactNode; sub?: string }) {
+export function Head({ title, sub }: { title: React.ReactNode; sub?: React.ReactNode }) {
   return (
     <div className={s.hd}>
       <h2>

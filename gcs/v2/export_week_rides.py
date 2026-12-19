@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-データページ（騎手・調教師・種牡馬・コース）の「今週の出走」と「直近の成績（100件まで）」を作り、
+データページ（騎手・調教師・種牡馬・コース・レース）の「今週の出走」と「直近の成績（100件まで）」を作り、
 gs://umadata/site/rides/<kind>/<key>.json に置く。サイトは 10 分ごとに読み直す（再ビルド不要）。
 
 - 今週：実行日を含む「火曜〜月曜」の出馬表（keibaai-v2 の ops.entry / ops.race）。
@@ -9,7 +9,7 @@ gs://umadata/site/rides/<kind>/<key>.json に置く。サイトは 10 分ごと�
   ops を作り直すたびに呼ぶ（ops/raceday.sh など）
 - 直近：確定成績（core.entry / core.race。火曜の週次取り込みで入る）。過去3年から新しい順に100件まで
 - コンビ・間隔・前走は core（中央のみ）から。地方・海外の出走は入っていない
-- kind: jockey / trainer / sire は 1行＝1出走、course は 1行＝1レース（勝ち馬つき）
+- kind: jockey / trainer / sire は 1行＝1出走、course は 1行＝1レース（勝ち馬つき）、race は /races/<slug> のレースの出走馬（今週あるときだけ）
 
 使い方:
   python export_week_rides.py              # 書き出してアップロード
@@ -291,7 +291,20 @@ def main():
             o['pv'] = {'n': race_name(p, short=True), 'pop': num(p['win_popularity_final']), 'fin': num(p['finish_pos'])}
         return o
 
-    docs = {k: defaultdict(lambda: {'week': [], 'recent': []}) for k in ('jockey', 'trainer', 'sire', 'course')}
+    docs = {k: defaultdict(lambda: {'week': [], 'recent': []}) for k in ('jockey', 'trainer', 'sire', 'course', 'race')}
+    # レース別ページ（/races/<slug>）：今週あるオープン以上のレースを data/races/index.json と名前で突き合わせる（export_week_races.py と同じ規則）
+    import export_week_races as wr
+    race_slug = {}
+    seen = set()
+    for x in week:
+        if x['race_id'] in seen:
+            continue
+        seen.add(x['race_id'])
+        if x['surface'] in ('turf', 'dirt') and x['cond_code_youngest'] == '999' and (x['grade_code'] or '') in ('A', 'B', 'C', 'L', 'E', 'D') and x['venue_code'] in VENUES:
+            hit = wr.build([{**x, 'race_date': dt.date.fromisoformat(x['race_date']), 'distance': int(x['distance']), 'weight_type_code': None}])
+            if hit and hit[0].get('slug'):
+                race_slug[x['race_id']] = hit[0]['slug']
+    all_slugs = [r['slug'] for r in json.loads(wr.INDEX.read_text())] if wr.INDEX.exists() else []
     order = lambda x: (x['race_date'], x['venue_code'], int(x['race_no']), num(x['horse_no']) or 99)
     # 今週の出走は発走の早い順（同じ日の中で競馬場をまたいで並べる。2026-12-19 オーナー）
     week_order = lambda x: (x['race_date'], hhmm(x.get('post_time')) or '99:99', x['venue_code'], int(x['race_no']), num(x['horse_no']) or 99)
@@ -307,6 +320,8 @@ def main():
             docs['trainer'][str(tid)]['week'].append(o)
         if sid:
             docs['sire'][str(sid)]['week'].append(o)
+        if x['race_id'] in race_slug:
+            docs['race'][race_slug[x['race_id']]]['week'].append(o)
         ck = course_key(x)
         if ck:
             rc = races.setdefault(x['race_id'], {**base(x), 'nr': 0, '_ck': ck})
@@ -363,7 +378,11 @@ def main():
     for kind, d in docs.items():
         (root / kind).mkdir(parents=True, exist_ok=True)
         keys = set(d)
-        if kind != 'course':   # ページがある全員分を書く（今週の出走が無い人の古い「今週」を消すため）
+        if kind == 'race':     # 全レース分を書く（今週ないレースの古い出走馬を消すため）。馬番順
+            keys |= set(all_slugs)
+            for v in d.values():
+                v['week'].sort(key=lambda o: o.get('no') or 99)
+        elif kind != 'course':   # ページがある全員分を書く（今週の出走が無い人の古い「今週」を消すため）
             keys |= {str(i) for i in {'jockey': jockeys, 'trainer': trainers, 'sire': sires}[kind]}
         for key in keys:
             name = key.strip('/').replace('courses/', '').replace('/', '__') if kind == 'course' else key

@@ -75,6 +75,8 @@ export interface PrevRun {
 
 export interface RaceRunner {
   fin: number;
+  /** 枠番 */
+  frame?: number | null;
   num: number | null;
   horse: string;
   sex: string;

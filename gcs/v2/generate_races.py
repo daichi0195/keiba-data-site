@@ -477,7 +477,7 @@ def build(cfg, entries_by_race, prevs, pays):
             'going': GOING.get(e['going_code']), 'weather': WEATHER.get(e['weather_code']), 'runners': e['n_runners'],
             'included': e['race_id'] in used_ids, 'name': norm(e['race_name']),
             # 画面（年度別の結果・勝ち馬）で使う項目だけ
-            'results': [{k: r[k] for k in ('fin', 'num', 'horse', 'sex', 'age', 'affil', 'jockey', 'time', 'diff', 'corners', 'last3f', 'last3f_rank', 'pop')}
+            'results': [{k: r[k] for k in ('fin', 'frame', 'num', 'horse', 'sex', 'age', 'affil', 'jockey', 'time', 'diff', 'corners', 'last3f', 'last3f_rank', 'pop')}
                         | {'prev': {k: r['prev'][k] for k in ('name', 'kind', 'finish', 'last3f_rank')} if r['prev'] else None} for r in er],
             'payouts': {bt: payout_of(e['race_id'], bt) for bt in ('win', 'place', 'quinella', 'exacta', 'wide', 'trio', 'trifecta')},
         })
