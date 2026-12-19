@@ -938,3 +938,17 @@
 /* 今週の出走：1列目＝競馬場＋レース番号 */
 .rd-r{white-space:nowrap;font-weight:700}
 .rd-r .num{margin-left:2px}
+
+/* 出走の集計カード（今週の成績・直近の成績の上） */
+.rd-sum{margin:0 var(--pad-r) 16px var(--pad)}
+.rd-sum .jk-kpi{margin-top:6px}
+.rd-sum .jk-kpi li{background:var(--panel,#fff);box-shadow:0 0 0 1px var(--c-rule) inset}
+.rd-cap{font-size:13px;font-weight:700;color:var(--ink-sub)}
+@media (max-width:699.98px){.rd-sum .jk-kpi{grid-template-columns:repeat(6,minmax(0,1fr))}.rd-sum .jk-kpi li{grid-column:span 2}.rd-sum .jk-kpi li:nth-child(n+4){grid-column:span 3}}
+
+/* 着順：1・2・3着は順位の色の札（白文字）。4着以下は普通の文字（2026-12-19 オーナー） */
+.rd .es-lt .rd-p1,.rd .es-lt .rd-p2,.rd .es-lt .rd-p3{display:inline-block;min-width:38px;padding:2px 6px;border-radius:6px;color:#fff;font-weight:700;text-align:center;line-height:1.4}
+.rd .es-lt .rd-p1{background:var(--c-rank1)}
+.rd .es-lt .rd-p2{background:var(--c-rank2)}
+.rd .es-lt .rd-p3{background:var(--c-rank3)}
+.rd-d{white-space:nowrap}

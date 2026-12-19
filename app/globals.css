@@ -53,6 +53,8 @@
   --c-g1: #1E50B5;             /* 重賞の格付けの札（白文字） */
   --c-g2: #C6283C;
   --c-g3: #2E8B3D;
+  --c-sat: #1E88E5;            /* 曜日：土曜（水色）・日曜（赤）。日付の（土）（日）に使う */
+  --c-sun: #D93025;
   --c-rank1: #B8860B;          /* 順位 1・2・3位の丸（白文字） */
   --c-rank2: #7A828C;
   --c-rank3: #A8642A;
@@ -3447,3 +3449,7 @@ h3.subsection-title:first-of-type {
   white-space: nowrap;
   border: 0;
 }
+
+/* 曜日の色（components/v6/common/Wd.tsx）。サイト全体で共通 */
+.wd-sat{color:var(--c-sat)}
+.wd-sun{color:var(--c-sun)}

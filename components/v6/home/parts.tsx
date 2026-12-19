@@ -1,3 +1,4 @@
+import { Wd } from '@/components/v6/common/Wd';
 import Link from '@/components/HardLink';
 import Image from 'next/image';
 import { FRAME_ICONS, FrameIcon } from '@/components/layout/icons';
@@ -41,7 +42,7 @@ export function Head({ title, sub, more }: { title: string; sub?: string; more?:
     <div className={cx('hd')}>
       <h2>
         {title}
-        {sub && <small>{sub}</small>}
+        {sub && <small><Wd>{sub}</Wd></small>}
       </h2>
       {more && (
         <Link prefetch={false} className={cx('pill')} href={more.href}>
@@ -224,7 +225,7 @@ export function AiCards({ races }: { races: RaceSummary[] }) {
                 {e.venueLabel}
                 <b className={cx('num')}>{e.raceNumber}</b>R
               </span>
-              <span className={cx('ac-d')}>{shortDate(e.date)}</span>
+              <span className={cx('ac-d')}><Wd>{shortDate(e.date)}</Wd></span>
             </p>
             <p className={cx('ac-n')}>
               {g && <i className={cx(`gr ${g.toLowerCase()}`)}>{g}</i>}

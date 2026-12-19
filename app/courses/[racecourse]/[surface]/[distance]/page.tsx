@@ -1,3 +1,4 @@
+import { Wd } from '@/components/v6/common/Wd';
 import { Metadata } from 'next';
 import AdSlot from '@/components/AdSlot';
 import Link from '@/components/HardLink';
@@ -1125,7 +1126,7 @@ export default async function CoursePage({ params }: Props) {
               label={`${NAME}の今週のレース`}
               cols={[{ label: 'レース', key: true }, { label: '日付' }, { label: 'R', num: true }, { label: '頭数', num: true }, ...(weekDone ? [{ label: '勝ち馬' }, { label: '人気', num: true }, { label: '騎手' }, { label: 'タイム', num: true }] : [])]}
               rows={rides.week.map((x) => [
-                raceName(x), mdw(x.d), `${x.r}R`, x.nr ? `${x.nr}頭` : '—',
+                raceName(x), <Wd key="d">{mdw(x.d)}</Wd>, `${x.r}R`, x.nr ? `${x.nr}頭` : '—',
                 ...(weekDone ? [x.win ? <b key="h">{x.win.h}</b> : '—', x.win?.pop ? `${x.win.pop}` : '—', x.win ? person(x.win.j, x.win.jid, 'jockeys') : '—', x.win?.time ?? '—'] : []),
               ])}
             />
@@ -1144,7 +1145,7 @@ export default async function CoursePage({ params }: Props) {
               label={`${NAME}の直近のレース結果`}
               cols={[{ label: '日付', key: true }, { label: 'レース' }, { label: '馬場' }, { label: '頭数', num: true }, { label: '勝ち馬' }, { label: '人気', num: true }, { label: '枠', num: true }, { label: '騎手' }, { label: '調教師' }, { label: 'タイム', num: true }]}
               rows={rides.recent.map((x) => [
-                `${x.d.slice(2, 4)}/${Number(x.d.slice(5, 7))}/${Number(x.d.slice(8, 10))}`, <span key="n" className={s['lt-nm']}>{raceName(x)}</span>, x.going ?? '—', x.nr ? `${x.nr}` : '—',
+                <span key="d" style={{ whiteSpace: 'nowrap' }}><Wd>{`${x.d.slice(2, 4)}/${mdw(x.d)}`}</Wd></span>, <span key="n" className={s['lt-nm']}>{raceName(x)}</span>, x.going ?? '—', x.nr ? `${x.nr}` : '—',
                 x.win ? <b key="h">{x.win.h}</b> : '—', x.win?.pop ? `${x.win.pop}` : '—', x.win?.f ? `${x.win.f}` : '—',
                 x.win ? person(x.win.j, x.win.jid, 'jockeys') : '—', x.win ? person(x.win.t, x.win.tid, 'trainers') : '—', x.win?.time ?? '—',
               ])}

@@ -1,4 +1,5 @@
 // AI予測の3ページで共通の小さな部品（サーバーで描く）。見本：docs/redesign/src/pages/ai-shared.mjs
+import { Wd } from '@/components/v6/common/Wd';
 import { Fragment } from 'react';
 import Link from '@/components/HardLink';
 import { FRAME_ICONS, FrameIcon } from '@/components/layout/icons';
@@ -58,7 +59,7 @@ export function RaceCard({ race, label, cls, index }: { race: RaceSummary; label
           {race.venueLabel}
           <b className={s.num}>{race.raceNumber}</b>R
         </span>
-        <span className={s['ac-d']}>{shortDate(race.date)}</span>
+        <span className={s['ac-d']}><Wd>{shortDate(race.date)}</Wd></span>
       </p>
       <p className={s['ac-n']}>
         <Grade raceName={race.raceName} />

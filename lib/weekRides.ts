@@ -26,6 +26,8 @@ export interface Run {
   pop?: number | null; // 人気（レース後）
   fin?: number; // 着順（レース後）
   st?: string; // 取消・除外・中止
+  wp?: number; // 単勝の払戻（100円あたり。1着のときだけ）
+  pp?: number; // 複勝の払戻（100円あたり。的中のときだけ）
   // 今週の出走だけ
   sa?: string; // 性齢
   w?: number | null; // 斤量

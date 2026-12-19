@@ -1,3 +1,4 @@
+import { Wd } from '@/components/v6/common/Wd';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from '@/components/HardLink';
@@ -85,8 +86,8 @@ export default async function RacePredictionPage(
             <b className={s.num}>{P.length}</b>頭
           </span>
           <span className={s['p-race-d']}>
-            <span className={s.l}>{dateY(data.date)}</span>
-            <span className={s.s}>{shortDate(data.date)}</span>
+            <span className={s.l}><Wd>{dateY(data.date)}</Wd></span>
+            <span className={s.s}><Wd>{shortDate(data.date)}</Wd></span>
           </span>
         </p>
       </div>

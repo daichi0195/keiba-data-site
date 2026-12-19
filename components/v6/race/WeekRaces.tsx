@@ -1,3 +1,4 @@
+import { Wd } from '@/components/v6/common/Wd';
 import Link from '@/components/HardLink';
 import { FrameIcon, FRAME_ICONS } from '@/components/layout/icons';
 import { jaDateShort, weekRacesByDate, type WeekGrade, type WeekRace } from '@/lib/weekRaces';
@@ -25,7 +26,7 @@ export function WeekBanners({ races: weekRaces }: { races: WeekRace[] }) {
         <div key={r.slug} className={`${w['bn-i']} ${GRADE_CLASS[r.grade]}`}>
           <Gallop className={w['bn-art']} />
           <span className={w['bn-d']}>
-            {jaDateShort(r.date)} {r.venue}
+            <Wd>{jaDateShort(r.date)}</Wd> {r.venue}
             {r.raceNo}R・{SURF[r.surface]}
             {r.distance}m
           </span>
@@ -53,7 +54,7 @@ export function WeekRaceList({ races: weekRaces }: { races: WeekRace[] }) {
     <div className={w.wl}>
       {weekRacesByDate(weekRaces).map(({ date, races }) => (
         <div key={date} className={w['wl-d']}>
-          <h3>{jaDateShort(date)}</h3>
+          <h3><Wd>{jaDateShort(date)}</Wd></h3>
           <ul>
             {races.map((r) => (
               <li key={`${r.venue}${r.raceNo}`}>

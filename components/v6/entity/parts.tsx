@@ -1,5 +1,6 @@
 // 騎手詳細・種牡馬詳細・調教師詳細の共通部品（見本 pages/jockey.mjs・pages/_entity-st.mjs の HTML と同じ形）。
 // サーバーコンポーネント。開閉だけ Box（クライアント）、ページ全体の動きは EntityEffects（クライアント）。
+import { Wd } from '@/components/v6/common/Wd';
 import type { Run } from '@/lib/weekRides';
 import Link from '@/components/HardLink';
 import type { CSSProperties, ReactNode } from 'react';
@@ -758,16 +759,47 @@ const rideDate = (iso: string) => {
   const [y, m, d] = iso.split('-').map(Number);
   return `${m}月${d}日（${'日月火水木金土'[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]}）`;
 };
-const shortDate = (iso: string) => `${iso.slice(2, 4)}/${Number(iso.slice(5, 7))}/${Number(iso.slice(8, 10))}`;
+const shortDate = (iso: string) => `${iso.slice(2, 4)}/${Number(iso.slice(5, 7))}/${Number(iso.slice(8, 10))}（${'日月火水木金土'[new Date(`${iso}T00:00:00Z`).getUTCDay()]}）`;
 const RIDE_SF: Record<string, string> = { turf: '芝', dirt: 'ダ', jump: '障' };
 const Dash = () => <span className={cx('none')}>–</span>;
 const jockeyCell = (x: Pick<Run, 'j' | 'jid'>) => <MaybeLink key="j" href={x.jid ? `/jockeys/${x.jid}` : undefined}>{x.j || '–'}</MaybeLink>;
 const trainerCell = (x: Pick<Run, 't' | 'tid'>) => <MaybeLink key="t" href={x.tid ? `/trainers/${x.tid}` : undefined}>{x.t || '–'}</MaybeLink>;
 const finCell = (x: Pick<Run, 'fin' | 'st'>) =>
-  x.fin ? <span key="fin" className={cx(x.fin <= 3 && 'rd-in', x.fin === 1 && 'rd-w')}>{x.fin}着</span> : x.st ? <span key="st" className={cx('none')}>{x.st}</span> : <Dash key="fin" />;
+  x.fin ? <span key="fin" className={cx(x.fin <= 3 && 'rd-in', x.fin <= 3 && `rd-p${x.fin}`)}>{x.fin}着</span> : x.st ? <span key="st" className={cx('none')}>{x.st}</span> : <Dash key="fin" />;
 const raceCell = (x: { n: string; g?: string }) => <span key="n" className={cx('tt')}><GTag g={x.g === 'L' ? null : x.g} />{x.n}</span>;
 const partnerCols = (who: RideWho) => [...(who !== 'jockey' ? [{ label: '騎手', m: 'm1' }] : []), ...(who !== 'trainer' ? [{ label: '調教師', m: 'm1' }] : [])];
 const partnerCells = (who: RideWho, x: Run) => [...(who !== 'jockey' ? [jockeyCell(x)] : []), ...(who !== 'trainer' ? [trainerCell(x)] : [])];
+
+/** 出走の集計カード：着度数・勝率・複勝率・単勝回収率・複勝回収率（結果が確定した出走だけ。2026-12-19 オーナー：回収率も分かるように） */
+export function RunSummary({ runs, caption }: { runs: Run[]; caption: (n: number) => string }) {
+  const done = runs.filter((x) => x.fin);
+  if (!done.length) return null;
+  const n = done.length;
+  const c = [1, 2, 3].map((k) => done.filter((x) => x.fin === k).length);
+  const pct = (v: number) => (v / n * 100).toFixed(1);
+  const hasPay = done.some((x) => x.wp || x.pp);
+  const ret = (key: 'wp' | 'pp') => (hasPay ? Math.round(done.reduce((a, x) => a + (x[key] ?? 0), 0) / n).toLocaleString('ja-JP') : null);
+  const items: [string, string | null, string][] = [
+    ['着度数', `${c[0]}-${c[1]}-${c[2]}-${n - c[0] - c[1] - c[2]}`, ''],
+    ['勝率', pct(c[0]), '%'],
+    ['複勝率', pct(c[0] + c[1] + c[2]), '%'],
+    ['単勝回収率', ret('wp'), '%'],
+    ['複勝回収率', ret('pp'), '%'],
+  ];
+  return (
+    <div className={cx('rd-sum')}>
+      <p className={cx('rd-cap')}>{caption(n)}</p>
+      <ul className={cx('jk-kpi')}>
+        {items.map(([l, v, u]) => (
+          <li key={l}>
+            <span>{l}</span>
+            <b className={cx('num')}>{v ?? '–'}{v && u ? <small>{u}</small> : null}</b>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
 
 /** 今週の出走：開催日ごとに1つの表（1行＝1出走。1列目＝競馬場とレース番号。2026-12-19 オーナー：日別にまとめる・見出し列はレース番号）。枠順・人気・着順は確定したら入る。コンビ・間隔・前走は出さない（2026-12-18 オーナー） */
 export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v: string; rides: Run[] }[]; label: string; who?: RideWho }) {
@@ -778,9 +810,10 @@ export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v
   });
   return (
     <>
+      {merged.filter((x) => x.rides.some((r) => r.fin)).length > 1 ? (
+        <RunSummary runs={merged.flatMap((x) => x.rides)} caption={(n) => `今週の成績（確定した${n}${who === 'jockey' ? '鞍' : '頭'}）`} />
+      ) : null}
       {merged.map(({ d, vs, rides }) => {
-        const done = rides.filter((x) => x.fin);
-        const top = [1, 2, 3].map((n) => done.filter((x) => x.fin === n).length);
         const cols = [
           { label: 'R', m: 'm1' },
           { label: '馬名', m: 'm1' },
@@ -810,11 +843,12 @@ export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v
         return (
           <div key={d} className={cx('rd-day')}>
             <h3 className={cx('rd-h')}>
-              {rideDate(d)}　{vs.join('・')}
+              <span><Wd>{rideDate(d)}</Wd>　{vs.join('・')}</span>
               <span className={cx('rd-n', 'num')}>
-                {rides.length}{who === 'jockey' ? '鞍' : '頭'}{done.length > 0 ? `　${top[0]}-${top[1]}-${top[2]}-${done.length - top[0] - top[1] - top[2]}` : ''}
+                {rides.length}{who === 'jockey' ? '鞍' : '頭'}
               </span>
             </h3>
+            <RunSummary runs={rides} caption={(n) => `この日の成績（確定した${n}${who === 'jockey' ? '鞍' : '頭'}）`} />
             <HorseList className="tbx rd" label={`${label} ${rideDate(d)}`} initial={999} cols={cols} rows={rows} />
           </div>
         );
@@ -838,7 +872,7 @@ export function RecentRuns({ runs, label, who = 'jockey', initial = 10 }: { runs
   ];
   const rows = runs.map((x) => [
     <b key="h">{x.h}</b>,
-    <span key="d" className={cx('num')}>{shortDate(x.d)}</span>,
+    <span key="d" className={cx('num', 'rd-d')}><Wd>{shortDate(x.d)}</Wd></span>,
     x.pop ? `${x.pop}人気` : <Dash key="p" />,
     finCell(x),
     `${x.v}${x.r}R`,
@@ -847,7 +881,12 @@ export function RecentRuns({ runs, label, who = 'jockey', initial = 10 }: { runs
     x.f && x.no ? <HorseNoTag key="no" f={x.f} no={x.no} /> : <Dash key="no" />,
     ...partnerCells(who, x),
   ]);
-  return <HorseList className="tbx rd" label={label} initial={initial} cols={cols} rows={rows} />;
+  return (
+    <>
+      <RunSummary runs={runs} caption={(n) => `直近${n}${who === 'jockey' ? '鞍' : '走'}の成績`} />
+      <HorseList className="tbx rd" label={label} initial={initial} cols={cols} rows={rows} />
+    </>
+  );
 }
 
 export { Stats, SyncGroup };

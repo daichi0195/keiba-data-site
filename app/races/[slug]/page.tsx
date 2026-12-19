@@ -1,3 +1,4 @@
+import { Wd } from '@/components/v6/common/Wd';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import AdSlot from '@/components/AdSlot';
@@ -255,7 +256,7 @@ export default async function RacePage({ params }: Props) {
             <div><dt>集計</dt><dd>{d.period.from}〜{d.period.to}年の{d.period.count}回（{courseLabel(d)}の回のみ）</dd></div>
             <div><dt>出走</dt><dd>{d.total_runners}頭</dd></div>
             <div><dt>全頭買いの回収率</dt><dd>単勝{base.win}%・複勝{base.place}%</dd></div>
-            {d.next_date && <div><dt>次回</dt><dd>{jaDate(d.next_date)}</dd></div>}
+            {d.next_date && <div><dt>次回</dt><dd><Wd>{jaDate(d.next_date)}</Wd></dd></div>}
             <div><dt>更新</dt><dd><time dateTime={toIsoDate(updatedAt)}>{formatJaDate(updatedAt)}</time></dd></div>
           </dl>
         </div>

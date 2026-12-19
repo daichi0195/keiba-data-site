@@ -1,5 +1,6 @@
 'use client';
 
+import { Wd } from '@/components/v6/common/Wd';
 import { useMemo, useRef, useState } from 'react';
 import type { RaceSummary } from './data';
 import { dateY, gradeOf, sfJa, sfKey, shortDate, shortName } from './format';
@@ -83,7 +84,7 @@ export default function RaceList({
       </span>,
       ...cols.map((c, i) => (
         <span key={`h-${c.key}`} className={`${s['mx-hd']}${i === cols.length - 1 ? ` ${s.l}` : ''}`} style={{ gridRow: 1, gridColumn: i + 2 }}>
-          {c.label}
+          <Wd>{c.label}</Wd>
         </span>
       )),
       ...nums.map((n, i) => (

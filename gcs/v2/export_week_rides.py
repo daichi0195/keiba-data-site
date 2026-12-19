@@ -49,6 +49,9 @@ RCOLS = """r.venue_code, r.race_no, r.race_name, r.race_name_short, r.grade_code
   r.surface, r.distance, r.track_code, r.n_runners, r.n_registered, r.turf_going_code, r.dirt_going_code"""
 
 
+LIVE_PAY = {}   # (race_id, 馬番) → {'w': 単勝払戻, 'p': 複勝払戻}。live_results が埋める
+
+
 def live_results(start: dt.date, end: dt.date):
     """gs://keibaai-v2-raw/jvdata_live/result/<YYYYMMDD>.txt（その日の確定済みレースの RA/SE/HR。Shift_JIS 固定長）から
     (race_id, horse_id) → 着順・人気・タイム・異常区分 を返す。ファイルが無い日は飛ばす。失敗しても書き出しは続ける。
@@ -56,12 +59,21 @@ def live_results(start: dt.date, end: dt.date):
     import subprocess
     import tempfile
     out = {}
+    LIVE_PAY.clear()
     try:
         with tempfile.TemporaryDirectory() as tmp:
             subprocess.run(['gcloud', 'storage', 'cp', *[f'gs://keibaai-v2-raw/jvdata_live/result/{(start + dt.timedelta(days=i)):%Y%m%d}.txt' for i in range((end - start).days + 1)],
                             tmp + '/', '--project=keibaai-v2', '--quiet', '--continue-on-error'], capture_output=True, text=True, timeout=180)
             for f in sorted(Path(tmp).glob('*.txt')):
                 for ln in f.read_bytes().split(b'\r\n'):
+                    if ln[:2] == b'HR' and len(ln) >= 206:   # 払戻：単勝 3 件（102〜）・複勝 5 件（141〜）。各 13 バイト＝馬番 2＋払戻金 9＋人気 2
+                        rid = ln[11:27].decode('ascii', 'replace')
+                        for off, cnt, key in ((102, 3, 'w'), (141, 5, 'p')):
+                            for i in range(cnt):
+                                b = ln[off + i * 13: off + i * 13 + 13].decode('ascii', 'replace')
+                                if b[:2].strip().isdigit() and int(b[:2]) > 0 and b[2:11].strip().isdigit() and int(b[2:11]) > 0:
+                                    LIVE_PAY.setdefault((rid, int(b[:2])), {})[key] = int(b[2:11])
+                        continue
                     if len(ln) < 400 or ln[:2] != b'SE':
                         continue
                     g = lambda o, n: ln[o:o + n].decode('ascii', 'replace').strip()  # noqa: E731
@@ -211,6 +223,16 @@ def main():
     for v in runs.values():
         v.sort(key=lambda h: h['race_date'])
 
+    # 払戻（単勝・複勝）：(race_id, 馬番) → 円。回収率の集計用。確定分は core.payout、開催中は速報の HR
+    pay = {}
+    for r in q(f"""SELECT race_id, bet_type, combination, payout_yen FROM `{PROJECT}.core.payout`
+                    WHERE race_date >= '{since}' AND bet_type IN ('win', 'place') AND payout_yen > 0"""):
+        if (r['combination'] or '').isdigit():
+            pay.setdefault((r['race_id'], int(r['combination'])), {})['w' if r['bet_type'] == 'win' else 'p'] = int(r['payout_yen'])
+    for k, v in LIVE_PAY.items():
+        pay.setdefault(k, v)
+    print(f'払戻: {len(pay)} 件（うち速報 {len(LIVE_PAY)}）', flush=True)
+
     def base(x):
         o = {'d': x['race_date'], 'v': VENUES.get(x['venue_code'], ''), 'r': int(x['race_no']), 'n': race_name(x),
              'sf': x['surface'], 'dist': int(x['distance'])}
@@ -238,6 +260,11 @@ def main():
             o['f'], o['no'] = num(x['frame_no']), num(x['horse_no'])
         if num(x['finish_pos']):
             o['fin'], o['pop'] = num(x['finish_pos']), num(x['win_popularity_final'])
+            py = pay.get((x['race_id'], num(x['horse_no']) or 0))
+            if py and o['fin'] == 1 and py.get('w'):
+                o['wp'] = py['w']
+            if py and py.get('p'):
+                o['pp'] = py['p']
         elif ABNORMAL.get(x['abnormal_code'] or ''):
             o['st'] = ABNORMAL[x['abnormal_code']]
         return o
