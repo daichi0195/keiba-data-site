@@ -803,10 +803,13 @@ export function RunSummary({ runs, caption }: { runs: Run[]; caption: (n: number
 
 /** 今週の出走：開催日ごとに1つの表（1行＝1出走。1列目＝競馬場とレース番号。2026-12-19 オーナー：日別にまとめる・見出し列はレース番号）。枠順・人気・着順は確定したら入る。コンビ・間隔・前走は出さない（2026-12-18 オーナー） */
 export function RideDays({ days, label, who = 'jockey' }: { days: { d: string; v: string; rides: Run[] }[]; label: string; who?: RideWho }) {
-  // 同じ日の競馬場をひとつにまとめる（競馬場の並びは元の順、その中はレース番号順）
+  // 同じ日の競馬場をひとつにまとめる
   const merged = [...new Set(days.map((x) => x.d))].map((d) => {
     const same = days.filter((x) => x.d === d);
-    return { d, vs: same.map((x) => x.v), rides: same.flatMap((x) => x.rides) };
+    // 発走の早い順（競馬場をまたぐ。発走時刻が無いデータは元の順のまま）
+    const rides = same.flatMap((x) => x.rides);
+    if (rides.every((x) => x.pt)) rides.sort((a, b) => (a.pt! < b.pt! ? -1 : a.pt! > b.pt! ? 1 : 0));
+    return { d, vs: same.map((x) => x.v), rides };
   });
   return (
     <>

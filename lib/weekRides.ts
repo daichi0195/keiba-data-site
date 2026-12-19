@@ -29,6 +29,7 @@ export interface Run {
   wp?: number; // 単勝の払戻（100円あたり。1着のときだけ）
   pp?: number; // 複勝の払戻（100円あたり。的中のときだけ）
   // 今週の出走だけ
+  pt?: string | null; // 発走時刻 HH:MM
   sa?: string; // 性齢
   w?: number | null; // 斤量
   cb?: [number, number]; // 騎手とのコンビ：騎乗数・勝利数（中央のみ）

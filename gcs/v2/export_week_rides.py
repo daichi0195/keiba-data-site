@@ -89,6 +89,13 @@ def live_results(start: dt.date, end: dt.date):
     return out
 
 
+def hhmm(v):
+    """発走時刻を 'HH:MM' に（'1005' / '10:05:00' / 日時のどれでも）。分からなければ None"""
+    import re as _re
+    m = _re.search(r'(\d{1,2}):(\d{2})', str(v or '')) or _re.fullmatch(r'(\d{2})(\d{2})', str(v or '').strip())
+    return f'{int(m.group(1)):02d}:{m.group(2)}' if m else None
+
+
 def week_of(day: dt.date):
     start = day - dt.timedelta(days=(day.weekday() - 1) % 7)
     return start, start + dt.timedelta(days=6)
@@ -191,7 +198,7 @@ def main():
 
     where = "e.jockey_id IS NOT NULL AND e.jockey_id NOT IN ('', '00000') AND NOT IFNULL(r.is_cancelled, FALSE)"
     father = f"(SELECT father FROM `{PROJECT}.site.horse` h WHERE h.horse_id = SAFE_CAST(e.horse_id AS INT64)) AS father"
-    week = q(f"""SELECT {ECOLS}, {RCOLS}, {father} FROM `{PROJECT}.ops.entry` e JOIN `{PROJECT}.ops.race` r USING (race_id)
+    week = q(f"""SELECT {ECOLS}, {RCOLS}, CAST(r.post_time AS STRING) AS post_time, {father} FROM `{PROJECT}.ops.entry` e JOIN `{PROJECT}.ops.race` r USING (race_id)
                  WHERE e.race_date BETWEEN '{start}' AND '{end}' AND {where}""")
     # 今週の結果：ops に着順が無ければ core の確定成績で埋める
     fin = {(x['race_id'], x['horse_id']): x for x in q(f"""SELECT e.race_id, e.horse_id, e.finish_pos, e.win_popularity_final, e.abnormal_code, e.time_sec
@@ -275,6 +282,7 @@ def main():
         same = [h for h in prev if h['jockey_id'] == x['jockey_id']]
         p = prev[-1] if prev else None
         o = {**base(x), **runner(x),
+             'pt': hhmm(x.get('post_time')),
              'sa': f"{SEX.get(x['sex_code'] or '', '')}{num(x['age']) or ''}",
              'w': float(x['weight_carried_kg']) if x['weight_carried_kg'] else None,
              'cb': [len(same), sum(1 for h in same if num(h['finish_pos']) == 1)],
@@ -285,8 +293,10 @@ def main():
 
     docs = {k: defaultdict(lambda: {'week': [], 'recent': []}) for k in ('jockey', 'trainer', 'sire', 'course')}
     order = lambda x: (x['race_date'], x['venue_code'], int(x['race_no']), num(x['horse_no']) or 99)
+    # 今週の出走は発走の早い順（同じ日の中で競馬場をまたいで並べる。2026-12-19 オーナー）
+    week_order = lambda x: (x['race_date'], hhmm(x.get('post_time')) or '99:99', x['venue_code'], int(x['race_no']), num(x['horse_no']) or 99)
     races = {}
-    for x in sorted(week, key=order):
+    for x in sorted(week, key=week_order):
         if x['venue_code'] not in VENUES:
             continue
         o = ride(x)
