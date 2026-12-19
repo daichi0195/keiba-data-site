@@ -82,4 +82,8 @@ fi
 if [[ $pushed -eq 1 ]]; then
   $PY indexnow.py >> $LOG 2>&1 && log "indexnow submitted" || log "WARN: indexnow に失敗"
 fi
+# 6. データページの「今週の出走」「直近の成績（100件）」を作り直す (gs://umadata/site/rides/。サイトは 10 分ごとに読み直す)
+if [[ $UPLOAD -eq 1 ]]; then
+  SSL_CERT_FILE=$($PY2 -m certifi) $PY2 $HERE/export_week_rides.py >> $LOG 2>&1 && log "week_rides ok" || log "WARN: week_rides の書き出しに失敗"
+fi
 log "== weekly done"

@@ -49,6 +49,34 @@ RCOLS = """r.venue_code, r.race_no, r.race_name, r.race_name_short, r.grade_code
   r.surface, r.distance, r.track_code, r.n_runners, r.n_registered, r.turf_going_code, r.dirt_going_code"""
 
 
+def live_results(start: dt.date, end: dt.date):
+    """gs://keibaai-v2-raw/jvdata_live/result/<YYYYMMDD>.txt（その日の確定済みレースの RA/SE/HR。Shift_JIS 固定長）から
+    (race_id, horse_id) → 着順・人気・タイム・異常区分 を返す。ファイルが無い日は飛ばす。失敗しても書き出しは続ける。
+    gcloud のアカウントは環境変数 CLOUDSDK_CORE_ACCOUNT（keibaai-v2 を読めるもの。呼び出し側のシェルが設定する）"""
+    import subprocess
+    import tempfile
+    out = {}
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            subprocess.run(['gcloud', 'storage', 'cp', *[f'gs://keibaai-v2-raw/jvdata_live/result/{(start + dt.timedelta(days=i)):%Y%m%d}.txt' for i in range((end - start).days + 1)],
+                            tmp + '/', '--project=keibaai-v2', '--quiet', '--continue-on-error'], capture_output=True, text=True, timeout=180)
+            for f in sorted(Path(tmp).glob('*.txt')):
+                for ln in f.read_bytes().split(b'\r\n'):
+                    if len(ln) < 400 or ln[:2] != b'SE':
+                        continue
+                    g = lambda o, n: ln[o:o + n].decode('ascii', 'replace').strip()  # noqa: E731
+                    fin, ab, tm, pop = g(334, 2), g(331, 1), g(338, 4), g(363, 2)
+                    if not (fin.isdigit() and int(fin) > 0) and ab in ('', '0'):
+                        continue  # 着順がまだ無い行
+                    sec = int(tm[0]) * 60 + int(tm[1:3]) + int(tm[3]) / 10 if tm.isdigit() and int(tm) > 0 else None
+                    out[(g(11, 16), g(30, 10))] = {'finish_pos': int(fin) if fin.isdigit() and int(fin) > 0 else None,
+                                                  'win_popularity_final': int(pop) if pop.isdigit() and int(pop) > 0 else None,
+                                                  'abnormal_code': ab or '0', 'time_sec': sec}
+    except Exception as e:  # noqa: BLE001
+        print(f'WARN: 速報成績を読めなかった: {e}', flush=True)
+    return out
+
+
 def week_of(day: dt.date):
     start = day - dt.timedelta(days=(day.weekday() - 1) % 7)
     return start, start + dt.timedelta(days=6)
@@ -160,6 +188,14 @@ def main():
         c = fin.get((x['race_id'], x['horse_id']))
         if c and not num(x['finish_pos']):
             x.update(finish_pos=c['finish_pos'], win_popularity_final=c['win_popularity_final'], abnormal_code=c['abnormal_code'], time_sec=c['time_sec'])
+
+    # 開催中の速報成績（JV-Link 0B12。ops/results_hourly.sh が 1 時間ごとに GCS へ置く）を重ねる。core に入るのは火曜なので、それまではこれが結果
+    live = live_results(start, end)
+    for x in week:
+        c = live.get((x['race_id'], x['horse_id']))
+        if c and not num(x['finish_pos']):
+            x.update(c)
+    print(f'速報成績: {len(live)} 頭分', flush=True)
 
     # 過去走（コンビ・間隔・前走）：今週出走する馬だけ
     hist = q(f"""SELECT e.horse_id, e.race_date, e.jockey_id, e.finish_pos, e.win_popularity_final, e.abnormal_code,
