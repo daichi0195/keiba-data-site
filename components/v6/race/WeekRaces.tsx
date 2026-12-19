@@ -26,7 +26,8 @@ export function WeekBanners({ races: weekRaces }: { races: WeekRace[] }) {
         <div key={r.slug} className={`${w['bn-i']} ${GRADE_CLASS[r.grade]}`}>
           <Gallop className={w['bn-art']} />
           <span className={w['bn-d']}>
-            <Wd>{jaDateShort(r.date)}</Wd> {r.venue}
+            {/* 色つきの地に白文字なので、曜日の色は付けない（2026-12-19 オーナー） */}
+            {jaDateShort(r.date)} {r.venue}
             {r.raceNo}R・{SURF[r.surface]}
             {r.distance}m
           </span>
