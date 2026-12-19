@@ -35,11 +35,11 @@
   /* 色 */
   --c-theme: #1AA84E;          /* テーマカラー：ヘッダー・棒グラフ・今週開催の点・目立たせたいボタン */
   --c-theme-hover: #17964A;
-  --c-ground: #F4F5F7;         /* 地 */
+  --c-ground: #E9ECF0;         /* 地 */
   --c-panel: #FFFFFF;          /* 板 */
-  --c-cell: #EEF0F2;           /* 板の中の淡いマス */
-  --c-cell-hover: #E0E3E7;
-  --c-th: #DCE0E5;             /* 表の見出し行（地 #F4F5F7・淡いマスと区別がつく濃さ） */
+  --c-cell: #E6E9ED;           /* 板の中の淡いマス */
+  --c-cell-hover: #D6DAE0;
+  --c-th: #D2D7DE;             /* 表の見出し行（地 #F4F5F7・淡いマスと区別がつく濃さ） */
   --c-th-text: #2E3238;
   --c-text: #222222;           /* 文字 */
   --c-text-sub: #5E5E5E;       /* 補足の文字 */

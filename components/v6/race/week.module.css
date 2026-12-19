@@ -31,7 +31,7 @@
 
 /* ----- 今週のオープン以上のレース ----- */
 .wl{margin:0 var(--pad-r,16px) 0 var(--pad,16px);background:var(--c-panel);border-radius:var(--r-panel);overflow:hidden}
-.wl-d h3{padding:10px 18px;background:var(--c-cell);font-size:13px;font-weight:700}
+.wl-d h3{padding:10px 18px;background:var(--c-th);color:var(--c-th-text);font-size:13px;font-weight:700}
 .wl-d ul{list-style:none}
 .wl-d li{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"n n" "m a";align-items:center;column-gap:12px;row-gap:2px;padding:10px 18px}
 .wl-d li + li{border-top:1px solid var(--c-rule)}

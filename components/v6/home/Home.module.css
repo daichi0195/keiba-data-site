@@ -260,7 +260,7 @@
 .root.root.root .sf.dirt{background:#B4590E}
 .root.root.root .sf.steeplechase{background:#4B5563}
 .root.root.root{
-  --ground:#F4F5F7; --panel:#FFFFFF; --chip:#EEF0F2; --chip-hover:#E0E3E7; --ink:#111111; --ink-sub:#555B63; --line:#E3E6EA;
+  --ground:var(--c-ground); --panel:#FFFFFF; --chip:var(--c-cell); --chip-hover:var(--c-cell-hover); --ink:#111111; --ink-sub:#555B63; --line:#E3E6EA;
   --green:#00A04A; --green-hover:#008A40; --on-green:#FFFFFF; --yellow:#FFD900; --yellow-hover:#F2CC00; --on-yellow:#111111;
   --brand:#00B956; --link:#0B5ED7; --here:#111111; --ad:#E3E6EA;
 }
