@@ -1069,19 +1069,35 @@ export default async function SirePage({
   // 芝・ダート別の競馬場（コース別成績を競馬場ごとに足す。集計は変えない）。芝は洋芝（札幌・函館）とそれ以外の合計も出す
   const sfCourses = (sf: string, ens?: string[], not = false) =>
     (sire.course_stats as any[]).filter((c) => c.surface_en === sf && (!ens || ens.includes(c.racecourse_en) !== not));
-  const rcSurfRows = (sf: string) => RCS.map(([en, ja]) => R(poolCourseStats(sfCourses(sf, [en])), ja));
+  // 出走0の競馬場は率・回収率を「-」にする（走っていない競馬場を「複勝率0.0%」と読ませない）
+  const NA = { win_rate: undefined, quinella_rate: undefined, place_rate: undefined, win_payback: undefined, place_payback: undefined } as any;
+  const rcSurfRows = (sf: string) => RCS.map(([en, ja]) => {
+    const st = poolCourseStats(sfCourses(sf, [en]));
+    return R(st.races > 0 ? st : { ...st, ...NA }, ja);
+  });
   const rcTurfRows = rcSurfRows('turf');
   const rcDirtRows = rcSurfRows('dirt');
-  const hasRcTurf = rcTurfRows.some((r) => r.races > 0);
-  const hasRcDirt = rcDirtRows.some((r) => r.races > 0);
-  // 対象レース数が少ないページ（特徴を出さないページ）と、出走10回以上の競馬場が1つも無い種牡馬では、この節を出さない（図が「-」だけになるため）
-  const showRcSurf = enoughRaces && [...rcTurfRows, ...rcDirtRows].some((r) => r.races >= 10);
-  // 芝・ダートを比べる図は、両方に出走10回以上の競馬場があるときだけ（片方が「-」だけの図にしない）。図が無いときは表の横棒で見せる
-  const showRcFig = rcTurfRows.some((r) => r.races >= 10) && rcDirtRows.some((r) => r.races >= 10);
+  // 馬場ごとに、出走10回以上の競馬場が2つ以上あるときだけ表を出す（数戦だけの競馬場が並ぶ表を作らない。10回は牡馬・牝馬別の距離の図と同じ下限）
+  const rcOk = (rows: Row[]) => rows.filter((r) => r.races >= 10).length >= 2;
+  const hasRcTurf = rcOk(rcTurfRows);
+  const hasRcDirt = rcOk(rcDirtRows);
+  const anyRaces = (rows: Row[]) => rows.some((r) => r.races > 0);
+  // 節を出さない場合：対象レース数が少ないページ（特徴を出さないページ）、どちらの馬場も上の条件に届かない種牡馬、
+  // 片方の馬場にしか出走が無い種牡馬（すぐ上の「競馬場別」とほぼ同じ数字になるため）
+  const showRcSurf = enoughRaces && (hasRcTurf || hasRcDirt) && anyRaces(rcTurfRows) && anyRaces(rcDirtRows);
+  // 芝・ダートを比べる図は、両方の表を出すときだけ（片方が「-」だけの図にしない）。図が無いときは表の横棒で見せる
+  const showRcFig = hasRcTurf && hasRcDirt;
   const rcExtra = showRcFig ? 'es-nol' : '';
+  // 札幌・函館の芝は洋芝のみ。ほかの8場は野芝が基本（冬は洋芝を重ねる場もある）ので「洋芝以外」とは呼ばず「その他8場」とする
   const rcTurfSum = hasRcTurf
-    ? [R(poolCourseStats(sfCourses('turf', YOSHIBA_VENUES_EN)), <b>洋芝</b>, '洋芝'), R(poolCourseStats(sfCourses('turf', YOSHIBA_VENUES_EN, true)), <b>洋芝以外</b>, '洋芝以外')]
+    ? [R(poolCourseStats(sfCourses('turf', YOSHIBA_VENUES_EN)), <b>洋芝</b>, '洋芝'), R(poolCourseStats(sfCourses('turf', YOSHIBA_VENUES_EN, true)), <b>その他8場</b>, 'その他8場')]
     : [];
+  const rcSurfSub = showRcFig
+    ? '芝とダートそれぞれの競馬場別。芝の表の最後に洋芝（札幌・函館）とその他8場の集計'
+    : hasRcTurf
+      ? '芝の競馬場別（ダートは出走が少ないため省略）。表の最後に洋芝（札幌・函館）とその他8場の集計'
+      : 'ダートの競馬場別（芝は出走が少ないため省略）';
+  const rcPoolHint = '※競馬場ごとにコース別成績を足した値。人気・着順の中央値は集計なし';
   // 母父別：勝利数の多い順（同数は出走数の多い順）に並べ直し、順位は1から振り直す（オーナー指示。元データは出走数順）
   const damRows: Row[] = [...damSireStatsWithLinks]
     .sort((x: any, y: any) => y.wins - x.wins || y.races - x.races)
@@ -1116,7 +1132,7 @@ export default async function SirePage({
       mid="競馬場"
       label={`${W}の競馬場別の複勝率：${RCS.map(([, ja], i) => `${ja} 芝${rc10(rcTurfRows[i]) ? pct(rcTurfRows[i].place_rate) : 'なし'}・ダート${rc10(rcDirtRows[i]) ? pct(rcDirtRows[i].place_rate) : 'なし'}`).join('、')}`}
       rows={RCS.map(([, ja], i) => ({ label: ja, l: rc10(rcTurfRows[i])?.place_rate, ln: rc10(rcTurfRows[i])?.races, r: rc10(rcDirtRows[i])?.place_rate, rn: rc10(rcDirtRows[i])?.races }))}
-      foot="出走10回未満の競馬場は「-」。太字は芝とダートで高い方です"
+      foot={[...rcTurfRows, ...rcDirtRows].some((r) => r.races < 10) ? '出走10回未満の競馬場は「-」。太字は芝とダートで高い方です' : '太字は芝とダートで高い方です'}
     />
   );
   const gr = growthRates;
@@ -1319,21 +1335,21 @@ export default async function SirePage({
         {cond('surface-stats', '芝・ダート・障害別', surfRows, { keyLabel: '馬場' }, { markRows: flat(surfRows) })}
         {changeRows.length > 0 && cond('surface-change-stats', '芝・ダート変わり', changeRows, { keyLabel: '区分', hint: <>※芝→ダ：芝デビュー後、初めてダートに挑戦した際の成績<br />※ダ→芝：ダートデビュー後、初めて芝に挑戦した際の成績</> }, { note: false })}
         {cond('track-condition-stats', '馬場状態別', trackRows, { keyLabel: '馬場状態' }, { own: true, markRows: flat(trackRows), before: figTrack })}
-        {cond('racecourse-stats', '競馬場別', rcRows, { keyLabel: '競馬場', summaryRows: rcSum }, { sub: '表の最後に右回り・左回り・中央・ローカルの集計。右回り・左回りは平地のみで、新潟の直線芝1000mを除く' })}
+        {cond('racecourse-stats', '競馬場別', rcRows, { keyLabel: '競馬場', summaryRows: rcSum, hint: '※右回り・左回りは平地のみ（新潟の直線芝1000mを除く）。人気・着順の中央値は集計なし' }, { sub: '表の最後に右回り・左回り・中央・ローカルの集計' })}
         {showRcSurf && (
-          <Sec id="racecourse-surface-stats" head={<Head title="芝・ダート別の競馬場" sub={hasRcTurf ? '芝とダートそれぞれの競馬場別。芝の表の最後に洋芝（札幌・函館）とそれ以外の集計' : 'ダートの競馬場別（芝の出走なし）'} />}>
+          <Sec id="racecourse-surface-stats" head={<Head title="芝・ダート別の競馬場" sub={rcSurfSub} />}>
             <Pn>
               {showRcFig && figRcSurf}
               {hasRcTurf && (
                 <>
                   <p className={cx('es-sub')}><SfTag sf="turf" /></p>
-                  <Stats rows={rcTurfRows} keyLabel="競馬場" summaryRows={rcTurfSum} extra={rcExtra} />
+                  <Stats rows={rcTurfRows} keyLabel="競馬場" summaryRows={rcTurfSum} extra={rcExtra} hint={hasRcDirt ? undefined : rcPoolHint} />
                 </>
               )}
               {hasRcDirt && (
                 <>
                   <p className={cx('es-sub')}><SfTag sf="dirt" /></p>
-                  <Stats rows={rcDirtRows} keyLabel="競馬場" extra={rcExtra} />
+                  <Stats rows={rcDirtRows} keyLabel="競馬場" extra={rcExtra} hint={rcPoolHint} />
                 </>
               )}
             </Pn>
