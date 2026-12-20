@@ -18,7 +18,10 @@ const meta = (r: WeekRace) => `${jaDateShort(r.date)} ${r.venue}${r.raceNo}R・$
 /** 今週の重賞のバナー（トップの一番上）。レース名と日時に、過去10年のデータ・コースデータの2つのボタン。右に馬と騎手の絵 */
 export function WeekBanners({ races: weekRaces }: { races: WeekRace[] }) {
   const order: Record<string, number> = { G1: 0, G2: 1, G3: 2 };
-  const races = weekRaces.filter((r) => r.slug && r.grade in order).sort((a, b) => order[a.grade] - order[b.grade] || a.date.localeCompare(b.date));
+  // 同じ格が同じ週に重なったときは、看板レースを先に（2026-12-20 オーナー：有馬記念がホープフルSより先）。それ以外は日付順
+  const top = ['arima-kinen', 'japanese-derby', 'japan-cup'];
+  const pri = (slug?: string) => { const i = top.indexOf(slug ?? ''); return i < 0 ? top.length : i; };
+  const races = weekRaces.filter((r) => r.slug && r.grade in order).sort((a, b) => order[a.grade] - order[b.grade] || pri(a.slug) - pri(b.slug) || a.date.localeCompare(b.date));
   if (!races.length) return null;
   return (
     <BannerScroller>
