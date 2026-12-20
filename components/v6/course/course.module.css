@@ -159,6 +159,8 @@
 .cb-k small{font-size:12px;font-weight:400;color:var(--c-text-sub)}
 .cb-k:has(.gt){flex-direction:row;justify-content:flex-start;align-items:center;gap:6px}
 .cb-v{font-size:15px;font-weight:500;text-align:right}
+.cb li.cb-h{height:26px;font-size:12px;font-weight:700;color:var(--c-text-sub)}
+.cb li.cb-h b{font-weight:700;text-align:right}
 .cb li.best .cb-v{font-weight:700}
 .br{display:block;height:8px;border-radius:9999px;background:var(--c-rule);overflow:hidden}
 .br i{display:block;height:100%;border-radius:9999px;background:var(--c-theme)}

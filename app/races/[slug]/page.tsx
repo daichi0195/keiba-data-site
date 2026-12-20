@@ -9,7 +9,7 @@ import { ALL_SIRES } from '@/lib/sires';
 import { ALL_TRAINERS } from '@/lib/trainers';
 import { RACES, getRaceData, getRaceDef, type RaceStat, type RaceRunner, type RaceEdition, type StatKey } from '@/lib/races';
 import { buildConditions, buildRaceSummary, courseLabel, periodLabel, prevRaceTop3, rec, winners } from '@/lib/raceText';
-import { getRaceEntries } from '@/lib/weekRides';
+import RaceEntries from '@/components/v6/race/RaceEntries';
 import { formatRaceTime } from '@/lib/courseOverview';
 import { getDataUpdatedAt, formatJaDate, toIsoDate, buildWebPageJsonLd } from '@/lib/dataDate';
 import s from '@/components/v6/course/course.module.css';
@@ -74,16 +74,22 @@ const GATE = ['#FFFFFF', '#222222', '#C62927', '#2573CD', '#E4CA3C', '#58AF4A', 
 const NoTag = ({ f, no, solo }: { f: number; no: number; solo?: boolean }) => (
   <span className={`${r.gn} ${f === 1 ? r.gw : ''} ${solo ? r.gs : ''}`} style={{ background: GATE[f - 1], color: [1, 5, 7].includes(f) ? '#222222' : '#FFFFFF' }}>{no}</span>
 );
-/** 着順（1〜3着は順位の色の札） */
-const finTag = (fin?: number, st?: string) =>
-  fin ? <span className={fin <= 3 ? `${r.pn} ${r[`p${fin}`]}` : undefined}>{fin}着</span> : st ? st : '—';
-
+/** 枠・馬番のセル（どちらも枠の色の札） */
+const frameCell = (x: RaceRunner) => (x.frame ? <NoTag f={x.frame} no={x.frame} solo /> : '—');
+const numCell = (x: RaceRunner) => (x.num && x.frame ? <NoTag f={x.frame} no={x.num} solo /> : x.num ?? '—');
+/** 馬体重：「502（+2）」 */
+const bwText = (x: RaceRunner) => {
+  const w = Number(x.bw);
+  if (!w) return '—';
+  const d = x.bw_diff === null || x.bw_diff === undefined || x.bw_diff === '' ? null : Number(x.bw_diff);
+  return d === null || Number.isNaN(d) ? `${w}` : `${w}（${d > 0 ? '+' : d < 0 ? '−' : '±'}${Math.abs(d)}）`;
+};
 const condRows = (rows: RaceStat[], keep = false): CondRow[] => rows.map((x) => ({ ...x, label: x.label ?? '', keep }) as unknown as CondRow);
 
 function Results({ e }: { e: RaceEdition }) {
   const cols: { label: string; num?: boolean }[] = [
-    { label: '着順・馬名' }, { label: '人気', num: true }, { label: '馬番', num: true }, { label: '性齢' }, { label: '騎手' },
-    { label: 'タイム', num: true }, { label: '通過' }, { label: '上がり', num: true }, { label: '前走' },
+    { label: '着順・馬名' }, { label: '枠', num: true }, { label: '馬番', num: true }, { label: '人気', num: true }, { label: '単勝', num: true }, { label: '性齢' }, { label: '斤量', num: true }, { label: '騎手' }, { label: '調教師' },
+    { label: 'タイム', num: true }, { label: '通過' }, { label: '上がり', num: true }, { label: '馬体重', num: true }, { label: '父' }, { label: '前走' },
   ];
   const time = (x: RaceRunner) => (x.fin === 1 ? formatRaceTime(x.time) ?? '—' : x.diff !== null ? `+${x.diff.toFixed(1)}` : '—');
   return (
@@ -97,13 +103,19 @@ function Results({ e }: { e: RaceEdition }) {
             {e.results.map((x) => (
               <tr key={`${x.num}-${x.horse}`}>
                 <td className={s.k}><span className={`${r.fin} ${x.fin <= 3 ? `${r.pn} ${r[`p${x.fin}`]}` : ''}`}>{x.fin < 99 ? x.fin : '中止'}</span>{x.horse}</td>
+                <td className={s.r}>{frameCell(x)}</td>
+                <td className={s.r}>{numCell(x)}</td>
                 <td className={s.r}>{x.pop ? `${x.pop}番人気` : '—'}</td>
-                <td data-l="馬番" className={s.r}>{x.num && x.frame ? <NoTag f={x.frame} no={x.num} solo /> : x.num ?? '—'}</td>
+                <td className={s.r}>{x.odds ? `${x.odds.toFixed(1)}倍` : '—'}</td>
                 <td data-l="性齢">{x.sex}{x.age}{x.affil === '外国' ? '・外国' : x.affil === '地方' ? '・地方' : ''}</td>
+                <td className={s.r}>{x.kg ? x.kg.toFixed(1) : '—'}</td>
                 <td data-l="騎手">{x.jockey ?? '—'}</td>
+                <td>{x.trainer ?? '—'}</td>
                 <td data-l="タイム" className={s.r}>{time(x)}</td>
                 <td data-l="通過">{x.corners.length ? x.corners.join('-') : '—'}</td>
                 <td data-l="上がり" className={s.r}>{l3Text(x.last3f, x.last3f_rank)}</td>
+                <td className={s.r}>{bwText(x)}</td>
+                <td>{x.sire ?? '—'}</td>
                 <td data-l="前走">{prevText(x)}</td>
               </tr>
             ))}
@@ -184,13 +196,7 @@ export default async function RacePage({ params }: Props) {
     // データが1行もない条件（2歳戦の年齢、直線コースの脚質）は、節もページ内リンクも出さない
   ] as { id: string; chip: string; title: string; sub?: string; key: StatKey; label: string; gate?: boolean }[]).filter((c) => S[c.key].length > 0);
 
-  // 今週の出走馬（そのレースが今週あるときだけ。10分ごとに読み直す）
-  // 緊急対応（2026-12-20）：ページ内で 10 分ごとの読み直しをすると、本番（Workers）では再生成時に data/races を読めず 404 になる。出走馬は別の方法で入れ直すまで出さない
-  const entries: Awaited<ReturnType<typeof getRaceEntries>> = [];
-  const e0 = entries[0];
-  const entriesDone = entries.some((x) => x.fin);
   const chips = [
-    ...(e0 ? [{ id: 'entries', label: '出走馬' }] : []),
     { id: 'winners', label: '勝ち馬' },
     { id: 'top3', label: '1〜3着' },
     { id: 'conditions', label: '消去法' },
@@ -257,63 +263,39 @@ export default async function RacePage({ params }: Props) {
           </div>
           <h1>{NAME} 過去10年のデータと傾向</h1>
           <dl className={s['hero-m']}>
-            <div><dt>集計</dt><dd>{d.period.from}〜{d.period.to}年の{d.period.count}回（{courseLabel(d)}の回のみ）</dd></div>
+            <div><dt>集計</dt><dd>{d.period.count}回分（{d.period.from}〜{d.period.to}年・{courseLabel(d)}の回）</dd></div>
             <div><dt>出走</dt><dd>{d.total_runners}頭</dd></div>
-            <div><dt>全頭買いの回収率</dt><dd>単勝{base.win}%・複勝{base.place}%</dd></div>
             {d.next_date && <div><dt>次回</dt><dd><Wd>{jaDate(d.next_date)}</Wd></dd></div>}
             <div><dt>更新</dt><dd><time dateTime={toIsoDate(updatedAt)}>{formatJaDate(updatedAt)}</time></dd></div>
           </dl>
         </div>
 
-        {/* 今週の出走馬（そのレースが今週あるときだけ。枠順・人気・着順は確定すると入る） */}
-        {e0 && (
-          <>
-            <section id="entries" className={`${s.sc} ${s.first}`} aria-label="出走馬">
-              <Head
-                title={`${NAME} ${e0.d.slice(0, 4)}年の出走馬`}
-                sub={<><Wd>{jaDate(e0.d).replace(/^\d+年/, '')}</Wd>　{e0.v}{e0.r}R{e0.pt ? `・${e0.pt}発走` : ''}</>}
-              />
-              <ListTable
-                table
-                className={r.et}
-                label={`${NAME}の出走馬`}
-                cols={[
-                  { label: e0.no ? '馬番・馬名' : '馬名', key: true },
-                  ...(entriesDone ? [{ label: '着順', num: true }, { label: '人気', num: true }] : []),
-                  { label: '騎手' }, { label: '性齢' }, { label: '斤量', num: true }, { label: '調教師' }, { label: '父' },
-                ]}
-                rows={entries.map((x) => [
-                  <span key="h" className={r.eh}>{x.f && x.no ? <NoTag f={x.f} no={x.no} /> : null}{x.h}</span>,
-                  ...(entriesDone ? [finTag(x.fin, x.st), x.pop ? `${x.pop}番人気` : '—'] : []),
-                  x.jid ? <Link key="j" prefetch={false} href={`/jockeys/${x.jid}`}>{x.j}</Link> : x.j || '—',
-                  x.sa ?? '—',
-                  x.w != null ? x.w.toFixed(1) : '—',
-                  x.tid ? <Link key="t" prefetch={false} href={`/trainers/${x.tid}`}>{x.t}</Link> : x.t || '—',
-                  x.sid ? <Link key="s" prefetch={false} href={`/sires/${x.sid}`}>{x.s}</Link> : x.s || '—',
-                ])}
-              />
-            </section>
-            {ad('dataTop')}
-          </>
-        )}
+        {/* 今週の出走馬（そのレースが今週あるときだけ）。ページは静的なまま、ブラウザから読んで差し込む */}
+        <RaceEntries slug={slug} name={NAME} />
 
         {/* 過去10年の勝ち馬 */}
-        <section id="winners" className={e0 ? s.sc : `${s.sc} ${s.first}`} aria-label="過去10年の勝ち馬">
+        <section id="winners" className={`${s.sc} ${s.first}`} aria-label="過去10年の勝ち馬">
           <Head title={`${NAME} 過去10年の勝ち馬`} sub="新しい順" />
           <ListTable
             table
             className={r.wt}
             label={`${NAME}の過去10年の勝ち馬`}
-            cols={[{ label: '年・勝ち馬', key: true }, { label: '人気', num: true }, { label: '性齢' }, { label: '騎手' }, { label: 'タイム', num: true }, { label: '上がり', num: true }, { label: '前走' }]}
+            cols={[{ label: '年・勝ち馬', key: true }, { label: '枠', num: true }, { label: '馬番', num: true }, { label: '人気', num: true }, { label: '性齢' }, { label: '斤量', num: true }, { label: '騎手' }, { label: '調教師' }, { label: 'タイム', num: true }, { label: '上がり', num: true }, { label: '馬体重', num: true }, { label: '父' }, { label: '前走' }]}
             rows={[...ws.map(({ e, w }) => ({ e, w })), ...excluded.map((e) => ({ e, w: e.results.find((x) => x.fin === 1) ?? e.results[0] }))]
               .sort((a, b) => b.e.year - a.e.year)
               .map(({ e, w }) => [
                 <><span className={r.y}>{e.year}</span>{w.horse}{!e.included && <span className={r.ex}>{e.venue}{surf}{e.distance}m・対象外</span>}</>,
+                frameCell(w),
+                numCell(w),
                 w.pop ? `${w.pop}番人気` : '—',
                 `${w.sex}${w.age}${w.affil === '外国' ? '・外国' : ''}`,
+                w.kg ? w.kg.toFixed(1) : '—',
                 w.jockey ?? '—',
+                w.trainer ?? '—',
                 `${formatRaceTime(w.time) ?? '—'}${e.going && e.going !== '良' ? `（${e.going}）` : ''}`,
                 l3Text(w.last3f, w.last3f_rank),
+                bwText(w),
+                w.sire ?? '—',
                 prevText(w),
               ])}
             note={excluded.length
@@ -342,7 +324,7 @@ export default async function RacePage({ params }: Props) {
           />
         </section>
 
-        {!e0 && ad('dataTop')}
+        {ad('dataTop')}
 
         {/* 消去法・好走データ */}
         <section id="conditions" className={s.sc} aria-label="消去法・好走データ">

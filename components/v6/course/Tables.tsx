@@ -72,8 +72,10 @@ export function CondView({ rows, keyLabel, lead, extra }: { rows: CondV[]; keyLa
       <i style={{ width: `${r.w}%`, ...(r.o === undefined ? {} : { opacity: r.o }) }} />
     </span>
   );
+  // 棒と右の数字が何の指標かを、数字の列の上に出す（2026-12-20 オーナー：グラフの指標が分かるように）
   const bars = (
     <ol className={s.cb} aria-label="複勝率">
+      <li className={s['cb-h']} aria-hidden="true"><span>{keyLabel}</span><span /><b>複勝率</b></li>
       {rows.map((r, i) => (
         <li key={`${r.l}-${i}`} style={{ ['--i' as string]: i }} className={r.b ? s.best : undefined}>
           <span className={s['cb-k']}>

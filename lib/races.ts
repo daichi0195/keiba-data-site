@@ -83,6 +83,13 @@ export interface RaceRunner {
   age: number | null;
   affil: string;
   jockey: string | null;
+  /** 斤量・調教師・父・馬体重（増減）・単勝オッズ（2026-12-20 追加。古いデータには無い） */
+  kg?: number | null;
+  trainer?: string | null;
+  sire?: string | null;
+  bw?: string | number | null;
+  bw_diff?: string | number | null;
+  odds?: number | null;
   time: number | null;
   diff: number | null;
   corners: number[];
