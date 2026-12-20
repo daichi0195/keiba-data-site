@@ -185,7 +185,8 @@ export default async function RacePage({ params }: Props) {
   ] as { id: string; chip: string; title: string; sub?: string; key: StatKey; label: string; gate?: boolean }[]).filter((c) => S[c.key].length > 0);
 
   // 今週の出走馬（そのレースが今週あるときだけ。10分ごとに読み直す）
-  const entries = await getRaceEntries(slug);
+  // 緊急対応（2026-12-20）：ページ内で 10 分ごとの読み直しをすると、本番（Workers）では再生成時に data/races を読めず 404 になる。出走馬は別の方法で入れ直すまで出さない
+  const entries: Awaited<ReturnType<typeof getRaceEntries>> = [];
   const e0 = entries[0];
   const entriesDone = entries.some((x) => x.fin);
   const chips = [
