@@ -717,6 +717,54 @@ export function buildTurnAnswer(courses: CourseStatLike[] | undefined): string |
   ].join('\n');
 }
 
+/* ---------- 種牡馬：コース別成績を足し合わせて作る競馬場の切り口（芝・ダート別の競馬場、右回り・左回り） ---------- */
+// 集計は変えず、JSON のコース別成績（course_stats。全コースが入っていて合計は全体の出走数と一致する）を足すだけ。
+export type CourseStatFull = CourseStatLike & { racecourse_en?: string; win_payback?: number; place_payback?: number; avg_popularity?: number; avg_rank?: number };
+export type PooledStat = { races: number; wins: number; places_2: number; places_3: number; win_rate: number; quinella_rate: number; place_rate: number; win_payback: number; place_payback: number; avg_popularity?: number; avg_rank?: number };
+
+/**
+ * コース別成績の行を足し合わせて1行にする。
+ *  - 着度数は足し算、勝率・連対率・複勝率は足した着度数から計算（小数1桁）
+ *  - 回収率・平均人気・平均着順は出走数で重みを付けた平均（元の値が小数1桁なので、誤差は最大0.05程度）
+ *  - 人気・着順の中央値は足し合わせでは出せないので入れない（表では「-」になる）
+ */
+export function poolCourseStats(rows: CourseStatFull[]): PooledStat {
+  const r1 = (v: number) => Math.round(v * 10) / 10;
+  const sum = (f: (r: CourseStatFull) => number) => rows.reduce((n, r) => n + f(r), 0);
+  const races = sum((r) => r.races);
+  const wins = sum((r) => r.wins);
+  const places_2 = sum((r) => r.places_2);
+  const places_3 = sum((r) => r.places_3);
+  if (!races) return { races: 0, wins: 0, places_2: 0, places_3: 0, win_rate: 0, quinella_rate: 0, place_rate: 0, win_payback: 0, place_payback: 0 };
+  const wavg = (f: (r: CourseStatFull) => number | undefined) => r1(sum((r) => (f(r) ?? 0) * r.races) / races);
+  return {
+    races, wins, places_2, places_3,
+    win_rate: r1((wins / races) * 100),
+    quinella_rate: r1(((wins + places_2) / races) * 100),
+    place_rate: r1(((wins + places_2 + places_3) / races) * 100),
+    win_payback: wavg((r) => r.win_payback),
+    place_payback: wavg((r) => r.place_payback),
+    avg_popularity: wavg((r) => r.avg_popularity),
+    avg_rank: wavg((r) => r.avg_rank),
+  };
+}
+
+// 競馬場の英名での区分。左回りは東京・中京・新潟、そのほかの7場は右回り。洋芝は札幌・函館（JRA の馬場情報：この2場の芝は洋芝のみ）
+export const LEFT_VENUES_EN = ['tokyo', 'chukyo', 'niigata'];
+export const YOSHIBA_VENUES_EN = ['sapporo', 'hakodate'];
+const isFlat = (c: CourseStatFull) => c.surface_en === 'turf' || c.surface_en === 'dirt';
+const isNiigataStraight = (c: CourseStatFull) => c.racecourse_en === 'niigata' && c.surface_en === 'turf' && c.distance === 1000;
+
+/**
+ * 右回り・左回りの合計（平地のみ。新潟の直線芝1000mはどちらにも入れない）。
+ * 種牡馬の JSON の racecourse_stats にある right_turn・left_turn は競馬場の区分が逆（右回りに東京・新潟・中京が入っている）ので使わず、ここで足し直す。
+ */
+export function poolTurns(courses: CourseStatFull[] | undefined): { right: PooledStat; left: PooledStat } {
+  const flat = (courses ?? []).filter((c) => isFlat(c) && !isNiigataStraight(c));
+  const isLeft = (c: CourseStatFull) => LEFT_VENUES_EN.includes(c.racecourse_en ?? '');
+  return { right: poolCourseStats(flat.filter((c) => !isLeft(c))), left: poolCourseStats(flat.filter(isLeft)) };
+}
+
 // ===== 種牡馬：馬場傾向（芝・ダート別）と母父 =====
 
 interface ConditionStatLike {

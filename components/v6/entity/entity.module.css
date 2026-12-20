@@ -607,6 +607,8 @@
 .es-sub .sf{flex:none;min-width:44px}
 .es-sub b{font-weight:700;color:var(--ink)}
 .jk-st + .es-sub{margin-top:var(--jk-pad)}
+/* 板の先頭に来る小見出し（上に図が無いとき）は、上の罫線と余白を付けない */
+.es-sub:first-child{border-top:0;padding-top:0}
 /* 上の図と同じ数字なので、棒の一覧は出さない（〜899pxは「全項目を見る」の中の表だけ。棒の一覧は描かない） */
 .jk-st.es-nol:not(:last-child) > .jk-ft{margin-bottom:0;border-bottom:1px solid var(--line)}
 

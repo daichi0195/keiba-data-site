@@ -9,7 +9,7 @@ import { MIN_RACES_FOR_TRENDS, hasEnoughRaces, THIN_PAGE_ROBOTS } from '@/lib/da
 import { jaDateToIso, periodFromDataPeriod, buildWebPageJsonLd } from '@/lib/dataDate';
 import { buildSireSummaryBlocks } from '@/lib/sireSummaryBlocks';
 import { sireDescription } from '@/lib/metaDescriptions';
-import { bestBand, buildSireLead, formatTitles, buildSireBandAnswer, buildSireGrowthAnswer, buildProgenyAnswer, buildSireFemaleAnswer, buildDistanceChangeAnswer, buildCropAnswer, buildDamSireAnswer, buildSireConditionAnswer, sireConditionTrend, cropTotals, sireLineText, gradedTotals, thisYearOf, type NotableHorse, type SireProfile, type GrowthRate, type GrowthTrend, type GenderTrend, type CropStat } from '@/lib/entityExtras';
+import { bestBand, buildSireLead, formatTitles, buildSireBandAnswer, buildSireGrowthAnswer, buildProgenyAnswer, buildSireFemaleAnswer, buildDistanceChangeAnswer, buildCropAnswer, buildDamSireAnswer, buildSireConditionAnswer, sireConditionTrend, cropTotals, sireLineText, poolCourseStats, poolTurns, YOSHIBA_VENUES_EN, gradedTotals, thisYearOf, type NotableHorse, type SireProfile, type GrowthRate, type GrowthTrend, type GenderTrend, type CropStat } from '@/lib/entityExtras';
 import {
   About, Ad, Cnt, CourseAcc, DefLink, EntityRoot, GTag, Head, Hero, HorseList, InfoTable, MaybeLink,
   PageNav, Pn, RecentRuns, RideDays, Sec, SfTag, Stats, ThinNote, Titles, TrendRows, gateRows as toGateRows, sfKey,
@@ -1057,10 +1057,31 @@ export default async function SirePage({
       R(sire.track_condition_stats.find((r: any) => r.surface === ja && r.condition === c), <><SfTag sf={sfKey(en)} /><span className={cx('tc')}>{cl}</span></>, `${ja === 'ダート' ? 'ダ' : ja === '障害' ? '障' : ja}・${cl}`)));
   const RCS: [string, string][] = [['sapporo', '札幌'], ['hakodate', '函館'], ['fukushima', '福島'], ['niigata', '新潟'], ['tokyo', '東京'], ['nakayama', '中山'], ['chukyo', '中京'], ['kyoto', '京都'], ['hanshin', '阪神'], ['kokura', '小倉']];
   const rcRows = RCS.map(([en, ja]) => R(sire.racecourse_stats.find((r: any) => r.racecourse_en === en), ja));
-  const rcSum = ['right_turn', 'left_turn', 'central', 'local']
-    .map((en) => sire.racecourse_stats.find((r: any) => r.racecourse_en === en))
-    .filter(Boolean)
-    .map((r: any) => R(r, <b>{r.name}</b>, r.name));
+  // 右回り・左回りは JSON の集計行（right_turn・left_turn）を使わない：競馬場の区分が逆なので、コース別成績（平地）を足し直す（lib/entityExtras.ts の poolTurns）
+  const turns = poolTurns(sire.course_stats as any);
+  const rcSum = [
+    ...([['右回り', turns.right], ['左回り', turns.left]] as [string, any][]).filter(([, r]) => r.races > 0).map(([name, r]) => R(r, <b>{name}</b>, name)),
+    ...['central', 'local']
+      .map((en) => sire.racecourse_stats.find((r: any) => r.racecourse_en === en))
+      .filter(Boolean)
+      .map((r: any) => R(r, <b>{r.name}</b>, r.name)),
+  ];
+  // 芝・ダート別の競馬場（コース別成績を競馬場ごとに足す。集計は変えない）。芝は洋芝（札幌・函館）とそれ以外の合計も出す
+  const sfCourses = (sf: string, ens?: string[], not = false) =>
+    (sire.course_stats as any[]).filter((c) => c.surface_en === sf && (!ens || ens.includes(c.racecourse_en) !== not));
+  const rcSurfRows = (sf: string) => RCS.map(([en, ja]) => R(poolCourseStats(sfCourses(sf, [en])), ja));
+  const rcTurfRows = rcSurfRows('turf');
+  const rcDirtRows = rcSurfRows('dirt');
+  const hasRcTurf = rcTurfRows.some((r) => r.races > 0);
+  const hasRcDirt = rcDirtRows.some((r) => r.races > 0);
+  // 対象レース数が少ないページ（特徴を出さないページ）と、出走10回以上の競馬場が1つも無い種牡馬では、この節を出さない（図が「-」だけになるため）
+  const showRcSurf = enoughRaces && [...rcTurfRows, ...rcDirtRows].some((r) => r.races >= 10);
+  // 芝・ダートを比べる図は、両方に出走10回以上の競馬場があるときだけ（片方が「-」だけの図にしない）。図が無いときは表の横棒で見せる
+  const showRcFig = rcTurfRows.some((r) => r.races >= 10) && rcDirtRows.some((r) => r.races >= 10);
+  const rcExtra = showRcFig ? 'es-nol' : '';
+  const rcTurfSum = hasRcTurf
+    ? [R(poolCourseStats(sfCourses('turf', YOSHIBA_VENUES_EN)), <b>洋芝</b>, '洋芝'), R(poolCourseStats(sfCourses('turf', YOSHIBA_VENUES_EN, true)), <b>洋芝以外</b>, '洋芝以外')]
+    : [];
   // 母父別：勝利数の多い順（同数は出走数の多い順）に並べ直し、順位は1から振り直す（オーナー指示。元データは出走数順）
   const damRows: Row[] = [...damSireStatsWithLinks]
     .sort((x: any, y: any) => y.wins - x.wins || y.races - x.races)
@@ -1085,6 +1106,17 @@ export default async function SirePage({
       title="良馬場と道悪（稍重〜不良）の複勝率"
       label={`${W}の複勝率：芝 良${pct(turfCond.good.place_rate)}・稍重〜不良${pct(turfCond.bad.place_rate)}、ダート 良${pct(dirtCond.good.place_rate)}・稍重〜不良${pct(dirtCond.bad.place_rate)}`}
       groups={[{ sf: 'turf', cls: 'tf', rows: cg(turfCond) }, { sf: 'dirt', cls: 'dt', rows: cg(dirtCond) }]}
+    />
+  );
+  // 芝とダートの競馬場別（出走10回未満の競馬場は棒を出さない。牡馬・牝馬別の距離の図と同じ下限）
+  const rc10 = (r: Row) => (r.races >= 10 ? r : undefined);
+  const figRcSurf = (
+    <Butterfly
+      title="芝とダートの競馬場別 複勝率"
+      mid="競馬場"
+      label={`${W}の競馬場別の複勝率：${RCS.map(([, ja], i) => `${ja} 芝${rc10(rcTurfRows[i]) ? pct(rcTurfRows[i].place_rate) : 'なし'}・ダート${rc10(rcDirtRows[i]) ? pct(rcDirtRows[i].place_rate) : 'なし'}`).join('、')}`}
+      rows={RCS.map(([, ja], i) => ({ label: ja, l: rc10(rcTurfRows[i])?.place_rate, ln: rc10(rcTurfRows[i])?.races, r: rc10(rcDirtRows[i])?.place_rate, rn: rc10(rcDirtRows[i])?.races }))}
+      foot="出走10回未満の競馬場は「-」。太字は芝とダートで高い方です"
     />
   );
   const gr = growthRates;
@@ -1170,7 +1202,7 @@ export default async function SirePage({
     ['characteristics', '特徴'], ['class-stats', 'クラス別'], ['running-style-stats', '脚質別'], ['gate-stats', '枠順別'],
     ['distance-stats', '距離別'], ...(hasBands ? [['distance-surface-stats', '芝ダ距離']] : []), ...(hasSexBands ? [['distance-sex-stats', '牡牝距離']] : []),
     ...(distanceChange.length ? [['distance-change-stats', '短縮・延長']] : []), ['gender-stats', '性別'], ['age-stats', '馬齢別'], ['horse-weight-stats', '馬体重別'],
-    ['surface-stats', '芝・ダート'], ...(changeRows.length ? [['surface-change-stats', '芝ダ変わり']] : []), ['track-condition-stats', '馬場状態'], ['racecourse-stats', '競馬場別'],
+    ['surface-stats', '芝・ダート'], ...(changeRows.length ? [['surface-change-stats', '芝ダ変わり']] : []), ['track-condition-stats', '馬場状態'], ['racecourse-stats', '競馬場別'], ...(showRcSurf ? [['racecourse-surface-stats', '芝ダ競馬場']] : []),
     ['course-stats', 'コース別'], ['dam-sire-stats', '母父別'], ...(crops.length ? [['crop-section', '勝ち上がり']] : []), ...(notableProgeny.length ? [['progeny-section', '代表産駒']] : []),
   ].filter(([id]) => enoughRaces || !thinHidden.has(id)).map(([id, label]) => ({ id, label }));
 
@@ -1287,7 +1319,26 @@ export default async function SirePage({
         {cond('surface-stats', '芝・ダート・障害別', surfRows, { keyLabel: '馬場' }, { markRows: flat(surfRows) })}
         {changeRows.length > 0 && cond('surface-change-stats', '芝・ダート変わり', changeRows, { keyLabel: '区分', hint: <>※芝→ダ：芝デビュー後、初めてダートに挑戦した際の成績<br />※ダ→芝：ダートデビュー後、初めて芝に挑戦した際の成績</> }, { note: false })}
         {cond('track-condition-stats', '馬場状態別', trackRows, { keyLabel: '馬場状態' }, { own: true, markRows: flat(trackRows), before: figTrack })}
-        {cond('racecourse-stats', '競馬場別', rcRows, { keyLabel: '競馬場', summaryRows: rcSum }, { sub: '表の最後に右回り・左回り・中央・ローカルの集計' })}
+        {cond('racecourse-stats', '競馬場別', rcRows, { keyLabel: '競馬場', summaryRows: rcSum }, { sub: '表の最後に右回り・左回り・中央・ローカルの集計。右回り・左回りは平地のみで、新潟の直線芝1000mを除く' })}
+        {showRcSurf && (
+          <Sec id="racecourse-surface-stats" head={<Head title="芝・ダート別の競馬場" sub={hasRcTurf ? '芝とダートそれぞれの競馬場別。芝の表の最後に洋芝（札幌・函館）とそれ以外の集計' : 'ダートの競馬場別（芝の出走なし）'} />}>
+            <Pn>
+              {showRcFig && figRcSurf}
+              {hasRcTurf && (
+                <>
+                  <p className={cx('es-sub')}><SfTag sf="turf" /></p>
+                  <Stats rows={rcTurfRows} keyLabel="競馬場" summaryRows={rcTurfSum} extra={rcExtra} />
+                </>
+              )}
+              {hasRcDirt && (
+                <>
+                  <p className={cx('es-sub')}><SfTag sf="dirt" /></p>
+                  <Stats rows={rcDirtRows} keyLabel="競馬場" extra={rcExtra} />
+                </>
+              )}
+            </Pn>
+          </Sec>
+        )}
         <Sec id="course-stats" head={<Head title="コース別" sub="競馬場をタップすると、コースごとの13項目を表示" />}>
           <CourseAcc courses={allCourses} urlOf={(c) => resolveCourseUrl(c)} labelOf={(c) => courseLabel(c)} />
         </Sec>

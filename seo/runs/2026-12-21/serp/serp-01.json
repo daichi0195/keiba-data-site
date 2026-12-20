@@ -1,0 +1,426 @@
+{
+ "q": "ロジャーバローズ産駒 特徴",
+ "fetched_at": "2026-12-20T18:02:45.920Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "ロジャーバローズ産駒は、父ディープインパクト譲りの芝適性をベースにしつつも、「瞬発力勝負より先行して粘り込む持続力タイプ」が多いのが特徴です。父は2024年6月に急逝しており、JRAの集計データ（2023年〜2026年12月時点）では芝の成績（勝率6.6%・複勝率22.0%）がダート（勝率3.5%・複勝率15.3%）を上回っています。",
+    "reference_indexes": [
+     0,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "主な特徴"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "脚質・展開適性：スローペースの瞬発力比べよりも、ある程度流れて先行勢が止まらない持続力勝負向き。"
+     },
+     {
+      "snippet": "馬場・コース傾向：基本は芝優位。ただし集計期間やソースによって「東京・京都など直線の長い平坦〜高速芝」「小倉・中山などタフな条件」と評価が割れる面があり、コース別はサンプル数に注意が必要。ダートは良馬場の高速戦よりパワーや道悪が絡む形の方が狙いやすいという見方があります。"
+     },
+     {
+      "snippet": "距離適性：現状はスプリント〜マイル付近の使われ方も見られますが、本質的には中距離以上（1600m〜）でストライドを活かしたいタイプ。"
+     },
+     {
+      "snippet": "成長力・馬格：2歳時から完成しきらず、3歳以降に本格化する傾向。パドックでは極端な小柄馬より、一定以上の馬格（目安として480kg前後〜）がある方が持続力を出しやすいとされます。",
+      "reference_indexes": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "詳しい着度数や年次推移はVictory Roadのロジャーバローズ産駒傾向で確認できます。",
+    "snippet_links": [
+     {
+      "text": "Victory Roadのロジャーバローズ産駒傾向",
+      "link": "https://ittai.net/RK/father_index.php?type=3&id=1120002525&race=JRA"
+     }
+    ],
+    "reference_indexes": [
+     3
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "馬券検討や配合の参考にさらに絞り込むなら、次の点を教えてください："
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "狙っている条件（芝・ダート、距離帯、競馬場）——該当条件の向いている買い方や注意点を整理します"
+     },
+     {
+      "snippet": "対象馬の情報（馬齢、馬体重、前走の脚質）——産駒傾向に照らした評価をしやすくなります"
+     }
+    ]
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "ロジャーバローズ - Wikipedia",
+    "link": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%90%E3%83%AD%E3%83%BC%E3%82%BA",
+    "snippet": "ロジャーバローズ: 日本の競走馬・種牡馬（2016年1月24日-2024年6月25日、8歳没、疝痛悪化で死亡）; 飛野牧場生産、馬主・猪熊広次、調教師・中竹和也→角居勝彦。 競走: 6戦3勝（2018-2019年）; 2019年東京優駿（GI、12番人気、浜中俊騎乗）優勝。右前浅屈腱炎で2019年8月引退。 血統・種牡馬: ...",
+    "source": "Wikipedia",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://ja.wikipedia.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxUM-qWejDP_O3iycYiX-BM10y0AFDKOIhVuhgp7ONN8XsVV3dXy7UQCuWCHi0OP66R5Xexv81JSclEjtBubdA--wgAz3fWxGRpQ-I"
+   },
+   {
+    "index": 1,
+    "title": "ロジャーバローズの種牡馬情報",
+    "link": "https://www.keibalab.jp/db/breed/11202525/",
+    "snippet": "### 距離 | 距離 | 着別度数 | 勝率 | 連対率 | 複勝率 | | --- | --- | --- | --- | --- | | 短距離 1,000〜1,400m | 3-3-8-72 | 3.5% | 7.0% | 16.3% | | マイル 1,401〜1,600m | 1-3-1-29 | 2.9% | ...",
+    "source": "競馬ラボ",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.keibalab.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScJh84ZtjgaMfQH0GU8OBvTLERLCyChiKP8lXSIkacqrxinOkAx0X27VTBexvR2J7Y3xbHNnoR3wZQbfs_tZ1LKLK2hrO4PwwphyKU"
+   },
+   {
+    "index": 2,
+    "title": "ロジャーバローズ産駒の特徴と狙い方｜幻の種牡馬が遺した血統を実 ...",
+    "link": "https://yuruyuru-biyori.com/3440/",
+    "snippet": "#### 13.2% #### 31.6% #### 中山芝 57 10.5% 19.3% #### 東京芝 83 9.6% 25.3% 福島芝 33 9.1% 18.2% 小倉芝 36 8.3% 27.8% 新潟芝 41 2.4% 26.8% 中京芝 25 0.0% 24.0% 阪神芝 21 0.0% 19.0% 函館芝 ...",
+    "source": "ゆるゆる日和",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://yuruyuru-biyori.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa1psXzUQ0UxdhKGCrUVP-y9xLuLGsaIwpWyaMo9wuNT-IFO-8LoIDsTt3iohm38Dqv3H6RUTmOgC-SVQfXUiib5L3GKD3yRkSymbA"
+   },
+   {
+    "index": 3,
+    "title": "ロジャーバローズ産駒傾向 | レース分析データ・着度数 ...",
+    "link": "https://ittai.net/RK/father_index.php?id=1120002525&race=JRA&type=3",
+    "snippet": "# ロジャーバローズ産駒傾向 | レース分析データ・着度数 ...",
+    "source": "ittai.net",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://ittai.net&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+   },
+   {
+    "index": 4,
+    "title": "馬体が見抜けないなら血統から買え！〜ロジャーバローズ編〜 ｜kelly",
+    "link": "https://note.com/kellyd/n/ndb6f9fa0fb6a",
+    "snippet": "# 馬体が見抜けないなら血統から買え！〜ロジャーバローズ編〜🐴 🎯狙い目メモ：名牝の血を引く牝系＋ディープインパクトという配合は理屈の上では文句なし。 ただし実際の産駒は「キレ味で抜け出す」タイプではなく、後述の通り粘り強さが武器になっています。 ――――――――――― 💪産駒の特徴〜体型・気性・走り方〜 ・大きな跳び...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwsETn6ZZIdQJEyaWR90LgYWMv32l9zKvlJsmYW3Vl3sTNSJpGH4RoxkvtBWRCpbKqzhVTgnHOu2iv6wOhTupMvJHgeNfLTh9nQ_Y3"
+   },
+   {
+    "index": 5,
+    "title": "[Roger Barows] A Must-Watch Stallion for 2024 That's Already Delivering ...",
+    "link": "https://www.youtube.com/watch?v=2Mqh0qYX310",
+    "snippet": "ロジャーバローズ産駒の攻略ポイントは、日本の芝向きのスピードと切れ味、高い成長力とスケールを持つことである。 芝のレースを見つけたらとにかく買うことが推奨される。 産駒は成長力があり、古馬になってから本格化する傾向があるため、3歳以降に強くなる馬が多いと考えられる。 また、本質的な適性は1600m以上であるため、これから中距...",
+    "source": "YouTube",
+    "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfRw0-5VAm3HQEvV3cghV7cDVGkeAi_-gvnVEIjXig5dIvwzPQ5Gf80wFOhVfCkk0UAUWV59RmddNPUFwzpI5Qpap5u_kfIqNvhNsG-w"
+   },
+   {
+    "index": 6,
+    "title": "ロジャーバローズ産駒特徴 - 島んちゅの競馬ブログ",
+    "link": "https://shimancyukeiba.com/traits-of-roger-barrows-progeny/",
+    "snippet": "【馬体重別データ】パドックで仕留める：馬格と増減が教える勝負気配. 父ディープインパクトは細身で素軽い馬体だったが、産駒たちは持続力を発揮するために「一定以上の馬格」を必要とする傾向があります。 480kg〜499kg：的中率・回収率ともに最強の「黄金ゾーン」. 勝率7.5%、複勝率25.5%、単勝回収値185は全サイズの中...",
+    "source": "shimancyukeiba.com",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://shimancyukeiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1HsJ5sF8AmBYEWbNBjQ6lPlb2CUOCJrQsJiACAS2yBqCwTjVTNDJH-0Hgs4ORB2YpF92Q5bFQPRBqsG5Lu4sZzCRT3dCTYZH0rxSX"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "ロジャーバローズ産駒の特徴と狙い方｜幻の種牡馬が遺した血統を実データで解剖【2026年 ...",
+   "link": "https://yuruyuru-biyori.com/3440/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://yuruyuru-biyori.com/3440/&sa=U&ved=2ahUKEwjcpOXiyOKYAxU3Bu8CHaTwMFUQFnoECBoQAQ&usg=AOvVaw2B-hnov78dTk2Ew0jTyKkt",
+   "displayed_link": "https://yuruyuru-biyori.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAe1BMVEWHq9iEqdeAptaLrtl8pNWsxOPZ5PL2-fz___-2y-b7_P7p7_ePsNr50sz-9_b62tT74t73wrj97uv3vrT5zMT86eb4xr3739r7ycD99fTHnZXuvrXQpZz-8e7otq1XOCykgHdoST7Bl464jIKUdGqNa2B0V0zjvLWedGrUQlAcAAAA_klEQVR4AXSRBZbDMAxEzVB213UVXG57_wsGJZcnnP9GyLK4EFzK8c4exZU21g2yRiv-gPzCZS38LeZs6e60ZJnyVbZl84qT744hRa-imOvxttliZDUZPbJdGO_7j8386flopKBxgoeww8CDlWuHCggxrtOcCfMOGsGEJRhTTCHFcMBvKxh3VzgpOx1nkl4TKRzxj8zwGK50Q5BfjZCmWw7MqaAiJCgrAKirlCIVhK00bQWfdf0Vv3-gragVHMLm9w8G_Q9XdTrTEGh85wukBPVway97Gl8efAxYE7bi-e3KdjGMWje4ssdlF8XmYdn9cCQTfAkMX9IknKjxZgcAmfwa-AeDd8IAAAAASUVORK5CYII.png",
+   "date": "2026/05/24",
+   "snippet": "実データで見る産駒の傾向 · ① 全体集計｜勝率6.1%・複勝率20.6% · ② 主戦場は芝、ダ1400-1600mも一定の好走 · ③ 距離別｜芝〜1200mが最強、ダ1600mも ...",
+   "sitelinks": {
+    "inline": [
+     {
+      "title": "現役時代の戦績",
+      "link": "https://yuruyuru-biyori.com/3440/#toc1"
+     },
+     {
+      "title": "血統背景",
+      "link": "https://yuruyuru-biyori.com/3440/#toc2"
+     },
+     {
+      "title": "実データで見る産駒の傾向",
+      "link": "https://yuruyuru-biyori.com/3440/#toc3"
+     },
+     {
+      "title": "成長型の特徴｜3歳本格化、現...",
+      "link": "https://yuruyuru-biyori.com/3440/#toc9"
+     },
+     {
+      "title": "好相性の母父血統｜母父系統は...",
+      "link": "https://yuruyuru-biyori.com/3440/#toc10"
+     },
+     {
+      "title": "馬券での狙いどころ・避けたい条件",
+      "link": "https://yuruyuru-biyori.com/3440/#toc11"
+     }
+    ]
+   },
+   "about_this_result": {
+    "source": {
+     "description": "実データで見る産駒の傾向 · ① 全体集計｜勝率6.1%・複勝率20.6% · ② 主戦場は芝、ダ1400-1600mも一定の好走 · ③ 距離別｜芝〜1200mが最強、ダ1600mも ...",
+     "source_info_link": "https://yuruyuru-biyori.com/3440/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAe1BMVEWHq9iEqdeAptaLrtl8pNWsxOPZ5PL2-fz___-2y-b7_P7p7_ePsNr50sz-9_b62tT74t73wrj97uv3vrT5zMT86eb4xr3739r7ycD99fTHnZXuvrXQpZz-8e7otq1XOCykgHdoST7Bl464jIKUdGqNa2B0V0zjvLWedGrUQlAcAAAA_klEQVR4AXSRBZbDMAxEzVB213UVXG57_wsGJZcnnP9GyLK4EFzK8c4exZU21g2yRiv-gPzCZS38LeZs6e60ZJnyVbZl84qT744hRa-imOvxttliZDUZPbJdGO_7j8386flopKBxgoeww8CDlWuHCggxrtOcCfMOGsGEJRhTTCHFcMBvKxh3VzgpOx1nkl4TKRzxj8zwGK50Q5BfjZCmWw7MqaAiJCgrAKirlCIVhK00bQWfdf0Vv3-gragVHMLm9w8G_Q9XdTrTEGh85wukBPVway97Gl8efAxYE7bi-e3KdjGMWje4ssdlF8XmYdn9cCQTfAkMX9IknKjxZgcAmfwa-AeDd8IAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CiFodHRwczovL3l1cnV5dXJ1LWJpeW9yaS5jb20vMzQ0MC8SBBoCCAAakQUSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA7QQICBAAGAAgACoaCgzjg63jgrjjg6Pjg7wV3vK0QBoFcm9nZXIqJwoM44OQ44Ot44O844K6FS7KtUAaB2JhcnJvd3MaCWJ1cnJvdWdocyomCgPnlKMVXAnGQBoG44K144OzGgrnqK4g54mh6aasGgbooYDntbEqLgoD6aeSFcQaPEAaBuOBk-OBvhoG44Kz44OeGgrnqK4g54mh6aasGgbooYDntbEqFQoG54m55b60FXinl0AaBuihgOe1sTIhaHR0cHM6Ly95dXJ1eXVydS1iaXlvcmkuY29tLzM0NDAvOqgBPGI-44Ot44K444Oj44O844OQ44Ot44O844K655SjPC9iPumnkuOBrjxiPueJueW-tDwvYj7jgajni5njgYTmlrnvvZzlubvjga7nqK7niaHppqzjgYzpgbrjgZfjgZ_ooYDntbHjgpLlrp_jg4fjg7zjgr_jgafop6PliZbjgJAyMDI25bm05pyA5paw54mI44CRIHwg44KG44KL44KG44KL5pel5ZKMQuAB5a6f44OH44O844K_44Gn6KaL44KL55Sj6aeS44Gu5YK-5ZCRICZtaWRkb3Q7IOKRoCDlhajkvZPpm4boqIjvvZzli53njoc2LjEl44O76KSH5Yud546HMjAuNiUgJm1pZGRvdDsg4pGhIOS4u-aIpuWgtOOBr-iKneOAgeODgDE0MDAtMTYwMG3jgoLkuIDlrprjga7lpb3otbAgJm1pZGRvdDsg4pGiIOi3nembouWIpe-9nOiKneOAnDEyMDBt44GM5pyA5by344CB44OAMTYwMG3jgoImbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CiFodHRwczovL3l1cnV5dXJ1LWJpeW9yaS5jb20vMzQ0MC8SBBoCCAAakQUSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA7QQICBAAGAAgACoaCgzjg63jgrjjg6Pjg7wV3vK0QBoFcm9nZXIqJwoM44OQ44Ot44O844K6FS7KtUAaB2JhcnJvd3MaCWJ1cnJvdWdocyomCgPnlKMVXAnGQBoG44K144OzGgrnqK4g54mh6aasGgbooYDntbEqLgoD6aeSFcQaPEAaBuOBk-OBvhoG44Kz44OeGgrnqK4g54mh6aasGgbooYDntbEqFQoG54m55b60FXinl0AaBuihgOe1sTIhaHR0cHM6Ly95dXJ1eXVydS1iaXlvcmkuY29tLzM0NDAvOqgBPGI-44Ot44K444Oj44O844OQ44Ot44O844K655SjPC9iPumnkuOBrjxiPueJueW-tDwvYj7jgajni5njgYTmlrnvvZzlubvjga7nqK7niaHppqzjgYzpgbrjgZfjgZ_ooYDntbHjgpLlrp_jg4fjg7zjgr_jgafop6PliZbjgJAyMDI25bm05pyA5paw54mI44CRIHwg44KG44KL44KG44KL5pel5ZKMQuAB5a6f44OH44O844K_44Gn6KaL44KL55Sj6aeS44Gu5YK-5ZCRICZtaWRkb3Q7IOKRoCDlhajkvZPpm4boqIjvvZzli53njoc2LjEl44O76KSH5Yud546HMjAuNiUgJm1pZGRvdDsg4pGhIOS4u-aIpuWgtOOBr-iKneOAgeODgDE0MDAtMTYwMG3jgoLkuIDlrprjga7lpb3otbAgJm1pZGRvdDsg4pGiIOi3nembouWIpe-9nOiKneOAnDEyMDBt44GM5pyA5by344CB44OAMTYwMG3jgoImbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "ゆるゆる日和"
+  },
+  {
+   "position": 2,
+   "title": "ロジャーバローズ産駒傾向 | レース分析データ・着度数傾向 - Victory Road",
+   "link": "https://ittai.net/RK/father_index.php?type=3",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://ittai.net/RK/father_index.php%3Ftype%3D3%26id%3D1120002525%26race%3DJRA&sa=U&ved=2ahUKEwjcpOXiyOKYAxU3Bu8CHaTwMFUQFnoECEoQAQ&usg=AOvVaw0tp9H_eQjz_brF4Tv-0-KD",
+   "displayed_link": "https://ittai.net",
+   "favicon": "https://serpapi.com/searches/6b28184494c42b3f03ba5c31/images/a6BsNOJTwoDmoMwzBP2H4dzDW0QmnKK3NtoZFEdFnVE.png",
+   "snippet": "現役 ロジャーバローズ産駒 (現役時) · 集計期間：2023/05/03 ～ 2026/12/01. 全成績 · 競馬場別成績（総合） · 競馬場別成績（芝） · 競馬場別成績（ダート） · 距離別 ...",
+   "about_this_result": {
+    "source": {
+     "description": "現役 ロジャーバローズ産駒 (現役時) · 集計期間：2023/05/03 ～ 2026/12/01. 全成績 · 競馬場別成績（総合） · 競馬場別成績（芝） · 競馬場別成績（ダート） · 距離別 ...",
+     "source_info_link": "https://ittai.net/RK/father_index.php?type=3&id=1120002525&race=JRA",
+     "icon": "https://serpapi.com/searches/6b28184494c42b3f03ba5c31/images/a6BsNOJTwoDmoMwzBP2H4bWX28EKtZXivSAVA_vQA6jOi6rKfoMLz-6MMU3j3vI8.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CkNodHRwczovL2l0dGFpLm5ldC9SSy9mYXRoZXJfaW5kZXgucGhwP3R5cGU9MyZpZD0xMTIwMDAyNTI1JnJhY2U9SlJBEgQaAggAGpUFEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA7wQICBAAGAAgACoaCgzjg63jgrjjg6Pjg7wVVilWQBoFcm9nZXIqJwoM44OQ44Ot44O844K6FVYpVkAaB2JhcnJvd3MaCWJ1cnJvdWdocyomCgPnlKMVAwRfQBoG44K144OzGgrnqK4g54mh6aasGgbooYDntbEqLgoD6aeSFQMEX0AaBuOBk-OBvhoG44Kz44OeGgrnqK4g54mh6aasGgbooYDntbEqFQoG54m55b60FQAAAAAaBuihgOe1sTJDaHR0cHM6Ly9pdHRhaS5uZXQvUksvZmF0aGVyX2luZGV4LnBocD90eXBlPTMmaWQ9MTEyMDAwMjUyNSZyYWNlPUpSQTpnPGI-44Ot44K444Oj44O844OQ44Ot44O844K655Sj6aeSPC9iPuWCvuWQkSB8IOODrOODvOOCueWIhuaekOODh-ODvOOCv-ODu-edgOW6puaVsOWCvuWQkSAtIFZpY3RvcnkgUm9hZEKCAuePvuW9uSDjg63jgrjjg6Pjg7zjg5Djg63jg7zjgrrnlKPpp5IgKOePvuW9ueaZgikgJm1pZGRvdDsg6ZuG6KiI5pyf6ZaT77yaMjAyMy8wNS8wMyDvvZ4gMjAyNi8xMi8wMS4g5YWo5oiQ57i-ICZtaWRkb3Q7IOertummrOWgtOWIpeaIkOe4vu-8iOe3j-WQiO-8iSAmbWlkZG90OyDnq7bppqzloLTliKXmiJDnuL7vvIjoip3vvIkgJm1pZGRvdDsg56u26aas5aC05Yil5oiQ57i-77yI44OA44O844OI77yJICZtaWRkb3Q7IOi3nembouWIpSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CkNodHRwczovL2l0dGFpLm5ldC9SSy9mYXRoZXJfaW5kZXgucGhwP3R5cGU9MyZpZD0xMTIwMDAyNTI1JnJhY2U9SlJBEgQaAggAGpUFEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA7wQICBAAGAAgACoaCgzjg63jgrjjg6Pjg7wVVilWQBoFcm9nZXIqJwoM44OQ44Ot44O844K6FVYpVkAaB2JhcnJvd3MaCWJ1cnJvdWdocyomCgPnlKMVAwRfQBoG44K144OzGgrnqK4g54mh6aasGgbooYDntbEqLgoD6aeSFQMEX0AaBuOBk-OBvhoG44Kz44OeGgrnqK4g54mh6aasGgbooYDntbEqFQoG54m55b60FQAAAAAaBuihgOe1sTJDaHR0cHM6Ly9pdHRhaS5uZXQvUksvZmF0aGVyX2luZGV4LnBocD90eXBlPTMmaWQ9MTEyMDAwMjUyNSZyYWNlPUpSQTpnPGI-44Ot44K444Oj44O844OQ44Ot44O844K655Sj6aeSPC9iPuWCvuWQkSB8IOODrOODvOOCueWIhuaekOODh-ODvOOCv-ODu-edgOW6puaVsOWCvuWQkSAtIFZpY3RvcnkgUm9hZEKCAuePvuW9uSDjg63jgrjjg6Pjg7zjg5Djg63jg7zjgrrnlKPpp5IgKOePvuW9ueaZgikgJm1pZGRvdDsg6ZuG6KiI5pyf6ZaT77yaMjAyMy8wNS8wMyDvvZ4gMjAyNi8xMi8wMS4g5YWo5oiQ57i-ICZtaWRkb3Q7IOertummrOWgtOWIpeaIkOe4vu-8iOe3j-WQiO-8iSAmbWlkZG90OyDnq7bppqzloLTliKXmiJDnuL7vvIjoip3vvIkgJm1pZGRvdDsg56u26aas5aC05Yil5oiQ57i-77yI44OA44O844OI77yJICZtaWRkb3Q7IOi3nembouWIpSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "ittai.net"
+  },
+  {
+   "position": 3,
+   "title": "馬体が見抜けないなら血統から買え！〜ロジャーバローズ編〜🐴｜kelly",
+   "link": "https://note.com/kellyd/n/ndb6f9fa0fb6a",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://note.com/kellyd/n/ndb6f9fa0fb6a&sa=U&ved=2ahUKEwjcpOXiyOKYAxU3Bu8CHaTwMFUQFnoECEUQAQ&usg=AOvVaw02gEHRFvdlF4czVSwKlSLc",
+   "displayed_link": "いいね 1 件",
+   "date": "5 か月前",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxFI49vx2CmmMkuVCpul92NSLwcn432K6jU_38eoN4HSVJCGTrqLd4CEs&usqp=CAE&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+   "snippet": "ただし実際の産駒は「キレ味で抜け出す」タイプではなく、後述の通り粘り強さが武器になっています。 ... ✨まとめると、ディープインパクト系の中でも「 ...",
+   "about_this_result": {
+    "source": {
+     "description": "ただし実際の産駒は「キレ味で抜け出す」タイプではなく、後述の通り粘り強さが武器になっています。 ...",
+     "source_info_link": "https://note.com/kellyd/n/ndb6f9fa0fb6a",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CidodHRwczovL25vdGUuY29tL2tlbGx5ZC9uL25kYjZmOWZhMGZiNmESBBoCCAAa2QQSABoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCzBAgIEAAYACAAKhoKDOODreOCuOODo-ODvBVVdKNAGgVyb2dlcionCgzjg5Djg63jg7zjgroVVXSjQBoHYmFycm93cxoJYnVycm91Z2hzKiYKA-eUoxXWHlxAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IV0OBAQBoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVcgXBPxoG6KGA57WxMidodHRwczovL25vdGUuY29tL2tlbGx5ZC9uL25kYjZmOWZhMGZiNmE6bOmmrOS9k-OBjOimi-aKnOOBkeOBquOBhOOBquOCieihgOe1seOBi-OCieiyt-OBiO-8geOAnDxiPuODreOCuOODo-ODvOODkOODreODvOOCujwvYj7nt6jjgJwgIO-9nGtlbGx5IC0gbm90ZULdAeOBn-OBoOOBl-Wun-mam-OBrueUo-mnkuOBr-OAjOOCreODrOWRs-OBp-aKnOOBkeWHuuOBmeOAjeOCv-OCpOODl-OBp-OBr-OBquOBj-OAgeW-jOi_sOOBrumAmuOCiueymOOCiuW8t-OBleOBjOatpuWZqOOBq-OBquOBo-OBpuOBhOOBvuOBmeOAgiAuLi4g4pyo44G-44Go44KB44KL44Go44CB44OH44Kj44O844OX44Kk44Oz44OR44Kv44OI57O744Gu5Lit44Gn44KC44CMJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CidodHRwczovL25vdGUuY29tL2tlbGx5ZC9uL25kYjZmOWZhMGZiNmESBBoCCAAa2QQSABoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCzBAgIEAAYACAAKhoKDOODreOCuOODo-ODvBVVdKNAGgVyb2dlcionCgzjg5Djg63jg7zjgroVVXSjQBoHYmFycm93cxoJYnVycm91Z2hzKiYKA-eUoxXWHlxAGgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IV0OBAQBoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVcgXBPxoG6KGA57WxMidodHRwczovL25vdGUuY29tL2tlbGx5ZC9uL25kYjZmOWZhMGZiNmE6bOmmrOS9k-OBjOimi-aKnOOBkeOBquOBhOOBquOCieihgOe1seOBi-OCieiyt-OBiO-8geOAnDxiPuODreOCuOODo-ODvOODkOODreODvOOCujwvYj7nt6jjgJwgIO-9nGtlbGx5IC0gbm90ZULdAeOBn-OBoOOBl-Wun-mam-OBrueUo-mnkuOBr-OAjOOCreODrOWRs-OBp-aKnOOBkeWHuuOBmeOAjeOCv-OCpOODl-OBp-OBr-OBquOBj-OAgeW-jOi_sOOBrumAmuOCiueymOOCiuW8t-OBleOBjOatpuWZqOOBq-OBquOBo-OBpuOBhOOBvuOBmeOAgiAuLi4g4pyo44G-44Go44KB44KL44Go44CB44OH44Kj44O844OX44Kk44Oz44OR44Kv44OI57O744Gu5Lit44Gn44KC44CMJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "note · kelly"
+  },
+  {
+   "position": 4,
+   "title": "[Roger Barows] A Must-Watch Stallion for 2024 That's Already Delivering Profits! His True Potenti...",
+   "link": "https://www.youtube.com/watch?v=2Mqh0qYX310",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.youtube.com/watch%3Fv%3D2Mqh0qYX310&sa=U&ved=2ahUKEwjcpOXiyOKYAxU3Bu8CHaTwMFUQtwJ6BAgkEAE&usg=AOvVaw0dJRVZCzLAMfke7Uiw6sAy",
+   "displayed_link": "視聴回数: 6.8万 回以上",
+   "date": "2 年前",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTjPgG_MeIMM-FOYuChMQ0_9x_zreJ2KDmCVcRnO9-qeUyrakod1TX2w&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+   "duration": "4:50",
+   "snippet": "今回取り上げる種牡馬は2023年の新種牡馬ロジャーバローズです。ディープインパクト産駒のダービー馬で、近親に名牝ジェンティルドンナもいる超良血馬 ...",
+   "about_this_result": {
+    "source": {
+     "description": "今回取り上げる種牡馬は2023年の新種牡馬ロジャーバローズです。ディープインパクト産駒のダービー馬で、近親に名牝ジェンティルドンナもいる超良血馬 ...",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+    }
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTJNcWgwcVlYMzEwEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CitodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PTJNcWgwcVlYMzEwEhYKEAoECDBIAgoECEhIAgoCCD8aAggAGhYSABoAIgAqADIAOgBCAEoAWgByAHoAIgIQAUgAWABoAA",
+   "source": "YouTube · 亀谷敬正の競馬血統辞典"
+  },
+  {
+   "position": 5,
+   "title": "ロジャーバローズ 産駒分析 | データベース",
+   "link": "https://own.netkeiba.com/db/sire_crop_result.html?id=2016106065",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://own.netkeiba.com/db/sire_crop_result.html%3Fid%3D2016106065&sa=U&ved=2ahUKEwjcpOXiyOKYAxU3Bu8CHaTwMFUQFnoECDYQAQ&usg=AOvVaw0hs5q8KVoGNZOddpyu2XO1",
+   "displayed_link": "https://own.netkeiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEVeHBxdGhpZDg5TAABLAABRAABPAABaEhJcFxdOAAB5TU3Kvb3____49fXHublzRETc1NRvPj5JAAB-Vlbo4eFNAADk3d1GAAC8qqpqNTWpkpJVAABnLS3Vy8vu6emynZ2HY2MRzB89AAAAv0lEQVR4AcWSBQ7DQAwEj3HDzPn_J8sQlCrsij1mmxB6rj9DxoVUgusDaKzzAIIwUjtolEecpCLLERZmA20JX-lb7jRGXKyhDBEI80jBgZovoW6AtntaeA0Qs4BdDfTmCVn2dPxAmyMQT_bIO8gFFAHGgr5UAHnxKywWaeky7bYh7TYN6eQ7SjcBzCwgVR7Bc2tGBJg6uoRGjs_16SrEILaL5zHiKE37AbXYn6yYBwDwiTw8tixYtz32Qub_r3kFNrgNF_7-rHUAAAAASUVORK5CYII.png",
+   "snippet": "ロジャーバローズのnetkeibaオーナーズデータベースの産駒分析です。競走成績、血統情報、生産者、産地をはじめ、賞金情報や牝系図、種牡馬・繁殖牝馬・種付け情報など ...",
+   "about_this_result": {
+    "source": {
+     "description": "ロジャーバローズのnetkeibaオーナーズデータベースの産駒分析です。競走成績、血統情報、生産者、産地をはじめ、賞金情報や牝系図、種牡馬・繁殖牝馬・種付け情報など ...",
+     "source_info_link": "https://own.netkeiba.com/db/sire_crop_result.html?id=2016106065",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEVeHBxdGhpZDg5TAABLAABRAABPAABaEhJcFxdOAAB5TU3Kvb3____49fXHublzRETc1NRvPj5JAAB-Vlbo4eFNAADk3d1GAAC8qqpqNTWpkpJVAABnLS3Vy8vu6emynZ2HY2MRzB89AAAAv0lEQVR4AcWSBQ7DQAwEj3HDzPn_J8sQlCrsij1mmxB6rj9DxoVUgusDaKzzAIIwUjtolEecpCLLERZmA20JX-lb7jRGXKyhDBEI80jBgZovoW6AtntaeA0Qs4BdDfTmCVn2dPxAmyMQT_bIO8gFFAHGgr5UAHnxKywWaeky7bYh7TYN6eQ7SjcBzCwgVR7Bc2tGBJg6uoRGjs_16SrEILaL5zHiKE37AbXYn6yYBwDwiTw8tixYtz32Qub_r3kFNrgNF_7-rHUAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Cj9odHRwczovL293bi5uZXRrZWliYS5jb20vZGIvc2lyZV9jcm9wX3Jlc3VsdC5odG1sP2lkPTIwMTYxMDYwNjUSBBoCCAAa8QQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAzQQICBAAGAAgACoaCgzjg63jgrjjg6Pjg7wVNp2aQBoFcm9nZXIqJwoM44OQ44Ot44O844K6FTadmkAaB2JhcnJvd3MaCWJ1cnJvdWdocyomCgPnlKMV-AjOQBoG44K144OzGgrnqK4g54mh6aasGgbooYDntbEqLgoD6aeSFfgIzkAaBuOBk-OBvhoG44Kz44OeGgrnqK4g54mh6aasGgbooYDntbEqFQoG54m55b60FQAAAAAaBuihgOe1sTI_aHR0cHM6Ly9vd24ubmV0a2VpYmEuY29tL2RiL3NpcmVfY3JvcF9yZXN1bHQuaHRtbD9pZD0yMDE2MTA2MDY1Olw8Yj7jg63jgrjjg6Pjg7zjg5Djg63jg7zjgrog55Sj6aeSPC9iPuWIhuaekCB8IOODh-ODvOOCv-ODmeODvOOCuSAtIG5ldGtlaWJhIOOCquODvOODiuODvOOCukLvAeODreOCuOODo-ODvOODkOODreODvOOCuuOBrm5ldGtlaWJh44Kq44O844OK44O844K644OH44O844K_44OZ44O844K544Gu55Sj6aeS5YiG5p6Q44Gn44GZ44CC56u26LWw5oiQ57i-44CB6KGA57Wx5oOF5aCx44CB55Sf55Sj6ICF44CB55Sj5Zyw44KS44Gv44GY44KB44CB6LOe6YeR5oOF5aCx44KE54md57O75Zuz44CB56iu54mh6aas44O757mB5q6W54md6aas44O756iu5LuY44GR5oOF5aCx44Gq44GpJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Cj9odHRwczovL293bi5uZXRrZWliYS5jb20vZGIvc2lyZV9jcm9wX3Jlc3VsdC5odG1sP2lkPTIwMTYxMDYwNjUSBBoCCAAa8QQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAzQQICBAAGAAgACoaCgzjg63jgrjjg6Pjg7wVNp2aQBoFcm9nZXIqJwoM44OQ44Ot44O844K6FTadmkAaB2JhcnJvd3MaCWJ1cnJvdWdocyomCgPnlKMV-AjOQBoG44K144OzGgrnqK4g54mh6aasGgbooYDntbEqLgoD6aeSFfgIzkAaBuOBk-OBvhoG44Kz44OeGgrnqK4g54mh6aasGgbooYDntbEqFQoG54m55b60FQAAAAAaBuihgOe1sTI_aHR0cHM6Ly9vd24ubmV0a2VpYmEuY29tL2RiL3NpcmVfY3JvcF9yZXN1bHQuaHRtbD9pZD0yMDE2MTA2MDY1Olw8Yj7jg63jgrjjg6Pjg7zjg5Djg63jg7zjgrog55Sj6aeSPC9iPuWIhuaekCB8IOODh-ODvOOCv-ODmeODvOOCuSAtIG5ldGtlaWJhIOOCquODvOODiuODvOOCukLvAeODreOCuOODo-ODvOODkOODreODvOOCuuOBrm5ldGtlaWJh44Kq44O844OK44O844K644OH44O844K_44OZ44O844K544Gu55Sj6aeS5YiG5p6Q44Gn44GZ44CC56u26LWw5oiQ57i-44CB6KGA57Wx5oOF5aCx44CB55Sf55Sj6ICF44CB55Sj5Zyw44KS44Gv44GY44KB44CB6LOe6YeR5oOF5aCx44KE54md57O75Zuz44CB56iu54mh6aas44O757mB5q6W54md6aas44O756iu5LuY44GR5oOF5aCx44Gq44GpJm5ic3A7Li4uIgIQAUgAWABoAA",
+   "source": "netkeiba オーナーズ"
+  },
+  {
+   "position": 6,
+   "title": "ロジャーバローズの種牡馬情報",
+   "link": "https://www.keibalab.jp/db/breed/11202525/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/breed/11202525/&sa=U&ved=2ahUKEwjcpOXiyOKYAxU3Bu8CHaTwMFUQFnoECDsQAQ&usg=AOvVaw3QlEZlgQCSf38O5VAjZ4Zd",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b28184494c42b3f03ba5c31/images/a6BsNOJTwoDmoMwzBP2H4UpbMe2MwFcTmlXXD1JKMes.png",
+   "snippet": "種牡馬:ロジャーバローズ. ロジャーバローズ. Roger Barows 牡10歳 鹿毛 ... 10人気. 産駒分析 · 産駒 · 産駒成績 · 血統 · 情報. 表示期間. 直近1年 直近5年 すべて. 距離.",
+   "about_this_result": {
+    "source": {
+     "description": "種牡馬:ロジャーバローズ. ロジャーバローズ. Roger Barows 牡10歳 鹿毛 ... 10人気. 産駒分析 · 産駒 · 産駒成績 · 血統 · 情報. 表示期間. 直近1年 直近5年 すべて. 距離.",
+     "source_info_link": "https://www.keibalab.jp/db/breed/11202525/",
+     "icon": "https://serpapi.com/searches/6b28184494c42b3f03ba5c31/images/a6BsNOJTwoDmoMwzBP2H4RMTuYUGL6gNwnOkiMJAygiYjJhjgJuuPb3vXdwSQ4zm.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CipodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9icmVlZC8xMTIwMjUyNS8SBBoCCAAaxgQSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCgBAgIEAAYACAAKhoKDOODreOCuOODo-ODvBVMv6BAGgVyb2dlcionCgzjg5Djg63jg7zjgroVTL-gQBoHYmFycm93cxoJYnVycm91Z2hzKiYKA-eUoxWggco_GgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IVoIHKPxoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMipodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9icmVlZC8xMTIwMjUyNS86QDxiPuODreOCuOODo-ODvOODkOODreODvOOCujwvYj7jga7nqK7niaHppqzmg4XloLEgLSDnq7bppqzjg6njg5xC8wHnqK7niaHppqw644Ot44K444Oj44O844OQ44Ot44O844K6LiDjg63jgrjjg6Pjg7zjg5Djg63jg7zjgrouIFJvZ2VyIEJhcm93cyDniaExMOatsyDpub_mr5sgLi4uIDEw5Lq65rCXLiDnlKPpp5LliIbmnpAgJm1pZGRvdDsg55Sj6aeSICZtaWRkb3Q7IOeUo-mnkuaIkOe4viAmbWlkZG90OyDooYDntbEgJm1pZGRvdDsg5oOF5aCxLiDooajnpLrmnJ_plpMuIOebtOi_kTHlubQg55u06L-RNeW5tCDjgZnjgbnjgaYuIOi3nemboi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CipodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9icmVlZC8xMTIwMjUyNS8SBBoCCAAaxgQSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCgBAgIEAAYACAAKhoKDOODreOCuOODo-ODvBVMv6BAGgVyb2dlcionCgzjg5Djg63jg7zjgroVTL-gQBoHYmFycm93cxoJYnVycm91Z2hzKiYKA-eUoxWggco_GgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IVoIHKPxoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMipodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9icmVlZC8xMTIwMjUyNS86QDxiPuODreOCuOODo-ODvOODkOODreODvOOCujwvYj7jga7nqK7niaHppqzmg4XloLEgLSDnq7bppqzjg6njg5xC8wHnqK7niaHppqw644Ot44K444Oj44O844OQ44Ot44O844K6LiDjg63jgrjjg6Pjg7zjg5Djg63jg7zjgrouIFJvZ2VyIEJhcm93cyDniaExMOatsyDpub_mr5sgLi4uIDEw5Lq65rCXLiDnlKPpp5LliIbmnpAgJm1pZGRvdDsg55Sj6aeSICZtaWRkb3Q7IOeUo-mnkuaIkOe4viAmbWlkZG90OyDooYDntbEgJm1pZGRvdDsg5oOF5aCxLiDooajnpLrmnJ_plpMuIOebtOi_kTHlubQg55u06L-RNeW5tCDjgZnjgbnjgaYuIOi3nemboi4iAhABSABYAGgA",
+   "source": "競馬ラボ"
+  },
+  {
+   "position": 7,
+   "title": "ロジャーバローズ産駒 特徴 - 野比の競馬回収率.com",
+   "link": "https://nobinobi-kaisyu.com/roger-barows-0/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://nobinobi-kaisyu.com/roger-barows-0/&sa=U&ved=2ahUKEwjcpOXiyOKYAxU3Bu8CHaTwMFUQFnoECDMQAQ&usg=AOvVaw12e0DDpX2WD507B98chxCF",
+   "displayed_link": "https://nobinobi-kaisyu.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAATlBMVEUhdZoQcJcAapMAbJQve56PscTf6O7___-HrMAAaJEdc5ldkq72-frY4-rL2uN1obhsm7Q9gqOkv8_q8PS1y9d-prxFhqXE1d-txdNklrEpID7jAAAAjElEQVR4AcWSRQJDIQwFS_Jxqdv9D1qXh64qsx2Iz_6NIJ6YRFtJpbVWxrrKsQ_6TuTSstQvki1izjWwEOjcpJHIKCnpDMKPS52zhJJ4VUgPktTgp0VR5hQoymrLn0aApHUZFeBN5rb5gHbo9hZU8TWiu0Hx6Q71Op2V4RZyR-1DmI47ZvyGOIfme5wBlisI_EHloIAAAAAASUVORK5CYII.png",
+   "about_this_result": {
+    "source": {
+     "source_info_link": "https://nobinobi-kaisyu.com/roger-barows-0/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAATlBMVEUhdZoQcJcAapMAbJQve56PscTf6O7___-HrMAAaJEdc5ldkq72-frY4-rL2uN1obhsm7Q9gqOkv8_q8PS1y9d-prxFhqXE1d-txdNklrEpID7jAAAAjElEQVR4AcWSRQJDIQwFS_Jxqdv9D1qXh64qsx2Iz_6NIJ6YRFtJpbVWxrrKsQ_6TuTSstQvki1izjWwEOjcpJHIKCnpDMKPS52zhJJ4VUgPktTgp0VR5hQoymrLn0aApHUZFeBN5rb5gHbo9hZU8TWiu0Hx6Q71Op2V4RZyR-1DmI47ZvyGOIfme5wBlisI_EHloIAAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CitodHRwczovL25vYmlub2JpLWthaXN5dS5jb20vcm9nZXItYmFyb3dzLTAvEgQaAggAGtoCEgAaACIAKgAyBggBEgJqcDoAQgQIAhAISgBaAHIAegCCQLYCCAgQABgAIAAqGgoM44Ot44K444Oj44O8FQAAAAAaBXJvZ2VyKicKDOODkOODreODvOOCuhUAAAAAGgdiYXJyb3dzGglidXJyb3VnaHMqJgoD55SjFQAAAAAaBuOCteODsxoK56iuIOeJoemmrBoG6KGA57WxKi4KA-mnkhUAAAAAGgbjgZPjgb4aBuOCs-ODnhoK56iuIOeJoemmrBoG6KGA57WxKhUKBueJueW-tBUAAAAAGgbooYDntbEyK2h0dHBzOi8vbm9iaW5vYmkta2Fpc3l1LmNvbS9yb2dlci1iYXJvd3MtMC86SzxiPuODreOCuOODo-ODvOODkOODreODvOOCuueUo-mnkiDnibnlvrQ8L2I-IC0g6YeO5q-U44Gu56u26aas5Zue5Y-O546HLmNvbSICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CitodHRwczovL25vYmlub2JpLWthaXN5dS5jb20vcm9nZXItYmFyb3dzLTAvEgQaAggAGtoCEgAaACIAKgAyBggBEgJqcDoAQgQIAhAISgBaAHIAegCCQLYCCAgQABgAIAAqGgoM44Ot44K444Oj44O8FQAAAAAaBXJvZ2VyKicKDOODkOODreODvOOCuhUAAAAAGgdiYXJyb3dzGglidXJyb3VnaHMqJgoD55SjFQAAAAAaBuOCteODsxoK56iuIOeJoemmrBoG6KGA57WxKi4KA-mnkhUAAAAAGgbjgZPjgb4aBuOCs-ODnhoK56iuIOeJoemmrBoG6KGA57WxKhUKBueJueW-tBUAAAAAGgbooYDntbEyK2h0dHBzOi8vbm9iaW5vYmkta2Fpc3l1LmNvbS9yb2dlci1iYXJvd3MtMC86SzxiPuODreOCuOODo-ODvOODkOODreODvOOCuueUo-mnkiDnibnlvrQ8L2I-IC0g6YeO5q-U44Gu56u26aas5Zue5Y-O546HLmNvbSICEAFIAFgAaAA",
+   "source": "nobinobi-kaisyu.com"
+  },
+  {
+   "position": 8,
+   "title": "ロジャーバローズ",
+   "link": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%90%E3%83%AD%E3%83%BC%E3%82%BA",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://ja.wikipedia.org/wiki/%25E3%2583%25AD%25E3%2582%25B8%25E3%2583%25A3%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25BA&sa=U&ved=2ahUKEwjcpOXiyOKYAxU3Bu8CHaTwMFUQFnoECEkQAQ&usg=AOvVaw3XHdqTnP_vWkDRlySbHjoM",
+   "displayed_link": "https://ja.wikipedia.org",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAnklEQVR4AeTNIQiDQABG4b-u17X1aF6PK3YEO9iMJqPVau82y4FgMezS0oVLhqsHtrcqeqzDXv3CEz_6L4yTtZM3dnHmPTtjzXZAXKYVo4agkU2GI2Lloc6JDez1-flswMu1EQZ3xlE7lK8eKDkjtwE-crBMV-wesKmCiisGGepZIfQJpMj9SNb2MYWrChjVkULuCyCfRvsdmBieyQQAsoDk_9ryhFMAAAAASUVORK5CYII.png",
+   "snippet": "ロジャーバローズ（欧字名: … は、日本の競走馬・種牡馬。2019年の東京優駿の勝ち馬である。 … 初年度は97頭に種付けしている [9] … 年産駒からはリステッド競走優勝馬とし ...",
+   "about_this_result": {
+    "source": {
+     "description": "ロジャーバローズ（欧字名: …",
+     "source_info_link": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%90%E3%83%AD%E3%83%BC%E3%82%BA",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAnklEQVR4AeTNIQiDQABG4b-u17X1aF6PK3YEO9iMJqPVau82y4FgMezS0oVLhqsHtrcqeqzDXv3CEz_6L4yTtZM3dnHmPTtjzXZAXKYVo4agkU2GI2Lloc6JDez1-flswMu1EQZ3xlE7lK8eKDkjtwE-crBMV-wesKmCiisGGepZIfQJpMj9SNb2MYWrChjVkULuCyCfRvsdmBieyQQAsoDk_9ryhFMAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CmZodHRwczovL2phLndpa2lwZWRpYS5vcmcvd2lraS8lRTMlODMlQUQlRTMlODIlQjglRTMlODMlQTMlRTMlODMlQkMlRTMlODMlOTAlRTMlODMlQUQlRTMlODMlQkMlRTMlODIlQkESBBoCCAAa7wQSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDJBAgIEAAYACAAKhoKDOODreOCuOODo-ODvBW2crdAGgVyb2dlcionCgzjg5Djg63jg7zjgroVtnK3QBoHYmFycm93cxoJYnVycm91Z2hzKiYKA-eUoxWz7aA-GgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IVqOCNPxoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMmZodHRwczovL2phLndpa2lwZWRpYS5vcmcvd2lraS8lRTMlODMlQUQlRTMlODIlQjglRTMlODMlQTMlRTMlODMlQkMlRTMlODMlOTAlRTMlODMlQUQlRTMlODMlQkMlRTMlODIlQkE6KzxiPuODreOCuOODo-ODvOODkOODreODvOOCujwvYj4gLSBXaWtpcGVkaWFC9QHjg63jgrjjg6Pjg7zjg5Djg63jg7zjgrrvvIjmrKflrZflkI06IOKApiDjga_jgIHml6XmnKzjga7nq7botbDppqzjg7vnqK7niaHppqzjgIIyMDE55bm044Gu5p2x5Lqs5YSq6ae_44Gu5Yud44Gh6aas44Gn44GC44KL44CCIOKApiDliJ3lubTluqbjga85N-mgreOBq-eoruS7mOOBkeOBl-OBpuOBhOOCiyBbOV0g4oCmIOW5tOeUo-mnkuOBi-OCieOBr-ODquOCueODhuODg-ODieertui1sOWEquWLnemmrOOBqOOBlyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CmZodHRwczovL2phLndpa2lwZWRpYS5vcmcvd2lraS8lRTMlODMlQUQlRTMlODIlQjglRTMlODMlQTMlRTMlODMlQkMlRTMlODMlOTAlRTMlODMlQUQlRTMlODMlQkMlRTMlODIlQkESBBoCCAAa7wQSAggAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDJBAgIEAAYACAAKhoKDOODreOCuOODo-ODvBW2crdAGgVyb2dlcionCgzjg5Djg63jg7zjgroVtnK3QBoHYmFycm93cxoJYnVycm91Z2hzKiYKA-eUoxWz7aA-GgbjgrXjg7MaCueoriDniaHppqwaBuihgOe1sSouCgPpp5IVqOCNPxoG44GT44G-GgbjgrPjg54aCueoriDniaHppqwaBuihgOe1sSoVCgbnibnlvrQVAAAAABoG6KGA57WxMmZodHRwczovL2phLndpa2lwZWRpYS5vcmcvd2lraS8lRTMlODMlQUQlRTMlODIlQjglRTMlODMlQTMlRTMlODMlQkMlRTMlODMlOTAlRTMlODMlQUQlRTMlODMlQkMlRTMlODIlQkE6KzxiPuODreOCuOODo-ODvOODkOODreODvOOCujwvYj4gLSBXaWtpcGVkaWFC9QHjg63jgrjjg6Pjg7zjg5Djg63jg7zjgrrvvIjmrKflrZflkI06IOKApiDjga_jgIHml6XmnKzjga7nq7botbDppqzjg7vnqK7niaHppqzjgIIyMDE55bm044Gu5p2x5Lqs5YSq6ae_44Gu5Yud44Gh6aas44Gn44GC44KL44CCIOKApiDliJ3lubTluqbjga85N-mgreOBq-eoruS7mOOBkeOBl-OBpuOBhOOCiyBbOV0g4oCmIOW5tOeUo-mnkuOBi-OCieOBr-ODquOCueODhuODg-ODieertui1sOWEquWLnemmrOOBqOOBlyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "Wikipedia"
+  },
+  {
+   "position": 9,
+   "title": "ロジャーバローズ産駒がJRA初勝利 | 馬産地ニュース",
+   "link": "https://uma-furusato.com/news/entry-62148.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://uma-furusato.com/news/entry-62148.html&sa=U&ved=2ahUKEwjcpOXiyOKYAxU3Bu8CHaTwMFUQFnoECDwQAQ&usg=AOvVaw00Kz2_UY-D_3zyXiWVQhJt",
+   "displayed_link": "https://uma-furusato.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAY1BMVEX_______3O1K6jsGr___v5-feKmkGcrV-Yp1aRoUmLnEDEzpyUo1CgrmP-_v7I0aTp7NuIm0GqtnS7xZGMm0azvoSgrWW5xIyLnkSxvX_w8-rJ0aiotHKVpFGotHSToFDZ4MFjtqRoAAAAiklEQVR4AUWPBRLDMAwE11CFFYY2-P9Plj3eATEcEYN1xhO5iSSYGKeZITdECgxlDCutUZMR0KbtPKYlbhBJsz6PE1meD5UbNVysZJrLvJOwoW2XcmmXPCTk7df1fVkWfgzZA1bu5R0w0-bcfqynhfmuCttR38WV9_6CVEFnzB2L0uelBN2AR7_OC3-lBm1eVnmiAAAAAElFTkSuQmCC.png",
+   "date": "2023/07/26",
+   "snippet": "記念すべきJRA初勝利を飾ったロジャーバローズは、父がディープインパクト、母がリトルブック、母の父がリブレッティストという血統。母の半姉にはジェン ...",
+   "about_this_result": {
+    "source": {
+     "description": "記念すべきJRA初勝利を飾ったロジャーバローズは、父がディープインパクト、母がリトルブック、母の父がリブレッティストという血統。母の半姉にはジェン ...",
+     "source_info_link": "https://uma-furusato.com/news/entry-62148.html",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAY1BMVEX_______3O1K6jsGr___v5-feKmkGcrV-Yp1aRoUmLnEDEzpyUo1CgrmP-_v7I0aTp7NuIm0GqtnS7xZGMm0azvoSgrWW5xIyLnkSxvX_w8-rJ0aiotHKVpFGotHSToFDZ4MFjtqRoAAAAiklEQVR4AUWPBRLDMAwE11CFFYY2-P9Plj3eATEcEYN1xhO5iSSYGKeZITdECgxlDCutUZMR0KbtPKYlbhBJsz6PE1meD5UbNVysZJrLvJOwoW2XcmmXPCTk7df1fVkWfgzZA1bu5R0w0-bcfqynhfmuCttR38WV9_6CVEFnzB2L0uelBN2AR7_OC3-lBm1eVnmiAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Ci5odHRwczovL3VtYS1mdXJ1c2F0by5jb20vbmV3cy9lbnRyeS02MjE0OC5odG1sEgQaAggAGuUEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAvwQICBAAGAAgACoaCgzjg63jgrjjg6Pjg7wViD_DQBoFcm9nZXIqJwoM44OQ44Ot44O844K6FYg_w0AaB2JhcnJvd3MaCWJ1cnJvdWdocyomCgPnlKMVUiy2QBoG44K144OzGgrnqK4g54mh6aasGgbooYDntbEqLgoD6aeSFUFsokAaBuOBk-OBvhoG44Kz44OeGgrnqK4g54mh6aasGgbooYDntbEqFQoG54m55b60FQAAAAAaBuihgOe1sTIuaHR0cHM6Ly91bWEtZnVydXNhdG8uY29tL25ld3MvZW50cnktNjIxNDguaHRtbDpwPGI-44Ot44K444Oj44O844OQ44Ot44O844K655Sj6aeSPC9iPuOBjEpSQeWIneWLneWIqSB8IOmmrOeUo-WcsOODi-ODpeODvOOCuSAtIOertui1sOmmrOOBruOBteOCi-OBleOBqOahiOWGheaJgELeAeiomOW_teOBmeOBueOBjUpSQeWIneWLneWIqeOCkumjvuOBo-OBn-ODreOCuOODo-ODvOODkOODreODvOOCuuOBr-OAgeeItuOBjOODh-OCo-ODvOODl-OCpOODs-ODkeOCr-ODiOOAgeavjeOBjOODquODiOODq-ODluODg-OCr-OAgeavjeOBrueItuOBjOODquODluODrOODg-ODhuOCo-OCueODiOOBqOOBhOOBhuihgOe1seOAguavjeOBruWNiuWnieOBq-OBr-OCuOOCp-ODsyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Ci5odHRwczovL3VtYS1mdXJ1c2F0by5jb20vbmV3cy9lbnRyeS02MjE0OC5odG1sEgQaAggAGuUEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAvwQICBAAGAAgACoaCgzjg63jgrjjg6Pjg7wViD_DQBoFcm9nZXIqJwoM44OQ44Ot44O844K6FYg_w0AaB2JhcnJvd3MaCWJ1cnJvdWdocyomCgPnlKMVUiy2QBoG44K144OzGgrnqK4g54mh6aasGgbooYDntbEqLgoD6aeSFUFsokAaBuOBk-OBvhoG44Kz44OeGgrnqK4g54mh6aasGgbooYDntbEqFQoG54m55b60FQAAAAAaBuihgOe1sTIuaHR0cHM6Ly91bWEtZnVydXNhdG8uY29tL25ld3MvZW50cnktNjIxNDguaHRtbDpwPGI-44Ot44K444Oj44O844OQ44Ot44O844K655Sj6aeSPC9iPuOBjEpSQeWIneWLneWIqSB8IOmmrOeUo-WcsOODi-ODpeODvOOCuSAtIOertui1sOmmrOOBruOBteOCi-OBleOBqOahiOWGheaJgELeAeiomOW_teOBmeOBueOBjUpSQeWIneWLneWIqeOCkumjvuOBo-OBn-ODreOCuOODo-ODvOODkOODreODvOOCuuOBr-OAgeeItuOBjOODh-OCo-ODvOODl-OCpOODs-ODkeOCr-ODiOOAgeavjeOBjOODquODiOODq-ODluODg-OCr-OAgeavjeOBrueItuOBjOODquODluODrOODg-ODhuOCo-OCueODiOOBqOOBhOOBhuihgOe1seOAguavjeOBruWNiuWnieOBq-OBr-OCuOOCp-ODsyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "競走馬のふるさと案内所"
+  }
+ ],
+ "related_questions": [
+  {
+   "question": "ロジャーバローズの産駒はダートですか?",
+   "type": "ai_overview",
+   "page_token": "g3QliXicXZPLbrs4FMY38yrpqmoxlyRUqkYQMJAECBcb8CYimISCuaSlDclu3mWeap5m_O-kI80sPn8_n4stHen88Sd765q_fkuqcRw-Xp6fL5fL06nvT6x8KvqnenjOP65d8Xzs2dvx95K9F6-rs2y4lilFDAFXmDbbGDY-pCtXKsbEhuf0pt0KcSBF7e0SszpmiOCcMTduva3XrGvUAMNl3uAKqhSbl6sXn655S1ekGXqE4TZIaetHwCgSFUaAjFG9PpN22nmMrg4Jkb04RHGLXRyTTYA8D7UsjCx1Qy1PDgRHPKTrOkOjSVNzJJimtOPv2Z55WIHPpBuarMvkCMAaM7glJg5IrV0QW8_LppCD1h09CNd-2ky0JVIBGfGt4RKJUI8adiQwk4nQi94t9A-dLiUJ9PKkAQFqrgXCbWKEXdjhKRNdKYv1tkTrHNuOhGOqkFa9BmhqsxSbhUjesxrLGYNn16aKZ8Fz3FQVsQuABMVxb9UGX4EbgtCITNpnsTNuI6BQa7KxAUWPVa0HVIAaVaIdfg9EmPrWtEM3CoIOniMDR0FC-qxhN2QjEDISUIPafkx22BRuJAlEBPWP0h4ISU0Bd5DPMJRyTLyDoK6o2YCDqLzHJglyNoikq4TIAsgVPN8VB-jbJDlg1uVCJeQSUfJGrUI7rIsrqDCqLrQBoITe1U28W5TAkLSw3SJV9C1HoZOT8nl3B9EEZYftrMUer6-Rre8iM5wQRvlKYjlp-nGLxim3HeHh_DozpdlSmmnGN4gzffkTke6gr-6gCv8t_jfFu7RvADPNnJmLmSp_t6szjbP4k4L3rqXw_5eXy5-axR1U9Q5LfSbBh_bXgmiOfNLCQEs0Ldf0i-ZoukZOurbhvuG-5b7tde3kmBfN1K9cwsmUZNkfZXkjc6-5llzBP7FfvJnLsvWpKFE9z8uI8xePa_c6h987LsK13an8D5__UXI_cj9yDx6-F_l1f2zHlzan7HHPz_6lpI_7N_ryvd_7MDz1uXL7tA6l--UWu8G3jXOA9uBxP328H180e7f4PM6780ezSIzDzhbRIks3aj4a6-z0dU0uM0kDC3WxWKqLuTIXxb8BlXNZIA",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=g3QliXicXZPLbrs4FMY38yrpqmoxlyRUqkYQMJAECBcb8CYimISCuaSlDclu3mWeap5m_O-kI80sPn8_n4stHen88Sd765q_fkuqcRw-Xp6fL5fL06nvT6x8KvqnenjOP65d8Xzs2dvx95K9F6-rs2y4lilFDAFXmDbbGDY-pCtXKsbEhuf0pt0KcSBF7e0SszpmiOCcMTduva3XrGvUAMNl3uAKqhSbl6sXn655S1ekGXqE4TZIaetHwCgSFUaAjFG9PpN22nmMrg4Jkb04RHGLXRyTTYA8D7UsjCx1Qy1PDgRHPKTrOkOjSVNzJJimtOPv2Z55WIHPpBuarMvkCMAaM7glJg5IrV0QW8_LppCD1h09CNd-2ky0JVIBGfGt4RKJUI8adiQwk4nQi94t9A-dLiUJ9PKkAQFqrgXCbWKEXdjhKRNdKYv1tkTrHNuOhGOqkFa9BmhqsxSbhUjesxrLGYNn16aKZ8Fz3FQVsQuABMVxb9UGX4EbgtCITNpnsTNuI6BQa7KxAUWPVa0HVIAaVaIdfg9EmPrWtEM3CoIOniMDR0FC-qxhN2QjEDISUIPafkx22BRuJAlEBPWP0h4ISU0Bd5DPMJRyTLyDoK6o2YCDqLzHJglyNoikq4TIAsgVPN8VB-jbJDlg1uVCJeQSUfJGrUI7rIsrqDCqLrQBoITe1U28W5TAkLSw3SJV9C1HoZOT8nl3B9EEZYftrMUer6-Rre8iM5wQRvlKYjlp-nGLxim3HeHh_DozpdlSmmnGN4gzffkTke6gr-6gCv8t_jfFu7RvADPNnJmLmSp_t6szjbP4k4L3rqXw_5eXy5-axR1U9Q5LfSbBh_bXgmiOfNLCQEs0Ldf0i-ZoukZOurbhvuG-5b7tde3kmBfN1K9cwsmUZNkfZXkjc6-5llzBP7FfvJnLsvWpKFE9z8uI8xePa_c6h987LsK13an8D5__UXI_cj9yDx6-F_l1f2zHlzan7HHPz_6lpI_7N_ryvd_7MDz1uXL7tA6l--UWu8G3jXOA9uBxP328H180e7f4PM6780ezSIzDzhbRIks3aj4a6-z0dU0uM0kDC3WxWKqLuTIXxb8BlXNZIA",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdFYzFSVkl5TWkxR1lWOTVkMlp2Y0ZSTmFHUlFYMlowYVVSMGRFaGZNRW81UlhwS2NXZHBjMVJ6U3pKQ2NHdFBTWE5qY2pSQlUxWnBZWFpGV1hGV1ZYQnJhMk0zTVdOSGJtNWxWemxhVlRGcVJXODBRV3gxY2xCVVVSSVhVbEpuYjJFMWVuVkhZbVZOZGsxalVIQlBTRVJ4VVZVYUlrRklUakJGTjBkVGJtZHZRMWhyUzJKd1pWcHZaV2xMY2kxR05IQjJVbmd3VmtFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpampnNjNqZ3Jqamc2UGpnN3dnNDRPUTQ0T3Q0NE84NDRLNklPZVVveURwcDVJZzU0bTU1YjYwRUFoOXhsM0dQZyIsInF1ZXN0aW9uIjoi44Ot44K444Oj44O844OQ44Ot44O844K644Gu55Sj6aeS44Gv44OA44O844OI44Gn44GZ44GLPyIsImxrIjoiYzVQU2Z0eTg5bkhUanNmTml4ODM3MUY0M0R3QnhHX2U4N2hwbDhMektZc1ZYaTZmQkJSc0FJazBkd0FBIiwiYnMiOiJjMzJRdllyQ1FCU0ZzWjFxSzVGVTA0b19SWnFGQmNucmFPVXJaTzZWMVdVYkZRTUtkZ3FDUDdGUU1TNzZOQ2V1LUJiZUpCZ0dDN3VaZS1ZNzU5eFJUZlVKM29BaThBeDhCdmVUcXh6b0R5YThqV2IzeFJCbUNfWlR0UWV6Z0puQV9IcHV6YW5ZcUxaWkxhUVdWT2VnYXFzRzZBVC1CczFCLTNTNkF2OVlNV0VjYlNUZ2YtcUQ2RXFELURLRldjcGNHbmh1M2FubUJ0cDJ5TU1FdktfR09pTlZTMzJCRHVBZHVKdTJPaVRKdkU0bTRtUEM3UGt6Wnh0ZkFtdTdpbE4tUTc5RXVhb1lSXzR0V0Y3UFI1aE9fbTJlVzNJU1JZdWtNLTFaOXFQd0FBIiwiaWQiOiJmY19SUmdvYTV6dUdiZU12TWNQcE9IRHFRVV8yIn0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdFYzFSVkl5TWkxR1lWOTVkMlp2Y0ZSTmFHUlFYMlowYVVSMGRFaGZNRW81UlhwS2NXZHBjMVJ6U3pKQ2NHdFBTWE5qY2pSQlUxWnBZWFpGV1hGV1ZYQnJhMk0zTVdOSGJtNWxWemxhVlRGcVJXODBRV3gxY2xCVVVSSVhVbEpuYjJFMWVuVkhZbVZOZGsxalVIQlBTRVJ4VVZVYUlrRklUakJGTjBkVGJtZHZRMWhyUzJKd1pWcHZaV2xMY2kxR05IQjJVbmd3VmtFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpampnNjNqZ3Jqamc2UGpnN3dnNDRPUTQ0T3Q0NE84NDRLNklPZVVveURwcDVJZzU0bTU1YjYwRUFoOXhsM0dQZyIsInF1ZXN0aW9uIjoi44Ot44K444Oj44O844OQ44Ot44O844K644Gu55Sj6aeS44Gv44OA44O844OI44Gn44GZ44GLPyIsImxrIjoiYzVQU2Z0eTg5bkhUanNmTml4ODM3MUY0M0R3QnhHX2U4N2hwbDhMektZc1ZYaTZmQkJSc0FJazBkd0FBIiwiYnMiOiJjMzJRdllyQ1FCU0ZzWjFxSzVGVTA0b19SWnFGQmNucmFPVXJaTzZWMVdVYkZRTUtkZ3FDUDdGUU1TNzZOQ2V1LUJiZUpCZ0dDN3VaZS1ZNzU5eFJUZlVKM29BaThBeDhCdmVUcXh6b0R5YThqV2IzeFJCbUNfWlR0UWV6Z0puQV9IcHV6YW5ZcUxaWkxhUVdWT2VnYXFzRzZBVC1CczFCLTNTNkF2OVlNV0VjYlNUZ2YtcUQ2RXFELURLRldjcGNHbmh1M2FubUJ0cDJ5TU1FdktfR09pTlZTMzJCRHVBZHVKdTJPaVRKdkU0bTRtUEM3UGt6Wnh0ZkFtdTdpbE4tUTc5RXVhb1lSXzR0V0Y3UFI1aE9fbTJlVzNJU1JZdWtNLTFaOXFQd0FBIiwiaWQiOiJmY19SUmdvYTV6dUdiZU12TWNQcE9IRHFRVV8yIn0%3D"
+  },
+  {
+   "question": "ステイゴールドの産駒の中で最も傑作なのは?",
+   "type": "ai_overview",
+   "page_token": "_atsAXicTVPdjrI6FL05r8J3NZmhBVQmmZwUaVGUKlDKz41BUFGKojKDenfe5TzVeZrTmW8m-ZKurtW9drubNvuff8X-WP_3V191XXt9fXnp-_55dzrtxOa5OD0f2pf8ej8WL9uT2G__3ohL8Ta-TG3PwRojEfDUbjZnol6QcuZpRRdPyDl5oEcB26w40GWMq20aZTwXwmMNndPaPUQ1sD1BW081NYb7O2W7e96U46xuTxEncz8pm0UI7CI2SQiyLjy456y5Lakox-s40ykLItZwj7Os9yNKo0YEoWOOS4fqTJ3CdeIe0qjDZeIuM15F5bEUmxrgHJh7zgO24SM9BPTBBZkHNfdTeHqEUTArH9TzuGCckdmc17c1yfQQuuOsIXs-sRJPxWARcxBB05Ds8GMQ5Kox9xodxozf8rpaBhPryNVAC9WScljBIiIiAFbEoZsUsLuvVZrmzHovk9Tgj1IPMLnmj-q8SIifRh5cQ9XYNLc6AS0vuOlx4O7DiQBxrN_lmuWA2lxklwx27wGrcr--9mUiYBxXFw59jcbgUTbGINAidR5lY-a0MMIdDuLOz20-lW_p8bhifkyToAYs5hnOjkRnDq3XkFghECmD7qDkbVw2gkUPgmPiThmuep5wEjuVrG9NNsK8-MI9ZoS2HATTMpG_cyS0UN19TGizwDeW81Qr4VRLVbPJ8C3yakMs5F0LjvRMxSEBbphBs6JJCwLoCpZkNAVWz9QKF5xwZ9fZqUZprmaWp_pq6P86vylYU0ZQscwvIcfgO4L0H0v_tqzxt0DWT_LvXUBBWMFDxdQVpCnYVJDU8A9LV6yRguyfyFDBA8UcKyP1u4Qc2PicTfCVbH-638noj3N-C6Jo5Ffz2Thoqu9Q4KMYoRxZPZoiC2U7C80kzyTPJc9PFtpNcY-wdZdQd9jU9Zmh6wtHci2hSj2SuEi4uu68G0Z4GOSb8EvP953ko9HekcwdG-ksMOawkLHzpy_xsTRlrYWstZG8lbyV7P_6avS31bbpXpu8FE8rOZ9eN-XTal--fvX_Kgh2p9x4vDvrjffhFct2MbHPfrTSnla362X7iibL4ft2cDxf62Fsr5cTGA3TZGbmne2mu4973CsaAkNzOByZw4ExgPB_To5enQ",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=_atsAXicTVPdjrI6FL05r8J3NZmhBVQmmZwUaVGUKlDKz41BUFGKojKDenfe5TzVeZrTmW8m-ZKurtW9drubNvuff8X-WP_3V191XXt9fXnp-_55dzrtxOa5OD0f2pf8ej8WL9uT2G__3ohL8Ta-TG3PwRojEfDUbjZnol6QcuZpRRdPyDl5oEcB26w40GWMq20aZTwXwmMNndPaPUQ1sD1BW081NYb7O2W7e96U46xuTxEncz8pm0UI7CI2SQiyLjy456y5Lakox-s40ykLItZwj7Os9yNKo0YEoWOOS4fqTJ3CdeIe0qjDZeIuM15F5bEUmxrgHJh7zgO24SM9BPTBBZkHNfdTeHqEUTArH9TzuGCckdmc17c1yfQQuuOsIXs-sRJPxWARcxBB05Ds8GMQ5Kox9xodxozf8rpaBhPryNVAC9WScljBIiIiAFbEoZsUsLuvVZrmzHovk9Tgj1IPMLnmj-q8SIifRh5cQ9XYNLc6AS0vuOlx4O7DiQBxrN_lmuWA2lxklwx27wGrcr--9mUiYBxXFw59jcbgUTbGINAidR5lY-a0MMIdDuLOz20-lW_p8bhifkyToAYs5hnOjkRnDq3XkFghECmD7qDkbVw2gkUPgmPiThmuep5wEjuVrG9NNsK8-MI9ZoS2HATTMpG_cyS0UN19TGizwDeW81Qr4VRLVbPJ8C3yakMs5F0LjvRMxSEBbphBs6JJCwLoCpZkNAVWz9QKF5xwZ9fZqUZprmaWp_pq6P86vylYU0ZQscwvIcfgO4L0H0v_tqzxt0DWT_LvXUBBWMFDxdQVpCnYVJDU8A9LV6yRguyfyFDBA8UcKyP1u4Qc2PicTfCVbH-638noj3N-C6Jo5Ffz2Thoqu9Q4KMYoRxZPZoiC2U7C80kzyTPJc9PFtpNcY-wdZdQd9jU9Zmh6wtHci2hSj2SuEi4uu68G0Z4GOSb8EvP953ko9HekcwdG-ksMOawkLHzpy_xsTRlrYWstZG8lbyV7P_6avS31bbpXpu8FE8rOZ9eN-XTal--fvX_Kgh2p9x4vDvrjffhFct2MbHPfrTSnla362X7iibL4ft2cDxf62Fsr5cTGA3TZGbmne2mu4973CsaAkNzOByZw4ExgPB_To5enQ",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdFYzFSVkl5TWkxR1lWOTVkMlp2Y0ZSTmFHUlFYMlowYVVSMGRFaGZNRW81UlhwS2NXZHBjMVJ6U3pKQ2NHdFBTWE5qY2pSQlUxWnBZWFpGV1hGV1ZYQnJhMk0zTVdOSGJtNWxWemxhVlRGcVJXODBRV3gxY2xCVVVSSVhVbEpuYjJFMWVuVkhZbVZOZGsxalVIQlBTRVJ4VVZVYUlrRklUakJGTjBkVGJtZHZRMWhyUzJKd1pWcHZaV2xMY2kxR05IQjJVbmd3VmtFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpampnNjNqZ3Jqamc2UGpnN3dnNDRPUTQ0T3Q0NE84NDRLNklPZVVveURwcDVJZzU0bTU1YjYwRUFoOXhsM0dQZyIsInF1ZXN0aW9uIjoi44K544OG44Kk44K044O844Or44OJ44Gu55Sj6aeS44Gu5Lit44Gn5pyA44KC5YKR5L2c44Gq44Gu44GvPyIsImxrIjoiR2l6amdybmpnNGJqZ3FRZzQ0SzA0NE84NDRPcjQ0T0pJT2VVb3lEcHA1SWc1cHlBNmF1WUlPV0NrZVM5bkEiLCJicyI6ImMzMlF2WXJDUUJTRnNaMXFLNUZVMDRvX1JacUZCY25yYU9VclpPNlYxV1ViRlFNS2RncUNQN0ZRTVM3Nk5DZXUtQmJlSkJnR0M3dVplLVk3NTl4UlRmVUozb0FpOEF4OEJ2ZVRxeHpvRHlhOGpXYjN4UkJtQ19aVHRRZXpnSm5BX0hwdXphbllxTFpaTGFRV1ZPZWdhcXNHNkFULUJzMUItM1M2QXY5WU1XRWNiU1RnZi1xRDZFcUQtREtGV2NwY0duaHUzYW5tQnRwMnlNTUV2S19HT2lOVlMzMkJEdUFkdUp1Mk9pVEp2RTRtNG1QQzdQa3paeHRmQW11N2lsTi1RNzlFdWFvWVJfNHRXRjdQUjVoT19tMmVXM0lTUll1a00tMVo5cVB3QUEiLCJpZCI6ImZjX1JSZ29hNXp1R2JlTXZNY1BwT0hEcVFVXzIifQ==",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdFYzFSVkl5TWkxR1lWOTVkMlp2Y0ZSTmFHUlFYMlowYVVSMGRFaGZNRW81UlhwS2NXZHBjMVJ6U3pKQ2NHdFBTWE5qY2pSQlUxWnBZWFpGV1hGV1ZYQnJhMk0zTVdOSGJtNWxWemxhVlRGcVJXODBRV3gxY2xCVVVSSVhVbEpuYjJFMWVuVkhZbVZOZGsxalVIQlBTRVJ4VVZVYUlrRklUakJGTjBkVGJtZHZRMWhyUzJKd1pWcHZaV2xMY2kxR05IQjJVbmd3VmtFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpampnNjNqZ3Jqamc2UGpnN3dnNDRPUTQ0T3Q0NE84NDRLNklPZVVveURwcDVJZzU0bTU1YjYwRUFoOXhsM0dQZyIsInF1ZXN0aW9uIjoi44K544OG44Kk44K044O844Or44OJ44Gu55Sj6aeS44Gu5Lit44Gn5pyA44KC5YKR5L2c44Gq44Gu44GvPyIsImxrIjoiR2l6amdybmpnNGJqZ3FRZzQ0SzA0NE84NDRPcjQ0T0pJT2VVb3lEcHA1SWc1cHlBNmF1WUlPV0NrZVM5bkEiLCJicyI6ImMzMlF2WXJDUUJTRnNaMXFLNUZVMDRvX1JacUZCY25yYU9VclpPNlYxV1ViRlFNS2RncUNQN0ZRTVM3Nk5DZXUtQmJlSkJnR0M3dVplLVk3NTl4UlRmVUozb0FpOEF4OEJ2ZVRxeHpvRHlhOGpXYjN4UkJtQ19aVHRRZXpnSm5BX0hwdXphbllxTFpaTGFRV1ZPZWdhcXNHNkFULUJzMUItM1M2QXY5WU1XRWNiU1RnZi1xRDZFcUQtREtGV2NwY0duaHUzYW5tQnRwMnlNTUV2S19HT2lOVlMzMkJEdUFkdUp1Mk9pVEp2RTRtNG1QQzdQa3paeHRmQW11N2lsTi1RNzlFdWFvWVJfNHRXRjdQUjVoT19tMmVXM0lTUll1a00tMVo5cVB3QUEiLCJpZCI6ImZjX1JSZ29hNXp1R2JlTXZNY1BwT0hEcVFVXzIifQ%3D%3D"
+  },
+  {
+   "question": "サンデーサイレンスの最高傑作は何ですか?",
+   "type": "ai_overview",
+   "page_token": "oQ9DnHicVVPLcqM6FNzMr5BVKuFpm1SlpgBLxtgII5AE2rgA-Yl4JHHix-7-y_2q-zWXZJLFLFrdarV0zkLnn3_loa3_-7Xen07929Pj4_l8fth13U5uHqru4dg_Fm_XtnrcdvKw_b2Rr9Wz99JNwxkwUkm00JeLTOV1BEUSGtWJ-fAluzm3Su95dUQrBvbbnHBaSBmmDVqiOjiSWpuGEvWhahspOF9RursWjfB43XeEwmWciSZKtGnFbJho_JQcgxfeXFZICq9k3EQpJmlDQ5qKRUwQIo3EycwuxAyZOZnrZRYcc3ICIoOS0z0WrZBLhkA5Re-s7WvW2CRne0ZUGRTqJc_V_jWpUVKlKEyaPkMQwkwLL9WMd2LGc87ER0XoIlFDbeirx0AaVQNN4buvhRrQDbQhTqlV1DxCUupCIkJq7idZbZQtnhdgH1I9yCpddKV6YYS6IPKDD3zk3qYJ-kIlGjryNKY8LmfSDH03iqbVhTJNrY7QDaXQ8hRt08bqCRWQahQi1i8xszQOkEpussCarXLdankb6FTFNYe9VzWoywypLjNySSAxCk_zCOOY6JXFfUgqSF83U-6XupUTHaiJKrJQt2LEpF9etZZlAcY-PhAyN4debtlVM-ktCBjYXUKdwqRBSUqlWpL9kevIipi4iKlwCev0UkfXsObbAmKNScFzI5BshgywFwlpxEee0pEg4sCJpqcMxRWw59iHmOJumTMYJsP_iWvsxQTcvTwrwFAmuuJaX8JQXONbTMY_jvd3Rlcc8_vI8f6-NWTsL6EpDlDASLE9ZaIqwFYcV7EnCrA-M7amAFNxp5-n32H441g_zvhb2D8PTlzFgHfN55A4c3Pn4NhhjlM47tmZO67Dd66zGHgx8HLgZec6uzk4O8C9DlB3YGSaC800o9sAf8Dkz35RD_rtj7-wTHP2bvVXZ1S851a-wNZSrwbvY2A6cDuAD1iu7KFONNTZDLwdeDtwfPc10M_rbXN6agoh79fD2j1txP36IJ6-5nyN8a4rrNv7rNyEH2G16iN_-hKTtXm_vry9bp8cfzV-31q8PFTRkl5X7VtmTC8bh2dm0Zpzf7xTDEcb2-PxxB6PrJFu_A_MLlku",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=oQ9DnHicVVPLcqM6FNzMr5BVKuFpm1SlpgBLxtgII5AE2rgA-Yl4JHHix-7-y_2q-zWXZJLFLFrdarV0zkLnn3_loa3_-7Xen07929Pj4_l8fth13U5uHqru4dg_Fm_XtnrcdvKw_b2Rr9Wz99JNwxkwUkm00JeLTOV1BEUSGtWJ-fAluzm3Su95dUQrBvbbnHBaSBmmDVqiOjiSWpuGEvWhahspOF9RursWjfB43XeEwmWciSZKtGnFbJho_JQcgxfeXFZICq9k3EQpJmlDQ5qKRUwQIo3EycwuxAyZOZnrZRYcc3ICIoOS0z0WrZBLhkA5Re-s7WvW2CRne0ZUGRTqJc_V_jWpUVKlKEyaPkMQwkwLL9WMd2LGc87ER0XoIlFDbeirx0AaVQNN4buvhRrQDbQhTqlV1DxCUupCIkJq7idZbZQtnhdgH1I9yCpddKV6YYS6IPKDD3zk3qYJ-kIlGjryNKY8LmfSDH03iqbVhTJNrY7QDaXQ8hRt08bqCRWQahQi1i8xszQOkEpussCarXLdankb6FTFNYe9VzWoywypLjNySSAxCk_zCOOY6JXFfUgqSF83U-6XupUTHaiJKrJQt2LEpF9etZZlAcY-PhAyN4debtlVM-ktCBjYXUKdwqRBSUqlWpL9kevIipi4iKlwCev0UkfXsObbAmKNScFzI5BshgywFwlpxEee0pEg4sCJpqcMxRWw59iHmOJumTMYJsP_iWvsxQTcvTwrwFAmuuJaX8JQXONbTMY_jvd3Rlcc8_vI8f6-NWTsL6EpDlDASLE9ZaIqwFYcV7EnCrA-M7amAFNxp5-n32H441g_zvhb2D8PTlzFgHfN55A4c3Pn4NhhjlM47tmZO67Dd66zGHgx8HLgZec6uzk4O8C9DlB3YGSaC800o9sAf8Dkz35RD_rtj7-wTHP2bvVXZ1S851a-wNZSrwbvY2A6cDuAD1iu7KFONNTZDLwdeDtwfPc10M_rbXN6agoh79fD2j1txP36IJ6-5nyN8a4rrNv7rNyEH2G16iN_-hKTtXm_vry9bp8cfzV-31q8PFTRkl5X7VtmTC8bh2dm0Zpzf7xTDEcb2-PxxB6PrJFu_A_MLlku",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdFYzFSVkl5TWkxR1lWOTVkMlp2Y0ZSTmFHUlFYMlowYVVSMGRFaGZNRW81UlhwS2NXZHBjMVJ6U3pKQ2NHdFBTWE5qY2pSQlUxWnBZWFpGV1hGV1ZYQnJhMk0zTVdOSGJtNWxWemxhVlRGcVJXODBRV3gxY2xCVVVSSVhVbEpuYjJFMWVuVkhZbVZOZGsxalVIQlBTRVJ4VVZVYUlrRklUakJGTjBkVGJtZHZRMWhyUzJKd1pWcHZaV2xMY2kxR05IQjJVbmd3VmtFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpampnNjNqZ3Jqamc2UGpnN3dnNDRPUTQ0T3Q0NE84NDRLNklPZVVveURwcDVJZzU0bTU1YjYwRUFoOXhsM0dQZyIsInF1ZXN0aW9uIjoi44K144Oz44OH44O844K144Kk44Os44Oz44K544Gu5pyA6auY5YKR5L2c44Gv5L2V44Gn44GZ44GLPyIsImxrIjoiR2luamdyWGpnN1BqZzRmamc3empnclhqZ3FUamc2empnN1BqZ3JrZzVweUE2YXVZSU9XQ2tlUzluQSIsImJzIjoiYzMyUXZZckNRQlNGc1oxcUs1RlUwNG9fUlpxRkJjbnJhT1VyWk82VjFXVWJGUU1LZGdxQ1A3RlFNUzc2TkNldS1CYmVKQmdHQzd1WmUtWTc1OXhSVGZVSjNvQWk4QXg4QnZlVHF4em9EeWE4aldiM3hSQm1DX1pUdFFlemdKbkFfSHB1emFuWXFMWlpMYVFXVk9lZ2Fxc0c2QVQtQnMxQi0zUzZBdjlZTVdFY2JTVGdmLXFENkVxRC1ES0ZXY3BjR25odTNhbm1CdHAyeU1NRXZLX0dPaU5WUzMyQkR1QWR1SnUyT2lUSnZFNG00bVBDN1Brelp4dGZBbXU3aWxOLVE3OUV1YW9ZUl80dFdGN1BSNWhPX20yZVczSVNSWXVrTS0xWjlxUHdBQSIsImlkIjoiZmNfUlJnb2E1enVHYmVNdk1jUHBPSERxUVVfMiJ9",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdFYzFSVkl5TWkxR1lWOTVkMlp2Y0ZSTmFHUlFYMlowYVVSMGRFaGZNRW81UlhwS2NXZHBjMVJ6U3pKQ2NHdFBTWE5qY2pSQlUxWnBZWFpGV1hGV1ZYQnJhMk0zTVdOSGJtNWxWemxhVlRGcVJXODBRV3gxY2xCVVVSSVhVbEpuYjJFMWVuVkhZbVZOZGsxalVIQlBTRVJ4VVZVYUlrRklUakJGTjBkVGJtZHZRMWhyUzJKd1pWcHZaV2xMY2kxR05IQjJVbmd3VmtFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpampnNjNqZ3Jqamc2UGpnN3dnNDRPUTQ0T3Q0NE84NDRLNklPZVVveURwcDVJZzU0bTU1YjYwRUFoOXhsM0dQZyIsInF1ZXN0aW9uIjoi44K144Oz44OH44O844K144Kk44Os44Oz44K544Gu5pyA6auY5YKR5L2c44Gv5L2V44Gn44GZ44GLPyIsImxrIjoiR2luamdyWGpnN1BqZzRmamc3empnclhqZ3FUamc2empnN1BqZ3JrZzVweUE2YXVZSU9XQ2tlUzluQSIsImJzIjoiYzMyUXZZckNRQlNGc1oxcUs1RlUwNG9fUlpxRkJjbnJhT1VyWk82VjFXVWJGUU1LZGdxQ1A3RlFNUzc2TkNldS1CYmVKQmdHQzd1WmUtWTc1OXhSVGZVSjNvQWk4QXg4QnZlVHF4em9EeWE4aldiM3hSQm1DX1pUdFFlemdKbkFfSHB1emFuWXFMWlpMYVFXVk9lZ2Fxc0c2QVQtQnMxQi0zUzZBdjlZTVdFY2JTVGdmLXFENkVxRC1ES0ZXY3BjR25odTNhbm1CdHAyeU1NRXZLX0dPaU5WUzMyQkR1QWR1SnUyT2lUSnZFNG00bVBDN1Brelp4dGZBbXU3aWxOLVE3OUV1YW9ZUl80dFdGN1BSNWhPX20yZVczSVNSWXVrTS0xWjlxUHdBQSIsImlkIjoiZmNfUlJnb2E1enVHYmVNdk1jUHBPSERxUVVfMiJ9"
+  },
+  {
+   "question": "一番強い産駒は?",
+   "type": "ai_overview",
+   "page_token": "ibGbDHicLZNNcqs4FIUHvRYySiUIkH9SlXoljGRMQDYCSVgTFwZszI_BsRP_zN5eeie9i15N81I9uPc7VafO6N7z--_mcKz__euf8nLpz2-vr9fr9WXfdfumeMm6l6p_Tc_3Y_a665rD7lfRfGbvs1PnBHNspoSDAIgPSlS9JF4XmNlFuuSUPNAjM3qVVXQlcblbcyXSpgnilvq09ipeAydoaB_oUzPG1zuN9_e0zWeq7jsuiB8mebuMgJPJKYmAukSVd1LtbUWbfLaVyqIx43ErAiEvHzGnlLcNi1xxzSU1hb4wtgm-rvkF5_IGQpPVRVUbwYOdmamcLS791CWHVMJZKhonw1NXEXQr5hQWMTmvY9IHETCUWzrskcE0IZ8pVpfBs2LgVVFSfiX64hIkoR4dyxMT1JeuKNf6FEdE9KERmKnrAVmXLo2VvpZ9FMzAjbn8sYzzMOClm-pl4ifeJ6vUrGi9PtU5oJWKQ6HC7byxAnlbLp3sJiTQs4rYQZODdUx3cQt7LnIiZE6o7H0mIVCY6grDhoGprgx4VEfPEDqrFelnWUu7xGx0P-G3iHAznYEZl4pxI4PKJTwj4rNwlLs14JobWI_0PAkMGFLZuNs7OMrEY8xlB84XNxF7j-QOLPFQmMk1zFxyjprGjJoMCmFffA5Hqgr0IM5tLjtja9B7UKtdShiQTa7WptfIOTVxmUe8zb_XsRjlPD8oDoxY0nC4w4K5hAnW-RKLfukoL20Jy0n9dHrXsKXZE22ia3isTaGGkIahZs80e6xhU5sAbWL9WJaGTA1PNTRo438LEc0kT-2fx0ULa49YiCRCKbKvaIFspPY2-hj4MdAf6Hc22i_wFWH7Poy-xxL6BwShPMHt3bSsOYYwqkZpEQ36ezUdcsshVwzcDdwNDJ9-SvO-2bWXtzbNm-fNsLu3In_eHPK3ny5tGNt3KXx8zbdF8B1kq37pOqeQb4znze38uXtD7mr8tYNqe8iWvrivjufEdG4FUomVHq2FO95rJgLj6Xg8mY5HcGSY_wG67TaV",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ibGbDHicLZNNcqs4FIUHvRYySiUIkH9SlXoljGRMQDYCSVgTFwZszI_BsRP_zN5eeie9i15N81I9uPc7VafO6N7z--_mcKz__euf8nLpz2-vr9fr9WXfdfumeMm6l6p_Tc_3Y_a665rD7lfRfGbvs1PnBHNspoSDAIgPSlS9JF4XmNlFuuSUPNAjM3qVVXQlcblbcyXSpgnilvq09ipeAydoaB_oUzPG1zuN9_e0zWeq7jsuiB8mebuMgJPJKYmAukSVd1LtbUWbfLaVyqIx43ErAiEvHzGnlLcNi1xxzSU1hb4wtgm-rvkF5_IGQpPVRVUbwYOdmamcLS791CWHVMJZKhonw1NXEXQr5hQWMTmvY9IHETCUWzrskcE0IZ8pVpfBs2LgVVFSfiX64hIkoR4dyxMT1JeuKNf6FEdE9KERmKnrAVmXLo2VvpZ9FMzAjbn8sYzzMOClm-pl4ifeJ6vUrGi9PtU5oJWKQ6HC7byxAnlbLp3sJiTQs4rYQZODdUx3cQt7LnIiZE6o7H0mIVCY6grDhoGprgx4VEfPEDqrFelnWUu7xGx0P-G3iHAznYEZl4pxI4PKJTwj4rNwlLs14JobWI_0PAkMGFLZuNs7OMrEY8xlB84XNxF7j-QOLPFQmMk1zFxyjprGjJoMCmFffA5Hqgr0IM5tLjtja9B7UKtdShiQTa7WptfIOTVxmUe8zb_XsRjlPD8oDoxY0nC4w4K5hAnW-RKLfukoL20Jy0n9dHrXsKXZE22ia3isTaGGkIahZs80e6xhU5sAbWL9WJaGTA1PNTRo438LEc0kT-2fx0ULa49YiCRCKbKvaIFspPY2-hj4MdAf6Hc22i_wFWH7Poy-xxL6BwShPMHt3bSsOYYwqkZpEQ36ezUdcsshVwzcDdwNDJ9-SvO-2bWXtzbNm-fNsLu3In_eHPK3ny5tGNt3KXx8zbdF8B1kq37pOqeQb4znze38uXtD7mr8tYNqe8iWvrivjufEdG4FUomVHq2FO95rJgLj6Xg8mY5HcGSY_wG67TaV",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdFYzFSVkl5TWkxR1lWOTVkMlp2Y0ZSTmFHUlFYMlowYVVSMGRFaGZNRW81UlhwS2NXZHBjMVJ6U3pKQ2NHdFBTWE5qY2pSQlUxWnBZWFpGV1hGV1ZYQnJhMk0zTVdOSGJtNWxWemxhVlRGcVJXODBRV3gxY2xCVVVSSVhVbEpuYjJFMWVuVkhZbVZOZGsxalVIQlBTRVJ4VVZVYUlrRklUakJGTjBkVGJtZHZRMWhyUzJKd1pWcHZaV2xMY2kxR05IQjJVbmd3VmtFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpampnNjNqZ3Jqamc2UGpnN3dnNDRPUTQ0T3Q0NE84NDRLNklPZVVveURwcDVJZzU0bTU1YjYwRUFoOXhsM0dQZyIsInF1ZXN0aW9uIjoi5LiA55Wq5by344GE55Sj6aeS44GvPyIsImxrIjoiR2hia3VJQWc1NVdxSU9XOHQtT0JoQ0RubEtNZzZhZVMiLCJicyI6ImMzMlF2WXJDUUJTRnNaMXFLNUZVMDRvX1JacUZCY25yYU9VclpPNlYxV1ViRlFNS2RncUNQN0ZRTVM3Nk5DZXUtQmJlSkJnR0M3dVplLVk3NTl4UlRmVUozb0FpOEF4OEJ2ZVRxeHpvRHlhOGpXYjN4UkJtQ19aVHRRZXpnSm5BX0hwdXphbllxTFpaTGFRV1ZPZWdhcXNHNkFULUJzMUItM1M2QXY5WU1XRWNiU1RnZi1xRDZFcUQtREtGV2NwY0duaHUzYW5tQnRwMnlNTUV2S19HT2lOVlMzMkJEdUFkdUp1Mk9pVEp2RTRtNG1QQzdQa3paeHRmQW11N2lsTi1RNzlFdWFvWVJfNHRXRjdQUjVoT19tMmVXM0lTUll1a00tMVo5cVB3QUEiLCJpZCI6ImZjX1JSZ29hNXp1R2JlTXZNY1BwT0hEcVFVXzIifQ==",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVdFYzFSVkl5TWkxR1lWOTVkMlp2Y0ZSTmFHUlFYMlowYVVSMGRFaGZNRW81UlhwS2NXZHBjMVJ6U3pKQ2NHdFBTWE5qY2pSQlUxWnBZWFpGV1hGV1ZYQnJhMk0zTVdOSGJtNWxWemxhVlRGcVJXODBRV3gxY2xCVVVSSVhVbEpuYjJFMWVuVkhZbVZOZGsxalVIQlBTRVJ4VVZVYUlrRklUakJGTjBkVGJtZHZRMWhyUzJKd1pWcHZaV2xMY2kxR05IQjJVbmd3VmtFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpampnNjNqZ3Jqamc2UGpnN3dnNDRPUTQ0T3Q0NE84NDRLNklPZVVveURwcDVJZzU0bTU1YjYwRUFoOXhsM0dQZyIsInF1ZXN0aW9uIjoi5LiA55Wq5by344GE55Sj6aeS44GvPyIsImxrIjoiR2hia3VJQWc1NVdxSU9XOHQtT0JoQ0RubEtNZzZhZVMiLCJicyI6ImMzMlF2WXJDUUJTRnNaMXFLNUZVMDRvX1JacUZCY25yYU9VclpPNlYxV1ViRlFNS2RncUNQN0ZRTVM3Nk5DZXUtQmJlSkJnR0M3dVplLVk3NTl4UlRmVUozb0FpOEF4OEJ2ZVRxeHpvRHlhOGpXYjN4UkJtQ19aVHRRZXpnSm5BX0hwdXphbllxTFpaTGFRV1ZPZWdhcXNHNkFULUJzMUItM1M2QXY5WU1XRWNiU1RnZi1xRDZFcUQtREtGV2NwY0duaHUzYW5tQnRwMnlNTUV2S19HT2lOVlMzMkJEdUFkdUp1Mk9pVEp2RTRtNG1QQzdQa3paeHRmQW11N2lsTi1RNzlFdWFvWVJfNHRXRjdQUjVoT19tMmVXM0lTUll1a00tMVo5cVB3QUEiLCJpZCI6ImZjX1JSZ29hNXp1R2JlTXZNY1BwT0hEcVFVXzIifQ%3D%3D"
+  }
+ ]
+}
