@@ -2,7 +2,7 @@
  * 全種牡馬のIDリスト
  * 
  * 過去3年間に産駒が出走している種牡馬 (既存ページは維持し、50レース以上・産駒10頭以上の種牡馬を追加)
- * gcs/v2/generate_lists.py が JRA-VAN 由来のデータから自動生成（2026-12-18時点: 222頭）
+ * gcs/v2/generate_lists.py が JRA-VAN 由来のデータから自動生成（2026-12-22時点: 223頭）
  */
 
 export interface SireInfo {
@@ -230,7 +230,8 @@ export const ALL_SIRES: SireInfo[] = [
   { id: 59996, name: 'リオンリオン' },
   { id: 78400, name: "St Mark's Basilica" },
   { id: 78859, name: 'Curlin' },
+  { id: 43628, name: 'ドリームバレンチノ' },
   { id: 50374, name: 'ウィルテイクチャージ' },
-  { id: 80877, name: 'ステルヴィオ' },
   { id: 55871, name: 'チュウワウィザード' },
+  { id: 80877, name: 'ステルヴィオ' },
 ];

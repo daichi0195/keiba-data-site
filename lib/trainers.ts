@@ -2,7 +2,7 @@
  * 全調教師のIDリスト
  * 
  * 過去3年間に出走記録のある調教師 (既存ページは維持し、現役で30レース以上の調教師を追加)
- * gcs/v2/generate_lists.py が JRA-VAN 由来のデータから自動生成（2026-12-18時点: 193調教師）
+ * gcs/v2/generate_lists.py が JRA-VAN 由来のデータから自動生成（2026-12-22時点: 194調教師）
  */
 
 export interface TrainerInfo {
@@ -205,4 +205,5 @@ export const ALL_TRAINERS: TrainerInfo[] = [
   { id: 1213, name: '秋本大介', kana: 'あきもとだいすけ' },
   { id: 1220, name: '松尾卓哉', kana: 'まつおたくや' },
   { id: 1222, name: '古賀大生', kana: 'こがひろき' },
+  { id: 1223, name: '三樹祐輔', kana: 'みきゆうすけ' },
 ];

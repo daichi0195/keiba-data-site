@@ -128,7 +128,7 @@
 "surface": "turf",
 "distance": 1600,
 "course": "/courses/hanshin/turf/1600",
-"last_date": "2025-12-21",
+"last_date": "2026-12-20",
 "count": 10
 },
 {
@@ -1360,8 +1360,8 @@
 "surface": "turf",
 "distance": 1600,
 "course": "/courses/nakayama/turf/1600",
-"last_date": "2025-12-20",
-"count": 9
+"last_date": "2026-12-19",
+"count": 10
 },
 {
 "slug": "shion-stakes",
@@ -1811,8 +1811,8 @@
 "surface": "dirt",
 "distance": 1400,
 "course": "/courses/chukyo/dirt/1400",
-"last_date": "2025-12-21",
-"count": 4
+"last_date": "2026-12-20",
+"count": 5
 },
 {
 "slug": "citrine-stakes",
@@ -1899,8 +1899,8 @@
 "surface": "turf",
 "distance": 1200,
 "course": "/courses/hanshin/turf/1200",
-"last_date": "2025-12-20",
-"count": 8
+"last_date": "2026-12-19",
+"count": 9
 },
 {
 "slug": "dahlia-sho",
@@ -1921,7 +1921,7 @@
 "surface": "turf",
 "distance": 1800,
 "course": "/courses/nakayama/turf/1800",
-"last_date": "2025-12-21",
+"last_date": "2026-12-20",
 "count": 10
 },
 {
@@ -2020,8 +2020,8 @@
 "surface": "dirt",
 "distance": 1800,
 "course": "/courses/hanshin/dirt/1800",
-"last_date": "2025-12-21",
-"count": 8
+"last_date": "2026-12-20",
+"count": 9
 },
 {
 "slug": "perseus-stakes",
@@ -2042,8 +2042,8 @@
 "surface": "dirt",
 "distance": 1800,
 "course": "/courses/hanshin/dirt/1800",
-"last_date": "2025-12-20",
-"count": 1
+"last_date": "2026-12-19",
+"count": 2
 },
 {
 "slug": "polaris-stakes",
@@ -2328,8 +2328,8 @@
 "surface": "turf",
 "distance": 1200,
 "course": "/courses/chukyo/turf/1200",
-"last_date": "2025-12-20",
-"count": 1
+"last_date": "2026-12-19",
+"count": 2
 },
 {
 "slug": "yamato-stakes",
