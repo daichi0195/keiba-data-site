@@ -5,6 +5,7 @@ import Link from '@/components/HardLink';
 import { notFound } from 'next/navigation';
 import { getCourseDataFromGCS } from '@/lib/getCourseDataFromGCS';
 import { ALL_COURSES, getCourseUrl } from '@/lib/courses';
+import { RACES } from '@/lib/races';
 import { ALL_JOCKEYS } from '@/lib/jockeys';
 import { ALL_SIRES } from '@/lib/sires';
 import { ALL_TRAINERS } from '@/lib/trainers';
@@ -1046,7 +1047,7 @@ export default async function CoursePage({ params }: Props) {
     { id: 'popularity', label: '人気別' },
     { id: 'gate', label: '枠順別' },
     ...(showBadGate ? [{ id: 'gate-bad', label: '道悪の枠' }] : []),
-    { id: 'running-style', label: '脚質別' },
+    ...(styleRows.length ? [{ id: 'running-style', label: '脚質別' }] : []),
     ...(trackCondRows.length ? [{ id: 'track-condition', label: '馬場状態' }] : []),
     { id: 'gender', label: '性別' },
     { id: 'horse-weight', label: '馬体重別' },
@@ -1070,7 +1071,19 @@ export default async function CoursePage({ params }: Props) {
     const [y, m, d] = iso.split('-').map(Number);
     return `${m}/${d}（${'日月火水木金土'[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]}）`;
   };
-  const raceName = (x: CourseRace) => <>{x.g && x.g !== 'L' ? <i className={`${s.gr} ${s[x.g.toLowerCase()] ?? s.gx}`}>{x.g}</i> : null}{x.n}</>;
+  // レース名 → レース別ページ（/races/<slug>）。このコースで行われるレースのページだけを対象に、名前が一致するか、
+  // 冠つきの名前の末尾が一致するもの（「フジテレビ賞スプリングステークス」→「スプリングステークス」）へリンクする。
+  // 重賞は格付けも一致するものだけ（同じ名前で格付けが違うのは別のレース。例：府中牝馬ステークスの G2 と G3）。
+  // 代替開催で他の競馬場のレースがこのコースで行われた回は、リンクしない（レースページは本来のコースの集計のため）
+  const racePages = RACES.filter((r) => r.course === currentCourseUrl && !r.test);
+  // リンクにするときは、レースページの名前で出す（同じレースが年によって冠つき・冠なしで並ばないように）
+  const raceLink = (name: string, grade?: string | null) => {
+    if (!name) return name;
+    const graded = grade === 'G1' || grade === 'G2' || grade === 'G3';
+    const hit = racePages.filter((r) => (name === r.name || (r.name.length >= 4 && name.endsWith(r.name))) && (!graded || r.grade === grade));
+    return hit.length === 1 ? <Link prefetch={false} href={`/races/${hit[0].slug}`}>{hit[0].name}</Link> : name;
+  };
+  const raceName = (x: CourseRace) => <>{x.g && x.g !== 'L' ? <i className={`${s.gr} ${s[x.g.toLowerCase()] ?? s.gx}`}>{x.g}</i> : null}{raceLink(x.n, x.g)}</>;
   const person = (name: string, pid: number | undefined, dir: string) => (pid ? <Link prefetch={false} href={`/${dir}/${pid}`}>{name}</Link> : name || '—');
 
   return (
@@ -1226,7 +1239,7 @@ export default async function CoursePage({ params }: Props) {
                     {gradedRaces.map((g) => (
                       <li key={g.race_name}>
                         <i className={`${s.gr} ${s[g.grade.toLowerCase()] ?? s.gx}`}>{g.grade}</i>
-                        {g.race_name}
+                        {raceLink(g.race_name, g.grade)}
                       </li>
                     ))}
                   </ul>
@@ -1245,7 +1258,7 @@ export default async function CoursePage({ params }: Props) {
               label={`${NAME}のクラス別の平均タイム`}
               cols={[{ label: 'クラス', key: true }, { label: '平均タイム', num: true }, { label: '最速', num: true }, { label: '上がり3F', num: true }, { label: 'レース数', num: true, ml: 'レース' }]}
               rows={classTimes.map((r) => [r.class_name, formatRaceTime(r.avg_time) ?? '—', formatRaceTime(r.best_time) ?? '—', r.avg_last3f ? `${r.avg_last3f.toFixed(1)}秒` : '—', `${r.races}`])}
-              note={fastestTime ? <>{fastestYear}年以降の最速勝ちタイムは <b>{formatRaceTime(fastestTime.final_time)}</b>（{jaYmd(fastestTime.date)}・{fastestTime.race_name}・{fastestTime.horse_name}・{fastestTime.track_condition === '稍' ? '稍重' : fastestTime.track_condition === '不' ? '不良' : fastestTime.track_condition}）。当サイトのデータからの値で、JRA公式のコースレコードとは異なる場合があります</> : undefined}
+              note={fastestTime ? <>{fastestYear}年以降の最速勝ちタイムは <b>{formatRaceTime(fastestTime.final_time)}</b>（{[jaYmd(fastestTime.date), fastestTime.race_name, fastestTime.horse_name, fastestTime.track_condition === '稍' ? '稍重' : fastestTime.track_condition === '不' ? '不良' : fastestTime.track_condition].filter(Boolean).join('・')}）。当サイトのデータからの値で、JRA公式のコースレコードとは異なる場合があります</> : undefined}
             />
           </section>
         )}
@@ -1287,18 +1300,21 @@ export default async function CoursePage({ params }: Props) {
             <Cond rows={badGateRows} keyLabel="枠番" />
           </section>
         )}
-        <section id="running-style" className={s.sc} aria-label="脚質別データ">
-          <Head title="脚質別" />
-          <Cond
-            rows={styleRows}
-            keyLabel="脚質"
-            extra={
-              <p className={s['cp-f']}>
-                <More anchor="running-style" label="脚質の定義を見る" />
-              </p>
-            }
-          />
-        </section>
+        {/* データが1行も無いコース（直線だけの新潟芝1000m）は節ごと出さない */}
+        {styleRows.length > 0 && (
+          <section id="running-style" className={s.sc} aria-label="脚質別データ">
+            <Head title="脚質別" />
+            <Cond
+              rows={styleRows}
+              keyLabel="脚質"
+              extra={
+                <p className={s['cp-f']}>
+                  <More anchor="running-style" label="脚質の定義を見る" />
+                </p>
+              }
+            />
+          </section>
+        )}
 
         {trackCondRows.length > 0 && (
           <section id="track-condition" className={s.sc} aria-label="馬場状態別の傾向">
@@ -1367,7 +1383,7 @@ export default async function CoursePage({ params }: Props) {
               label={`${NAME}の重賞の勝ち馬`}
               cols={[{ label: 'レース', key: true }, { label: '日付', num: true }, { label: '勝ち馬' }, { label: '騎手' }, { label: '人気', num: true }, { label: 'タイム', num: true }]}
               rows={gradedWinners.map((w) => [
-                <><i className={`${s.gr} ${s[w.grade.toLowerCase()] ?? s.gx}`}>{w.grade}</i>{w.race_name}</>,
+                <><i className={`${s.gr} ${s[w.grade.toLowerCase()] ?? s.gx}`}>{w.grade}</i>{raceLink(w.race_name, w.grade)}</>,
                 w.date.slice(0, 10).replace(/-/g, '/'),
                 <b key="h">{w.horse_name}</b>,
                 w.jockey_name,

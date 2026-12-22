@@ -118,8 +118,10 @@
 .ov-g .w dd b{font-size:13px}
 .ov-r{padding:10px var(--c-pad) 12px}
 .ov-r h3{font-size:13px;font-weight:700;color:var(--c-text-sub)}
-.ov-r ul{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px;list-style:none;font-size:14px}
+.ov-r ul{display:flex;flex-wrap:wrap;gap:12px 14px;margin-top:8px;list-style:none;font-size:14px}
 .ov-r li{display:flex;align-items:center;white-space:nowrap}
+/* 重賞名はレースページへのリンク。行が重なっても指で押し分けられるよう、押せる範囲を上下に広げる */
+.ov-r li a{padding:6px 0;margin:-6px 0}
 .ov-r .gr{vertical-align:0}
 
 /* ----- データ概要 ----- */
