@@ -250,7 +250,14 @@
   .lm:not(.open-t) > .jk-full::after{content:none}
   .lm:not(.open-t) .jk-tw{margin:0;overflow:visible}
   .lm:not(.open-t) .jk-t{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;column-gap:10px;width:auto;padding-bottom:6px;font-size:inherit;white-space:normal}
-  .lm:not(.open-t) .jk-t thead,.lm:not(.open-t) .jk-t tr.sum,.lm:not(.open-t) .jk-t tr.more{display:none}
+  .lm:not(.open-t) .jk-t tr.sum,.lm:not(.open-t) .jk-t tr.more{display:none}
+  /* 横棒の上の見出し：項目名｜（棒）｜複勝率（レースページの .cb-h と同じ見た目） */
+  .lm:not(.open-t) .jk-t thead{display:contents}
+  .lm:not(.open-t) .jk-t thead tr{display:grid;grid-template-columns:subgrid;grid-column:1 / -1;align-items:center;height:26px}
+  .lm:not(.open-t) .jk-t thead th{all:unset;display:none}
+  .lm:not(.open-t) .jk-t thead th.k,.lm:not(.open-t) .jk-t thead th.bc,.lm:not(.open-t) .jk-t thead th.v{display:block;font-size:12px;font-weight:700;line-height:1;color:var(--ink-sub);white-space:nowrap}
+  .lm:not(.open-t) .jk-t thead th.bc{visibility:hidden}
+  .lm:not(.open-t) .jk-t thead th.v{text-align:right}
   .lm:not(.open-t) .jk-t tbody{display:contents}
   .lm:not(.open-t) .jk-t tr,.lm.open-m:not(.open-t) .jk-t tr.more{display:grid;grid-template-columns:subgrid;grid-column:1 / -1;align-items:center;height:36px}
   .lm:not(.open-t) .jk-t td{all:unset;display:none}
@@ -475,6 +482,12 @@
   /* 表が横にはみ出さない幅では、名前は全文を出す（横に送ったときだけ3文字に縮める） */
   .jk-tw:not(.sx) .nm.lg{max-width:none}
   .jk-pn > .jk-st:first-child:not(.lst):not(:has(> .jk-note)){margin-top:-16px}
+  /* 芝・ダートの切り替えで包んだ表（.sfp）も同じく板の上端に付ける */
+  .jk-pn > .sfp:first-child > .jk-st:first-child:not(.lst):not(:has(> .jk-note)),
+  .jk-pn > .sfp:first-child ~ .sfp > .jk-st:first-child:not(.lst):not(:has(> .jk-note)){margin-top:-16px}
+  /* 板が表だけで終わるとき（表の下の「全項目を見る」は900px以上で隠れる）は、下の余白も上と同じく0にする（2026-12-22 オーナー：上下の余白を揃える） */
+  .jk-pn:has(> .jk-st:first-child:last-child:not(.lst) > .jk-ft.only-t),
+  .jk-pn:has(> .sfp:first-child > .jk-st:not(.lst) > .jk-ft.only-t):not(:has(> :not(.sfp))){padding-bottom:0}
   /* 横棒の列：棒だけ（数値は複勝率の列にある）。幅は固定して表ごとにばらつかせない */
   .jk-st:not(.lst) .jk-t:not(.rkt) .bc{display:table-cell;box-sizing:content-box;height:calc(var(--row) - 1px);width:72px;min-width:72px;max-width:72px;padding:0 10px 0 4px;text-align:left}
   .jk-t{font-size:12px}
@@ -954,3 +967,27 @@
 .rd .es-lt .rd-p2{background:var(--c-rank2)}
 .rd .es-lt .rd-p3{background:var(--c-rank3)}
 .rd-d{white-space:nowrap}
+
+/* 条件別の「全体・芝・ダート」切り替え（SfSwitch、見出しの横）。選んだ札は芝・ダートの札と同じ色で塗る */
+.sw{display:flex;flex:none;gap:6px}
+.sw-b{min-width:0;height:30px;padding:0 12px;border:0;border-radius:6px;background:var(--panel);box-shadow:var(--jk-shadow);color:var(--ink);font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.sw-b:hover{background:var(--chip-hover)}
+.sw-b.on{color:#FFFFFF;box-shadow:none;cursor:default}
+.sw-b.all.on{background:var(--c-th-text)}
+.sw-b.turf.on{background:var(--c-turf)}
+.sw-b.dirt.on{background:var(--c-dirt)}
+.sw-b:focus-visible{outline:2px solid var(--c-theme);outline-offset:2px}
+/* 表の出し分け：既定は全体、節の data-sf で芝・ダート */
+.sfp.turf,.sfp.dirt{display:none}
+[data-sf="turf"] .sfp.all,[data-sf="dirt"] .sfp.all{display:none}
+[data-sf="turf"] .sfp.turf,[data-sf="dirt"] .sfp.dirt{display:block}
+/* 開いたときの横棒（.lmb）の見出し行 */
+.jk-bl li.bl-h{height:26px;font-size:12px;font-weight:700;color:var(--ink-sub)}
+.jk-bl li.bl-h b{font-weight:700;text-align:right}
+/* 牡馬・牝馬を左右に比べる図（Butterfly の sides）：牡馬は青、牝馬はピンク（枠4・枠8の色） */
+.root{--es-ml:#2573CD;--es-fm:#DC6179}
+.sf.ml{background:var(--es-ml)}.sf.fm{background:var(--es-fm)}
+.es-bf .lg .sq.ml{background:var(--es-ml)}
+.es-bf .lg .sq.fm{background:var(--es-fm)}
+.es-bf-s.ml .jk-b i{background:var(--es-ml)}
+.es-bf-s.fm .jk-b i{background:var(--es-fm)}

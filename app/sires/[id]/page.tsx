@@ -15,10 +15,11 @@ import {
   PageNav, Pn, RecentRuns, RideDays, Sec, SfTag, Stats, ThinNote, Titles, TrendRows, gateRows as toGateRows, sfKey,
   type CourseRow, type MeterItem, type NameLink, type TrendItem,
 } from '@/components/v6/entity/parts';
-import { Butterfly, CondBars, FigRow, LineChart, YearCharts } from '@/components/v6/entity/charts';
+import { Butterfly, CondBars, FigRow, LineChart, YearCharts, type BfSide } from '@/components/v6/entity/charts';
 import { R, ZERO, fill, int, pct, type Row } from '@/components/v6/entity/format';
 import type { StatsProps } from '@/components/v6/entity/Stats';
 import { cx } from '@/components/v6/entity/cx';
+import SfSwitch from '@/components/v6/entity/SfSwitch';
 import { getRides, byDay } from '@/lib/weekRides';
 
 // 旧部品の行の型（集計の途中で使う）
@@ -1047,6 +1048,40 @@ export default async function SirePage({
   const genderRows = fill(['牡馬', '牝馬', 'セン馬'], sire.gender_stats, (r: any) => r.name);
   const ageRows = fill(['2歳', '3歳', '4歳', '5歳', '6歳-'], sire.age_stats, (r: any) => r.age);
   const weightRows = fill(['400kg以下', '401-420kg', '421-440kg', '441-460kg', '461-480kg', '481-500kg', '501-520kg', '521-540kg', '541kg以上'], sire.horse_weight_stats ?? [], (r: any) => r.weight_category, (k) => k.replace(/kg/g, ''));
+  // 条件別の「全体・芝・ダート」（generate_extras.py の split_stats）。全体は既存の行をそのまま使う
+  type Split = { turf: Row[]; dirt: Row[] };
+  const split = (sire as any).split_stats as Record<'all' | 'turf' | 'dirt', Record<string, any[]>> | undefined;
+  const sfRows = (dim: string, order: string[], labelOf: (k: string) => ReactNode = (k) => k): Split | undefined => {
+    if (!split) return undefined;
+    const mk = (sf: 'turf' | 'dirt') => order.map((k) => R((split[sf]?.[dim] ?? []).find((r: any) => String(r.key) === k), labelOf(k), k));
+    return { turf: mk('turf'), dirt: mk('dirt') };
+  };
+  const CLASS_ORDER = ['G1', 'G2', 'G3', 'オープン', '3勝', '2勝', '1勝', '未勝利', '新馬'];
+  const classSplit = sfRows('class', CLASS_ORDER, (c) => (/^G\d$/.test(c) ? <GTag g={c} /> : c));
+  const styleSplit = sfRows('running_style', ['escape', 'lead', 'pursue', 'close'], (k) => ({ escape: '逃げ', lead: '先行', pursue: '差し', close: '追込' } as Record<string, string>)[k]);
+  const gateSplit: Split | undefined = split ? {
+    turf: toGateRows((split.turf?.gate ?? []).map((r: any) => ({ ...r, gate: r.key }))),
+    dirt: toGateRows((split.dirt?.gate ?? []).map((r: any) => ({ ...r, gate: r.key }))),
+  } : undefined;
+  const POP_ORDER = ['1番人気', '2番人気', '3番人気', '4番人気', '5番人気', '6〜9番人気', '10番人気以下'];
+  const popRows = split ? fill(POP_ORDER, split.all?.popularity ?? [], (r: any) => r.key) : [];
+  const popSplit = sfRows('popularity', POP_ORDER);
+  const INT_ORDER = ['連闘・中1週', '中2〜3週', '中4〜8週', '中9週〜半年', '半年以上'];
+  const intRows = split ? fill(INT_ORDER, split.all?.interval ?? [], (r: any) => r.key) : [];
+  const intSplit = sfRows('interval', INT_ORDER);
+  const genderSplit = sfRows('gender', ['牡馬', '牝馬', 'セン馬']);
+  const ageSplit = sfRows('age', ['2歳', '3歳', '4歳', '5歳', '6歳-']);
+  const WEIGHT_ORDER = ['400kg以下', '401-420kg', '421-440kg', '441-460kg', '461-480kg', '481-500kg', '501-520kg', '521-540kg', '541kg以上'];
+  const weightSplit = sfRows('horse_weight', WEIGHT_ORDER, (k) => k.replace(/kg/g, ''));
+  const changeSplit = sfRows('distance_change', ['距離短縮', '同距離', '距離延長']);
+  const BAND_ORDER = ['〜1200m', '1300〜1400m', '1500〜1600m', '1700〜1800m', '1900〜2000m', '2100〜2400m', '2500m〜'];
+  // 距離帯：出走のない距離帯は出さない（全体で出走のある距離帯だけを、芝・ダートでも同じ並びで出す）
+  const bandKeys = split ? BAND_ORDER.filter((k) => (split.all?.distance_band ?? []).some((r: any) => r.key === k)) : [];
+  const bandAll = split ? fill(bandKeys, split.all?.distance_band ?? [], (r: any) => r.key) : [];
+  const bandSplit = sfRows('distance_band', bandKeys);
+  const TRACK_ORDER = ['良', '稍重', '重', '不良'];
+  const trackAll = split ? fill(TRACK_ORDER, split.all?.track_condition ?? [], (r: any) => r.key) : [];
+  const trackSplit = sfRows('track_condition', TRACK_ORDER);
   const SF3: [string, string][] = [['芝', 'turf'], ['ダート', 'dirt'], ['障害', 'steeplechase']];
   const surfRows = SF3.map(([ja, en]) => R(sire.surface_stats.find((x: any) => x.surface === ja), <SfTag sf={sfKey(en)} />, ja));
   const sc = sire.surface_change_stats;
@@ -1171,6 +1206,27 @@ export default async function SirePage({
     .map(([key, label, g]) => [key, sexFig(label, g), sexLine(label, g)] as [string, ReactNode, string[]])
     .filter(([, fig]) => fig);
   const hasSexBands = sexFigs.length > 0;
+  // 牡馬・牝馬別の距離：全体・芝・ダートで切り替え、牡馬（左）と牝馬（右）を比べる図（出走10回未満の距離帯は「-」）
+  const SEX_SIDES: [BfSide, BfSide] = [{ label: '牡馬', short: '牡', cls: 'ml' }, { label: '牝馬', short: '牝', cls: 'fm' }];
+  const sexFigOf = (sf: 'all' | 'turf' | 'dirt') => {
+    const m = split?.[sf]?.distance_band_male ?? [], f = split?.[sf]?.distance_band_female ?? [];
+    const k = (rows: any[], c: string) => sexOk(rows.find((r: any) => r.key === c));
+    const cats = BAND_ORDER.filter((c) => k(m, c) || k(f, c));
+    if (cats.length === 0) return null;
+    const sfName = sf === 'all' ? '' : sf === 'turf' ? '芝・' : 'ダート・';
+    return (
+      <Butterfly
+        title={`${sfName}牡馬と牝馬の距離帯別 複勝率`}
+        sides={SEX_SIDES}
+        label={`${W}の${sfName}距離帯別の複勝率：${cats.map((c) => `${c} 牡馬${k(m, c) ? pct(k(m, c).place_rate) : 'なし'}・牝馬${k(f, c) ? pct(k(f, c).place_rate) : 'なし'}`).join('、')}`}
+        rows={cats.map((c) => ({ label: c, l: k(m, c)?.place_rate, ln: k(m, c)?.races, r: k(f, c)?.place_rate, rn: k(f, c)?.races }))}
+        foot="出走10回未満の距離帯は「-」。太字は牡馬と牝馬で高い方です"
+      />
+    );
+  };
+  const sexPanels = ([['all', '全体'], ['turf', '芝'], ['dirt', 'ダート']] as ['all' | 'turf' | 'dirt', string][])
+    .map(([key, label]) => ({ key, label, node: sexFigOf(key) }))
+    .filter((p) => p.node) as SwPanel[];
   // 前走からの距離変更
   const changeRows2 = fill(['距離短縮', '同距離', '距離延長'], distanceChange, (r: any) => r.category);
 
@@ -1193,13 +1249,33 @@ export default async function SirePage({
   ];
   const lines = (text: string | null) => (text ?? '').split('\n');
 
+  // 節：見出しの横に「全体・芝・ダート」の切り替え、板の中に3枚（選んでいないものは CSS で隠す）
+  type SwPanel = { key: 'all' | 'turf' | 'dirt'; label: string; node: ReactNode };
+  const hasRaces = (rs: Row[]) => rs.some((r) => (r.races ?? 0) > 0);
+  // 競馬場別が切り替えになり、芝の表に洋芝の集計行が付くか（補足文をこれに合わせる）
+  const rcTurfSwitch = enoughRaces && hasRaces(rcTurfRows) && hasRaces(rcDirtRows) && rcTurfSum.length > 0;
+  const swSec = (id: string, title: string, sub: string, panels: SwPanel[], before: ReactNode = null) => (
+    <Sec id={id} head={<Head title={title} sub={sub || undefined} aside={<SfSwitch sectionId={id} items={panels.map(({ key, label }) => ({ key, label }))} label={`${title}の馬場`} />} />}>
+      <Pn>
+        {before}
+        {panels.map((p) => <div key={p.key} className={cx('sfp', p.key)}>{p.node}</div>)}
+      </Pn>
+    </Sec>
+  );
   // 節：条件別（補足文「出走30以上で…」は板の外、見出しの下）
   const cond = (
     id: string, title: string, rows: Row[], opt: Partial<StatsProps> & { keyLabel: string },
-    { sub = '', note = true, markRows = null, before = null, own = false }: { sub?: string; note?: boolean; markRows?: Row[] | null; before?: ReactNode; own?: boolean } = {},
+    { sub = '', note = true, markRows = null, before = null, own = false, sf, sfOpt }: { sub?: string; note?: boolean; markRows?: Row[] | null; before?: ReactNode; own?: boolean; sf?: Split; sfOpt?: { turf?: Partial<StatsProps>; dirt?: Partial<StatsProps> } } = {},
   ) => {
-    return (
-      <Sec id={id} head={<Head title={title} sub={[sub, 'グラフは複勝率'].filter(Boolean).join('。')} />}>
+    // 芝・ダートの切り替え：その馬場の出走が無い札は出さない
+    const panels = sf ? [
+      { key: 'all' as const, label: '全体', node: <Stats rows={rows} {...opt} /> },
+      ...(hasRaces(sf.turf) ? [{ key: 'turf' as const, label: '芝', node: <Stats rows={sf.turf} {...opt} {...sfOpt?.turf} /> }] : []),
+      ...(hasRaces(sf.dirt) ? [{ key: 'dirt' as const, label: 'ダート', node: <Stats rows={sf.dirt} {...opt} {...sfOpt?.dirt} /> }] : []),
+    ] : [];
+    // 芝・ダートの両方に出走があるときだけ切り替えにする（片方だけなら「全体」とほぼ同じ表になるため）
+    return panels.length === 3 ? swSec(id, title, sub, panels, before) : (
+      <Sec id={id} head={<Head title={title} sub={sub || undefined} />}>
         <Pn>{before}<Stats rows={rows} {...opt} /></Pn>
       </Sec>
     );
@@ -1215,10 +1291,10 @@ export default async function SirePage({
   const weekDays = byDay(rides.week);
   const navItems = [
     ...(weekDays.length ? [['week-rides', '今週の出走']] : []), ...(rides.recent.length ? [['recent-rides', '直近の成績']] : []), ['leading', '年度別'],
-    ['characteristics', '特徴'], ['class-stats', 'クラス別'], ['running-style-stats', '脚質別'], ['gate-stats', '枠順別'],
-    ['distance-stats', '距離別'], ...(hasBands ? [['distance-surface-stats', '芝ダ距離']] : []), ...(hasSexBands ? [['distance-sex-stats', '牡牝距離']] : []),
-    ...(distanceChange.length ? [['distance-change-stats', '短縮・延長']] : []), ['gender-stats', '性別'], ['age-stats', '馬齢別'], ['horse-weight-stats', '馬体重別'],
-    ['surface-stats', '芝・ダート'], ...(changeRows.length ? [['surface-change-stats', '芝ダ変わり']] : []), ['track-condition-stats', '馬場状態'], ['racecourse-stats', '競馬場別'], ...(showRcSurf ? [['racecourse-surface-stats', '芝ダ競馬場']] : []),
+    ['characteristics', '特徴'], ['class-stats', 'クラス別'], ...(popRows.length ? [['popularity-stats', '人気別']] : []), ['running-style-stats', '脚質別'], ['gate-stats', '枠順別'],
+    ['distance-stats', '距離別'], ...(sexPanels.length > 0 ? [['distance-sex-stats', '牡牝距離']] : []),
+    ...(distanceChange.length ? [['distance-change-stats', '短縮・延長']] : []), ...(intRows.length ? [['interval-stats', '出走間隔']] : []), ['gender-stats', '性別'], ['age-stats', '馬齢別'], ['horse-weight-stats', '馬体重別'],
+    ['surface-stats', '芝・ダート'], ...(changeRows.length ? [['surface-change-stats', '芝ダ変わり']] : []), ['track-condition-stats', '馬場状態'], ['racecourse-stats', '競馬場別'],
     ['course-stats', 'コース別'], ['dam-sire-stats', '母父別'], ...(crops.length ? [['crop-section', '勝ち上がり']] : []), ...(notableProgeny.length ? [['progeny-section', '代表産駒']] : []),
   ].filter(([id]) => enoughRaces || !thinHidden.has(id)).map(([id, label]) => ({ id, label }));
 
@@ -1295,71 +1371,41 @@ export default async function SirePage({
             />
           </Sec>
         )}
-        {cond('class-stats', 'クラス別', classRows, { keyLabel: 'クラス' })}
-        {cond('running-style-stats', '脚質別', styleRows, { keyLabel: '脚質', hint: <DefLink anchor="running-style" /> })}
-        {cond('gate-stats', '枠順別', gRows, { keyLabel: '枠番' })}
-        {cond('distance-stats', '距離別', distRows, { keyLabel: '距離', hint: <DefLink anchor="distance" /> })}
-        {hasBands && (
-          <Sec id="distance-surface-stats" head={<Head title="芝・ダート別の距離" sub="芝とダートそれぞれの距離帯別" />}>
-            <Pn>
-              {figBands}
-              {turfBand.length > 0 && (
-                <>
-                  <p className={cx('es-sub')}><SfTag sf="turf" /></p>
-                  <Stats rows={turfBand} keyLabel="距離" extra="es-nol" />
-                </>
-              )}
-              {dirtBand.length > 0 && (
-                <>
-                  <p className={cx('es-sub')}><SfTag sf="dirt" /></p>
-                  <Stats rows={dirtBand} keyLabel="距離" extra="es-nol" />
-                </>
-              )}
-            </Pn>
-          </Sec>
-        )}
-        {hasSexBands && (
-          <Sec id="distance-sex-stats" head={<Head title="牡馬・牝馬別の距離" sub="芝とダートそれぞれの距離帯別。牡馬はセン馬を含む" />}>
-            <Pn>
-              {sexFigs.map(([key, fig, text]) => (
-                <div key={key}>{fig}</div>
-              ))}
-            </Pn>
-          </Sec>
-        )}
-        {changeRows2.length > 0 && cond('distance-change-stats', '距離短縮・延長別', changeRows2, { keyLabel: '前走比' }, { sub: '前走（平地）からの距離の変化' })}
+        {cond('class-stats', 'クラス別', classRows, { keyLabel: 'クラス' }, { sf: classSplit })}
+        {popRows.length > 0 && cond('popularity-stats', '人気別', popRows, { keyLabel: '人気' }, { sf: popSplit })}
+        {cond('running-style-stats', '脚質別', styleRows, { keyLabel: '脚質', hint: <DefLink anchor="running-style" /> }, { sf: styleSplit })}
+        {cond('gate-stats', '枠順別', gRows, { keyLabel: '枠番' }, { sf: gateSplit })}
+        {bandAll.length > 0
+          ? cond('distance-stats', '距離別', bandAll, { keyLabel: '距離' }, { sub: '全体は平地（芝・ダート）', sf: bandSplit })
+          : cond('distance-stats', '距離別', distRows, { keyLabel: '距離', hint: <DefLink anchor="distance" /> })}
+        {sexPanels.length === 3
+          ? swSec('distance-sex-stats', '牡馬・牝馬別の距離', '牡馬はセン馬を含む', sexPanels)
+          : sexPanels.length > 0 && (
+              <Sec id="distance-sex-stats" head={<Head title="牡馬・牝馬別の距離" sub="牡馬はセン馬を含む" />}>
+                <Pn>{(sexPanels.find((p) => p.key === 'all') ?? sexPanels[0]).node}</Pn>
+              </Sec>
+            )}
+        {changeRows2.length > 0 && cond('distance-change-stats', '距離短縮・延長別', changeRows2, { keyLabel: '前走比' }, { sub: '前走（平地）からの距離の変化', sf: changeSplit })}
+        {intRows.length > 0 && cond('interval-stats', '出走間隔別', intRows, { keyLabel: '間隔' }, { sub: '前走からの間隔', sf: intSplit })}
         <Ad unit="dataMid" />
-        {cond('gender-stats', '性別', genderRows, { keyLabel: '性別' })}
-        {cond('age-stats', '馬齢別', ageRows, { keyLabel: '馬齢' }, { before: figGrowth })}
-        {cond('horse-weight-stats', '馬体重別', weightRows, { keyLabel: '馬体重' }, {})}
+        {cond('gender-stats', '性別', genderRows, { keyLabel: '性別' }, { sf: genderSplit })}
+        {cond('age-stats', '馬齢別', ageRows, { keyLabel: '馬齢' }, { before: figGrowth, sf: ageSplit })}
+        {cond('horse-weight-stats', '馬体重別', weightRows, { keyLabel: '馬体重' }, { sf: weightSplit })}
         {cond('surface-stats', '芝・ダート・障害別', surfRows, { keyLabel: '馬場' }, { markRows: flat(surfRows) })}
         {changeRows.length > 0 && cond('surface-change-stats', '芝・ダート変わり', changeRows, { keyLabel: '区分', hint: <>※芝→ダ：芝デビュー後、初めてダートに挑戦した際の成績<br />※ダ→芝：ダートデビュー後、初めて芝に挑戦した際の成績</> }, { note: false })}
-        {cond('track-condition-stats', '馬場状態別', trackRows, { keyLabel: '馬場状態' }, { own: true, markRows: flat(trackRows), before: figTrack })}
-        {cond('racecourse-stats', '競馬場別', rcRows, { keyLabel: '競馬場', summaryRows: rcSum, hint: '※右回り・左回りは平地のみ（新潟の直線芝1000mを除く）。人気・着順の中央値は集計なし' }, { sub: '表の最後に右回り・左回り・中央・ローカルの集計' })}
-        {showRcSurf && (
-          <Sec id="racecourse-surface-stats" head={<Head title="芝・ダート別の競馬場" sub={rcSurfSub} />}>
-            <Pn>
-              {showRcFig && figRcSurf}
-              {hasRcTurf && (
-                <>
-                  <p className={cx('es-sub')}><SfTag sf="turf" /></p>
-                  <Stats rows={rcTurfRows} keyLabel="競馬場" summaryRows={rcTurfSum} extra={rcExtra} hint={hasRcDirt ? undefined : rcPoolHint} />
-                </>
-              )}
-              {hasRcDirt && (
-                <>
-                  <p className={cx('es-sub')}><SfTag sf="dirt" /></p>
-                  <Stats rows={rcDirtRows} keyLabel="競馬場" extra={rcExtra} hint={rcPoolHint} />
-                </>
-              )}
-            </Pn>
-          </Sec>
-        )}
+        {trackAll.length > 0
+          ? cond('track-condition-stats', '馬場状態別', trackAll, { keyLabel: '馬場状態' }, { sf: trackSplit })
+          : cond('track-condition-stats', '馬場状態別', trackRows, { keyLabel: '馬場状態' }, { own: true, markRows: flat(trackRows), before: figTrack })}
+        {cond('racecourse-stats', '競馬場別', rcRows, { keyLabel: '競馬場', summaryRows: rcSum, hint: '※右回り・左回りは平地のみ（新潟の直線芝1000mを除く）。人気・着順の中央値は集計なし' }, {
+          sub: rcTurfSwitch ? '表の最後に、全体は右回り・左回り・中央・ローカル、芝は洋芝（札幌・函館）とその他8場の集計' : '表の最後に、右回り・左回り・中央・ローカルの集計',
+          sf: enoughRaces ? { turf: rcTurfRows, dirt: rcDirtRows } : undefined,
+          sfOpt: { turf: { summaryRows: rcTurfSum, hint: rcPoolHint }, dirt: { summaryRows: [], hint: rcPoolHint } },
+        })}
         <Sec id="course-stats" head={<Head title="コース別" sub="競馬場をタップすると、コースごとの13項目を表示" />}>
           <CourseAcc courses={allCourses} urlOf={(c) => resolveCourseUrl(c)} labelOf={(c) => courseLabel(c)} />
         </Sec>
         <Sec id="dam-sire-stats" head={<Head title="母父別" sub="勝利数順" />}>
-          <Pn><Stats rows={damRows} keyLabel="母父" rank initial={10} bar="wins" barLabel={'勝利数\n（横棒）'} hint="最大50件まで表示" shrink /></Pn>
+          <Pn><Stats rows={damRows} keyLabel="母父" rank initial={10} bar="wins" barLabel="勝利数" hint="最大50件まで表示" shrink /></Pn>
         </Sec>
         {crops.length > 0 && (
           <Sec id="crop-section" head={<Head title="世代別の勝ち上がり率" sub="JRAで出走した産駒のうち、JRAで1勝以上した割合" />}>

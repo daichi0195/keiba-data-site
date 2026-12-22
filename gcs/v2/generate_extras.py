@@ -18,6 +18,7 @@ import datetime as dt
 import json
 import sys
 import unicodedata
+from pathlib import Path
 
 import duckdb
 
@@ -92,8 +93,18 @@ def years_ago(d, n):
 
 def connect():
     con = duckdb.connect()
-    for t in ['race_master', 'race_result', 'horse', 'jockey', 'trainer']:
+    for t in ['race_master', 'race_result', 'jockey', 'trainer']:
         con.execute(f"CREATE VIEW {t} AS SELECT * FROM '{DATA_DIR / (t + '.parquet')}'")
+    # 種牡馬名の別名（localdb.py と同じ。JRA-VAN のカナ表記 → サイトの表記）。
+    # これが無いと American Pharoah などの extras が 0 件になる
+    aliases = {k: v for k, v in json.loads((Path(__file__).parent / 'sire_aliases.json').read_text(encoding='utf-8')).items() if not k.startswith('_')}
+    q = lambda x: x.replace("'", "''")
+    case = ' '.join(f"WHEN '{q(k)}' THEN '{q(v)}'" for k, v in aliases.items())
+    if case:
+        con.execute(f"CREATE VIEW horse AS SELECT * REPLACE (CASE father {case} ELSE father END AS father, "
+                    f"CASE mf {case} ELSE mf END AS mf) FROM '{DATA_DIR / 'horse.parquet'}'")
+    else:
+        con.execute(f"CREATE VIEW horse AS SELECT * FROM '{DATA_DIR / 'horse.parquet'}'")
     ped = DATA_DIR / 'sire_pedigree.parquet'
     if ped.exists():
         con.execute(f"CREATE VIEW sire_pedigree AS SELECT * FROM '{ped}'")
@@ -364,6 +375,106 @@ def distance_change_stats(con, name, since):
     """, [name, since])
 
 
+# 種牡馬の条件別を「全体・芝・ダート」で出す（2026-12-22、上位サイトは条件別をほぼ全て芝・ダートに分けている）。
+# 区切りは generate_sires.py の各集計（クラス・脚質・枠・馬体重・性別・馬齢）、距離変更は distance_change_stats と同じ。
+# 人気はコースページ（generate_courses.py）と同じ7区分。出走間隔は前走（障害を含む全レース）からの週数（中n週）
+SPLIT_DIMS = {
+    'class': ['G1', 'G2', 'G3', 'オープン', '3勝', '2勝', '1勝', '未勝利', '新馬'],
+    'running_style': ['escape', 'lead', 'pursue', 'close'],
+    'gate': [1, 2, 3, 4, 5, 6, 7, 8],
+    'popularity': ['1番人気', '2番人気', '3番人気', '4番人気', '5番人気', '6〜9番人気', '10番人気以下'],
+    'interval': ['連闘・中1週', '中2〜3週', '中4〜8週', '中9週〜半年', '半年以上'],
+    'horse_weight': ['400kg以下', '401-420kg', '421-440kg', '441-460kg', '461-480kg', '481-500kg', '501-520kg', '521-540kg', '541kg以上'],
+    'gender': ['牡馬', '牝馬', 'セン馬'],
+    'age': ['2歳', '3歳', '4歳', '5歳', '6歳-'],
+    'distance_change': ['距離短縮', '同距離', '距離延長'],
+    'track_condition': ['良', '稍重', '重', '不良'],
+    # 距離帯（芝・ダートの距離帯別と同じ区切り）。全体は平地（芝・ダート）だけ。牡馬はセン馬を含む
+    'distance_band': [b[0] for b in DISTANCE_BANDS],
+    'distance_band_male': [b[0] for b in DISTANCE_BANDS],
+    'distance_band_female': [b[0] for b in DISTANCE_BANDS],
+}
+_SPLIT_READY = set()
+
+
+def prepare_sire_runs(con, since):
+    """全種牡馬の出走（集計期間内）に、条件の区分を付けた一時テーブル sire_runs を1回だけ作る"""
+    if since in _SPLIT_READY:
+        return
+    con.execute("DROP TABLE IF EXISTS sire_runs")
+    band = ("CASE WHEN surface IN ('芝', 'ダート') THEN CASE "
+            + ' '.join(f"WHEN distance BETWEEN {lo} AND {hi} THEN '{label}'" for label, lo, hi in DISTANCE_BANDS) + ' END END')
+    con.execute(f"""
+      CREATE TEMP TABLE sire_runs AS
+      WITH allr AS (
+        SELECT rr.*, rm.race_date, rm.surface, rm.distance, rm.grade, rm.race_class, rm.entry_count, rm.track_condition,
+               h.father,
+               LAG(rm.race_date) OVER w AS prev_date,
+               LAG(rm.distance) OVER w AS prev_distance,
+               LAG(rm.surface) OVER w AS prev_surface,
+               RANK() OVER (PARTITION BY rr.race_id ORDER BY rr.last_3f_time ASC NULLS FIRST) AS last_3f_rank  -- generate_sires（BigQuery 互換で NULL が先）と同じ順位にする
+        FROM race_master rm JOIN race_result rr USING (race_id) JOIN horse h ON h.horse_id = rr.horse_id
+        WINDOW w AS (PARTITION BY rr.horse_id ORDER BY rm.race_date, rm.race_id)
+      ),
+      c AS (
+        SELECT *, string_split(corner_positions, '-') AS ca FROM allr
+        WHERE race_date >= ? AND father IS NOT NULL
+      )
+      SELECT race_id, father, surface, finish_position, popularity, win, place,
+        CASE WHEN grade IN ('G1','G2','G3') THEN grade
+             WHEN race_class = 'オープン' AND grade IS NULL THEN 'オープン'
+             WHEN race_class = '３勝クラス' THEN '3勝' WHEN race_class = '２勝クラス' THEN '2勝' WHEN race_class = '１勝クラス' THEN '1勝'
+             WHEN race_class IN ('未勝利', '新馬') THEN race_class END AS d_class,
+        CASE WHEN corner_positions IS NULL OR corner_positions = '' THEN NULL
+             WHEN TRY_CAST(ca[1] AS INT) = 1 OR TRY_CAST(ca[2] AS INT) = 1 OR TRY_CAST(ca[3] AS INT) = 1 THEN 'escape'
+             WHEN COALESCE(TRY_CAST(ca[len(ca)] AS INT), 999) <= CEIL(entry_count / 3.0) THEN 'lead'
+             WHEN COALESCE(TRY_CAST(ca[len(ca)] AS INT), 999) <= CEIL(2 * entry_count / 3.0) AND last_3f_rank <= 3 THEN 'pursue'
+             WHEN COALESCE(TRY_CAST(ca[len(ca)] AS INT), 999) > CEIL(2 * entry_count / 3.0) AND last_3f_rank <= 3 THEN 'close' END AS d_running_style,
+        CASE WHEN bracket_number BETWEEN 1 AND 8 THEN bracket_number END AS d_gate,
+        CASE WHEN popularity BETWEEN 1 AND 5 THEN popularity || '番人気' WHEN popularity BETWEEN 6 AND 9 THEN '6〜9番人気'
+             WHEN popularity >= 10 THEN '10番人気以下' END AS d_popularity,
+        CASE WHEN prev_date IS NULL THEN NULL
+             WHEN (date_diff('day', prev_date, race_date) // 7) - 1 <= 1 THEN '連闘・中1週'
+             WHEN (date_diff('day', prev_date, race_date) // 7) - 1 <= 3 THEN '中2〜3週'
+             WHEN (date_diff('day', prev_date, race_date) // 7) - 1 <= 8 THEN '中4〜8週'
+             WHEN (date_diff('day', prev_date, race_date) // 7) - 1 <= 25 THEN '中9週〜半年'
+             ELSE '半年以上' END AS d_interval,
+        CASE WHEN horse_weight IS NULL THEN NULL WHEN horse_weight <= 400 THEN '400kg以下'
+             WHEN horse_weight <= 420 THEN '401-420kg' WHEN horse_weight <= 440 THEN '421-440kg' WHEN horse_weight <= 460 THEN '441-460kg'
+             WHEN horse_weight <= 480 THEN '461-480kg' WHEN horse_weight <= 500 THEN '481-500kg' WHEN horse_weight <= 520 THEN '501-520kg'
+             WHEN horse_weight <= 540 THEN '521-540kg' ELSE '541kg以上' END AS d_horse_weight,
+        CASE sex WHEN 1 THEN '牡馬' WHEN 2 THEN '牝馬' WHEN 3 THEN 'セン馬' END AS d_gender,
+        CASE WHEN age BETWEEN 2 AND 5 THEN age || '歳' WHEN age >= 6 THEN '6歳-' END AS d_age,
+        CASE WHEN surface NOT IN ('芝', 'ダート') OR prev_surface NOT IN ('芝', 'ダート') OR prev_distance IS NULL THEN NULL
+             WHEN distance < prev_distance THEN '距離短縮' WHEN distance = prev_distance THEN '同距離' ELSE '距離延長' END AS d_distance_change,
+        CASE track_condition WHEN '良' THEN '良' WHEN '稍' THEN '稍重' WHEN '重' THEN '重' WHEN '不' THEN '不良' END AS d_track_condition,
+        {band} AS d_distance_band,
+        CASE WHEN sex <> 2 THEN {band} END AS d_distance_band_male,
+        CASE WHEN sex = 2 THEN {band} END AS d_distance_band_female
+      FROM c
+    """, [since])
+    _SPLIT_READY.add(since)
+
+
+def sire_split_stats(con, name, since):
+    """条件別の「全体・芝・ダート」。{'all': {dim: [...]}, 'turf': {...}, 'dirt': {...}}。行は key ＋13項目"""
+    prepare_sire_runs(con, since)
+    out = {'all': {}, 'turf': {}, 'dirt': {}}
+    for dim, order in SPLIT_DIMS.items():
+        got = rows(con, f"""
+          SELECT CASE WHEN GROUPING(surface) = 1 THEN 'all' WHEN surface = '芝' THEN 'turf' ELSE 'dirt' END AS sf,
+                 d_{dim} AS key, {STAT_COLS}
+          FROM sire_runs rr
+          WHERE father = ? AND d_{dim} IS NOT NULL
+          GROUP BY GROUPING SETS ((d_{dim}), (surface, d_{dim}))
+          HAVING GROUPING(surface) = 1 OR surface IN ('芝', 'ダート')
+        """, [name])
+        for sf in out:
+            by = {r['key']: r for r in got if r['sf'] == sf}
+            out[sf][dim] = [{k: v for k, v in by[o].items() if k != 'sf'} for o in order if o in by]
+    return out
+
+
 def sire_extras(con, data, since, as_of):
     name = data['name']
     data['growth_rates'] = growth_rates(con, name, since)
@@ -397,7 +508,7 @@ def sire_extras(con, data, since, as_of):
              MAX(race_date) AS last_date
       FROM r GROUP BY horse_id
       HAVING SUM(CASE WHEN finish_position = 1 THEN 1 ELSE 0 END) > 0
-      ORDER BY g1_wins DESC, graded_wins DESC, wins DESC, races ASC
+      ORDER BY g1_wins DESC, graded_wins DESC, wins DESC, races ASC, horse_id  -- horse_id：同順位の並びを毎回同じにする
       LIMIT {PROGENY_LIMIT}
     """, [name, PROGENY_SINCE])
     for p in progeny:
@@ -428,6 +539,11 @@ def sire_extras(con, data, since, as_of):
     }
     data['distance_change_stats'] = distance_change_stats(con, name, since)
     data['crop_stats'] = crop_stats(con, name, as_of)
+    # 条件別の全体・芝・ダート（2026-12-22）。最後に回し、失敗してもほかの追加項目は残す
+    try:
+        data['split_stats'] = sire_split_stats(con, name, since)
+    except Exception as e:
+        print(f'  ⚠️  split_stats {name}: {e}', file=sys.stderr)
 
 
 # ---------------------------------------------------------------------------

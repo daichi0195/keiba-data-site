@@ -1226,13 +1226,13 @@ export default async function TrainerPage({
     w: string, id: string, title: string, rows: Row[], opt: Partial<StatsProps> & { keyLabel: string },
     { sub = '', note = true, markRows = null }: { sub?: string; note?: boolean; markRows?: Row[] | null } = {},
   ) => (
-    <Sec id={id} head={<Head title={title} sub={[sub, 'グラフは複勝率'].filter(Boolean).join('。')} />}>
+    <Sec id={id} head={<Head title={title} sub={sub || undefined} />}>
       <Pn><Stats rows={rows} {...opt} /></Pn>
     </Sec>
   );
   const rankSec = (id: string, title: string, rows: Row[], keyLabel: string) => (
     <Sec id={id} head={<Head title={title} sub="勝利数順" />}>
-      <Pn><Stats rows={rows} keyLabel={keyLabel} rank initial={10} bar="wins" barLabel={'勝利数\n（横棒）'} hint="最大50件まで表示" shrink /></Pn>
+      <Pn><Stats rows={rows} keyLabel={keyLabel} rank initial={10} bar="wins" barLabel="勝利数" hint="最大50件まで表示" shrink /></Pn>
     </Sec>
   );
 

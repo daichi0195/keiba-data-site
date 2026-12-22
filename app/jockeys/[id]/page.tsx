@@ -1225,13 +1225,13 @@ export default async function JockeyPage({
   // 2026-12-18 データ主役の方針：見出しは短く、「出走30以上で…」の一文は出さない（最大値は表のハイライトで分かる）。
   // 条件別の表はどの幅でも最初から13項目（横棒の列つき）
   const cond = (id: string, title: string, rows: Row[], opt: Partial<StatsProps> & { keyLabel: string }, sub = '') => (
-    <Sec id={id} head={<Head title={title} sub={[sub, 'グラフは複勝率'].filter(Boolean).join('。')} />}>
+    <Sec id={id} head={<Head title={title} sub={sub || undefined} />}>
       <Pn><Stats rows={rows} {...opt} /></Pn>
     </Sec>
   );
   const rankSec = (id: string, title: string, rows: Row[], keyLabel: string, hint: string, sub = '') => (
     <Sec id={id} head={<Head title={title} sub={sub || undefined} />}>
-      <Pn><Stats rows={rows} keyLabel={keyLabel} rank initial={10} bar="wins" barLabel={'勝利数\n（横棒）'} hint={hint} shrink /></Pn>
+      <Pn><Stats rows={rows} keyLabel={keyLabel} rank initial={10} bar="wins" barLabel="勝利数" hint={hint} shrink /></Pn>
     </Sec>
   );
 

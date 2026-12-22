@@ -79,12 +79,13 @@ export function EntityRoot({ children }: { children: ReactNode }) {
 }
 
 /** 節の見出し（地の上） */
-export const Head = ({ title, sub }: { title: ReactNode; sub?: ReactNode }) => (
+export const Head = ({ title, sub, aside }: { title: ReactNode; sub?: ReactNode; aside?: ReactNode }) => (
   <div className={cx('hd')}>
     <h2>
       {title}
       {sub ? <small>{sub}</small> : null}
     </h2>
+    {aside}
   </div>
 );
 /** 「〇〇 節名」。見出しは意味の区切りで改行させず、行末で普通に折り返す（オーナー指示 2026-11-20） */

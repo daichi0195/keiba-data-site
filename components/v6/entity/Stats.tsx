@@ -49,7 +49,7 @@ export default function Stats({
   medal = true,
   initial = 0,
   bar = 'place_rate',
-  barLabel = '複勝率\n（横棒）',
+  barLabel = '複勝率',
   tone = '',
   mark = true,
   markRows = null,

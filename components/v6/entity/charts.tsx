@@ -222,12 +222,17 @@ export function LineChart({ title, x, series, label }: { title: string; x: [stri
 /* ---------- 図：芝とダートを距離帯ごとに比べる棒（PC・タブレットは左右に伸ばし、スマホは距離帯1行に上下2本）。0始まり ---------- */
 export type BfRow = { label: string; l?: number; ln?: number; r?: number; rn?: number };
 // mid＝中央の列の見出し（距離帯・競馬場など行の区分の名前）
-export function Butterfly({ title, rows, label, foot = '', mid = '距離' }: { title: string; rows: BfRow[]; label: string; foot?: string; mid?: string }) {
+/** 左右の区分。既定は芝（左）・ダート（右）。牡馬・牝馬などにも使う（cls は色：tf・dt・ml・fm） */
+export type BfSide = { label: string; short: string; cls: 'tf' | 'dt' | 'ml' | 'fm' };
+const BF_SF: [BfSide, BfSide] = [{ label: '芝', short: '芝', cls: 'tf' }, { label: 'ダート', short: 'ダ', cls: 'dt' }];
+export function Butterfly({ title, rows, label, foot = '', mid = '距離', sides = BF_SF }: { title: string; rows: BfRow[]; label: string; foot?: string; mid?: string; sides?: [BfSide, BfSide] }) {
+  const [SL, SR] = sides;
+  const tag = (sd: BfSide) => (sd.cls === 'tf' ? <SfTag sf="turf" /> : sd.cls === 'dt' ? <SfTag sf="dirt" /> : <i className={cx('sf', 'sm', sd.cls)}>{sd.label}</i>);
   const vs = rows.flatMap((r) => [r.l, r.r]).filter((v): v is number => num(v) !== undefined);
   const mx = 100; // 複勝率の棒は 0〜100% を全幅にする（2026-12-18 オーナー：相対の長さは分かりにくい）
   const side = (v: number | undefined, n: number | undefined, win: boolean, cls: string, tag: string) =>
     num(v) !== undefined ? (
-      <span className={cx('es-bf-s', cls, win && 'win')}>
+      <span className={cx('es-bf-s', cls, cls === 'l' ? SL.cls : SR.cls, win && 'win')}>
         <i className={cx('tg')}>{tag}</i>
         <b className={cx('num')}>{pct(v)}</b>
         <small className={cx('num')}>{int(n)}戦</small>
@@ -236,7 +241,7 @@ export function Butterfly({ title, rows, label, foot = '', mid = '距離' }: { t
         </span>
       </span>
     ) : (
-      <span className={cx('es-bf-s', cls, 'na')}>
+      <span className={cx('es-bf-s', cls, cls === 'l' ? SL.cls : SR.cls, 'na')}>
         <i className={cx('tg')}>{tag}</i>
         <b>-</b>
         <small />
@@ -249,21 +254,17 @@ export function Butterfly({ title, rows, label, foot = '', mid = '距離' }: { t
         <b>{title}</b>
         <span className={cx('lg')}>
           <span>
-            <i className={cx('sq', 'tf')} />芝
+            <i className={cx('sq', SL.cls)} />{SL.label}
           </span>
           <span>
-            <i className={cx('sq', 'dt')} />ダート
+            <i className={cx('sq', SR.cls)} />{SR.label}
           </span>
         </span>
       </figcaption>
       <div className={cx('es-bf-h')}>
-        <span>
-          <SfTag sf="turf" />
-        </span>
+        <span>{tag(SL)}</span>
         <span>{mid}</span>
-        <span>
-          <SfTag sf="dirt" />
-        </span>
+        <span>{tag(SR)}</span>
       </div>
       {rows.map((r, i) => {
         const L = num(r.l);
@@ -271,8 +272,8 @@ export function Butterfly({ title, rows, label, foot = '', mid = '距離' }: { t
         return (
           <div key={r.label} className={cx('es-bf-row')} style={iv(i)}>
             <span className={cx('es-bf-k', 'num')}>{r.label}</span>
-            {side(r.l, r.ln, L !== undefined && (Rr === undefined || L > Rr), 'l', '芝')}
-            {side(r.r, r.rn, Rr !== undefined && (L === undefined || Rr > L), 'r', 'ダ')}
+            {side(r.l, r.ln, L !== undefined && (Rr === undefined || L > Rr), 'l', SL.short)}
+            {side(r.r, r.rn, Rr !== undefined && (L === undefined || Rr > L), 'r', SR.short)}
           </div>
         );
       })}

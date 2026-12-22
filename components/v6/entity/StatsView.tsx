@@ -75,6 +75,9 @@ export default function StatsView({ rows, sums = [], keyLabel, o }: { rows: VRow
   const gRows = always ? rows.filter((r) => (r.v[RI] ?? 0) > 0) : rows;
   const listEl = list && (listAlways || always || (lm && bars)) ? (
     <ul className={cx('jk-bl', tone, rank && 'rkl', sub && 'has-sub', !listAlways && !always && 'lmb', always && gRows.length >= 4 && 'two')} data-anim={listAlways || always ? '' : undefined}>
+      {!listAlways && !always && !rank ? (
+        <li className={cx('bl-h')} aria-hidden="true"><span>{keyLabel}</span><span /><b>{COLS[vi][1].replace(/\n/g, '')}</b></li>
+      ) : null}
       {gRows.map((r, i) => (
         <li key={i} className={initial && i >= initial ? cx('more') : undefined} style={iv(ii(i))}>
           {rk(i)}
@@ -127,8 +130,9 @@ export default function StatsView({ rows, sums = [], keyLabel, o }: { rows: VRow
             {rank ? <th scope="col" className={cx('n')}>順位</th> : null}
             <th scope="col" className={cx('k')}>{keyLabel}</th>
             {bcCol ? <th scope="col" className={cx('bc')}>{br(barLabel)}</th> : null}
-            {COLS.map((c) => (
-              <th key={c[0]} scope="col">{br(c[1])}</th>
+            {COLS.map((c, j) => (
+              // 条件別（.lm）の〜899pxで閉じているあいだは、項目名とこの列（.v）の見出しだけを横棒の上に出す（2026-12-22 オーナー：グラフの指標名を明記）
+              <th key={c[0]} scope="col" className={lm && j === vi ? cx('v') : undefined}>{br(c[1])}</th>
             ))}
           </tr>
         </thead>
