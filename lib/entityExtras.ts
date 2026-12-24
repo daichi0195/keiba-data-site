@@ -617,8 +617,8 @@ type Pooled = { label: string; races: number; rate: number };
 /** 比較に使う最低の騎乗数。ページの条件別データの「出走30以上で…」と同じ */
 const CROSS_MIN = 30;
 // 距離区分は距離別データと同じ（/about/data の「距離区分の定義」、gcs/v2/generate_jockeys.py の get_distance_stats）
-const DIST_BANDS = ['短距離', 'マイル', '中距離', '長距離'] as const;
-const distBandOf = (m: number) => (m <= 1400 ? '短距離' : m <= 1800 ? 'マイル' : m <= 2100 ? '中距離' : '長距離');
+export const DIST_BANDS = ['短距離', 'マイル', '中距離', '長距離'] as const;
+export const distBandOf = (m: number) => (m <= 1400 ? '短距離' : m <= 1800 ? 'マイル' : m <= 2100 ? '中距離' : '長距離');
 const pool = (label: string, rows: CourseStatLike[]): Pooled => {
   const races = rows.reduce((n, r) => n + r.races, 0);
   const top3 = rows.reduce((n, r) => n + r.wins + r.places_2 + r.places_3, 0);

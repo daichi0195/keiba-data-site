@@ -13,7 +13,7 @@ import { buildJockeySummaryBlocks } from '@/lib/jockeySummaryBlocks';
 import { jockeyDescription } from '@/lib/metaDescriptions';
 import {
   ageAt, buildAimAnswer, buildG1Answer, buildGradedAnswer, buildJockeyLead, buildLocalAnswer, buildLongshotAnswer, buildRideChangeAnswer, buildSurfaceDistanceAnswer, buildSurfaceDistanceSentence, buildTurnAnswer, buildWetAnswer,
-  formatTitles, gradedTotals, jaDate, pickAim, thisYearOf,
+  DIST_BANDS, distBandOf, formatTitles, gradedTotals, jaDate, pickAim, poolCourseStats, poolTurns, thisYearOf,
   type AimRow, type G1Win, type GradedWin, type JockeyTrend, type JockeyTrends, type PersonProfile, type RideChangeRow,
 } from '@/lib/entityExtras';
 import {
@@ -23,6 +23,7 @@ import {
   type CourseRow, type NameLink,
 } from '@/components/v6/entity/parts';
 import { YearCharts } from '@/components/v6/entity/charts';
+import SfSwitch from '@/components/v6/entity/SfSwitch';
 import { R, ZERO, type Row } from '@/components/v6/entity/format';
 import type { StatsProps } from '@/components/v6/entity/Stats';
 import { cx } from '@/components/v6/entity/cx';
@@ -1202,18 +1203,55 @@ export default async function JockeyPage({
   const rideRows = rideChange.length ? ['継続騎乗', '乗り替わり（初騎乗）', '乗り替わり（再騎乗）', '初出走'].map((n) => R(rideChange.find((x) => x.category === n) as any, n, n)) : [];
   const styleRows = ([['escape', '逃げ'], ['lead', '先行'], ['pursue', '差し'], ['close', '追込']] as const).map(([k, l]) => R(sOf(k), l));
   const gRows = toGateRows(jockey.gate_stats);
-  const distRows = ['短距離', 'マイル', '中距離', '長距離'].map((n) => R(dOf(n), n));
+  // 騎乗の無い行は率・回収率を「-」にする（乗っていない競馬場・距離を「複勝率0.0%」と読ませない。芝・ダートの表も同じ）
+  const NA = { win_rate: undefined, quinella_rate: undefined, place_rate: undefined, win_payback: undefined, place_payback: undefined } as any;
+  const orNA = (r: Row): Row => (r.races > 0 ? r : { ...r, ...NA });
+  const distRows = ['短距離', 'マイル', '中距離', '長距離'].map((n) => orNA(R(dOf(n), n)));
   const genderRows = ['牡馬', '牝馬', 'セン馬'].map((n) => R(jockey.gender_stats.find((x) => x.name === n), n));
   const surfRows = ['芝', 'ダート', '障害'].map((n) => R(jockey.surface_stats.find((x) => x.surface === n), <SfTag sf={sfKey(n)} />, n));
   const trackRows = ['芝', 'ダ', '障'].flatMap((sf) =>
     ['良', '稍', '重', '不'].map((cd) =>
       R(jockey.track_condition_stats.find((x) => x.surface === sf && x.condition === cd), <><SfTag sf={sfKey(sf)} /><span className={cx('tc')}>{cd}</span></>, `${sf}・${cd}`)));
   const RCJ: [string, string][] = [['札幌', 'sapporo'], ['函館', 'hakodate'], ['福島', 'fukushima'], ['新潟', 'niigata'], ['東京', 'tokyo'], ['中山', 'nakayama'], ['中京', 'chukyo'], ['京都', 'kyoto'], ['阪神', 'hanshin'], ['小倉', 'kokura']];
-  const rcRows = RCJ.map(([ja, en]) => R(jockey.racecourse_stats.find((x) => x.racecourse_en === en || x.name === ja), ja));
-  const rcSum = ['中央', 'ローカル']
-    .map((n) => jockey.racecourse_stats.find((x) => x.name === n))
-    .filter((r): r is NonNullable<typeof r> => Boolean(r))
-    .map((r) => R(r, <b>{r.name}</b>, r.name));
+  const rcRows = RCJ.map(([ja, en]) => orNA(R(jockey.racecourse_stats.find((x) => x.racecourse_en === en || x.name === ja), ja)));
+  // 右回り・左回りは、コース別成績（平地）を足して出す（lib/entityExtras.ts の poolTurns。左回り＝東京・中京・新潟、新潟の直線芝1000mは除く）
+  const turnRows = (courses: any[]) => {
+    const t = poolTurns(courses);
+    return ([['右回り', t.right], ['左回り', t.left]] as const).filter(([, r]) => r.races > 0).map(([name, r]) => R(r, <b>{name}</b>, name));
+  };
+  const rcSum = [
+    ...turnRows(jockey.course_stats as any[]),
+    ...['中央', 'ローカル']
+      .map((n) => jockey.racecourse_stats.find((x) => x.name === n))
+      .filter((r): r is NonNullable<typeof r> => Boolean(r))
+      .map((r) => R(r, <b>{r.name}</b>, r.name)),
+  ];
+
+  // 芝・ダート別の競馬場・距離（コース別成績を足すだけで、集計は変えない。足した騎乗数は芝・ダート別の騎乗数と一致する）
+  const sfCourses = (sf: 'turf' | 'dirt') => (jockey.course_stats as any[]).filter((c) => c.surface_en === sf);
+  const pooled = (rows: any[], key: ReactNode, text: string) => orNA(R(poolCourseStats(rows), key, text));
+  const CENTRAL_EN = ['tokyo', 'nakayama', 'kyoto', 'hanshin']; // 中央4場。racecourse_stats の「中央」と同じ区分
+  const sfSplit = (sf: 'turf' | 'dirt') => {
+    const cs = sfCourses(sf);
+    const sums = ([['中央', true], ['ローカル', false]] as const)
+      .map(([name, central]) => pooled(cs.filter((c) => CENTRAL_EN.includes(c.racecourse_en) === central), <b>{name}</b>, name))
+      .filter((r) => r.races > 0);
+    return {
+      races: cs.reduce((n, c) => n + c.races, 0),
+      rc: RCJ.map(([ja, en]) => pooled(cs.filter((c) => c.racecourse_en === en), ja, ja)),
+      rcSum: [...turnRows(cs), ...sums],
+      dist: DIST_BANDS.map((b) => pooled(cs.filter((c) => distBandOf(c.distance) === b), b, b)),
+    };
+  };
+  const turfSplit = sfSplit('turf');
+  const dirtSplit = sfSplit('dirt');
+  // 切り替えを出すのは、芝・ダートとも30回以上の騎乗がある騎手だけ（数戦だけの表を作らない。30回は「特徴」を出す下限と同じ）
+  const SF_MIN = MIN_RACES_FOR_TRENDS;
+  const showSf = enoughRaces && turfSplit.races >= SF_MIN && dirtSplit.races >= SF_MIN;
+  const poolNote = '人気・着順の中央値は集計なし';
+  const hasTurnRows = rcSum.some((r) => r.text === '右回り' || r.text === '左回り');
+  const rcSumNames = rcSum.map((r) => r.text).join('・');
+  const rcTurnHint = hasTurnRows ? `※右回り・左回りは平地のみ（新潟の直線芝1000mを除く）。${poolNote}` : undefined;
 
   // 調教師・種牡馬・馬主（10件＋さらに表示で最大50件）
   const nameRow = (r: { name: string; [k: string]: any }, href: string | undefined, i: number): Row => ({ ...R(r, <MaybeLink href={href}>{r.name}</MaybeLink>, r.name), rowKey: `${r.name}-${i}` });
@@ -1224,9 +1262,22 @@ export default async function JockeyPage({
   // 節：条件別（補足文「出走30以上で…」は板の外、見出しの下）とランキング
   // 2026-12-18 データ主役の方針：見出しは短く、「出走30以上で…」の一文は出さない（最大値は表のハイライトで分かる）。
   // 条件別の表はどの幅でも最初から13項目（横棒の列つき）
-  const cond = (id: string, title: string, rows: Row[], opt: Partial<StatsProps> & { keyLabel: string }, sub = '') => (
-    <Sec id={id} head={<Head title={title} sub={sub || undefined} />}>
-      <Pn><Stats rows={rows} {...opt} /></Pn>
+  // sf を渡した節は、見出しの横に「全体・芝・ダート」の切り替え（種牡馬ページと同じ部品。表は3枚とも HTML に描き、選んでいないものは CSS で隠す）
+  type SfPanels = { turf: Row[]; dirt: Row[]; turfOpt?: Partial<StatsProps>; dirtOpt?: Partial<StatsProps> };
+  const cond = (id: string, title: string, rows: Row[], opt: Partial<StatsProps> & { keyLabel: string }, sub = '', sf?: SfPanels) => (
+    <Sec
+      id={id}
+      head={<Head title={title} sub={sub || undefined} aside={sf ? <SfSwitch sectionId={id} items={[{ key: 'all', label: '全体' }, { key: 'turf', label: '芝' }, { key: 'dirt', label: 'ダート' }]} label={`${title}の馬場`} /> : undefined} />}
+    >
+      {sf ? (
+        <Pn>
+          <div className={cx('sfp', 'all')}><Stats rows={rows} {...opt} /></div>
+          <div className={cx('sfp', 'turf')}><Stats rows={sf.turf} {...opt} {...sf.turfOpt} /></div>
+          <div className={cx('sfp', 'dirt')}><Stats rows={sf.dirt} {...opt} {...sf.dirtOpt} /></div>
+        </Pn>
+      ) : (
+        <Pn><Stats rows={rows} {...opt} /></Pn>
+      )}
     </Sec>
   );
   const rankSec = (id: string, title: string, rows: Row[], keyLabel: string, hint: string, sub = '') => (
@@ -1342,11 +1393,21 @@ export default async function JockeyPage({
         {cond('running-style-stats', '脚質別', styleRows, { keyLabel: '脚質', hint: <DefLink anchor="running-style" /> })}
         {cond('gate-stats', '枠順別', gRows, { keyLabel: '枠番' })}
         <Ad unit="dataMid" />
-        {cond('distance-stats', '距離別', distRows, { keyLabel: '距離', hint: <DefLink anchor="distance" /> })}
+        {cond('distance-stats', '距離別', distRows, { keyLabel: '距離', hint: <DefLink anchor="distance" /> }, '', showSf ? {
+          turf: turfSplit.dist,
+          dirt: dirtSplit.dist,
+          turfOpt: { hint: <>※芝のコース別成績の合計。{poolNote}<br /><DefLink anchor="distance" /></> },
+          dirtOpt: { hint: <>※ダートのコース別成績の合計。{poolNote}<br /><DefLink anchor="distance" /></> },
+        } : undefined)}
         {cond('gender-stats', '性別', genderRows, { keyLabel: '性別' })}
         {cond('surface-stats', '芝・ダート・障害別', surfRows, { keyLabel: '区分' })}
         {cond('track-condition-stats', '馬場状態別', trackRows, { keyLabel: '馬場' }, '芝・ダート・障害 × 良・稍重・重・不良')}
-        {cond('racecourse-stats', '競馬場別', rcRows, { keyLabel: '競馬場', summaryRows: rcSum })}
+        {cond('racecourse-stats', '競馬場別', rcRows, { keyLabel: '競馬場', summaryRows: rcSum, hint: rcTurnHint }, rcSum.length ? `表の最後に、${rcSumNames}の集計` : '', showSf ? {
+          turf: turfSplit.rc,
+          dirt: dirtSplit.rc,
+          turfOpt: { summaryRows: turfSplit.rcSum, hint: '※芝のコース別成績の合計（左回りは新潟の直線芝1000mを除く）。中央値は集計なし' },
+          dirtOpt: { summaryRows: dirtSplit.rcSum, hint: `※ダートのコース別成績の合計。${poolNote}` },
+        } : undefined)}
         <Sec id="course-stats" head={<Head title="コース別" sub="競馬場をタップすると、コースごとの13項目を表示" />}>
           <CourseAcc courses={courseRows} urlOf={(c) => resolveCourseUrl(c)} labelOf={(c) => courseLabel(c)} />
         </Sec>

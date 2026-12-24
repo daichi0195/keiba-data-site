@@ -1,0 +1,436 @@
+{
+ "q": "横山武史 特徴",
+ "fetched_at": "2026-12-24T18:02:54.944Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "横山武史騎手は、逃げ・先行などの前目から積極的に動かす騎乗と、関東圏・北海道での高い安定感が特徴のJRA（美浦・鈴木伸尋厩舎）トップジョッキーです。",
+    "reference_indexes": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "騎乗スタイルの特徴"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "前々・積極策が武器：逃げや先行、道中のまくりなど「早めに位置を取る・動かす競馬」で好成績を残しやすく、後方からの追い込みはやや苦戦しやすい傾向があります。"
+     },
+     {
+      "snippet": "勝負どころの思い切り：仕掛けを怖がらない姿勢があり、中距離戦や内をロスなく立ち回る競馬で存在感を出します。"
+     },
+     {
+      "snippet": "実績・キャリア：2020年のJRA関東リーディング最年少獲得や、2021年の年間JRA・GI5勝など、若手時代から重賞・GI戦線で結果を積み上げてきました。",
+      "reference_indexes": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "コース・条件別の傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "主戦場は関東（中山・東京）：騎乗数の多くを占め、勝率・複勝率ともに高水準で安定しています。"
+     },
+     {
+      "snippet": "夏の北海道（札幌・函館）で妙味：主力騎手が分散するローカル開催では、好走率に加えて回収率面でも目立ちやすいという集計があります。"
+     },
+     {
+      "snippet": "関西遠征は慎重に見たい面も：関東に比べると勝ち切りにくさ・回収率の伸び悩みが見られるという分析があります。"
+     },
+     {
+      "snippet": "芝・ダートは大きな偏りなし：集計期間（2021〜2025年）では芝・ダートともに勝率14%台とバランスよくこなしています。",
+      "reference_indexes": [
+       2,
+       3,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "馬券面での見方"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "上位人気での信頼感：1〜2番人気など有力馬での勝率・複勝率は高く、軸向きになりやすいタイプです。"
+     },
+     {
+      "snippet": "過剰人気になりやすい側面：中央場や人気サイドでは単勝回収率が抑えめになりやすく、「どこでもベタ買い」より条件を絞る方が合いやすいとされます。",
+      "reference_indexes": [
+       3,
+       5,
+       6
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "より細かい条件別・年別の集計を見たい場合は、横山武史騎手の条件別成績・回収率まとめ（DB KEIBA）も参考になります。",
+    "snippet_links": [
+     {
+      "text": "横山武史騎手の条件別成績・回収率まとめ（DB KEIBA）",
+      "link": "https://db-keiba.com/jockey-yokoyamat/"
+     }
+    ],
+    "reference_indexes": [
+     5
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "横山武史騎手がコース特性に触れている解説動画をチェックしたい場合はこちらをご覧ください:"
+   },
+   {
+    "type": "paragraph",
+    "snippet": "馬券の狙い目やレース選びに活かすなら、次の点も教えてください:"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "よく買う券種（単勝・複勝、馬連・ワイド、三連系など）"
+     },
+     {
+      "snippet": "重視したい条件（重賞・GI中心、ローカル開催、芝／ダート）"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "条件に合わせて、軸向き・相手向きの考え方を整理します。"
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "横山武史",
+    "link": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E5%B1%B1%E6%AD%A6%E5%8F%B2",
+    "snippet": "# 横山武史 横山武史 - Wikipedia # 横山武史 日本の騎手 * 保存 「横山武」あるいは「横山武志」とは別人です。 横山 武史（よこやま たけし、1998年12月22日 - ）は、日本中央競馬会（JRA）所属の騎手。 美浦トレーニングセンター・鈴木伸尋厩舎所属。 | 横山武史 | 横山武史 | | --- | ...",
+    "source": "Wikipedia",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://ja.wikipedia.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOH1voJjfHdvPvVklwFdv040v808iAY2EhaecUWI8kFCzUu0_OljnuRBHnaZDyCzCPuOeOn5_5J6oJuTn6B0IdC0LMJUiDNJ3VUBtNtHI"
+   },
+   {
+    "index": 1,
+    "title": "【横山武史】（騎手の特徴と狙い） - 勝ち組在籍方法！",
+    "link": "https://www.hide-s.com/uma/yokoyama_t/",
+    "snippet": "特徴は恐れない積極性. 父が天才肌の騎手とすると、横山武史は積極的な競馬をみせる騎手といえる。道中捲ったり、早めの競馬から粘りこむようなレースが得意。特にローカルコースでの積極性が高く、中距離は芝、ダート問わず積極的な競馬が目立つ。 道中早めに動く事で直線では脚が上がってしまうこともあるが、それを怖がらない騎乗が好成績を収め...",
+    "source": "勝ち組在籍方法！",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.hide-s.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgu38Oh-EwR5WdlkkbYIM98WryVoVny-sN2jbBp5tmrqP2xJcjs7vYOhjQbmSemhG1FXFCkeiygG-MGNDYGXx8QtJbtSukHBBcLdS3pcQ"
+   },
+   {
+    "index": 2,
+    "title": "横山武史｜BarracudaKing",
+    "link": "https://note.com/cute_ruff312/n/n913212f929d3",
+    "snippet": "### 最近のデータ * 所属は依然 美浦、厩舎は 鈴木伸尋師。 * 身長／体重はおよそ 165.0 cm｜45.3 kg。 * 勝利数や騎乗回数も着実に増えており、中央（JRA）での通算勝利数、重賞・GⅠ勝利ともに高水準。 ## 特徴 横山武史騎手を「他の騎手と比べてここがすごい／ここが持ち味だ」という点を挙げると、以下の...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMJhA4n0DHStDPvVCCZsBfRmFWiMfn7QG7twetxDIp7M6pYEfmJrSIU7B866R-fy66FU8ijwaVXxm0CHpY7L9DQ_BTKHzN4pKZTeXGi-g"
+   },
+   {
+    "index": 3,
+    "title": "横山武史 騎手データ分析｜得意条件・人気別成績・重賞の信頼度を ...",
+    "link": "https://saratoga.jp/yokoyama-takeshi/",
+    "snippet": "#### 脚質タイプ・重賞での信頼度・人気別の狙い目を このページでわかること 横山武史の「買いどころ・消しどころ」早見表（脚質タイプ／中央場・ローカル／重賞信頼度／人気の妙味） 人気別成績（1番人気は過剰評価か／何番人気に妙味が出るか） 重賞・G1 での信頼度と平場との差 競馬場別／距離別／芝ダート別の得意・不得意の傾向 ...",
+    "source": "saratoga.jp",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://saratoga.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT25-HFnlHN4PJh1cGTFCeyByO13r1V0Taol1hc-ofBhVZMHPOSvyXinSrh-oUaK3_4E36ZNZnpwWHUyPB7yWWy57TmMXuhr_1YhunrAnA"
+   },
+   {
+    "index": 4,
+    "title": "What Conditions Multiply a Horse's Ability by 1.5x? A Thorough Guide to ...",
+    "link": "https://www.youtube.com/watch?t=250&v=OxLqW0neO00",
+    "snippet": "横山武史騎手の絶対的な買い時は、中山競馬場芝1800m以上の重賞レースである。 ジェラルディーナが勝った2022年のオールカマーでは、スタートから位置を取りに行き、馬群に収まってじっとし、内側の良い馬場を我慢して運び、最後の直線で伸びて勝利した。 過去の代表的な騎乗馬であるエフフォーリア、ウインマリリン、ソールオリエンス、タ...",
+    "source": "YouTube",
+    "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCscX7HDU6Au327bSMzuiaLuoFVxTm9JlB1KsLbwnuniRazIKK-lJZUj-4qL8wMKtYbdDsyAqwarY7BfhvhI1zMbaj3HMc8m5Se9cQslo"
+   },
+   {
+    "index": 5,
+    "title": "横山武史騎手の条件別成績・回収率まとめ！【毎週更新】",
+    "link": "https://db-keiba.com/jockey-yokoyamat/",
+    "snippet": "## 横山武史騎手の全体成績・回収率（2021-2025） | | 1着 | 2着 | 3着 | 着外 | 出走 | 勝率 | 連対 | 複勝 | 単回 | 複回 | | ALL | 569 | 466 | 428 | 2,422 | 3,885 | 14.6 | 26.6 | 37.7 | 76 | 79 | 騎手リストに...",
+    "source": "パンダズ競馬",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://db-keiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSnKOPd-g5RdCoGm0cosdcRzMUSmooQ9mgH0XamYV1sbTNbFl7xvbe0ZgCOrEAg34Ybz2DPn7yDTR7sMohvm4Es7K934QMrWvMtC2PW9c"
+   },
+   {
+    "index": 6,
+    "title": "横山武史騎手のデータ傾向と特徴。回収率と勝率と連対率。成績一覧と ...",
+    "link": "https://keiba-institute.com/archives/2205",
+    "snippet": "横山武史騎手は、今でも大穴馬を勝たせることがありますが、以前と比べると、その頻度はかなり落ちてしまっている印象ですね。 ▽このデータ範囲での横山武史騎手は、1番人気と2番人気での成績がまずまずの好成績となっています。 1～2番人気での回収率は、単勝回収率80%・複勝回収率も80%になっています。これは合格ラインの成績ですね。",
+    "source": "keiba-institute.com",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://keiba-institute.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLbMOJLE3OqetXUKDe6hgDwq739FVxW0du4eVJLtoGe8eEs8vBiqOlUyuKgWqO5EqbQ20U_anxUpLDwHcGsw-0jYMT5LxpxjGSXCKqfws"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "横山武史騎手の条件別成績・回収率まとめ！【毎週更新】",
+   "link": "https://db-keiba.com/jockey-yokoyamat/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://db-keiba.com/jockey-yokoyamat/&sa=U&ved=2ahUKEwjVlvqh0OyYAxUaz_ACHYaZOp8QFnoECCwQAQ&usg=AOvVaw1-_6tDlZWoU0GVEMXbOiwH",
+   "displayed_link": "https://db-keiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA21BMVEX____m4-S8trf49_fSzc6jnZ1wZ2dbVVNgWlhYUE6yra6KgYJkX1xpZGKZkZKNhoZTTEyOena9q6WFc3BqYWGTi4zQvbfp1c7_7-X_9uy6o5t3dHNJQD-9vr724trT09PHoJHMta2wnpvNu7XYxb18bW3_49XTpqHQrafkvKrnyr91ZGHi3-DAlpL_hX7WlpClj4uukIm5m5S0iY61foTUfojgiZLBcXnFfYXQe4O-dHvCgojKysqgZmvBwcGTZGlmW1xtVFiaVV3EuKWypJOomoqMf3adj4OOeGvOL7tmAAABNElEQVR4AWIgAQDqIosECWEgACa4jbu7u-IaWPb_L9qwN-iZOqbSjjHDflEcL4iSrHx0qqaVKFIZQbCsSZJEvcxBWamKtXqjIWpSE8qW1O50u72-OBjCpkb9LqUzFkUgu93JdDZfLBfjlTxERdlDs_V8s53t9gceyO7xOD6dz5f1oYUAyx3G19vtXsMI0ulwj-eVf731CXD4en2836rxNt5PIBnMmK-X9abSPBYlr_xjv9_WmwGRkwyHpnZfj6L0nIxJ6-36sOjEy3B4d47qQLKKNxqNPOW6nvG5SR0FsUzQDMKWIATViMv1QuKVqjWbi2QwGDSbUu4mMSFN-vZDyGowkIP8lJMkWTVF3iPxYRB4qICSxAcVoTRNhSpblByJf2kyh5C0igBpymTTJNmfb2Aun_QPxoAnXKYuRO8AAAAASUVORK5CYII.png",
+   "date": "2026/05/25",
+   "snippet": "横山武史騎手の傾向と特徴です。人気・クラス・コース・枠順・競馬場・距離・馬主・調教師・血統（種牡馬）別にまとめています。競馬の予想に是非お ...",
+   "about_this_result": {
+    "source": {
+     "description": "横山武史騎手の傾向と特徴です。人気・クラス・コース・枠順・競馬場・距離・馬主・調教師・血統（種牡馬）別にまとめています。競馬の予想に是非お ...",
+     "source_info_link": "https://db-keiba.com/jockey-yokoyamat/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA21BMVEX____m4-S8trf49_fSzc6jnZ1wZ2dbVVNgWlhYUE6yra6KgYJkX1xpZGKZkZKNhoZTTEyOena9q6WFc3BqYWGTi4zQvbfp1c7_7-X_9uy6o5t3dHNJQD-9vr724trT09PHoJHMta2wnpvNu7XYxb18bW3_49XTpqHQrafkvKrnyr91ZGHi3-DAlpL_hX7WlpClj4uukIm5m5S0iY61foTUfojgiZLBcXnFfYXQe4O-dHvCgojKysqgZmvBwcGTZGlmW1xtVFiaVV3EuKWypJOomoqMf3adj4OOeGvOL7tmAAABNElEQVR4AWIgAQDqIosECWEgACa4jbu7u-IaWPb_L9qwN-iZOqbSjjHDflEcL4iSrHx0qqaVKFIZQbCsSZJEvcxBWamKtXqjIWpSE8qW1O50u72-OBjCpkb9LqUzFkUgu93JdDZfLBfjlTxERdlDs_V8s53t9gceyO7xOD6dz5f1oYUAyx3G19vtXsMI0ulwj-eVf731CXD4en2836rxNt5PIBnMmK-X9abSPBYlr_xjv9_WmwGRkwyHpnZfj6L0nIxJ6-36sOjEy3B4d47qQLKKNxqNPOW6nvG5SR0FsUzQDMKWIATViMv1QuKVqjWbi2QwGDSbUu4mMSFN-vZDyGowkIP8lJMkWTVF3iPxYRB4qICSxAcVoTRNhSpblByJf2kyh5C0igBpymTTJNmfb2Aun_QPxoAnXKYuRO8AAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CiZodHRwczovL2RiLWtlaWJhLmNvbS9qb2NrZXkteW9rb3lhbWF0LxIEGgIIABrIAxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCkAwgIEAAYACAAKg0KBuaoquWxsRVYLGBAKg0KBuatpuWPshVYLGBAKg0KBueJueW-tBXPKYo9MiZodHRwczovL2RiLWtlaWJhLmNvbS9qb2NrZXkteW9rb3lhbWF0LzpqPGI-5qiq5bGx5q2m5Y-yPC9iPumojuaJi-OBruadoeS7tuWIpeaIkOe4vuODu-WbnuWPjueOh-OBvuOBqOOCge-8geOAkOavjumAseabtOaWsOOAkSAtIOODkeODs-ODgOOCuuertummrELYAeaoquWxseatpuWPsumojuaJi-OBruWCvuWQkeOBqOeJueW-tOOBp-OBmeOAguS6uuawl-ODu-OCr-ODqeOCueODu-OCs-ODvOOCueODu-aeoOmghuODu-ertummrOWgtOODu-i3nembouODu-mmrOS4u-ODu-iqv-aVmeW4q-ODu-ihgOe1se-8iOeorueJoemmrO-8ieWIpeOBq-OBvuOBqOOCgeOBpuOBhOOBvuOBmeOAguertummrOOBruS6iOaDs-OBq-aYr-mdnuOBiiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CiZodHRwczovL2RiLWtlaWJhLmNvbS9qb2NrZXkteW9rb3lhbWF0LxIEGgIIABrIAxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCkAwgIEAAYACAAKg0KBuaoquWxsRVYLGBAKg0KBuatpuWPshVYLGBAKg0KBueJueW-tBXPKYo9MiZodHRwczovL2RiLWtlaWJhLmNvbS9qb2NrZXkteW9rb3lhbWF0LzpqPGI-5qiq5bGx5q2m5Y-yPC9iPumojuaJi-OBruadoeS7tuWIpeaIkOe4vuODu-WbnuWPjueOh-OBvuOBqOOCge-8geOAkOavjumAseabtOaWsOOAkSAtIOODkeODs-ODgOOCuuertummrELYAeaoquWxseatpuWPsumojuaJi-OBruWCvuWQkeOBqOeJueW-tOOBp-OBmeOAguS6uuawl-ODu-OCr-ODqeOCueODu-OCs-ODvOOCueODu-aeoOmghuODu-ertummrOWgtOODu-i3nembouODu-mmrOS4u-ODu-iqv-aVmeW4q-ODu-ihgOe1se-8iOeorueJoemmrO-8ieWIpeOBq-OBvuOBqOOCgeOBpuOBhOOBvuOBmeOAguertummrOOBruS6iOaDs-OBq-aYr-mdnuOBiiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "パンダズ競馬"
+  },
+  {
+   "position": 2,
+   "title": "【横山武史】（騎手の特徴と狙い）",
+   "link": "https://www.hide-s.com/uma/yokoyama_t/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.hide-s.com/uma/yokoyama_t/&sa=U&ved=2ahUKEwjVlvqh0OyYAxUaz_ACHYaZOp8QFnoECC4QAQ&usg=AOvVaw1WbuUwQIei8m3LSGhhUCkT",
+   "displayed_link": "https://www.hide-s.com",
+   "date": "2020/07/10",
+   "snippet": "特徴は恐れない積極性. 父が天才肌の騎手とすると、横山武史は積極的な競馬をみせる騎手といえる。道中捲ったり、早めの競馬から粘りこむようなレースが ...",
+   "about_this_result": {
+    "source": {
+     "description": "特徴は恐れない積極性. 父が天才肌の騎手とすると、横山武史は積極的な競馬をみせる騎手といえる。道中捲ったり、早めの競馬から粘りこむようなレースが ...",
+     "source_info_link": "https://www.hide-s.com/uma/yokoyama_t/"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CiZodHRwczovL3d3dy5oaWRlLXMuY29tL3VtYS95b2tveWFtYV90LxIEGgIIABq8AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCYAwgIEAAYACAAKg0KBuaoquWxsRVin4BAKg0KBuatpuWPshW1pXdAKg0KBueJueW-tBWaDFxAMiZodHRwczovL3d3dy5oaWRlLXMuY29tL3VtYS95b2tveWFtYV90LzpZ44CQPGI-5qiq5bGx5q2m5Y-yPC9iPuOAke-8iOmojuaJi-OBrjxiPueJueW-tDwvYj7jgajni5njgYTvvIkgLSDli53jgaHntYTlnKjnsY3mlrnms5XvvIFC3QHnibnlvrTjga_mgZDjgozjgarjgYTnqY3mpbXmgKcuIOeItuOBjOWkqeaJjeiCjOOBrumojuaJi-OBqOOBmeOCi-OBqOOAgeaoquWxseatpuWPsuOBr-epjealteeahOOBquertummrOOCkuOBv-OBm-OCi-mojuaJi-OBqOOBhOOBiOOCi-OAgumBk-S4reaNsuOBo-OBn-OCiuOAgeaXqeOCgeOBruertummrOOBi-OCieeymOOCiuOBk-OCgOOCiOOBhuOBquODrOODvOOCueOBjCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CiZodHRwczovL3d3dy5oaWRlLXMuY29tL3VtYS95b2tveWFtYV90LxIEGgIIABq8AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCYAwgIEAAYACAAKg0KBuaoquWxsRVin4BAKg0KBuatpuWPshW1pXdAKg0KBueJueW-tBWaDFxAMiZodHRwczovL3d3dy5oaWRlLXMuY29tL3VtYS95b2tveWFtYV90LzpZ44CQPGI-5qiq5bGx5q2m5Y-yPC9iPuOAke-8iOmojuaJi-OBrjxiPueJueW-tDwvYj7jgajni5njgYTvvIkgLSDli53jgaHntYTlnKjnsY3mlrnms5XvvIFC3QHnibnlvrTjga_mgZDjgozjgarjgYTnqY3mpbXmgKcuIOeItuOBjOWkqeaJjeiCjOOBrumojuaJi-OBqOOBmeOCi-OBqOOAgeaoquWxseatpuWPsuOBr-epjealteeahOOBquertummrOOCkuOBv-OBm-OCi-mojuaJi-OBqOOBhOOBiOOCi-OAgumBk-S4reaNsuOBo-OBn-OCiuOAgeaXqeOCgeOBruertummrOOBi-OCieeymOOCiuOBk-OCgOOCiOOBhuOBquODrOODvOOCueOBjCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "勝ち組在籍方法！"
+  },
+  {
+   "position": 3,
+   "title": "横山武史 騎手データ分析｜得意条件・人気別成績・重賞の信頼度を「妙味」で読む",
+   "link": "https://saratoga.jp/yokoyama-takeshi/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://saratoga.jp/yokoyama-takeshi/&sa=U&ved=2ahUKEwjVlvqh0OyYAxUaz_ACHYaZOp8QFnoECC0QAQ&usg=AOvVaw3E03RZxLtXR0fswm0RoYz8",
+   "displayed_link": "https://saratoga.jp",
+   "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nf_AABEIABwAHAMBIgACEQEDEQH_xAAZAAEAAgMAAAAAAAAAAAAAAAAHBQYCAwj_xAArEAABBAEDAQcEAwAAAAAAAAABAgMEEQUAEiFRBgcTMUFxkRQiQoEVYaH_xAAXAQEAAwAAAAAAAAAAAAAAAAABAwQF_8QAHxEAAQQCAgMAAAAAAAAAAAAAAQACAxIRQRMhBDHB_9oADAMBAAIRAxEAPwBJ7XZhOGwkl1K1CU40tMZKRaiuuDX9cHRXK7zM_CeMOK9GeQwrh95O5TqCLHPsRz82eTN95Mh1zNPtgkeCwlDQ6FQu_kj41CQ4OFkPzE5KGy39OwoMlwhIdO1IBr8hXHN-Wst0-HnPpWPHbzXGgR9Vj7K9tZMrNNOZiVtYlMGmUppDNlPhqI9L--zz6-gFJeue8k6frMbLU2tgLW5HWk-ah-P64vTf2UkOSuzsF10kr8PaSfXaSm_81JDIXdFEwpMY9YGFV-8vBSJLf8nCCipLe1zaLKCk2lft19hqHh5bDRkUwtDSC2LbWUJUF83u3GyTY5Ng9eqrqLd7O4d11bqseyFrNqKLRuPU0RokgschMDuNxOiiTMYl7PZDGsYBnepK0qkqFISVcffwK4G61J45FXXDNjobcCBHiNG0MoCAevU_vz1lEhRoSCiIw2yk-exNX79db9SRx1HaZS1z7Bf_2Q.jpg",
+   "date": "2026/12/14",
+   "snippet": "横山武史騎手は、関東を拠点に G1・重賞でも結果を残してきた JRA の中堅・実力派ジョッキーです。 勝率 15.1%・複勝率 38.6% は実力派らしい高水準ですが ...",
+   "sitelinks": {
+    "inline": [
+     {
+      "title": "結論：横山武史の「買いどころ・消...",
+      "link": "https://saratoga.jp/yokoyama-takeshi/#toc-summary"
+     },
+     {
+      "title": "プロフィールと年別成績の推移",
+      "link": "https://saratoga.jp/yokoyama-takeshi/#toc-profile"
+     },
+     {
+      "title": "人気別成績 ── 妙味は何番人...",
+      "link": "https://saratoga.jp/yokoyama-takeshi/#toc-popularity"
+     },
+     {
+      "title": "重賞・G1 での信頼度（クラス別...",
+      "link": "https://saratoga.jp/yokoyama-takeshi/#toc-class"
+     },
+     {
+      "title": "コース・条件別の傾向（距離・競...",
+      "link": "https://saratoga.jp/yokoyama-takeshi/#toc-course"
+     },
+     {
+      "title": "脚質の傾向",
+      "link": "https://saratoga.jp/yokoyama-takeshi/#toc-style"
+     },
+     {
+      "title": "テン乗り（初騎乗）時の成績",
+      "link": "https://saratoga.jp/yokoyama-takeshi/#toc-switch"
+     }
+    ]
+   },
+   "about_this_result": {
+    "source": {
+     "description": "横山武史騎手は、関東を拠点に G1・重賞でも結果を残してきた JRA の中堅・実力派ジョッキーです。 勝率 15.1%・複勝率 38.6% は実力派らしい高水準ですが ...",
+     "source_info_link": "https://saratoga.jp/yokoyama-takeshi/",
+     "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nf_AABEIABwAHAMBIgACEQEDEQH_xAAZAAEAAgMAAAAAAAAAAAAAAAAHBQYCAwj_xAArEAABBAEDAQcEAwAAAAAAAAABAgMEEQUAEiFRBgcTMUFxkRQiQoEVYaH_xAAXAQEAAwAAAAAAAAAAAAAAAAABAwQF_8QAHxEAAQQCAgMAAAAAAAAAAAAAAQACAxIRQRMhBDHB_9oADAMBAAIRAxEAPwBJ7XZhOGwkl1K1CU40tMZKRaiuuDX9cHRXK7zM_CeMOK9GeQwrh95O5TqCLHPsRz82eTN95Mh1zNPtgkeCwlDQ6FQu_kj41CQ4OFkPzE5KGy39OwoMlwhIdO1IBr8hXHN-Wst0-HnPpWPHbzXGgR9Vj7K9tZMrNNOZiVtYlMGmUppDNlPhqI9L--zz6-gFJeue8k6frMbLU2tgLW5HWk-ah-P64vTf2UkOSuzsF10kr8PaSfXaSm_81JDIXdFEwpMY9YGFV-8vBSJLf8nCCipLe1zaLKCk2lft19hqHh5bDRkUwtDSC2LbWUJUF83u3GyTY5Ng9eqrqLd7O4d11bqseyFrNqKLRuPU0RokgschMDuNxOiiTMYl7PZDGsYBnepK0qkqFISVcffwK4G61J45FXXDNjobcCBHiNG0MoCAevU_vz1lEhRoSCiIw2yk-exNX79db9SRx1HaZS1z7Bf_2Q.jpg"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CiVodHRwczovL3NhcmF0b2dhLmpwL3lva295YW1hLXRha2VzaGkvEgQaAggAGtIDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQK4DCAgQABgAIAAqDQoG5qiq5bGxFazBTkAqDQoG5q2m5Y-yFY0cUEAqDQoG54m55b60FTwCnz0yJWh0dHBzOi8vc2FyYXRvZ2EuanAveW9rb3lhbWEtdGFrZXNoaS86dzxiPuaoquWxseatpuWPsjwvYj4g6aiO5omL44OH44O844K_5YiG5p6Q772c5b6X5oSP5p2h5Lu244O75Lq65rCX5Yil5oiQ57i-44O76YeN6LOe44Gu5L-h6aC85bqm44KS44CM5aaZ5ZGz44CN44Gn6Kqt44KAQtYB5qiq5bGx5q2m5Y-y6aiO5omL44Gv44CB6Zai5p2x44KS5oug54K544GrIEcx44O76YeN6LOe44Gn44KC57WQ5p6c44KS5q6L44GX44Gm44GN44GfIEpSQSDjga7kuK3loIXjg7vlrp_lipvmtL7jgrjjg6fjg4Pjgq3jg7zjgafjgZnjgIIg5Yud546HIDE1LjEl44O76KSH5Yud546HIDM4LjYlIOOBr-Wun-WKm-a0vuOCieOBl-OBhOmrmOawtOa6luOBp-OBmeOBjCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CiVodHRwczovL3NhcmF0b2dhLmpwL3lva295YW1hLXRha2VzaGkvEgQaAggAGtIDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQK4DCAgQABgAIAAqDQoG5qiq5bGxFazBTkAqDQoG5q2m5Y-yFY0cUEAqDQoG54m55b60FTwCnz0yJWh0dHBzOi8vc2FyYXRvZ2EuanAveW9rb3lhbWEtdGFrZXNoaS86dzxiPuaoquWxseatpuWPsjwvYj4g6aiO5omL44OH44O844K_5YiG5p6Q772c5b6X5oSP5p2h5Lu244O75Lq65rCX5Yil5oiQ57i-44O76YeN6LOe44Gu5L-h6aC85bqm44KS44CM5aaZ5ZGz44CN44Gn6Kqt44KAQtYB5qiq5bGx5q2m5Y-y6aiO5omL44Gv44CB6Zai5p2x44KS5oug54K544GrIEcx44O76YeN6LOe44Gn44KC57WQ5p6c44KS5q6L44GX44Gm44GN44GfIEpSQSDjga7kuK3loIXjg7vlrp_lipvmtL7jgrjjg6fjg4Pjgq3jg7zjgafjgZnjgIIg5Yud546HIDE1LjEl44O76KSH5Yud546HIDM4LjYlIOOBr-Wun-WKm-a0vuOCieOBl-OBhOmrmOawtOa6luOBp-OBmeOBjCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "saratoga.jp"
+  },
+  {
+   "position": 4,
+   "title": "横山武史｜BarracudaKing",
+   "link": "https://note.com/cute_ruff312/n/n913212f929d3",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://note.com/cute_ruff312/n/n913212f929d3&sa=U&ved=2ahUKEwjVlvqh0OyYAxUaz_ACHYaZOp8QFnoECGEQAQ&usg=AOvVaw2W09Z4vC9AQ_ISAD0hbtCf",
+   "displayed_link": "1 年前",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzP34kWHoJF-HfnCGqfWp4d5fAdGwUK8c_Jq94DwFeeWvqMjAZqQFtzCU&usqp=CAE&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+   "snippet": "特徴 · 若さ・スピード感を持ったキャリアの上昇 小柄な体格からスタートし、体づくり等克服しながら、デビューから数年で重賞・GⅠで勝利を挙げるなど、 ...",
+   "about_this_result": {
+    "source": {
+     "description": "特徴 · 若さ・スピード感を持ったキャリアの上昇 小柄な体格からスタートし、体づくり等克服しながら、デビューから数年で重賞・GⅠで勝利を挙げるなど、 ...",
+     "source_info_link": "https://note.com/cute_ruff312/n/n913212f929d3",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Ci1odHRwczovL25vdGUuY29tL2N1dGVfcnVmZjMxMi9uL245MTMyMTJmOTI5ZDMSBBoCCAAanQMSABoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD3AggIEAAYACAAKg0KBuaoquWxsRXrcYZAKg0KBuatpuWPshVfX4BAKg0KBueJueW-tBXP5xc_Mi1odHRwczovL25vdGUuY29tL2N1dGVfcnVmZjMxMi9uL245MTMyMTJmOTI5ZDM6KjxiPuaoquWxseatpuWPsjwvYj7vvZxCYXJyYWN1ZGFLaW5nIC0gbm90ZULkAeeJueW-tCAmbWlkZG90OyDoi6XjgZXjg7vjgrnjg5Tjg7zjg4nmhJ_jgpLmjIHjgaPjgZ_jgq3jg6Pjg6rjgqLjga7kuIrmmIcg5bCP5p-E44Gq5L2T5qC844GL44KJ44K544K_44O844OI44GX44CB5L2T44Gl44GP44KK562J5YWL5pyN44GX44Gq44GM44KJ44CB44OH44OT44Ol44O844GL44KJ5pWw5bm044Gn6YeN6LOe44O7R-KFoOOBp-WLneWIqeOCkuaMmeOBkuOCi-OBquOBqeOAgSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Ci1odHRwczovL25vdGUuY29tL2N1dGVfcnVmZjMxMi9uL245MTMyMTJmOTI5ZDMSBBoCCAAanQMSABoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD3AggIEAAYACAAKg0KBuaoquWxsRXrcYZAKg0KBuatpuWPshVfX4BAKg0KBueJueW-tBXP5xc_Mi1odHRwczovL25vdGUuY29tL2N1dGVfcnVmZjMxMi9uL245MTMyMTJmOTI5ZDM6KjxiPuaoquWxseatpuWPsjwvYj7vvZxCYXJyYWN1ZGFLaW5nIC0gbm90ZULkAeeJueW-tCAmbWlkZG90OyDoi6XjgZXjg7vjgrnjg5Tjg7zjg4nmhJ_jgpLmjIHjgaPjgZ_jgq3jg6Pjg6rjgqLjga7kuIrmmIcg5bCP5p-E44Gq5L2T5qC844GL44KJ44K544K_44O844OI44GX44CB5L2T44Gl44GP44KK562J5YWL5pyN44GX44Gq44GM44KJ44CB44OH44OT44Ol44O844GL44KJ5pWw5bm044Gn6YeN6LOe44O7R-KFoOOBp-WLneWIqeOCkuaMmeOBkuOCi-OBquOBqeOAgSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "note · BarracudaKing"
+  },
+  {
+   "position": 5,
+   "title": "横山武史騎手特徴 芝編 - 島んちゅの競馬ブログ",
+   "link": "https://shimancyukeiba.com/characteristics-of-jockey-takeshi-yokoyama/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://shimancyukeiba.com/characteristics-of-jockey-takeshi-yokoyama/&sa=U&ved=2ahUKEwjVlvqh0OyYAxUaz_ACHYaZOp8QFnoECFcQAQ&usg=AOvVaw0pzGRiB8xl26Xa11PwShzu",
+   "displayed_link": "https://shimancyukeiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAATlBMVEUhdZoQcJcAapMAbJQve56PscTf6O7___-HrMAAaJEdc5ldkq72-frY4-rL2uN1obhsm7Q9gqOkv8_q8PS1y9d-prxFhqXE1d-txdNklrEpID7jAAAAjElEQVR4AcWSRQJDIQwFS_Jxqdv9D1qXh64qsx2Iz_6NIJ6YRFtJpbVWxrrKsQ_6TuTSstQvki1izjWwEOjcpJHIKCnpDMKPS52zhJJ4VUgPktTgp0VR5hQoymrLn0aApHUZFeBN5rb5gHbo9hZU8TWiu0Hx6Q71Op2V4RZyR-1DmI47ZvyGOIfme5wBlisI_EHloIAAAAAASUVORK5CYII.png",
+   "snippet": "結論 400～419kg・420～439kgが得意。500～519kgは平均は上回るものの、横山武史騎手の全体の水準ほどの上積みはありません。",
+   "about_this_result": {
+    "source": {
+     "description": "結論 400～419kg・420～439kgが得意。500～519kgは平均は上回るものの、横山武史騎手の全体の水準ほどの上積みはありません。",
+     "source_info_link": "https://shimancyukeiba.com/characteristics-of-jockey-takeshi-yokoyama/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAATlBMVEUhdZoQcJcAapMAbJQve56PscTf6O7___-HrMAAaJEdc5ldkq72-frY4-rL2uN1obhsm7Q9gqOkv8_q8PS1y9d-prxFhqXE1d-txdNklrEpID7jAAAAjElEQVR4AcWSRQJDIQwFS_Jxqdv9D1qXh64qsx2Iz_6NIJ6YRFtJpbVWxrrKsQ_6TuTSstQvki1izjWwEOjcpJHIKCnpDMKPS52zhJJ4VUgPktTgp0VR5hQoymrLn0aApHUZFeBN5rb5gHbo9hZU8TWiu0Hx6Q71Op2V4RZyR-1DmI47ZvyGOIfme5wBlisI_EHloIAAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CkZodHRwczovL3NoaW1hbmN5dWtlaWJhLmNvbS9jaGFyYWN0ZXJpc3RpY3Mtb2Ytam9ja2V5LXRha2VzaGkteW9rb3lhbWEvEgQaAggAGpcDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQPMCCAgQABgAIAAqDQoG5qiq5bGxFSaafkAqDQoG5q2m5Y-yFSaafkAqDQoG54m55b60FdhhgEAyRmh0dHBzOi8vc2hpbWFuY3l1a2VpYmEuY29tL2NoYXJhY3RlcmlzdGljcy1vZi1qb2NrZXktdGFrZXNoaS15b2tveWFtYS86TjxiPuaoquWxseatpuWPsjwvYj7pqI7miYs8Yj7nibnlvrQ8L2I-IOiKnee3qCAtIOWztuOCk-OBoeOCheOBruertummrOODluODreOCsEKjAee1kOirliA0MDDvvZ40MTlrZ-ODuzQyMO-9njQzOWtn44GM5b6X5oSP44CCNTAw772eNTE5a2fjga_lubPlnYfjga_kuIrlm57jgovjgoLjga7jga7jgIHmqKrlsbHmrablj7LpqI7miYvjga7lhajkvZPjga7msLTmupbjgbvjganjga7kuIrnqY3jgb_jga_jgYLjgorjgb7jgZvjgpPjgIIiAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CkZodHRwczovL3NoaW1hbmN5dWtlaWJhLmNvbS9jaGFyYWN0ZXJpc3RpY3Mtb2Ytam9ja2V5LXRha2VzaGkteW9rb3lhbWEvEgQaAggAGpcDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQPMCCAgQABgAIAAqDQoG5qiq5bGxFSaafkAqDQoG5q2m5Y-yFSaafkAqDQoG54m55b60FdhhgEAyRmh0dHBzOi8vc2hpbWFuY3l1a2VpYmEuY29tL2NoYXJhY3RlcmlzdGljcy1vZi1qb2NrZXktdGFrZXNoaS15b2tveWFtYS86TjxiPuaoquWxseatpuWPsjwvYj7pqI7miYs8Yj7nibnlvrQ8L2I-IOiKnee3qCAtIOWztuOCk-OBoeOCheOBruertummrOODluODreOCsEKjAee1kOirliA0MDDvvZ40MTlrZ-ODuzQyMO-9njQzOWtn44GM5b6X5oSP44CCNTAw772eNTE5a2fjga_lubPlnYfjga_kuIrlm57jgovjgoLjga7jga7jgIHmqKrlsbHmrablj7LpqI7miYvjga7lhajkvZPjga7msLTmupbjgbvjganjga7kuIrnqY3jgb_jga_jgYLjgorjgb7jgZvjgpPjgIIiAhABSABYAGgA",
+   "source": "shimancyukeiba.com"
+  },
+  {
+   "position": 6,
+   "title": "横山武史のプロフィール | 騎手データ - netkeiba",
+   "link": "https://db.sp.netkeiba.com/jockey/01170/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://db.sp.netkeiba.com/jockey/01170/&sa=U&ved=2ahUKEwjVlvqh0OyYAxUaz_ACHYaZOp8QFnoECFgQAQ&usg=AOvVaw0tXPEu91yWBdHKdc4CAr1C",
+   "displayed_link": "https://db.sp.netkeiba.com",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk5wOIeF_bJnfwfab5JHx0U6czR3uOAgd41c4oDTnLXNxwd8GuWn2Fg0o&usqp=CAE&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAmVBMVEX____l6Pairdz5-f27w-VNYrxBWLjv8fmWotcvSbI5UbVdccPGzOn19_xwgMg0TbRsfMZHXbre4vJWa8ElQrCRntbP1Oy1vuM6U7Z5iMuut-CqtN83T7R0g8jy9PqBkNDf4_P--vr85-f4zMz629v98PDzqan4vbvGx-T0sbHvi4vxlZXtf3_viorwmJj1pKK2ttvpYWHCvNtfh3OHAAABAElEQVR4AdWPVWKEMBBAIR6cCO7rLvc_XNF6_7svbjMvxutigj-PIMKE_vWMEW7ZDvzlyHU87geMh8D8eSikIjqKuZ-k3x9HQKA0E7ksrMKX4HNmN7OL0qlEnfiW1Z8mpfgwqYlf-DineW800D9Gyw-A8nu48hrh-ROc183sUntlj5dGhsvGab_wmDm_rUZGyWqBfnFuW9ed_KpP-91qvVmvuu1uHzVUiCaKM1GJiI4vDsfT4Xy5Hm93zaKagZxphhwdw-Fwe7ieHsfDdodCFAUsBwxlTKfAHQ53u8PhfFvvbs9cR3UcxbnWMdMITiatsenadgMNF1IKYd8Zo-2_4w1_aBcjaA1FmAAAAABJRU5ErkJggg.png",
+   "snippet": "横山武史 (ヨコヤマタケシ) ; 身長/体重, 161cm/45kg ; 出身地, 茨城県/O型 ; デビュー年, 2017年(10年目) ; 本年勝利数, 中央115勝(4位) 地方1勝(293位) ; 通算勝利数, 中央880 ...",
+   "about_this_result": {
+    "source": {
+     "description": "横山武史 (ヨコヤマタケシ) ; 身長/体重, 161cm/45kg ; 出身地, 茨城県/O型 ; デビュー年, 2017年(10年目) ; 本年勝利数, 中央115勝(4位) 地方1勝(293位) ; 通算勝利数, 中央880 ...",
+     "source_info_link": "https://db.sp.netkeiba.com/jockey/01170/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAmVBMVEX____l6Pairdz5-f27w-VNYrxBWLjv8fmWotcvSbI5UbVdccPGzOn19_xwgMg0TbRsfMZHXbre4vJWa8ElQrCRntbP1Oy1vuM6U7Z5iMuut-CqtN83T7R0g8jy9PqBkNDf4_P--vr85-f4zMz629v98PDzqan4vbvGx-T0sbHvi4vxlZXtf3_viorwmJj1pKK2ttvpYWHCvNtfh3OHAAABAElEQVR4AdWPVWKEMBBAIR6cCO7rLvc_XNF6_7svbjMvxutigj-PIMKE_vWMEW7ZDvzlyHU87geMh8D8eSikIjqKuZ-k3x9HQKA0E7ksrMKX4HNmN7OL0qlEnfiW1Z8mpfgwqYlf-DineW800D9Gyw-A8nu48hrh-ROc183sUntlj5dGhsvGab_wmDm_rUZGyWqBfnFuW9ed_KpP-91qvVmvuu1uHzVUiCaKM1GJiI4vDsfT4Xy5Hm93zaKagZxphhwdw-Fwe7ieHsfDdodCFAUsBwxlTKfAHQ53u8PhfFvvbs9cR3UcxbnWMdMITiatsenadgMNF1IKYd8Zo-2_4w1_aBcjaA1FmAAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CihodHRwczovL2RiLnNwLm5ldGtlaWJhLmNvbS9qb2NrZXkvMDExNzAvEgQaAggAGrEDEgIIARoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCJAwgIEAAYACAAKg0KBuaoquWxsRVoElZAKg0KBuatpuWPshVIzU9AKg0KBueJueW-tBUAAAAAMihodHRwczovL2RiLnNwLm5ldGtlaWJhLmNvbS9qb2NrZXkvMDExNzAvOkU8Yj7mqKrlsbHmrablj7I8L2I-44Gu44OX44Ot44OV44Kj44O844OrIHwg6aiO5omL44OH44O844K_IC0gbmV0a2VpYmFC4AHmqKrlsbHmrablj7IgKOODqOOCs-ODpOODnuOCv-OCseOCtykgOyDouqvplbcv5L2T6YeNLCAxNjFjbS80NWtnIDsg5Ye66Lqr5ZywLCDojKjln47nnIwvT-WeiyA7IOODh-ODk-ODpeODvOW5tCwgMjAxN-W5tCgxMOW5tOebrikgOyDmnKzlubTli53liKnmlbAsIOS4reWkrjExNeWLnSg05L2NKSDlnLDmlrkx5YudKDI5M-S9jSkgOyDpgJrnrpfli53liKnmlbAsIOS4reWkrjg4MCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CihodHRwczovL2RiLnNwLm5ldGtlaWJhLmNvbS9qb2NrZXkvMDExNzAvEgQaAggAGrEDEgIIARoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCJAwgIEAAYACAAKg0KBuaoquWxsRVoElZAKg0KBuatpuWPshVIzU9AKg0KBueJueW-tBUAAAAAMihodHRwczovL2RiLnNwLm5ldGtlaWJhLmNvbS9qb2NrZXkvMDExNzAvOkU8Yj7mqKrlsbHmrablj7I8L2I-44Gu44OX44Ot44OV44Kj44O844OrIHwg6aiO5omL44OH44O844K_IC0gbmV0a2VpYmFC4AHmqKrlsbHmrablj7IgKOODqOOCs-ODpOODnuOCv-OCseOCtykgOyDouqvplbcv5L2T6YeNLCAxNjFjbS80NWtnIDsg5Ye66Lqr5ZywLCDojKjln47nnIwvT-WeiyA7IOODh-ODk-ODpeODvOW5tCwgMjAxN-W5tCgxMOW5tOebrikgOyDmnKzlubTli53liKnmlbAsIOS4reWkrjExNeWLnSg05L2NKSDlnLDmlrkx5YudKDI5M-S9jSkgOyDpgJrnrpfli53liKnmlbAsIOS4reWkrjg4MCZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "netkeiba"
+  },
+  {
+   "position": 7,
+   "title": "横山武史",
+   "link": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E5%B1%B1%E6%AD%A6%E5%8F%B2",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://ja.wikipedia.org/wiki/%25E6%25A8%25AA%25E5%25B1%25B1%25E6%25AD%25A6%25E5%258F%25B2&sa=U&ved=2ahUKEwjVlvqh0OyYAxUaz_ACHYaZOp8QFnoECFkQAQ&usg=AOvVaw0pEXcQ3-fb4Mo8A6XJYP0q",
+   "displayed_link": "https://ja.wikipedia.org",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAnklEQVR4AeTNIQiDQABG4b-u17X1aF6PK3YEO9iMJqPVau82y4FgMezS0oVLhqsHtrcqeqzDXv3CEz_6L4yTtZM3dnHmPTtjzXZAXKYVo4agkU2GI2Lloc6JDez1-flswMu1EQZ3xlE7lK8eKDkjtwE-crBMV-wesKmCiisGGepZIfQJpMj9SNb2MYWrChjVkULuCyCfRvsdmBieyQQAsoDk_9ryhFMAAAAASUVORK5CYII.png",
+   "snippet": "横山 武史（よこやま たけし、1998年12月22日 - ）は、日本中央競馬会（JRA）所属の騎手。美浦トレーニングセンター・鈴木伸尋厩舎所属。 ... エージェントは常木翔太。",
+   "about_this_result": {
+    "source": {
+     "description": "横山 武史（よこやま たけし、1998年12月22日 - ）は、日本中央競馬会（JRA）所属の騎手。美浦トレーニングセンター・鈴木伸尋厩舎所属。 ...",
+     "source_info_link": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E5%B1%B1%E6%AD%A6%E5%8F%B2",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAnklEQVR4AeTNIQiDQABG4b-u17X1aF6PK3YEO9iMJqPVau82y4FgMezS0oVLhqsHtrcqeqzDXv3CEz_6L4yTtZM3dnHmPTtjzXZAXKYVo4agkU2GI2Lloc6JDez1-flswMu1EQZ3xlE7lK8eKDkjtwE-crBMV-wesKmCiisGGepZIfQJpMj9SNb2MYWrChjVkULuCyCfRvsdmBieyQQAsoDk_9ryhFMAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CkJodHRwczovL2phLndpa2lwZWRpYS5vcmcvd2lraS8lRTYlQTglQUElRTUlQjElQjElRTYlQUQlQTYlRTUlOEYlQjISBBoCCAAapAMSAggBGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD-AggIEAAYACAAKg0KBuaoquWxsRWM349AKg0KBuatpuWPshVaRHpAKg0KBueJueW-tBXBIRA-MkJodHRwczovL2phLndpa2lwZWRpYS5vcmcvd2lraS8lRTYlQTglQUElRTUlQjElQjElRTYlQUQlQTYlRTUlOEYlQjI6HzxiPuaoquWxseatpuWPsjwvYj4gLSBXaWtpcGVkaWFC4QHmqKrlsbEg5q2m5Y-y77yI44KI44GT44KE44G-IOOBn-OBkeOBl-OAgTE5OTjlubQxMuaciDIy5pelIC0g77yJ44Gv44CB5pel5pys5Lit5aSu56u26aas5Lya77yISlJB77yJ5omA5bGe44Gu6aiO5omL44CC576O5rWm44OI44Os44O844OL44Oz44Kw44K744Oz44K_44O844O76Yi05pyo5Ly45bCL5Y6p6IiO5omA5bGe44CCIC4uLiDjgqjjg7zjgrjjgqfjg7Pjg4jjga_luLjmnKjnv5TlpKrjgIIiAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CkJodHRwczovL2phLndpa2lwZWRpYS5vcmcvd2lraS8lRTYlQTglQUElRTUlQjElQjElRTYlQUQlQTYlRTUlOEYlQjISBBoCCAAapAMSAggBGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkD-AggIEAAYACAAKg0KBuaoquWxsRWM349AKg0KBuatpuWPshVaRHpAKg0KBueJueW-tBXBIRA-MkJodHRwczovL2phLndpa2lwZWRpYS5vcmcvd2lraS8lRTYlQTglQUElRTUlQjElQjElRTYlQUQlQTYlRTUlOEYlQjI6HzxiPuaoquWxseatpuWPsjwvYj4gLSBXaWtpcGVkaWFC4QHmqKrlsbEg5q2m5Y-y77yI44KI44GT44KE44G-IOOBn-OBkeOBl-OAgTE5OTjlubQxMuaciDIy5pelIC0g77yJ44Gv44CB5pel5pys5Lit5aSu56u26aas5Lya77yISlJB77yJ5omA5bGe44Gu6aiO5omL44CC576O5rWm44OI44Os44O844OL44Oz44Kw44K744Oz44K_44O844O76Yi05pyo5Ly45bCL5Y6p6IiO5omA5bGe44CCIC4uLiDjgqjjg7zjgrjjgqfjg7Pjg4jjga_luLjmnKjnv5TlpKrjgIIiAhABSABYAGgA",
+   "source": "Wikipedia"
+  }
+ ],
+ "related_questions": [
+  {
+   "question": "横山武史 あいつ は やばい？",
+   "type": "ai_overview",
+   "page_token": "jsIMRXicTVPbjrM2GLzpk1Rib7oHjlmy0qoywRySQMLBJvgmApxAgjmEkCXhru_Sp-rTlP3bX63k8Yy--eyLkeaPP9mpLv_65dei79vrx9vbMAyvedPk7PCaNa_n9i25Purs7diw0_H3A-uyz0Wn6o4JxQTdUYaKxToaBr9e1iGkQWQUs0RQZTTSWyz6oTMaK1SymoRECy1m-jsX0qrkiVVsvB2tE3N5DXjF8xjzKLTvnkh1B-FbXPYoFrAQ4uWAMLWIlCku7LvA0NaJ5VqBSKzQUMdMIDOXkRKXSuQYuE4l7WsDFTk7g4dbKUoYGYuQFTFCAx8ZpAuq4paJ-JLp5ErG5eCc6Qyb8wsy_Jpif0xDGrth8UXNRgksTU_P2NtJ-BqVNA4q0oWwtQ8LodjxbE1EdieiKx10wmeYJU5IxhhrRQQbKQ4pwnjpIoTdg0UtNPm0dETC_Ac6Z2IqUSkx5jYqcYJD44Kre7RBcyvF9rjj7SHS_RUW751fOnck0Q2GbDwYWU_P_soR2gEZce8iDKnFwki3h6w0dKdattRU-nXk96GB44AnLRlpjJHS47AodlJR7_jy8Z0FFeeRe6bbwMyEVCpmPkLyTsBLVGvXQGxXEey3ceXbqLKlgBXEwWThCi1EBg2Ck8D7dSlS3odpuIzJiBtkxcMmEpQoKsoDZiYKiRyccZLxbReKwokYpIjQ0gz4fEwlryfWlBx2yZSb7jFselHOw4KiVPf5OGQ7h0dCFmFpY7peYi29LBD85N6sncpo_LLtDkjZJBA9XT45OOOAygHAQYXThO_zPdE5MPueqAanib9xUOJUgVPFn0L-VwD5pweMf5T4n6nx_1uf_llwc-Op-m4AsOUc-B6IAEiANgAbaIDkGlhNvJp4PfG60UBuwwFA7TGBz2GtXE4XJTXvykWslPjlYW82Wn7baMXE7UI_54may_IKyrI5TIDv74-jCCCQp_ezCeqElwlPPzr5uT9W_UeVUPa8n-7m40Cf9yf68aOq-5DJfTKPJKhcDoOabYtue3nxyr3wvL9fu-MHsLbvt6N874Zua5VXV_-y0NXRKydNLQGyXZ9zEhDe56ogKdK7LM-FvwEGuFMr",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=jsIMRXicTVPbjrM2GLzpk1Rib7oHjlmy0qoywRySQMLBJvgmApxAgjmEkCXhru_Sp-rTlP3bX63k8Yy--eyLkeaPP9mpLv_65dei79vrx9vbMAyvedPk7PCaNa_n9i25Purs7diw0_H3A-uyz0Wn6o4JxQTdUYaKxToaBr9e1iGkQWQUs0RQZTTSWyz6oTMaK1SymoRECy1m-jsX0qrkiVVsvB2tE3N5DXjF8xjzKLTvnkh1B-FbXPYoFrAQ4uWAMLWIlCku7LvA0NaJ5VqBSKzQUMdMIDOXkRKXSuQYuE4l7WsDFTk7g4dbKUoYGYuQFTFCAx8ZpAuq4paJ-JLp5ErG5eCc6Qyb8wsy_Jpif0xDGrth8UXNRgksTU_P2NtJ-BqVNA4q0oWwtQ8LodjxbE1EdieiKx10wmeYJU5IxhhrRQQbKQ4pwnjpIoTdg0UtNPm0dETC_Ac6Z2IqUSkx5jYqcYJD44Kre7RBcyvF9rjj7SHS_RUW751fOnck0Q2GbDwYWU_P_soR2gEZce8iDKnFwki3h6w0dKdattRU-nXk96GB44AnLRlpjJHS47AodlJR7_jy8Z0FFeeRe6bbwMyEVCpmPkLyTsBLVGvXQGxXEey3ceXbqLKlgBXEwWThCi1EBg2Ck8D7dSlS3odpuIzJiBtkxcMmEpQoKsoDZiYKiRyccZLxbReKwokYpIjQ0gz4fEwlryfWlBx2yZSb7jFselHOw4KiVPf5OGQ7h0dCFmFpY7peYi29LBD85N6sncpo_LLtDkjZJBA9XT45OOOAygHAQYXThO_zPdE5MPueqAanib9xUOJUgVPFn0L-VwD5pweMf5T4n6nx_1uf_llwc-Op-m4AsOUc-B6IAEiANgAbaIDkGlhNvJp4PfG60UBuwwFA7TGBz2GtXE4XJTXvykWslPjlYW82Wn7baMXE7UI_54may_IKyrI5TIDv74-jCCCQp_ezCeqElwlPPzr5uT9W_UeVUPa8n-7m40Cf9yf68aOq-5DJfTKPJKhcDoOabYtue3nxyr3wvL9fu-MHsLbvt6N874Zua5VXV_-y0NXRKydNLQGyXZ9zEhDe56ogKdK7LM-FvwEGuFMr",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5VbE9OM0Z4UTFCdlpXNDVZVEF5V21oRmRXWTRYMHRoU0RKRFFYVjFhWE41WjBaWWVrTm1RM1JyT0VjeGVWOUxTVlpwZW5KWE1XWnJkMWQxVFZaNmMzbzFiVEZUVldSNmFraHBhbUp5UkRKcVYybEZVbGswVWpOWFFSSVhWR3cwZEdFNVZ6TkZOWEZsZHpoalVHaHlVSEV0VVdzYUlrRklUakJGTjBobVJVb3dZMk53U1VaMU5qSk9TelJ2Tm5oUGJubFlUbFZ4YlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoVG1xS3Jsc2JFZzVxMm01WS15SU9lSnVlVy10QkFJZlhZLW96NCIsInF1ZXN0aW9uIjoi5qiq5bGx5q2m5Y+yIOOBguOBhOOBpCDjga8g44KE44Gw44GE77yfIiwibGsiOiJHaVhtcUtybHNiRWc1cTJtNVkteUlPT0JndU9CaE9PQnBDRGpnYThnNDRLRTQ0R3c0NEdFIiwiYnMiOiJjMzJPT3dyQ1FCUkZzWjNLUWtTbW1rWmlxeTVBY1FPQ203SDFCUkZDNGdjeGdpQ0VvTVFvX2hzUm9wdDVUdFRLTGZoTUxDWVdkdmNOWjg2OXJNRzAwRl9Kd3lIY2VMSl9GQWc2UWh0aFRta25VS2U0cDRkWDRKUTBubzlSOFo5bFRWWlZuUWgtZk1xaGRSODUyQUtFSllLTHVvR3dEY2RuQkVzR3AwaTFRSmdnbUpWU21SZVRaZC1MSElJa0lsTE15RUxKRXZGM1ZtT0ZaUEgyc2JSdlY1Zm1SWHhIS2NqeVRMSWdSbG1kRlZYSDAtLUZodm5aT1RYa29JdXdlbnByOHQwdXRpTGpQUGV6TnFJRnNlblVHdyIsImlkIjoiZmNfVGw0dGE5VzNFNXFldzhjUGhyUHEtUWtfMSJ9",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5VbE9OM0Z4UTFCdlpXNDVZVEF5V21oRmRXWTRYMHRoU0RKRFFYVjFhWE41WjBaWWVrTm1RM1JyT0VjeGVWOUxTVlpwZW5KWE1XWnJkMWQxVFZaNmMzbzFiVEZUVldSNmFraHBhbUp5UkRKcVYybEZVbGswVWpOWFFSSVhWR3cwZEdFNVZ6TkZOWEZsZHpoalVHaHlVSEV0VVdzYUlrRklUakJGTjBobVJVb3dZMk53U1VaMU5qSk9TelJ2Tm5oUGJubFlUbFZ4YlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoVG1xS3Jsc2JFZzVxMm01WS15SU9lSnVlVy10QkFJZlhZLW96NCIsInF1ZXN0aW9uIjoi5qiq5bGx5q2m5Y%2ByIOOBguOBhOOBpCDjga8g44KE44Gw44GE77yfIiwibGsiOiJHaVhtcUtybHNiRWc1cTJtNVkteUlPT0JndU9CaE9PQnBDRGpnYThnNDRLRTQ0R3c0NEdFIiwiYnMiOiJjMzJPT3dyQ1FCUkZzWjNLUWtTbW1rWmlxeTVBY1FPQ203SDFCUkZDNGdjeGdpQ0VvTVFvX2hzUm9wdDVUdFRLTGZoTUxDWVdkdmNOWjg2OXJNRzAwRl9Kd3lIY2VMSl9GQWc2UWh0aFRta25VS2U0cDRkWDRKUTBubzlSOFo5bFRWWlZuUWgtZk1xaGRSODUyQUtFSllLTHVvR3dEY2RuQkVzR3AwaTFRSmdnbUpWU21SZVRaZC1MSElJa0lsTE15RUxKRXZGM1ZtT0ZaUEgyc2JSdlY1Zm1SWHhIS2NqeVRMSWdSbG1kRlZYSDAtLUZodm5aT1RYa29JdXdlbnByOHQwdXRpTGpQUGV6TnFJRnNlblVHdyIsImlkIjoiZmNfVGw0dGE5VzNFNXFldzhjUGhyUHEtUWtfMSJ9"
+  },
+  {
+   "question": "横山武史と横山和生、どちらの方が強いですか?",
+   "type": "ai_overview",
+   "page_token": "WmcxBXicbZTNbrM4GIU3cyt01a_F_KShUjWCxEB-cArYJngTEZyEFJMQQkrCbqS5lLmquZpxOtOuRvLxsR4dv8a2zB9_if2h_Pu3P4u2rc-vz89d1z3tjsed2Dzlx6eP-jk73w758_Yo9tvfN6LJ30bNZBx4UEPwSvLxdDQnRhcdplMMeZy4xSADQ4P0_JJqEQ56d0ZKcWCYOdgXXrREkFelyvxiES75IfOm51g1w1CIkMPJNdT4OCD0kpYtSQEFmE47QrnP9NxEsG1i15lnPvJjjfl4LNIcsAESrKSlagYuvSDf-VxAkOUf9g1VwsSJO8KiSAnp1MRlTVwVl1yjJwIQ22A0RYcarn1OmM5UTIUb9jzFHv_kXqlFy6LeuMUkcSfqnIoo1N0zhtcsKIcaAvUt80UfJEILymi__igOYT9N8qQoY68wyB5sE3g9UdIuYz_qIjI1chXtsyQHaw80wQgsct0xmcsFLes-gSzJgNPO5aSlloNIC7uwL_uYFs2aiDSmzoiVhRaBiGTedUCxi4OKpYTW86AyyUZ-K0-innjFZU3rGUkERiS4US-6ZpjPEtKe4sq6UChM3nMdgaHKklxNE1rnXneLYQpi6n6ipdugipgUsyWumBEvHXmm02hNOJoTBJFADqrSlvq5FmiTnvjTYO21C1xFlGpc7pdRklitvP_PWGeA-6mKRHGmYteGlDoYWmfu1hUmMHZBdEZ-VCxo3keYXtkyN1LgHHPhXOfUbbxdazAVOAsPVbkWiSR8OL0pcKDYQ8W2FWgqDri3Oxkr9uBOhq7iaArUlSG4x_4nbCqWpgxHCnxRLEOx3K-wes__N8v6HvxLZPiHwHtBa6A43-ReR1YeKc7LNzG-w9_E-gk7iu4-VPcXZE-MnR2FdmLbme109sR2bLZz7Jn0mfS59PnRsXcT2NnQuUmpO9c2T_uTufau5kmrzPTXzTC84w9js8A0461hjBzJa6nCMGZT6Rezzkzpgbm-6dKh1EGKSc3fLbneQq63kb6VvpUePny9-rfVtmpfq4yLx5Xsj68b_rja89evn8EKC6PNrESH5mnTDfP3onk__QrLlfa4up6b7avtv79ctsa16Zp3vzyj8adPzsG4CtZrH0CxbHeKboMXawh0U38xDAv8A08_aFY",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=WmcxBXicbZTNbrM4GIU3cyt01a_F_KShUjWCxEB-cArYJngTEZyEFJMQQkrCbqS5lLmquZpxOtOuRvLxsR4dv8a2zB9_if2h_Pu3P4u2rc-vz89d1z3tjsed2Dzlx6eP-jk73w758_Yo9tvfN6LJ30bNZBx4UEPwSvLxdDQnRhcdplMMeZy4xSADQ4P0_JJqEQ56d0ZKcWCYOdgXXrREkFelyvxiES75IfOm51g1w1CIkMPJNdT4OCD0kpYtSQEFmE47QrnP9NxEsG1i15lnPvJjjfl4LNIcsAESrKSlagYuvSDf-VxAkOUf9g1VwsSJO8KiSAnp1MRlTVwVl1yjJwIQ22A0RYcarn1OmM5UTIUb9jzFHv_kXqlFy6LeuMUkcSfqnIoo1N0zhtcsKIcaAvUt80UfJEILymi__igOYT9N8qQoY68wyB5sE3g9UdIuYz_qIjI1chXtsyQHaw80wQgsct0xmcsFLes-gSzJgNPO5aSlloNIC7uwL_uYFs2aiDSmzoiVhRaBiGTedUCxi4OKpYTW86AyyUZ-K0-innjFZU3rGUkERiS4US-6ZpjPEtKe4sq6UChM3nMdgaHKklxNE1rnXneLYQpi6n6ipdugipgUsyWumBEvHXmm02hNOJoTBJFADqrSlvq5FmiTnvjTYO21C1xFlGpc7pdRklitvP_PWGeA-6mKRHGmYteGlDoYWmfu1hUmMHZBdEZ-VCxo3keYXtkyN1LgHHPhXOfUbbxdazAVOAsPVbkWiSR8OL0pcKDYQ8W2FWgqDri3Oxkr9uBOhq7iaArUlSG4x_4nbCqWpgxHCnxRLEOx3K-wes__N8v6HvxLZPiHwHtBa6A43-ReR1YeKc7LNzG-w9_E-gk7iu4-VPcXZE-MnR2FdmLbme109sR2bLZz7Jn0mfS59PnRsXcT2NnQuUmpO9c2T_uTufau5kmrzPTXzTC84w9js8A0461hjBzJa6nCMGZT6Rezzkzpgbm-6dKh1EGKSc3fLbneQq63kb6VvpUePny9-rfVtmpfq4yLx5Xsj68b_rja89evn8EKC6PNrESH5mnTDfP3onk__QrLlfa4up6b7avtv79ctsa16Zp3vzyj8adPzsG4CtZrH0CxbHeKboMXawh0U38xDAv8A08_aFY",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5VbE9OM0Z4UTFCdlpXNDVZVEF5V21oRmRXWTRYMHRoU0RKRFFYVjFhWE41WjBaWWVrTm1RM1JyT0VjeGVWOUxTVlpwZW5KWE1XWnJkMWQxVFZaNmMzbzFiVEZUVldSNmFraHBhbUp5UkRKcVYybEZVbGswVWpOWFFSSVhWR3cwZEdFNVZ6TkZOWEZsZHpoalVHaHlVSEV0VVdzYUlrRklUakJGTjBobVJVb3dZMk53U1VaMU5qSk9TelJ2Tm5oUGJubFlUbFZ4YlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoVG1xS3Jsc2JFZzVxMm01WS15SU9lSnVlVy10QkFJZlhZLW96NCIsInF1ZXN0aW9uIjoi5qiq5bGx5q2m5Y+y44Go5qiq5bGx5ZKM55Sf44CB44Gp44Gh44KJ44Gu5pa544GM5by344GE44Gn44GZ44GLPyIsImxrIjoiYzVNeWZMWmkxZE9OR3hXZXJWMzJ0SC1UQXBUM2RGS1B3dk1wOHhVZU42NTgzTGo0Y2VOQ0lLdEg0ZW1lN1k4Yld3QSIsImJzIjoiYzMyT093ckNRQlJGc1ozS1FrU21ta1ppcXk1QWNRT0NtN0gxQlJGQzRnY3hnaUNFb01Rb19oc1JvcHQ1VHRUS0xmaE1MQ1lXZHZjTlo4NjlyTUcwMEZfSnd5SGNlTEpfRkFnNlFodGhUbWtuVUtlNHA0ZFg0SlEwbm85UjhaOWxUVlpWblFoLWZNcWhkUjg1MkFLRUpZS0x1b0d3RGNkbkJFc0dwMGkxUUpnZ21KVlNtUmVUWmQtTEhJSWtJbExNeUVMSkV2RjNWbU9GWlBIMnNiUnZWNWZtUlh4SEtjanlUTElnUmxtZEZWWEgwLS1GaHZuWk9UWGtvSXV3ZW5wcjh0MHV0aUxqUFBlek5xSUZzZW5VR3ciLCJpZCI6ImZjX1RsNHRhOVczRTVxZXc4Y1BoclBxLVFrXzEifQ==",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5VbE9OM0Z4UTFCdlpXNDVZVEF5V21oRmRXWTRYMHRoU0RKRFFYVjFhWE41WjBaWWVrTm1RM1JyT0VjeGVWOUxTVlpwZW5KWE1XWnJkMWQxVFZaNmMzbzFiVEZUVldSNmFraHBhbUp5UkRKcVYybEZVbGswVWpOWFFSSVhWR3cwZEdFNVZ6TkZOWEZsZHpoalVHaHlVSEV0VVdzYUlrRklUakJGTjBobVJVb3dZMk53U1VaMU5qSk9TelJ2Tm5oUGJubFlUbFZ4YlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoVG1xS3Jsc2JFZzVxMm01WS15SU9lSnVlVy10QkFJZlhZLW96NCIsInF1ZXN0aW9uIjoi5qiq5bGx5q2m5Y%2By44Go5qiq5bGx5ZKM55Sf44CB44Gp44Gh44KJ44Gu5pa544GM5by344GE44Gn44GZ44GLPyIsImxrIjoiYzVNeWZMWmkxZE9OR3hXZXJWMzJ0SC1UQXBUM2RGS1B3dk1wOHhVZU42NTgzTGo0Y2VOQ0lLdEg0ZW1lN1k4Yld3QSIsImJzIjoiYzMyT093ckNRQlJGc1ozS1FrU21ta1ppcXk1QWNRT0NtN0gxQlJGQzRnY3hnaUNFb01Rb19oc1JvcHQ1VHRUS0xmaE1MQ1lXZHZjTlo4NjlyTUcwMEZfSnd5SGNlTEpfRkFnNlFodGhUbWtuVUtlNHA0ZFg0SlEwbm85UjhaOWxUVlpWblFoLWZNcWhkUjg1MkFLRUpZS0x1b0d3RGNkbkJFc0dwMGkxUUpnZ21KVlNtUmVUWmQtTEhJSWtJbExNeUVMSkV2RjNWbU9GWlBIMnNiUnZWNWZtUlh4SEtjanlUTElnUmxtZEZWWEgwLS1GaHZuWk9UWGtvSXV3ZW5wcjh0MHV0aUxqUFBlek5xSUZzZW5VR3ciLCJpZCI6ImZjX1RsNHRhOVczRTVxZXc4Y1BoclBxLVFrXzEifQ%3D%3D"
+  },
+  {
+   "question": "横山武史の評価はどうですか?",
+   "type": "ai_overview",
+   "page_token": "2X8XinicPZNRbqs4FIYfZi3cp94WQ6BJpWpkEhuSAAlgG_BLRHASUkwgCSkJb7OXWdUsYtYw9Op2JH_-f_3n6EiWfP76Wx5P5T9__Fu0bXN9e3npuu75UNcHuXvO6-eP5iW7Pk75y76Wx_2fO3nJ36cNnHk20l16pznDU5-gLjzxkCARxbgwMzAe0V7cUi0kXo-XtJQnTrhFHGmHiY9EVarcKVZBIk6ZvbhGqhEEUgYCze-BJmYeZbe0bGkKGCBs0VEmHK7nho_aS4QtN3N8J9K4Qxyv54CbvuQlK-XVA6zOdetzhUCWf8CHf1o0JMZTIouU0k6NMb9EVXHLNXbOS2l7vV9EGkPENlQuLUc4SN86qKexkVDcmF5prNwIMF76eqSLIFVbkxHmhzrfcw2v0yPo2am4hFpj7aSlrRJOdyUImVwU9EM2DIlFfATH7QyjFISZh3AmSlXfToHmMp-RJO92tmSxYyWBulimtJh5QF6JfS-G9y-Fvpjmat1xza9ECXpfw59-L8MgFpgi4biUGWImk21ZWDsnb7d2eGKVcfUTkZAeaymrHxkRpmeDY0AKjdrjPsbwQWXRZ0cVMLIomGqAVeKfSVmMPHWiprp4CBus-Ie4c4ytiLZ37rBmWzLbB83FTcJAxEyNkO-KCrfb0l9FM9kRWhosnCfM7lRhI4P1PvYTLEVffFC7eFAHtTS-ZlMdVyHjnyHBHkdh_-P8riBTgWMFQgUZigW-zlcyU6D5lYyxYmkK0pUxUCBS0NA5USaGgkaKhRQIvkv420x-m7H5nbz-NpP_S5ai4x_V11-G89EBhgGMIcyg1cE5tCA_WHA56HJQd1C3tuBhjjqIrMeAekC1cT6eja19N85aZaQ_H6ORfTOXFTNcsxj850AzYA-cBviAu54M81bDvN2g-0H3gwY_fu3X-2ZftW9VJuTTZrjrt5142hzF26-12xA5arNJrCPjvOvG-bq4rM8_g3KjP23u18v-DTrr19vevK_3Gjs69XSJm_60QvtFa97O84Q2UNEheJ2MgW7or6PRRPsPpiA_zQ",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=2X8XinicPZNRbqs4FIYfZi3cp94WQ6BJpWpkEhuSAAlgG_BLRHASUkwgCSkJb7OXWdUsYtYw9Op2JH_-f_3n6EiWfP76Wx5P5T9__Fu0bXN9e3npuu75UNcHuXvO6-eP5iW7Pk75y76Wx_2fO3nJ36cNnHk20l16pznDU5-gLjzxkCARxbgwMzAe0V7cUi0kXo-XtJQnTrhFHGmHiY9EVarcKVZBIk6ZvbhGqhEEUgYCze-BJmYeZbe0bGkKGCBs0VEmHK7nho_aS4QtN3N8J9K4Qxyv54CbvuQlK-XVA6zOdetzhUCWf8CHf1o0JMZTIouU0k6NMb9EVXHLNXbOS2l7vV9EGkPENlQuLUc4SN86qKexkVDcmF5prNwIMF76eqSLIFVbkxHmhzrfcw2v0yPo2am4hFpj7aSlrRJOdyUImVwU9EM2DIlFfATH7QyjFISZh3AmSlXfToHmMp-RJO92tmSxYyWBulimtJh5QF6JfS-G9y-Fvpjmat1xza9ECXpfw59-L8MgFpgi4biUGWImk21ZWDsnb7d2eGKVcfUTkZAeaymrHxkRpmeDY0AKjdrjPsbwQWXRZ0cVMLIomGqAVeKfSVmMPHWiprp4CBus-Ie4c4ytiLZ37rBmWzLbB83FTcJAxEyNkO-KCrfb0l9FM9kRWhosnCfM7lRhI4P1PvYTLEVffFC7eFAHtTS-ZlMdVyHjnyHBHkdh_-P8riBTgWMFQgUZigW-zlcyU6D5lYyxYmkK0pUxUCBS0NA5USaGgkaKhRQIvkv420x-m7H5nbz-NpP_S5ai4x_V11-G89EBhgGMIcyg1cE5tCA_WHA56HJQd1C3tuBhjjqIrMeAekC1cT6eja19N85aZaQ_H6ORfTOXFTNcsxj850AzYA-cBviAu54M81bDvN2g-0H3gwY_fu3X-2ZftW9VJuTTZrjrt5142hzF26-12xA5arNJrCPjvOvG-bq4rM8_g3KjP23u18v-DTrr19vevK_3Gjs69XSJm_60QvtFa97O84Q2UNEheJ2MgW7or6PRRPsPpiA_zQ",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5VbE9OM0Z4UTFCdlpXNDVZVEF5V21oRmRXWTRYMHRoU0RKRFFYVjFhWE41WjBaWWVrTm1RM1JyT0VjeGVWOUxTVlpwZW5KWE1XWnJkMWQxVFZaNmMzbzFiVEZUVldSNmFraHBhbUp5UkRKcVYybEZVbGswVWpOWFFSSVhWR3cwZEdFNVZ6TkZOWEZsZHpoalVHaHlVSEV0VVdzYUlrRklUakJGTjBobVJVb3dZMk53U1VaMU5qSk9TelJ2Tm5oUGJubFlUbFZ4YlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoVG1xS3Jsc2JFZzVxMm01WS15SU9lSnVlVy10QkFJZlhZLW96NCIsInF1ZXN0aW9uIjoi5qiq5bGx5q2m5Y+y44Gu6KmV5L6h44Gv44Gp44GG44Gn44GZ44GLPyIsImxrIjoiR2hUbXFLcmxzYkVnNXEybTVZLXlJT2lwbGVTLW9RIiwiYnMiOiJjMzJPT3dyQ1FCUkZzWjNLUWtTbW1rWmlxeTVBY1FPQ203SDFCUkZDNGdjeGdpQ0VvTVFvX2hzUm9wdDVUdFRLTGZoTUxDWVdkdmNOWjg2OXJNRzAwRl9Kd3lIY2VMSl9GQWc2UWh0aFRta25VS2U0cDRkWDRKUTBubzlSOFo5bFRWWlZuUWgtZk1xaGRSODUyQUtFSllLTHVvR3dEY2RuQkVzR3AwaTFRSmdnbUpWU21SZVRaZC1MSElJa0lsTE15RUxKRXZGM1ZtT0ZaUEgyc2JSdlY1Zm1SWHhIS2NqeVRMSWdSbG1kRlZYSDAtLUZodm5aT1RYa29JdXdlbnByOHQwdXRpTGpQUGV6TnFJRnNlblVHdyIsImlkIjoiZmNfVGw0dGE5VzNFNXFldzhjUGhyUHEtUWtfMSJ9",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5VbE9OM0Z4UTFCdlpXNDVZVEF5V21oRmRXWTRYMHRoU0RKRFFYVjFhWE41WjBaWWVrTm1RM1JyT0VjeGVWOUxTVlpwZW5KWE1XWnJkMWQxVFZaNmMzbzFiVEZUVldSNmFraHBhbUp5UkRKcVYybEZVbGswVWpOWFFSSVhWR3cwZEdFNVZ6TkZOWEZsZHpoalVHaHlVSEV0VVdzYUlrRklUakJGTjBobVJVb3dZMk53U1VaMU5qSk9TelJ2Tm5oUGJubFlUbFZ4YlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoVG1xS3Jsc2JFZzVxMm01WS15SU9lSnVlVy10QkFJZlhZLW96NCIsInF1ZXN0aW9uIjoi5qiq5bGx5q2m5Y%2By44Gu6KmV5L6h44Gv44Gp44GG44Gn44GZ44GLPyIsImxrIjoiR2hUbXFLcmxzYkVnNXEybTVZLXlJT2lwbGVTLW9RIiwiYnMiOiJjMzJPT3dyQ1FCUkZzWjNLUWtTbW1rWmlxeTVBY1FPQ203SDFCUkZDNGdjeGdpQ0VvTVFvX2hzUm9wdDVUdFRLTGZoTUxDWVdkdmNOWjg2OXJNRzAwRl9Kd3lIY2VMSl9GQWc2UWh0aFRta25VS2U0cDRkWDRKUTBubzlSOFo5bFRWWlZuUWgtZk1xaGRSODUyQUtFSllLTHVvR3dEY2RuQkVzR3AwaTFRSmdnbUpWU21SZVRaZC1MSElJa0lsTE15RUxKRXZGM1ZtT0ZaUEgyc2JSdlY1Zm1SWHhIS2NqeVRMSWdSbG1kRlZYSDAtLUZodm5aT1RYa29JdXdlbnByOHQwdXRpTGpQUGV6TnFJRnNlblVHdyIsImlkIjoiZmNfVGw0dGE5VzNFNXFldzhjUGhyUHEtUWtfMSJ9"
+  },
+  {
+   "question": "横山武史騎手の有名な馬は何ですか?",
+   "type": "ai_overview",
+   "page_token": "21GS83icNZPbbqs6EIZv1qvQq64Wc0ihUrUEiYFQIOFgm_gmApyEBBNCQgrJ3X6X_VT7aTapViWPv9E_M7_si_nnX74_Vv_9-ii77nR5f33t-_5l1zQ7vnkpmpfD6TW73I7F67bh--2fDT8XH9NWmfk2lAgaUEHcaQCVPjpGbgJZTKxykgFNQXd2XUlR4t-tT1TxI02omTjcjtIAsroSqVMuwpQdM9u9xKIahpyHDM6HUGIzH-HrqurQCmCQYLdHmDlULtQAdufYMr3MCZxYok5iDysK6CTgtMLVRfUBblay-bWAqlIcjFtQ66eEWNOElyuEepFY9BzX5bWQcJvLblwcAneTcphD3hQS7ZhdiZlT3X3E9iGvOr_SPVrxfQD9WywzKcOswXKE80qPC5vDVOrKmKAeo8jb2FETyrQNRNctDhGOiD4j0KWFY1IfUT8h4LzAdJlXwRDy6ItB6xAk478gr3K7vGJAG1apDrLG92F-S-4Ux4krJ3ilhGRQ4huIESpBbDNvY3ETy-WW2kG7ICDxj27NKqtB4BTiJLjEGGfoAOXY4mk0c_uM0Ak5sDY6Wl1eobsPGMmnAGNyCjeHEOTSsCXHps95SVGtblfiEBJnLsWSNUf8dEtII25Shql4ajb1aR9j3cPA9TC3sJdy368HL4GikjtBEya8ipzIju0Ik1rrckmXGIoGApka41KJJeXOhnmK7V5kNlTxPbCC1OLsXh6QXd6QAztELtkUaCqyFTE5uHEKMH1qPwQ4EQxNMAwBqoIJHuehzARj8lA0SzAlAeqPHg0-SpouaKYAZUEDgvGt6NOHODbroqDNfkrG99RoNf1RLAEqgjkTdPVHefub6PrfZHSWraf6sQ7GXNkZUWgQw8gMszfmhmnQnWl8jvwc6Y30GtPYzWFvQPM2hriDg9ruWzW3R0q1uvp9m2T7hdrUnqLYV_V0c1U6Dca8nWTZZeSX6kl45HEMOoa31Efvxei9GbkduR0ZPn2v68d6W3fvdcb483q8m_cNe17v2fv3Fq8TrnSZTmSotpteK5bledn-Dqu18rweLuftu-Es365bZTj356VTXYLZl4Mu_qz289wBkKfdTpAN8KZrQFblN0XRwf9z8Viq",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=21GS83icNZPbbqs6EIZv1qvQq64Wc0ihUrUEiYFQIOFgm_gmApyEBBNCQgrJ3X6X_VT7aTapViWPv9E_M7_si_nnX74_Vv_9-ii77nR5f33t-_5l1zQ7vnkpmpfD6TW73I7F67bh--2fDT8XH9NWmfk2lAgaUEHcaQCVPjpGbgJZTKxykgFNQXd2XUlR4t-tT1TxI02omTjcjtIAsroSqVMuwpQdM9u9xKIahpyHDM6HUGIzH-HrqurQCmCQYLdHmDlULtQAdufYMr3MCZxYok5iDysK6CTgtMLVRfUBblay-bWAqlIcjFtQ66eEWNOElyuEepFY9BzX5bWQcJvLblwcAneTcphD3hQS7ZhdiZlT3X3E9iGvOr_SPVrxfQD9WywzKcOswXKE80qPC5vDVOrKmKAeo8jb2FETyrQNRNctDhGOiD4j0KWFY1IfUT8h4LzAdJlXwRDy6ItB6xAk478gr3K7vGJAG1apDrLG92F-S-4Ux4krJ3ilhGRQ4huIESpBbDNvY3ETy-WW2kG7ICDxj27NKqtB4BTiJLjEGGfoAOXY4mk0c_uM0Ak5sDY6Wl1eobsPGMmnAGNyCjeHEOTSsCXHps95SVGtblfiEBJnLsWSNUf8dEtII25Shql4ajb1aR9j3cPA9TC3sJdy368HL4GikjtBEya8ipzIju0Ik1rrckmXGIoGApka41KJJeXOhnmK7V5kNlTxPbCC1OLsXh6QXd6QAztELtkUaCqyFTE5uHEKMH1qPwQ4EQxNMAwBqoIJHuehzARj8lA0SzAlAeqPHg0-SpouaKYAZUEDgvGt6NOHODbroqDNfkrG99RoNf1RLAEqgjkTdPVHefub6PrfZHSWraf6sQ7GXNkZUWgQw8gMszfmhmnQnWl8jvwc6Y30GtPYzWFvQPM2hriDg9ruWzW3R0q1uvp9m2T7hdrUnqLYV_V0c1U6Dca8nWTZZeSX6kl45HEMOoa31Efvxei9GbkduR0ZPn2v68d6W3fvdcb483q8m_cNe17v2fv3Fq8TrnSZTmSotpteK5bledn-Dqu18rweLuftu-Es365bZTj356VTXYLZl4Mu_qz289wBkKfdTpAN8KZrQFblN0XRwf9z8Viq",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5VbE9OM0Z4UTFCdlpXNDVZVEF5V21oRmRXWTRYMHRoU0RKRFFYVjFhWE41WjBaWWVrTm1RM1JyT0VjeGVWOUxTVlpwZW5KWE1XWnJkMWQxVFZaNmMzbzFiVEZUVldSNmFraHBhbUp5UkRKcVYybEZVbGswVWpOWFFSSVhWR3cwZEdFNVZ6TkZOWEZsZHpoalVHaHlVSEV0VVdzYUlrRklUakJGTjBobVJVb3dZMk53U1VaMU5qSk9TelJ2Tm5oUGJubFlUbFZ4YlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoVG1xS3Jsc2JFZzVxMm01WS15SU9lSnVlVy10QkFJZlhZLW96NCIsInF1ZXN0aW9uIjoi5qiq5bGx5q2m5Y+y6aiO5omL44Gu5pyJ5ZCN44Gq6aas44Gv5L2V44Gn44GZ44GLPyIsImxrIjoiR2hqbXFLcmxzYkVnNXEybTVZLXlJT2FjaWVXUWpTRHBwcXciLCJicyI6ImMzMk9Pd3JDUUJSRnNaM0tRa1NtbWtaaXF5NUFjUU9DbTdIMUJSRkM0Z2N4Z2lDRW9NUW9faHNSb3B0NVR0VEtMZmhNTENZV2R2Y05aODY5ck1HMDBGX0p3eUhjZUxKX0ZBZzZRaHRoVG1rblVLZTRwNGRYNEpRMG5vOVI4WjlsVFZaVm5RaC1mTXFoZFI4NTJBS0VKWUtMdW9Hd0RjZG5CRXNHcDBpMVFKZ2dtSlZTbVJlVFpkLUxISUlrSWxMTXlFTEpFdkYzVm1PRlpQSDJzYlJ2VjVmbVJYeEhLY2p5VExJZ1JsbWRGVlhIMC0tRmh2blpPVFhrb0l1d2VucHI4dDB1dGlMalBQZXpOcUlGc2VuVUd3IiwiaWQiOiJmY19UbDR0YTlXM0U1cWV3OGNQaHJQcS1Ra18xIn0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYU5VbE9OM0Z4UTFCdlpXNDVZVEF5V21oRmRXWTRYMHRoU0RKRFFYVjFhWE41WjBaWWVrTm1RM1JyT0VjeGVWOUxTVlpwZW5KWE1XWnJkMWQxVFZaNmMzbzFiVEZUVldSNmFraHBhbUp5UkRKcVYybEZVbGswVWpOWFFSSVhWR3cwZEdFNVZ6TkZOWEZsZHpoalVHaHlVSEV0VVdzYUlrRklUakJGTjBobVJVb3dZMk53U1VaMU5qSk9TelJ2Tm5oUGJubFlUbFZ4YlVFIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNoVG1xS3Jsc2JFZzVxMm01WS15SU9lSnVlVy10QkFJZlhZLW96NCIsInF1ZXN0aW9uIjoi5qiq5bGx5q2m5Y%2By6aiO5omL44Gu5pyJ5ZCN44Gq6aas44Gv5L2V44Gn44GZ44GLPyIsImxrIjoiR2hqbXFLcmxzYkVnNXEybTVZLXlJT2FjaWVXUWpTRHBwcXciLCJicyI6ImMzMk9Pd3JDUUJSRnNaM0tRa1NtbWtaaXF5NUFjUU9DbTdIMUJSRkM0Z2N4Z2lDRW9NUW9faHNSb3B0NVR0VEtMZmhNTENZV2R2Y05aODY5ck1HMDBGX0p3eUhjZUxKX0ZBZzZRaHRoVG1rblVLZTRwNGRYNEpRMG5vOVI4WjlsVFZaVm5RaC1mTXFoZFI4NTJBS0VKWUtMdW9Hd0RjZG5CRXNHcDBpMVFKZ2dtSlZTbVJlVFpkLUxISUlrSWxMTXlFTEpFdkYzVm1PRlpQSDJzYlJ2VjVmbVJYeEhLY2p5VExJZ1JsbWRGVlhIMC0tRmh2blpPVFhrb0l1d2VucHI4dDB1dGlMalBQZXpOcUlGc2VuVUd3IiwiaWQiOiJmY19UbDR0YTlXM0U1cWV3OGNQaHJQcS1Ra18xIn0%3D"
+  }
+ ]
+}
