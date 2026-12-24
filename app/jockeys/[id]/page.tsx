@@ -1215,12 +1215,16 @@ export default async function JockeyPage({
   const RCJ: [string, string][] = [['札幌', 'sapporo'], ['函館', 'hakodate'], ['福島', 'fukushima'], ['新潟', 'niigata'], ['東京', 'tokyo'], ['中山', 'nakayama'], ['中京', 'chukyo'], ['京都', 'kyoto'], ['阪神', 'hanshin'], ['小倉', 'kokura']];
   const rcRows = RCJ.map(([ja, en]) => orNA(R(jockey.racecourse_stats.find((x) => x.racecourse_en === en || x.name === ja), ja)));
   // 右回り・左回りは、コース別成績（平地）を足して出す（lib/entityExtras.ts の poolTurns。左回り＝東京・中京・新潟、新潟の直線芝1000mは除く）
-  const turnRows = (courses: any[]) => {
+  // 出すのは右回り・左回りとも30回以上の騎乗があるときだけ（数戦の率を集計行として並べない。30回は「特徴」を出す下限と同じ）。
+  // 障害の騎乗がある騎手の全体の表では、ほかの行（障害を含む）と範囲が違うので行名に（平地）を付ける
+  const hasJump = (jockey.course_stats as any[]).some((c) => c.surface_en !== 'turf' && c.surface_en !== 'dirt' && c.races > 0);
+  const turnRows = (courses: any[], suffix = '') => {
     const t = poolTurns(courses);
-    return ([['右回り', t.right], ['左回り', t.left]] as const).filter(([, r]) => r.races > 0).map(([name, r]) => R(r, <b>{name}</b>, name));
+    if (t.right.races < MIN_RACES_FOR_TRENDS || t.left.races < MIN_RACES_FOR_TRENDS) return [];
+    return ([['右回り', t.right], ['左回り', t.left]] as const).map(([n, r]) => R(r, <b>{n}{suffix}</b>, `${n}${suffix}`));
   };
   const rcSum = [
-    ...turnRows(jockey.course_stats as any[]),
+    ...turnRows(jockey.course_stats as any[], hasJump ? '（平地）' : ''),
     ...['中央', 'ローカル']
       .map((n) => jockey.racecourse_stats.find((x) => x.name === n))
       .filter((r): r is NonNullable<typeof r> => Boolean(r))
@@ -1248,9 +1252,8 @@ export default async function JockeyPage({
   // 切り替えを出すのは、芝・ダートとも30回以上の騎乗がある騎手だけ（数戦だけの表を作らない。30回は「特徴」を出す下限と同じ）
   const SF_MIN = MIN_RACES_FOR_TRENDS;
   const showSf = enoughRaces && turfSplit.races >= SF_MIN && dirtSplit.races >= SF_MIN;
-  const poolNote = '人気・着順の中央値は集計なし';
-  const hasTurnRows = rcSum.some((r) => r.text === '右回り' || r.text === '左回り');
-  const rcSumNames = rcSum.map((r) => r.text).join('・');
+  const poolNote = '中央値は集計なし';
+  const hasTurnRows = rcSum.some((r) => r.text.startsWith('右回り'));
   const rcTurnHint = hasTurnRows ? `※右回り・左回りは平地のみ（新潟の直線芝1000mを除く）。${poolNote}` : undefined;
 
   // 調教師・種牡馬・馬主（10件＋さらに表示で最大50件）
@@ -1402,10 +1405,10 @@ export default async function JockeyPage({
         {cond('gender-stats', '性別', genderRows, { keyLabel: '性別' })}
         {cond('surface-stats', '芝・ダート・障害別', surfRows, { keyLabel: '区分' })}
         {cond('track-condition-stats', '馬場状態別', trackRows, { keyLabel: '馬場' }, '芝・ダート・障害 × 良・稍重・重・不良')}
-        {cond('racecourse-stats', '競馬場別', rcRows, { keyLabel: '競馬場', summaryRows: rcSum, hint: rcTurnHint }, rcSum.length ? `表の最後に、${rcSumNames}の集計` : '', showSf ? {
+        {cond('racecourse-stats', '競馬場別', rcRows, { keyLabel: '競馬場', summaryRows: rcSum, hint: rcTurnHint }, '', showSf ? {
           turf: turfSplit.rc,
           dirt: dirtSplit.rc,
-          turfOpt: { summaryRows: turfSplit.rcSum, hint: '※芝のコース別成績の合計（左回りは新潟の直線芝1000mを除く）。中央値は集計なし' },
+          turfOpt: { summaryRows: turfSplit.rcSum, hint: `※芝のコース別成績の合計${turfSplit.rcSum.some((r) => r.text.startsWith('左回り')) ? '（左回りは新潟の直線芝1000mを除く）' : ''}。${poolNote}` },
           dirtOpt: { summaryRows: dirtSplit.rcSum, hint: `※ダートのコース別成績の合計。${poolNote}` },
         } : undefined)}
         <Sec id="course-stats" head={<Head title="コース別" sub="競馬場をタップすると、コースごとの13項目を表示" />}>
