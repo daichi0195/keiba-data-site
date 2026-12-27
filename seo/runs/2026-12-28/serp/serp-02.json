@@ -1,0 +1,328 @@
+{
+ "q": "中山ダート1200m 傾向",
+ "fetched_at": "2026-12-27T18:02:43.426Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "中山ダート1200mは、「芝スタート＋外枠（6〜8枠）＋逃げ・先行有利」が基本セオリーの前傾ラップコースです。",
+    "reference_indexes": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "コースの特徴"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "芝スタートと下り坂：2コーナー奥の芝ポケットから発走し、3コーナーまで約502mと余裕があります。下り勾配を活かして前半から速くなりやすく、オープンクラスでは高速決着になりやすいです。"
+     },
+     {
+      "snippet": "直線の急坂：直線308mと短く、ゴール前に急坂があるため、テンの速さだけでなく最後まで止まらないパワー・持続力が求められます。",
+      "reference_indexes": [
+       1,
+       3,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "枠順・脚質の傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "枠順（6〜8枠が軸）：外枠ほど芝を走る距離が長く、砂を被りにくいため好位を取りやすい構造です。"
+     },
+     {
+      "snippet": "脚質（逃げ・先行優勢）：基本は逃げ・先行馬が中心。ただし先行争いが激化しすぎると坂で止まり、ハイペースの重賞（例：カペラSなど）では内〜中枠の差し馬が割り込むケースもあります。",
+      "reference_indexes": [
+       0,
+       1,
+       2,
+       4,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "血統・騎手の狙い目"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "種牡馬：ヘニーヒューズ、ロードカナロア、ディスクリートキャット、ドレフォン、ダノンレジェンド、アジアエクスプレスなどが上位に挙がります。"
+     },
+     {
+      "snippet": "騎手：横山武史、戸崎圭太、ルメール、津村明秀、丹内祐次など、発馬とペース判断に長けたジョッキーが安定感を示しています。",
+      "reference_indexes": [
+       0,
+       1,
+       4,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "より詳しいデータやレース別のコース解析は、競馬サプリの中山ダート1200mコース傾向や競馬ラボの中山ダ1200mコース解析もあわせて確認してみてください。",
+    "snippet_links": [
+     {
+      "text": "競馬サプリの中山ダート1200mコース傾向",
+      "link": "https://umanity.jp/sp/keibasapuri/view.php?id=8"
+     },
+     {
+      "text": "競馬ラボの中山ダ1200mコース解析",
+      "link": "https://www.keibalab.jp/db/race/202512200612/course.html"
+     }
+    ],
+    "reference_indexes": [
+     0,
+     1
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "具体的な予想に落とし込むために、以下の点も教えてもらえますか？"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "クラスやレース名（新馬・条件戦・カペラSなどの重賞など、ペースと差し届く確率が変わるため）"
+     },
+     {
+      "snippet": "馬場状態（良・稍重・重・不良など、前残りと外差しのバランスが変わるため）"
+     },
+     {
+      "snippet": "狙っている馬券スタイル（軸選び重視・穴狙いなど、買い方の目安を合わせるため）"
+     }
+    ]
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "中山ダート1200mのコース傾向とデータ分析｜競馬サプリ｜競馬予想のウマニティ",
+    "link": "https://umanity.jp/keibasapuri/view.php?id=8",
+    "snippet": "## 人気 # ◆配当 | 馬券種 | 最高配当 | 最低配当 | 平均配当 | | --- | --- | --- | --- | | 単勝 | 27,990円 | 110円 | 1,099円 | | 複勝 | 5,630円 | 100円 | 350円 | | 枠連 | 18,360円 | 160円 | 1,826円 | ...",
+    "source": "競馬予想のウマニティ",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://umanity.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLlYAduNyNWC--YqtfHxgfsuX2p_GKs7fsNJBuAxlptleFnGTlwE3olNnSn9sQkGqRfBikEp8uVhlXsxcKp-a9u7g8syGzK3D-1JRq1Ig"
+   },
+   {
+    "index": 1,
+    "title": "中山ダ1200mのコース解析【2025年12月20日中山12R】 | 競馬ラボ",
+    "link": "https://www.keibalab.jp/db/race/202512200612/course.html",
+    "snippet": "# 中山ダ1200mのコース解析【2025年12月20日中山12R】 中山ダ1200mのコース解析【2025年12月20日中山12R】 | 競馬ラボ ## 競馬ラボ 新規登録 ## コース解析 データベース検索 * 12/13(土) 12/14(日) 12/20(土) 12/21(日) 12/27(土) 12/28(日) 1...",
+    "source": "競馬ラボ",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.keibalab.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWDDOkFhP92uedRL-ap_0tLkmJVrFMU18nBvb6OWGCE24f78NrNV-XXhHS4wsewKgXf9GoB9uTep5Nu_LDv7YloqLrmdWV8CBPA763qlk"
+   },
+   {
+    "index": 2,
+    "title": "【無料・カペラ S予想】中山ダート 1200m上級条件での必殺穴パターン ...",
+    "link": "https://news.sp.netkeiba.com/?cid=60044&pid=column_view",
+    "snippet": "## 中山ダート1200mの内枠差しねらい * 立 土曜7Rの1勝クラスは、ハイペースで1.11.1の決着になった結果、3着に12番人気の2枠3番ケイツープラが4コーナー10番手から差してきました。日曜8Rの2勝クラスでは1.10.6というさらなる高速決着になって、ここでも3着に13番人気で2枠4番のホウオウプレミアが4コー...",
+    "source": "netkeiba",
+    "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://news.sp.netkeiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkqI2yd88y5qKyQX5c89VMj1WrDJfyhHDubb6X9fKRMrW8DMtPHvVowJ_Qukcvqx7Bku5C5ZGRHxrvVQkvktNvYWLfiYkxXldY982NOAY"
+   },
+   {
+    "index": 3,
+    "title": "中山競馬場 ダート1200mの特徴と攻略情報まとめ",
+    "link": "https://umasiru.com/archives/975",
+    "snippet": "# 中山競馬場 ダート1200mの特徴と攻略情報まとめ 中山競馬場 ダート1200mの特徴と攻略情報まとめ｜初心者向けにわかりやすく解説！ うましる # 中山競馬場 ダート1200mの特徴と攻略情報まとめ｜初心者向けにわかりやすく解説！ 2026 12/08 中山競馬場｜コースの特徴 2026年12月8日 00:37 URL...",
+    "source": "うましる",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://umasiru.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT40qf5tSOvWqcFEVwEexnP4g6ny9KudW3Q7Psau1tQNcqAUb1GjCpbf2vAHEzwPDsKZvZYF71UeKLj3R94DV2sPC6F9nKsIHqTdEYUZ64"
+   },
+   {
+    "index": 4,
+    "title": "【中山競馬場・冬ダート】コース特徴と傾向｜全4距離の枠順・脚質・血統",
+    "link": "https://note.com/rea_keiba/n/n66864c4af153",
+    "snippet": "### 【中山ダート1200m】コース特徴と枠順・脚質・血統傾向 #### ■ このコースの結論要約（3秒でわかる特徴） 中山ダート1200mは、2コーナー奥の芝ポケットから発走し、長い下り坂を経て直線308mの急坂を上るワンターンコースです。 芝部分を長く走れて砂を被りにくい「外枠の先行・好位馬」が優位に立ちやすく、前半の...",
+    "source": "note",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://note.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlb6Q-ETidYPemMMJ7RGA6CEOcrYwyf_-WKJQoaKczWWSQeShkJeKBZUmWTZjiPQKW1YF5VRVN14n5oUMmj1X2AFbPIYMUBhVhPYhIjy8"
+   },
+   {
+    "index": 5,
+    "title": "【過去10年データ】中山競馬場のコース傾向｜芝・ダートの枠順・脚 ...",
+    "link": "https://hikky-keiba.com/nakayamacourse/",
+    "snippet": "## 【過去10年データ】中山競馬場のコース傾向｜芝・ダートの枠順・脚質・血統を分析 * 中山ダート1200mのコース傾向 中山ダート1200mは、カペラステークスをはじめ、新馬戦からオープンまで頻繁に使用されます。芝からスタートし、外枠ほど芝部分を長く走れる点が特徴です。 過去10年データでは、6～8枠が安定しています。外...",
+    "source": "hikky-keiba.com",
+    "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://hikky-keiba.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfuWxA20M07luIvRvAObZN6vA2pkfnY1U_s2PRqLwim0au3-6HU24ITm2J1EZOG1oCNUe2SAlnElCeaXCc08e6AAKuZu43pKdJ8qb9Vkw"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "中山ダート1200mのコース傾向とデータ分析｜競馬サプリ",
+   "link": "https://umanity.jp/sp/keibasapuri/view.php?id=8",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://umanity.jp/sp/keibasapuri/view.php%3Fid%3D8&sa=U&ved=2ahUKEwiSzOHolfSYAxWaK1kFHYUSFqMQFnoECBAQAQ&usg=AOvVaw25wTkvQ4AcALLOZwiaPdhq",
+   "displayed_link": "https://umanity.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAaVBMVEX8_vzM3tTc6uSMtpwEmiQEjiREoly80sRUpmwUijR0viyswiwEriSsxrwEpiQUkjRUriysuiwEkiTs9vRkriw0mkwEtixEsix0toR8poz8yjREuixUtiyMspxkqnRkonQEoiScwqy8viwE-tAcAAAAn0lEQVR4AUWOBQLCQBADUwhX37p7__9IGnRO1gUXHj7c3uLOh_MvdxDyDhFEcZICqcVRAJHlRVkBFYs6k-0xsUZKYwnVzm-7pJejt671AQzdOA2QMo2zlIGTAkqd-Ha0tsixWEs50jaeVzm2OW5TrVcWXekBXtkVvCnirCW3oNxbcxA-mVg3W0L6gDj2xM7TbD_wwXclWToffyrfr97aE11cCNaTj1UZAAAAAElFTkSuQmCC.png",
+   "snippet": "「中山ダート1200m戦は外枠有利」というのは、競馬初心者の方でも耳にしたことがあるに違いない。しかし、実際にデータを集計してみると、勝率は8枠よりも6枠が高く、複 ...",
+   "about_this_result": {
+    "source": {
+     "description": "「中山ダート1200m戦は外枠有利」というのは、競馬初心者の方でも耳にしたことがあるに違いない。しかし、実際にデータを集計してみると、勝率は8枠よりも6枠が高く、複 ...",
+     "source_info_link": "https://umanity.jp/sp/keibasapuri/view.php?id=8",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAaVBMVEX8_vzM3tTc6uSMtpwEmiQEjiREoly80sRUpmwUijR0viyswiwEriSsxrwEpiQUkjRUriysuiwEkiTs9vRkriw0mkwEtixEsix0toR8poz8yjREuixUtiyMspxkqnRkonQEoiScwqy8viwE-tAcAAAAn0lEQVR4AUWOBQLCQBADUwhX37p7__9IGnRO1gUXHj7c3uLOh_MvdxDyDhFEcZICqcVRAJHlRVkBFYs6k-0xsUZKYwnVzm-7pJejt671AQzdOA2QMo2zlIGTAkqd-Ha0tsixWEs50jaeVzm2OW5TrVcWXekBXtkVvCnirCW3oNxbcxA-mVg3W0L6gDj2xM7TbD_wwXclWToffyrfr97aE11cCNaTj1UZAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Ci9odHRwczovL3VtYW5pdHkuanAvc3Ava2VpYmFzYXB1cmkvdmlldy5waHA_aWQ9OBIEGgIIABqRBBICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOsDCAgQABgAIAAqDQoG5Lit5bGxFWxxoUAqEAoJ44OA44O844OIFSQRlEAqEgoFMTIwMG0VOmiPQBoEMTIwMCobCgblgr7lkJEV5nmUQBoEMTIwMBoG54m55b60Mi9odHRwczovL3VtYW5pdHkuanAvc3Ava2VpYmFzYXB1cmkvdmlldy5waHA_aWQ9ODpqPGI-5Lit5bGx44OA44O844OIMTIwMG08L2I-44Gu44Kz44O844K5PGI-5YK-5ZCRPC9iPuOBqOODh-ODvOOCv-WIhuaekO-9nOertummrOOCteODl-ODqiAtIOOCpuODnuODi-ODhuOCo0LxAeOAjOS4reWxseODgOODvOODiDEyMDBt5oim44Gv5aSW5p6g5pyJ5Yip44CN44Go44GE44GG44Gu44Gv44CB56u26aas5Yid5b-D6ICF44Gu5pa544Gn44KC6ICz44Gr44GX44Gf44GT44Go44GM44GC44KL44Gr6YGV44GE44Gq44GE44CC44GX44GL44GX44CB5a6f6Zqb44Gr44OH44O844K_44KS6ZuG6KiI44GX44Gm44G_44KL44Go44CB5Yud546H44GvOOaeoOOCiOOCiuOCgjbmnqDjgYzpq5jjgY_jgIHopIcmbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Ci9odHRwczovL3VtYW5pdHkuanAvc3Ava2VpYmFzYXB1cmkvdmlldy5waHA_aWQ9OBIEGgIIABqRBBICCAAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQOsDCAgQABgAIAAqDQoG5Lit5bGxFWxxoUAqEAoJ44OA44O844OIFSQRlEAqEgoFMTIwMG0VOmiPQBoEMTIwMCobCgblgr7lkJEV5nmUQBoEMTIwMBoG54m55b60Mi9odHRwczovL3VtYW5pdHkuanAvc3Ava2VpYmFzYXB1cmkvdmlldy5waHA_aWQ9ODpqPGI-5Lit5bGx44OA44O844OIMTIwMG08L2I-44Gu44Kz44O844K5PGI-5YK-5ZCRPC9iPuOBqOODh-ODvOOCv-WIhuaekO-9nOertummrOOCteODl-ODqiAtIOOCpuODnuODi-ODhuOCo0LxAeOAjOS4reWxseODgOODvOODiDEyMDBt5oim44Gv5aSW5p6g5pyJ5Yip44CN44Go44GE44GG44Gu44Gv44CB56u26aas5Yid5b-D6ICF44Gu5pa544Gn44KC6ICz44Gr44GX44Gf44GT44Go44GM44GC44KL44Gr6YGV44GE44Gq44GE44CC44GX44GL44GX44CB5a6f6Zqb44Gr44OH44O844K_44KS6ZuG6KiI44GX44Gm44G_44KL44Go44CB5Yud546H44GvOOaeoOOCiOOCiuOCgjbmnqDjgYzpq5jjgY_jgIHopIcmbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "競馬予想のウマニティ"
+  },
+  {
+   "position": 2,
+   "title": "中山ダ1200mのコース解析【2025年12月20日中山12R】",
+   "link": "https://www.keibalab.jp/db/race/202512200612/course.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/race/202512200612/course.html&sa=U&ved=2ahUKEwiSzOHolfSYAxWaK1kFHYUSFqMQFnoECCYQAQ&usg=AOvVaw1yDFmIduh2Tas5LuOeOX5w",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b3152c24b95968adeafe7c5/images/EpiPNbBQqS0Do0HclhrYACjr7F9VOMxnDIV7qJxP53U.png",
+   "date": "2025/12/20",
+   "snippet": "芝コースを長く走れる外枠が有利なのは、このコースのセオリー。揉まれずに先行して押し切るというパターンが多い。注意したいのは、内枠でもダッシュ力の ...",
+   "about_this_result": {
+    "source": {
+     "description": "芝コースを長く走れる外枠が有利なのは、このコースのセオリー。揉まれずに先行して押し切るというパターンが多い。注意したいのは、内枠でもダッシュ力の ...",
+     "source_info_link": "https://www.keibalab.jp/db/race/202512200612/course.html",
+     "icon": "https://serpapi.com/searches/6b3152c24b95968adeafe7c5/images/EpiPNbBQqS0Do0HclhrYAJAI3MJzn64GVNkUzxszjYa6EkpPa9D_U7gqqK0ncztR.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUxMjIwMDYxMi9jb3Vyc2UuaHRtbBIEGgIIABqCBBIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDeAwgIEAAYACAAKg0KBuS4reWxsRWEKXdAKhAKCeODgOODvOODiBWM-44_KhIKBTEyMDBtFcK2OkAaBDEyMDAqGwoG5YK-5ZCRFbk-zD4aBDEyMDAaBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDI1MTIyMDA2MTIvY291cnNlLmh0bWw6ZDxiPuS4reWxsTwvYj7jg4A8Yj4xMjAwbTwvYj7jga7jgrPjg7zjgrnop6PmnpDjgJAyMDI15bm0MTLmnIgyMOaXpTxiPuS4reWxsTwvYj4xMlLjgJEgLSDnq7bppqzjg6njg5xC4QHoip3jgrPjg7zjgrnjgpLplbfjgY_otbDjgozjgovlpJbmnqDjgYzmnInliKnjgarjga7jga_jgIHjgZPjga7jgrPjg7zjgrnjga7jgrvjgqrjg6rjg7zjgILmj4njgb7jgozjgZrjgavlhYjooYzjgZfjgabmirzjgZfliIfjgovjgajjgYTjgYbjg5Hjgr_jg7zjg7PjgYzlpJrjgYTjgILms6jmhI_jgZfjgZ_jgYTjga7jga_jgIHlhoXmnqDjgafjgoLjg4Djg4Pjgrfjg6Xlipvjga4mbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjhodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUxMjIwMDYxMi9jb3Vyc2UuaHRtbBIEGgIIABqCBBIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDeAwgIEAAYACAAKg0KBuS4reWxsRWEKXdAKhAKCeODgOODvOODiBWM-44_KhIKBTEyMDBtFcK2OkAaBDEyMDAqGwoG5YK-5ZCRFbk-zD4aBDEyMDAaBueJueW-tDI4aHR0cHM6Ly93d3cua2VpYmFsYWIuanAvZGIvcmFjZS8yMDI1MTIyMDA2MTIvY291cnNlLmh0bWw6ZDxiPuS4reWxsTwvYj7jg4A8Yj4xMjAwbTwvYj7jga7jgrPjg7zjgrnop6PmnpDjgJAyMDI15bm0MTLmnIgyMOaXpTxiPuS4reWxsTwvYj4xMlLjgJEgLSDnq7bppqzjg6njg5xC4QHoip3jgrPjg7zjgrnjgpLplbfjgY_otbDjgozjgovlpJbmnqDjgYzmnInliKnjgarjga7jga_jgIHjgZPjga7jgrPjg7zjgrnjga7jgrvjgqrjg6rjg7zjgILmj4njgb7jgozjgZrjgavlhYjooYzjgZfjgabmirzjgZfliIfjgovjgajjgYTjgYbjg5Hjgr_jg7zjg7PjgYzlpJrjgYTjgILms6jmhI_jgZfjgZ_jgYTjga7jga_jgIHlhoXmnqDjgafjgoLjg4Djg4Pjgrfjg6Xlipvjga4mbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "競馬ラボ"
+  },
+  {
+   "position": 3,
+   "title": "中山ダート1200mはこの馬を狙え！有利な枠・脚質、傾向を徹底分析",
+   "link": "https://speedkeiba.com/nakayama/nydirt1200/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://speedkeiba.com/nakayama/nydirt1200/&sa=U&ved=2ahUKEwiSzOHolfSYAxWaK1kFHYUSFqMQFnoECEgQAQ&usg=AOvVaw1LijFWJLJ_rJ6ujaKSaQo0",
+   "displayed_link": "https://speedkeiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEVmmQBkmABhlgBdlAB6pTd3ozKlwX_1-O9-qD9rnBLS3790oSmauXTL27e5zpq80aH___-wyI1VkABRjQCHrVBomwBZkgCXt2_y9uvM3LLH2at9qC_h6tNUjwC2zJy7z6Saum78_fns8uSpxIXZ5cfm7dtxoCS2zJZIiQCUtmWOsljvrfyZAAABH0lEQVR4AWIYMABggyy0GIRhKEobJuhCoMGtMP3_D1zm-uq9J6pEGpQDct7ub8x13cVytfZ8uQRyDyP1hDreiOJQoRwoDx8T_YBAonSZKTTgIDPlRfpgqqwuKooaPXaQsiAv-AEdEDGlZLCuKowRk4I_Eqqbxhj0tEHNbfgGddf3fdetDRpWSMHw7tYhotYb2GAURWNk0bdvlqV8FjgpsQQC4g9LZoCUwKAzV5tq633EDNee6T21w9TugwwX7xAiG8fjzBke7MQLhE8YtakdeLICIfiBwHYgv7-5_WdJ6JKdN-U3tFU1DsctcxGyN7X5t2Vxsq5SrlZBMs32Dfo-qGCfgLRZ5rrBPbzqHMRmHfPj6R2FvejFQD9e54GYtAQAxasY9Knz904AAAAASUVORK5CYII.png",
+   "snippet": "勝率、連対率、3着内率、どれをとっても8枠が有利になっています。中山ダート1200mは外枠がかなり有利な傾向にありますので、思い切って内枠の人気馬は外して外枠の穴馬で ...",
+   "about_this_result": {
+    "source": {
+     "description": "勝率、連対率、3着内率、どれをとっても8枠が有利になっています。中山ダート1200mは外枠がかなり有利な傾向にありますので、思い切って内枠の人気馬は外して外枠の穴馬で ...",
+     "source_info_link": "https://speedkeiba.com/nakayama/nydirt1200/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEVmmQBkmABhlgBdlAB6pTd3ozKlwX_1-O9-qD9rnBLS3790oSmauXTL27e5zpq80aH___-wyI1VkABRjQCHrVBomwBZkgCXt2_y9uvM3LLH2at9qC_h6tNUjwC2zJy7z6Saum78_fns8uSpxIXZ5cfm7dtxoCS2zJZIiQCUtmWOsljvrfyZAAABH0lEQVR4AWIYMABggyy0GIRhKEobJuhCoMGtMP3_D1zm-uq9J6pEGpQDct7ub8x13cVytfZ8uQRyDyP1hDreiOJQoRwoDx8T_YBAonSZKTTgIDPlRfpgqqwuKooaPXaQsiAv-AEdEDGlZLCuKowRk4I_Eqqbxhj0tEHNbfgGddf3fdetDRpWSMHw7tYhotYb2GAURWNk0bdvlqV8FjgpsQQC4g9LZoCUwKAzV5tq633EDNee6T21w9TugwwX7xAiG8fjzBke7MQLhE8YtakdeLICIfiBwHYgv7-5_WdJ6JKdN-U3tFU1DsctcxGyN7X5t2Vxsq5SrlZBMs32Dfo-qGCfgLRZ5rrBPbzqHMRmHfPj6R2FvejFQD9e54GYtAQAxasY9Knz904AAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CitodHRwczovL3NwZWVka2VpYmEuY29tL25ha2F5YW1hL255ZGlydDEyMDAvEgQaAggAGqMEEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQP8DCAgQABgAIAAqDQoG5Lit5bGxFbZPv0AqEAoJ44OA44O844OIFbFZvkAqEgoFMTIwMG0Vcgu_QBoEMTIwMCobCgblgr7lkJEVFz9jQBoEMTIwMBoG54m55b60MitodHRwczovL3NwZWVka2VpYmEuY29tL25ha2F5YW1hL255ZGlydDEyMDAvOn88Yj7kuK3lsbHjg4Djg7zjg4gxMjAwbTwvYj7jga_jgZPjga7ppqzjgpLni5njgYjvvIHmnInliKnjgarmnqDjg7vohJros6rjgIE8Yj7lgr7lkJE8L2I-44KS5b655bqV5YiG5p6QIC0g6Kq_5pWZ44K_44Kk44Og55CG6KuWQvQB5Yud546H44CB6YCj5a--546H44CBM-edgOWGheeOh-OAgeOBqeOCjOOCkuOBqOOBo-OBpuOCgjjmnqDjgYzmnInliKnjgavjgarjgaPjgabjgYTjgb7jgZnjgILkuK3lsbHjg4Djg7zjg4gxMjAwbeOBr-WkluaeoOOBjOOBi-OBquOCiuacieWIqeOBquWCvuWQkeOBq-OBguOCiuOBvuOBmeOBruOBp-OAgeaAneOBhOWIh-OBo-OBpuWGheaeoOOBruS6uuawl-mmrOOBr-WkluOBl-OBpuWkluaeoOOBrueptOmmrOOBpyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CitodHRwczovL3NwZWVka2VpYmEuY29tL25ha2F5YW1hL255ZGlydDEyMDAvEgQaAggAGqMEEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQP8DCAgQABgAIAAqDQoG5Lit5bGxFbZPv0AqEAoJ44OA44O844OIFbFZvkAqEgoFMTIwMG0Vcgu_QBoEMTIwMCobCgblgr7lkJEVFz9jQBoEMTIwMBoG54m55b60MitodHRwczovL3NwZWVka2VpYmEuY29tL25ha2F5YW1hL255ZGlydDEyMDAvOn88Yj7kuK3lsbHjg4Djg7zjg4gxMjAwbTwvYj7jga_jgZPjga7ppqzjgpLni5njgYjvvIHmnInliKnjgarmnqDjg7vohJros6rjgIE8Yj7lgr7lkJE8L2I-44KS5b655bqV5YiG5p6QIC0g6Kq_5pWZ44K_44Kk44Og55CG6KuWQvQB5Yud546H44CB6YCj5a--546H44CBM-edgOWGheeOh-OAgeOBqeOCjOOCkuOBqOOBo-OBpuOCgjjmnqDjgYzmnInliKnjgavjgarjgaPjgabjgYTjgb7jgZnjgILkuK3lsbHjg4Djg7zjg4gxMjAwbeOBr-WkluaeoOOBjOOBi-OBquOCiuacieWIqeOBquWCvuWQkeOBq-OBguOCiuOBvuOBmeOBruOBp-OAgeaAneOBhOWIh-OBo-OBpuWGheaeoOOBruS6uuawl-mmrOOBr-WkluOBl-OBpuWkluaeoOOBrueptOmmrOOBpyZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "調教タイム理論"
+  },
+  {
+   "position": 4,
+   "title": "【無料・カペラ S予想】中山ダート 1200m上級条件での必殺穴パターンが炸裂する！ - 競馬ニュース",
+   "link": "https://news.sp.netkeiba.com/?pid=column_view",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://news.sp.netkeiba.com/%3Fpid%3Dcolumn_view%26cid%3D60044&sa=U&ved=2ahUKEwiSzOHolfSYAxWaK1kFHYUSFqMQFnoECEkQAQ&usg=AOvVaw0VpozQ8bmPUIE9P8DARNP5",
+   "displayed_link": "https://news.sp.netkeiba.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____6-v2Ml8_O0uotSbLo6vUaPK8qRrJDWbiuttza3e-Vn9MhQLBic8H09fpIXbkzTbRpeMM5UbXCyOXv8Phaa74NNq0dPq97iMm7weIAHqgAL6yao9SosNr41dX87u7rg4PsiorjNzff4vH76Ojxq6vwo6P0wcHpcnLnZmb-9_fKz-hufsWlrdn3zs7mU1OEks8R8dpgAAAAsElEQVR4AWIYpgDQ3TgkMBBDATROObZt3f90tb3tS74F0esaJoS-qiHGZ2z-tLSYcbaEq9VaeKxRKkoLIEuKxNW7kqYb233qSlK2mNZNzd5mV2u4kIiyg0iLqzmHbOGGDSxG9q6LLlV16W1Z4q3nHVj64AcCsD9Fta25EEZxGMdBEiI_9Tyc6kvNX8JjMcuLsqqbCBhqizobL7Hay_RSHKocjOE04UlVF-sJd5YA_ooN7lAMmuWg664AAAAASUVORK5CYII.png",
+   "date": "2026/12/12",
+   "snippet": "ダート短距離は、基本的に先行有利なので、先行しやすい外枠が有利になりやすいというのが中山ダート1200mのレース質です。まずはこれを押さえておいて ...",
+   "about_this_result": {
+    "source": {
+     "description": "ダート短距離は、基本的に先行有利なので、先行しやすい外枠が有利になりやすいというのが中山ダート1200mのレース質です。まずはこれを押さえておいて ...",
+     "source_info_link": "https://news.sp.netkeiba.com/?pid=column_view&cid=60044",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAk1BMVEX____6-v2Ml8_O0uotSbLo6vUaPK8qRrJDWbiuttza3e-Vn9MhQLBic8H09fpIXbkzTbRpeMM5UbXCyOXv8Phaa74NNq0dPq97iMm7weIAHqgAL6yao9SosNr41dX87u7rg4PsiorjNzff4vH76Ojxq6vwo6P0wcHpcnLnZmb-9_fKz-hufsWlrdn3zs7mU1OEks8R8dpgAAAAsElEQVR4AWIYpgDQ3TgkMBBDATROObZt3f90tb3tS74F0esaJoS-qiHGZ2z-tLSYcbaEq9VaeKxRKkoLIEuKxNW7kqYb233qSlK2mNZNzd5mV2u4kIiyg0iLqzmHbOGGDSxG9q6LLlV16W1Z4q3nHVj64AcCsD9Fta25EEZxGMdBEiI_9Tyc6kvNX8JjMcuLsqqbCBhqizobL7Hay_RSHKocjOE04UlVF-sJd5YA_ooN7lAMmuWg664AAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjdodHRwczovL25ld3Muc3AubmV0a2VpYmEuY29tLz9waWQ9Y29sdW1uX3ZpZXcmY2lkPTYwMDQ0EgQaAggAGqMEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA_QMICBAAGAAgACoNCgbkuK3lsbEVK1eDQCoQCgnjg4Djg7zjg4gVFZqKQCoSCgUxMjAwbRWlNIFAGgQxMjAwKhsKBuWCvuWQkRXJloM_GgQxMjAwGgbnibnlvrQyN2h0dHBzOi8vbmV3cy5zcC5uZXRrZWliYS5jb20vP3BpZD1jb2x1bW5fdmlldyZjaWQ9NjAwNDQ6igHjgJDnhKHmlpnjg7vjgqvjg5rjg6kgU-S6iOaDs-OAkTxiPuS4reWxseODgOODvOODiCAxMjAwbTwvYj7kuIrntJrmnaHku7bjgafjga7lv4XmrrrnqbTjg5Hjgr_jg7zjg7PjgYzngrjoo4LjgZnjgovvvIEgLSDnq7bppqzjg4vjg6Xjg7zjgrlC2gHjg4Djg7zjg4jnn63ot53pm6Ljga_jgIHln7rmnKznmoTjgavlhYjooYzmnInliKnjgarjga7jgafjgIHlhYjooYzjgZfjgoTjgZnjgYTlpJbmnqDjgYzmnInliKnjgavjgarjgorjgoTjgZnjgYTjgajjgYTjgYbjga7jgYzkuK3lsbHjg4Djg7zjg4gxMjAwbeOBruODrOODvOOCueizquOBp-OBmeOAguOBvuOBmuOBr-OBk-OCjOOCkuaKvOOBleOBiOOBpuOBiuOBhOOBpiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjdodHRwczovL25ld3Muc3AubmV0a2VpYmEuY29tLz9waWQ9Y29sdW1uX3ZpZXcmY2lkPTYwMDQ0EgQaAggAGqMEEgIIABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA_QMICBAAGAAgACoNCgbkuK3lsbEVK1eDQCoQCgnjg4Djg7zjg4gVFZqKQCoSCgUxMjAwbRWlNIFAGgQxMjAwKhsKBuWCvuWQkRXJloM_GgQxMjAwGgbnibnlvrQyN2h0dHBzOi8vbmV3cy5zcC5uZXRrZWliYS5jb20vP3BpZD1jb2x1bW5fdmlldyZjaWQ9NjAwNDQ6igHjgJDnhKHmlpnjg7vjgqvjg5rjg6kgU-S6iOaDs-OAkTxiPuS4reWxseODgOODvOODiCAxMjAwbTwvYj7kuIrntJrmnaHku7bjgafjga7lv4XmrrrnqbTjg5Hjgr_jg7zjg7PjgYzngrjoo4LjgZnjgovvvIEgLSDnq7bppqzjg4vjg6Xjg7zjgrlC2gHjg4Djg7zjg4jnn63ot53pm6Ljga_jgIHln7rmnKznmoTjgavlhYjooYzmnInliKnjgarjga7jgafjgIHlhYjooYzjgZfjgoTjgZnjgYTlpJbmnqDjgYzmnInliKnjgavjgarjgorjgoTjgZnjgYTjgajjgYTjgYbjga7jgYzkuK3lsbHjg4Djg7zjg4gxMjAwbeOBruODrOODvOOCueizquOBp-OBmeOAguOBvuOBmuOBr-OBk-OCjOOCkuaKvOOBleOBiOOBpuOBiuOBhOOBpiZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "netkeiba"
+  },
+  {
+   "position": 5,
+   "title": "中山ダート1200m特徴と傾向・強い血統 得意騎手 枠有利 脚質 重馬場 | 競馬場 ...",
+   "link": "https://www.umameshi.com/info/keibajou/nakayama-d1200.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.umameshi.com/info/keibajou/nakayama-d1200.html&sa=U&ved=2ahUKEwiSzOHolfSYAxWaK1kFHYUSFqMQFnoECGAQAQ&usg=AOvVaw1oSMZdgtLAPq2Eg6Rit2W4",
+   "displayed_link": "https://www.umameshi.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEUAAACUWgFzRgIXDgBPMAFcNwGZ2paFAAAAAXRSTlMAQObYZgAAAF1JREFUeAE1yNENgCAMhOESHcDiAuaEd6UMAMD-M1lKvNzDl590h13nyV0GEf6RxHBmyDND9bg1bffbNWlhTrLgEdGJnGJM1IZYMWjPGYUVrrVAjEAOYYHQisGm-AA78A0HL9YmxgAAAABJRU5ErkJggg.png",
+   "date": "2026/12/13",
+   "snippet": "松山 弘平騎手の成績は2-2-3-27で、1~4番人気での成績は2-2-3-12で、5番人気以下の人気薄での騎乗成績は0-0-0-15でした。 小林 脩斗騎手の成績は2-5-2-95 ...",
+   "about_this_result": {
+    "source": {
+     "description": "松山 弘平騎手の成績は2-2-3-27で、1~4番人気での成績は2-2-3-12で、5番人気以下の人気薄での騎乗成績は0-0-0-15でした。 小林 脩斗騎手の成績は2-5-2-95 ...",
+     "source_info_link": "https://www.umameshi.com/info/keibajou/nakayama-d1200.html",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEUAAACUWgFzRgIXDgBPMAFcNwGZ2paFAAAAAXRSTlMAQObYZgAAAF1JREFUeAE1yNENgCAMhOESHcDiAuaEd6UMAMD-M1lKvNzDl590h13nyV0GEf6RxHBmyDND9bg1bffbNWlhTrLgEdGJnGJM1IZYMWjPGYUVrrVAjEAOYYHQisGm-AA78A0HL9YmxgAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjpodHRwczovL3d3dy51bWFtZXNoaS5jb20vaW5mby9rZWliYWpvdS9uYWtheWFtYS1kMTIwMC5odG1sEgQaAggAGvMDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQM8DCAgQABgAIAAqDQoG5Lit5bGxFaH7m0AqEAoJ44OA44O844OIFTU8mEAqEgoFMTIwMG0VsiaNQBoEMTIwMCobCgblgr7lkJEVj-ahQBoEMTIwMBoG54m55b60MjpodHRwczovL3d3dy51bWFtZXNoaS5jb20vaW5mby9rZWliYWpvdS9uYWtheWFtYS1kMTIwMC5odG1sOmg8Yj7kuK3lsbHjg4Djg7zjg4gxMjAwbTwvYj7nibnlvrTjgag8Yj7lgr7lkJE8L2I-44O75by344GE6KGA57WxIOW-l-aEj-mojuaJiyDmnqDmnInliKkg6ISa6LOqIOmHjemmrOWgtELMAeadvuWxsSDlvJjlubPpqI7miYvjga7miJDnuL7jga8yLTItMy0yN-OBp-OAgTF-NOeVquS6uuawl-OBp-OBruaIkOe4vuOBrzItMi0zLTEy44Gn44CBNeeVquS6uuawl-S7peS4i-OBruS6uuawl-iWhOOBp-OBrumojuS5l-aIkOe4vuOBrzAtMC0wLTE144Gn44GX44Gf44CCIOWwj-aelyDohKnmlpfpqI7miYvjga7miJDnuL7jga8yLTUtMi05NSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjpodHRwczovL3d3dy51bWFtZXNoaS5jb20vaW5mby9rZWliYWpvdS9uYWtheWFtYS1kMTIwMC5odG1sEgQaAggAGvMDEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQM8DCAgQABgAIAAqDQoG5Lit5bGxFaH7m0AqEAoJ44OA44O844OIFTU8mEAqEgoFMTIwMG0VsiaNQBoEMTIwMCobCgblgr7lkJEVj-ahQBoEMTIwMBoG54m55b60MjpodHRwczovL3d3dy51bWFtZXNoaS5jb20vaW5mby9rZWliYWpvdS9uYWtheWFtYS1kMTIwMC5odG1sOmg8Yj7kuK3lsbHjg4Djg7zjg4gxMjAwbTwvYj7nibnlvrTjgag8Yj7lgr7lkJE8L2I-44O75by344GE6KGA57WxIOW-l-aEj-mojuaJiyDmnqDmnInliKkg6ISa6LOqIOmHjemmrOWgtELMAeadvuWxsSDlvJjlubPpqI7miYvjga7miJDnuL7jga8yLTItMy0yN-OBp-OAgTF-NOeVquS6uuawl-OBp-OBruaIkOe4vuOBrzItMi0zLTEy44Gn44CBNeeVquS6uuawl-S7peS4i-OBruS6uuawl-iWhOOBp-OBrumojuS5l-aIkOe4vuOBrzAtMC0wLTE144Gn44GX44Gf44CCIOWwj-aelyDohKnmlpfpqI7miYvjga7miJDnuL7jga8yLTUtMi05NSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "うまめし.com 競馬必勝法"
+  },
+  {
+   "position": 6,
+   "title": "【中山競馬場・冬ダート】コース特徴と傾向｜全4距離の枠順・脚質・血統",
+   "link": "https://note.com/rea_keiba/n/n66864c4af153",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://note.com/rea_keiba/n/n66864c4af153&sa=U&ved=2ahUKEwiSzOHolfSYAxWaK1kFHYUSFqMQFnoECFsQAQ&usg=AOvVaw1i2I48Wyy0E6Q8lwukShIk",
+   "displayed_link": "2 週間前",
+   "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxJ8GvyKn6sybQp1du_SgjMX0_VdkDa8VxK8u3PT7FOr6LgT6SnaxjM4E&usqp=CAE&s",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png",
+   "snippet": "2. 距離別・コース構造と傾向分析; 【中山ダート1200m】コース特徴と枠順・脚質・血統傾向; 【中山ダート1800m】コース特徴と枠順・脚質・血統傾向 ...",
+   "about_this_result": {
+    "source": {
+     "description": "2. 距離別・コース構造と傾向分析; 【中山ダート1200m】コース特徴と枠順・脚質・血統傾向; 【中山ダート1800m】コース特徴と枠順・脚質・血統傾向 ...",
+     "source_info_link": "https://note.com/rea_keiba/n/n66864c4af153",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAAi0lEQVR4Ae3UAQbAIBQG4IFOEbE7bVfomg8IELpHjED4t9l4MmJ7Npj3g-rPJ-QN6wdRtBtFAfDiTFs9Q2utQz_TPBFRBxShHHYlqLXWOTceMca075WjIYRSynIk5-y95wqAEE0ptRURvY_uW672a4r-DwXQQ2OMwi_FE4QX7fmlffDSq34vOvkV3QAnExiLiBFPFQAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CipodHRwczovL25vdGUuY29tL3JlYV9rZWliYS9uL242Njg2NGM0YWYxNTMSBBoCCAAagAQSABoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDaAwgIEAAYACAAKg0KBuS4reWxsRWQ76RAKhAKCeODgOODvOODiBV-EadAKhIKBTEyMDBtFYQZ2j8aBDEyMDAqGwoG5YK-5ZCRFaAMk0AaBDEyMDAaBueJueW-tDIqaHR0cHM6Ly9ub3RlLmNvbS9yZWFfa2VpYmEvbi9uNjY4NjRjNGFmMTUzOoAB44CQPGI-5Lit5bGxPC9iPuertummrOWgtOODu-WGrDxiPuODgOODvOODiDwvYj7jgJHjgrPjg7zjgrnnibnlvrTjgag8Yj7lgr7lkJE8L2I-772c5YWoNOi3nembouOBruaeoOmghuODu-iEmuizquODu-ihgOe1sSAtIG5vdGVCzgEyLiDot53pm6LliKXjg7vjgrPjg7zjgrnmp4vpgKDjgajlgr7lkJHliIbmnpA7IOOAkOS4reWxseODgOODvOODiDEyMDBt44CR44Kz44O844K554m55b6044Go5p6g6aCG44O76ISa6LOq44O76KGA57Wx5YK-5ZCROyDjgJDkuK3lsbHjg4Djg7zjg4gxODAwbeOAkeOCs-ODvOOCueeJueW-tOOBqOaeoOmghuODu-iEmuizquODu-ihgOe1seWCvuWQkSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CipodHRwczovL25vdGUuY29tL3JlYV9rZWliYS9uL242Njg2NGM0YWYxNTMSBBoCCAAagAQSABoCCAEiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDaAwgIEAAYACAAKg0KBuS4reWxsRWQ76RAKhAKCeODgOODvOODiBV-EadAKhIKBTEyMDBtFYQZ2j8aBDEyMDAqGwoG5YK-5ZCRFaAMk0AaBDEyMDAaBueJueW-tDIqaHR0cHM6Ly9ub3RlLmNvbS9yZWFfa2VpYmEvbi9uNjY4NjRjNGFmMTUzOoAB44CQPGI-5Lit5bGxPC9iPuertummrOWgtOODu-WGrDxiPuODgOODvOODiDwvYj7jgJHjgrPjg7zjgrnnibnlvrTjgag8Yj7lgr7lkJE8L2I-772c5YWoNOi3nembouOBruaeoOmghuODu-iEmuizquODu-ihgOe1sSAtIG5vdGVCzgEyLiDot53pm6LliKXjg7vjgrPjg7zjgrnmp4vpgKDjgajlgr7lkJHliIbmnpA7IOOAkOS4reWxseODgOODvOODiDEyMDBt44CR44Kz44O844K554m55b6044Go5p6g6aCG44O76ISa6LOq44O76KGA57Wx5YK-5ZCROyDjgJDkuK3lsbHjg4Djg7zjg4gxODAwbeOAkeOCs-ODvOOCueeJueW-tOOBqOaeoOmghuODu-iEmuizquODu-ihgOe1seWCvuWQkSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "note · 玲蒼【PADDOCK SQUAD】"
+  }
+ ]
+}

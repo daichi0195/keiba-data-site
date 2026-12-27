@@ -95,7 +95,9 @@ export function trainerDescription(d: any): string {
 
 export function courseDescription(courseLabel: string, periodYears: number, d: any): string {
   const totalRaces: number = d?.total_races ?? d?.course_info?.total_races ?? 0;
-  const fallback = `${courseLabel}の傾向を直近${periodYears}年${totalRaces ? `・${totalRaces.toLocaleString('ja-JP')}レース` : ''}のデータで分析。有利な枠順・脚質、得意な騎手・種牡馬・調教師、荒れやすさまで。毎週更新。`;
+  // 脚質別のデータが1行も無いコース（直線だけの新潟芝1000m）では「脚質」をうたわない
+  const gateStyle = Array.isArray(d?.running_style_stats) && d.running_style_stats.length === 0 ? '有利な枠順' : '有利な枠順・脚質';
+  const fallback = `${courseLabel}の傾向を直近${periodYears}年${totalRaces ? `・${totalRaces.toLocaleString('ja-JP')}レース` : ''}のデータで分析。${gateStyle}、得意な騎手・種牡馬・調教師、荒れやすさまで。毎週更新。`;
   if (!d || !hasEnoughRaces(totalRaces)) return fallback;
 
   const parts: string[] = [`${courseLabel}の傾向を直近${periodYears}年・${totalRaces.toLocaleString('ja-JP')}レースのデータで分析。`];
@@ -105,6 +107,6 @@ export function courseDescription(courseLabel: string, periodYears: number, d: a
   if (fav1 && typeof fav1.place_rate === 'number') parts.push(`1番人気の複勝率は${pct(fav1.place_rate)}。`);
   const sire = Array.isArray(d.pedigree_stats) ? d.pedigree_stats[0] : undefined;
   if (sire?.name && sire.wins) parts.push(`種牡馬の最多勝は${sire.name}（${sire.wins}勝）。`);
-  parts.push('有利な枠順・脚質、得意な騎手・調教師まで毎週更新。');
+  parts.push(`${gateStyle}、得意な騎手・調教師まで毎週更新。`);
   return parts.join('');
 }

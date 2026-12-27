@@ -410,7 +410,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const courseLabel = `${racecourse}${surface}${distanceDisplay}m${trackVariant}`;
   // 検索語（「東京芝1600m 傾向」「〜 血統」「〜 騎手」）に合わせ、省略されても意味が通るよう重要語を前半に置く
   // 「他の人はこちらも検索」に多い「有利な枠」「平均タイム」も入れる（docs/seo/course_serp_2026-11.md）
-  const title = `${courseLabel}の傾向と特徴｜有利な枠・脚質・血統・騎手・平均タイム【毎週更新】`;
+  const titleOf = (withStyle: boolean) => `${courseLabel}の傾向と特徴｜有利な枠・${withStyle ? '脚質・' : ''}血統・騎手・平均タイム【毎週更新】`;
   const url = `https://www.keibadata.com/courses/${resolvedParams.racecourse}/${resolvedParams.surface}/${resolvedParams.distance}`;
 
   // 対象レース数が少ないコースは検索エンジンにインデックスさせない
@@ -431,6 +431,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     thin = true;
   }
 
+  // 脚質別のデータが1行も無いコース（直線だけの新潟芝1000m）は、ページに脚質別の節が無いので title・description でも「脚質」をうたわない。
+  // データを読めなかったときは、これまでどおり「脚質」を入れる
+  const noStyle = Array.isArray(courseData?.running_style_stats) && courseData.running_style_stats.length === 0;
+  const title = titleOf(!noStyle);
   // 検索結果で他コースと見分けられるよう、このコース固有の数値を入れる
   const description = courseDescription(courseLabel, periodYears, courseData);
 
@@ -916,7 +920,7 @@ export default async function CoursePage({ params }: Props) {
   const webPageJsonLd = buildWebPageJsonLd({
     url: `${baseUrl}/courses/${resolvedParams.racecourse}/${resolvedParams.surface}/${resolvedParams.distance}`,
     name: `${seoPrefix}のコースデータ`,
-    description: `${seoPrefix}の直近${periodYears}年間のレース結果から、人気・枠順・脚質・騎手・血統・調教師別の成績を集計したデータページ`,
+    description: `${seoPrefix}の直近${periodYears}年間のレース結果から、人気・枠順・${running_style_stats.length > 0 ? '脚質・' : ''}騎手・血統・調教師別の成績を集計したデータページ`,
     dateModified: dateModifiedIso,
   });
 
@@ -1076,13 +1080,27 @@ export default async function CoursePage({ params }: Props) {
   // 重賞は格付けも一致するものだけ（同じ名前で格付けが違うのは別のレース。例：府中牝馬ステークスの G2 と G3）。
   // 代替開催で他の競馬場のレースがこのコースで行われた回は、リンクしない（レースページは本来のコースの集計のため）
   const racePages = RACES.filter((r) => r.course === currentCourseUrl && !r.test);
+  // 正式名とレースページの名前（通称）が違う重賞
+  const RACE_ALIAS: Record<string, string> = { 東京優駿: '日本ダービー', 優駿牝馬: 'オークス' };
+  const racePageOf = (name: string, grade?: string | null) => {
+    if (!name) return null;
+    const graded = grade === 'G1' || grade === 'G2' || grade === 'G3';
+    const key = RACE_ALIAS[name] ?? name;
+    // 末尾一致は4文字以上の名前だけ。重賞は格付けも一致させるので3文字の名前（青葉賞・金鯱賞）も認める
+    const hit = racePages.filter((r) => (key === r.name || (r.name.length >= (graded ? 3 : 4) && key.endsWith(r.name))) && (!graded || r.grade === grade));
+    return hit.length === 1 ? hit[0] : null;
+  };
   // リンクにするときは、レースページの名前で出す（同じレースが年によって冠つき・冠なしで並ばないように）
   const raceLink = (name: string, grade?: string | null) => {
-    if (!name) return name;
-    const graded = grade === 'G1' || grade === 'G2' || grade === 'G3';
-    const hit = racePages.filter((r) => (name === r.name || (r.name.length >= 4 && name.endsWith(r.name))) && (!graded || r.grade === grade));
-    return hit.length === 1 ? <Link prefetch={false} href={`/races/${hit[0].slug}`}>{hit[0].name}</Link> : name;
+    const hit = racePageOf(name, grade);
+    return hit ? <Link prefetch={false} href={`/races/${hit.slug}`}>{hit.name}</Link> : name;
   };
+  // コース概要の「主なリステッド・オープン特別」：このコースのレースページ（過去10年のデータ）のうち、重賞の一覧に出ていないもの。
+  // レースページの対象は、直近10回のうち7回以上がこのコースで行われたオープン以上のレース（lib/races.ts）。並びはリステッド → オープン特別
+  const gradedPageSlugs = new Set(gradedRaces.map((g) => racePageOf(g.race_name, g.grade)?.slug).filter(Boolean));
+  const openRaces = racePages
+    .filter((r) => (r.grade === 'L' || r.grade === 'OP') && !gradedPageSlugs.has(r.slug))
+    .sort((a, b) => (a.grade === b.grade ? 0 : a.grade === 'L' ? -1 : 1));
   const raceName = (x: CourseRace) => <>{x.g && x.g !== 'L' ? <i className={`${s.gr} ${s[x.g.toLowerCase()] ?? s.gx}`}>{x.g}</i> : null}{raceLink(x.n, x.g)}</>;
   const person = (name: string, pid: number | undefined, dir: string) => (pid ? <Link prefetch={false} href={`/${dir}/${pid}`}>{name}</Link> : name || '—');
 
@@ -1240,6 +1258,18 @@ export default async function CoursePage({ params }: Props) {
                       <li key={g.race_name}>
                         <i className={`${s.gr} ${s[g.grade.toLowerCase()] ?? s.gx}`}>{g.grade}</i>
                         {raceLink(g.race_name, g.grade)}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {openRaces.length > 0 && (
+                <div className={s['ov-r']}>
+                  <h3>主なリステッド・オープン特別</h3>
+                  <ul>
+                    {openRaces.map((r) => (
+                      <li key={r.slug}>
+                        <Link prefetch={false} href={`/races/${r.slug}`}>{r.name}</Link>
                       </li>
                     ))}
                   </ul>
