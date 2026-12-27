@@ -354,7 +354,8 @@ thead .rno{font-size:12px;font-family:inherit}
   .cp-f{font-size:13px;padding:12px var(--c-pad)}
 
   .ov-r{display:flex;align-items:baseline;gap:16px;padding:14px var(--c-pad) 6px}
-  .ov-r h3{flex:none}
+  /* 重賞とリステッド・オープン特別の2行で、レース名の書き出しを揃える（長い方の見出しが1行に収まる幅） */
+  .ov-r h3{flex:0 0 15.5em}
   .ov-r ul{margin:0;font-size:15px}
   .cp-n{font-size:13px;padding-bottom:14px}
 

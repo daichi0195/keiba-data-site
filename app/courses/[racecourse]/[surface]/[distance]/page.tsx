@@ -1275,7 +1275,7 @@ export default async function CoursePage({ params }: Props) {
                   </ul>
                 </div>
               )}
-              <p className={s['cp-n']}>※形状は JRA 公式サイト「コース紹介」の記載値（芝はAコース使用時）。上がり3F・勝ちタイムは直近{periodYears}年間のレースから集計</p>
+              <p className={s['cp-n']}>※形状は JRA 公式サイト「コース紹介」の記載値（芝はAコース使用時）。上がり3F・勝ちタイムは直近{periodYears}年間のレースから集計{openRaces.length > 0 ? '。リステッド・オープン特別は、過去10年のデータページがあるレース' : ''}</p>
             </div>
           </section>
         )}
