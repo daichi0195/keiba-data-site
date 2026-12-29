@@ -179,12 +179,8 @@ export default async function RacePage({ params }: Props) {
 
   // 斤量別（ハンデ戦・別定戦だけ。それ以外は空）
   const kg = kgStats(d);
-  // 補足：ハンデ戦であること、0.5kg 単位の扱い（該当馬がいるときだけ）、2023年の基準斤量の引き上げ（2022年以前の回を含むときだけ）
-  const kgSub = [
-    d.weight_type === 'ハンデ' ? 'ハンデ戦' : '',
-    kg.half ? '0.5kg単位の斤量は切り捨て（57.5kgは57kg）' : '',
-    kg.before2023 ? '2023年から基準の斤量が1kg引き上げられています' : '',
-  ].filter(Boolean).join('。');
+  // 補足はスマホでも1行に収まる長さにする：ハンデ戦であること、2023年の基準斤量の引き上げ（2022年以前の回を含むときだけ）。0.5kg 単位の扱いは「このデータについて」に書く
+  const kgSub = [d.weight_type === 'ハンデ' ? 'ハンデ戦' : '', kg.before2023 ? '2023年から基準の斤量が1kg増' : ''].filter(Boolean).join('。') || undefined;
   const condSections = ([
     { id: 'popularity', chip: '人気', title: '人気別データ', key: 'popularity', label: '人気' },
     { id: 'frame', chip: '枠順', title: '枠順別データ', key: 'frame', label: '枠番', gate: true },
@@ -485,7 +481,7 @@ export default async function RacePage({ params }: Props) {
           <h2>このデータについて</h2>
           <p>
             中央競馬（JRA）の公式データをもとに当サイトのデータベースで集計しています（{d.period.from}〜{d.period.to}年の{NAME}のうち、{courseLabel(d)}で行われた{d.period.count}回・出走{d.total_runners}頭）。
-            回収率は100円ずつ買った場合の払戻の割合です。前走は中央・地方・海外のうち直近の1走です。{kg.rows.length > 0 && '斤量別は年度別の結果から集計しています（平均着順は競走中止の馬を除く）。'}
+            回収率は100円ずつ買った場合の払戻の割合です。前走は中央・地方・海外のうち直近の1走です。{kg.rows.length > 0 && `斤量別は年度別の結果から集計しています（${kg.half ? '0.5kg単位の斤量は切り捨てて57.5kgは57kgに含む。' : ''}平均着順は競走中止の馬を除く）。`}{' '}
             指標の定義は<Link prefetch={false} href="/about/data">データの出典と集計方法</Link>をご覧ください。
           </p>
         </aside>
