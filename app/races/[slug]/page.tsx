@@ -8,7 +8,7 @@ import { ALL_JOCKEYS } from '@/lib/jockeys';
 import { ALL_SIRES } from '@/lib/sires';
 import { ALL_TRAINERS } from '@/lib/trainers';
 import { RACES, getRaceData, getRaceDef, type RaceStat, type RaceRunner, type RaceEdition, type StatKey } from '@/lib/races';
-import { buildConditions, buildRaceSummary, courseLabel, periodLabel, prevRaceTop3, rec, winners } from '@/lib/raceText';
+import { buildConditions, buildRaceSummary, courseLabel, kgStats, periodLabel, prevRaceTop3, rec, winners } from '@/lib/raceText';
 import RaceEntries from '@/components/v6/race/RaceEntries';
 import { formatRaceTime } from '@/lib/courseOverview';
 import { getDataUpdatedAt, formatJaDate, toIsoDate, buildWebPageJsonLd } from '@/lib/dataDate';
@@ -177,6 +177,8 @@ export default async function RacePage({ params }: Props) {
   const sires = withLink(S.sire, ALL_SIRES, '/sires');
   const damsires = withLink(S.damsire, ALL_SIRES, '/sires');
 
+  // 斤量別（ハンデ戦・別定戦だけ。それ以外は空）
+  const kgRows = kgStats(d);
   const condSections = ([
     { id: 'popularity', chip: '人気', title: '人気別データ', key: 'popularity', label: '人気' },
     { id: 'frame', chip: '枠順', title: '枠順別データ', key: 'frame', label: '枠番', gate: true },
@@ -185,6 +187,8 @@ export default async function RacePage({ params }: Props) {
     { id: 'last3f', chip: '上がり', title: '上がり順位別データ', sub: 'このレースでの上がり3F（最後の600m）のタイム順', key: 'last3f', label: '上がり' },
     { id: 'age', chip: '年齢', title: '年齢別データ', key: 'age', label: '年齢' },
     { id: 'sex', chip: '性別', title: '性別データ', key: 'sex', label: '性別' },
+    // 斤量別はハンデ戦・別定戦だけ。JSON に集計が無いので年度別の結果から数える（rows）
+    { id: 'kg', chip: '斤量', title: d.weight_type === 'ハンデ' ? '斤量（ハンデ）別データ' : '斤量別データ', sub: '0.5kg単位の斤量は切り捨て（57.5kgは57kg）', rows: kgRows, label: '斤量' },
     { id: 'affil', chip: '所属', title: '所属別データ', sub: '美浦（関東）・栗東（関西）・地方・外国', key: 'affil', label: '所属' },
     { id: 'prev-class', chip: '前走の格', title: '前走クラス別データ', sub: '前走は中央・地方・海外のうち直近の1走', key: 'prev_class', label: '前走' },
     { id: 'prev-finish', chip: '前走着順', title: '前走着順別データ', key: 'prev_finish', label: '前走着順' },
@@ -194,7 +198,9 @@ export default async function RacePage({ params }: Props) {
     { id: 'jockey-change', chip: '乗り替わり', title: '継続騎乗・乗り替わり別データ', sub: '前走が中央のレースの馬', key: 'jockey_change', label: '騎乗' },
     { id: 'body-weight', chip: '馬体重', title: '馬体重別データ', sub: '馬体重（kg）別', key: 'body_weight', label: '馬体重' },
     // データが1行もない条件（2歳戦の年齢、直線コースの脚質）は、節もページ内リンクも出さない
-  ] as { id: string; chip: string; title: string; sub?: string; key: StatKey; label: string; gate?: boolean }[]).filter((c) => S[c.key].length > 0);
+  ] as { id: string; chip: string; title: string; sub?: string; key?: StatKey; rows?: RaceStat[]; label: string; gate?: boolean }[])
+    .map((c) => ({ ...c, rows: c.rows ?? (c.key ? S[c.key] : []) }))
+    .filter((c) => c.rows.length > 0);
 
   const chips = [
     { id: 'winners', label: '勝ち馬' },
@@ -348,7 +354,7 @@ export default async function RacePage({ params }: Props) {
           <div key={c.id}>
             <section id={c.id} className={s.sc} aria-label={c.title}>
               <Head title={`${NAME} ${c.title}`} sub={c.sub} />
-              <Cond rows={condRows(S[c.key], c.key === 'body_weight')} keyLabel={c.label} min={MIN} />
+              <Cond rows={condRows(c.rows, c.key === 'body_weight' || c.id === 'kg')} keyLabel={c.label} min={MIN} />
             </section>
             {c.id === 'prev-class' && (
               <>

@@ -2,7 +2,7 @@
  * レース別ページの文章（冒頭の要約・傾向ポイント・消去法・Q&A）をデータから組み立てる。
  * AI による概要が載せる「勝ち馬一覧＋人気・年齢・前走・枠・脚質・配当の傾向」に合わせる（docs/seo/race_serp_2026-11.md）。
  */
-import type { RaceData, RaceRunner, RaceStat, StatKey } from './races';
+import type { RaceData, RaceEdition, RaceRunner, RaceStat, StatKey } from './races';
 
 const SURF: Record<string, string> = { turf: '芝', dirt: 'ダート' };
 
@@ -107,6 +107,70 @@ export function prevRaceTop3(d: RaceData): Record<string, RaceStat | null> {
 
 /** 1〜3着馬の表に添える要約を出す下限。集計が5回未満のレースは回数が少なく、内訳や「2回以上」を語れないので出さない（検索に出す下限 MIN_INDEX_COUNT と同じ） */
 const TOP3_SUMMARY_MIN = 5;
+
+/**
+ * 年度別の結果（集計対象の回）から、条件に合う馬の成績を13項目そろえて数える。JSON に集計が無い切り口（斤量など）を、集計を変えずに画面側で作るためのもの。
+ * 数え方は JSON の集計（stats）に合わせてある：回収率は単勝・複勝の払戻の合計÷出走数、中央値は小さい方の中央値（競走中止は最下位扱い）。
+ * 枠順別で全レースを突き合わせ、着度数・率・回収率・平均人気・中央値は一致することを確かめた（2026-12-30）。
+ * 平均着順だけは競走中止の馬を除いて平均する（JSON 側の中止の扱いが結果からは分からないため。中止の馬がいる行だけ、他の表と数え方がわずかに違う）。
+ */
+export function statFromResults(d: RaceData, pick: (x: RaceRunner, e: RaceEdition) => boolean): RaceStat {
+  // 小数1桁への丸めは JSON の集計（Python の round）と同じにする。ちょうど半分になるのは小数部が .25 と .75 のときだけで、そのときは偶数側へ（31.25 → 31.2、0.75 → 0.8）
+  const r1 = (v: number) => (Number.isInteger(v * 4) && !Number.isInteger(v * 2) ? Math.round(v * 5) / 5 : Number(v.toFixed(1)));
+  const lowMedian = (xs: number[]) => (xs.length ? [...xs].sort((a, b) => a - b)[Math.floor((xs.length - 1) / 2)] : null);
+  const picked: RaceRunner[] = [];
+  let winYen = 0;
+  let placeYen = 0;
+  for (const e of d.editions) {
+    if (!e.included) continue;
+    const yenOf = (ps: { combo: string; yen: number }[], num: number | null) => ps.find((p) => Number(p.combo) === num)?.yen ?? 0;
+    for (const x of e.results) {
+      if (!pick(x, e)) continue;
+      picked.push(x);
+      if (x.fin === 1) winYen += yenOf(e.payouts.win, x.num);
+      if (x.fin >= 1 && x.fin <= 3) placeYen += yenOf(e.payouts.place, x.num);
+    }
+  }
+  const n = picked.length;
+  const cnt = (k: number) => picked.filter((x) => x.fin === k).length;
+  const [w, p2, p3] = [cnt(1), cnt(2), cnt(3)];
+  const pops = picked.map((x) => x.pop).filter((v): v is number => v != null && v > 0);
+  const fins = picked.map((x) => x.fin);
+  const finished = fins.filter((v) => v < 90);
+  return {
+    races: n, wins: w, places_2: p2, places_3: p3,
+    win_rate: n ? r1((w / n) * 100) : 0,
+    quinella_rate: n ? r1(((w + p2) / n) * 100) : 0,
+    place_rate: n ? r1(((w + p2 + p3) / n) * 100) : 0,
+    win_payback: n ? r1(winYen / n) : 0,
+    place_payback: n ? r1(placeYen / n) : 0,
+    avg_popularity: pops.length ? r1(pops.reduce((a, v) => a + v, 0) / pops.length) : null,
+    avg_rank: finished.length ? r1(finished.reduce((a, v) => a + v, 0) / finished.length) : 0,
+    median_popularity: lowMedian(pops),
+    median_rank: lowMedian(fins) ?? 0,
+  };
+}
+
+/** 斤量の区分：1kg ごと（0.5kg 単位は切り捨てて 57.5kg は「57kg」）。端は「〜52kg」「58kg〜」にまとめる（ハンデ戦の出走馬のうち 52kg 以下は約7%、58kg 以上は約7%） */
+const KG_BANDS = ['〜52kg', '53kg', '54kg', '55kg', '56kg', '57kg', '58kg〜'];
+const kgBand = (kg: number) => {
+  const k = Math.floor(kg);
+  return k <= 52 ? KG_BANDS[0] : k >= 58 ? KG_BANDS[KG_BANDS.length - 1] : `${k}kg`;
+};
+
+/**
+ * 斤量別の成績（軽い順）。斤量に差がつくハンデ戦・別定戦だけ。馬齢・定量は性別・年齢で斤量が決まり、性別・年齢別と同じ話になるので出さない。
+ * 斤量の無い馬が1頭でもいる（古いデータ）、または区分が2つ以下のレースは出さない（空の配列）。2区分だけのレースは2歳・3歳の別定戦で、牡馬と牝馬の差がそのまま出るだけなので。
+ */
+export function kgStats(d: RaceData): RaceStat[] {
+  if (d.weight_type !== 'ハンデ' && d.weight_type !== '別定') return [];
+  // 集計が5回未満のレースは、1区分が数頭にしかならないので出さない（1〜3着馬の要約・検索に出す下限と同じ）
+  if (d.period.count < TOP3_SUMMARY_MIN) return [];
+  const all = d.editions.filter((e) => e.included).flatMap((e) => e.results);
+  if (!all.length || all.some((x) => x.kg == null)) return [];
+  const rows = KG_BANDS.map((label) => ({ ...statFromResults(d, (x) => kgBand(x.kg as number) === label), label })).filter((r) => r.races > 0);
+  return rows.length >= 3 ? rows : [];
+}
 
 /**
  * 1〜3着馬の表に添える要約（集計対象の回だけ）。

@@ -1,0 +1,855 @@
+{
+ "q": "若駒ステークス 過去10年",
+ "fetched_at": "2026-12-29T18:02:42.896Z",
+ "ai_overview": {
+  "text_blocks": [
+   {
+    "type": "paragraph",
+    "snippet": "若駒ステークス（L・芝2000m、3歳オープン）の過去10年（2017〜2026年）の勝ち馬・着順・傾向をまとめました。",
+    "snippet_links": [
+     {
+      "text": "若駒ステークス",
+      "link": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E9%A7%92%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AF%E3%82%B9"
+     }
+    ],
+    "reference_indexes": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "過去10年の勝ち馬・上位結果"
+   },
+   {
+    "type": "table",
+    "table": [
+     [
+      "年",
+      "開催場・馬場",
+      "勝ち馬（性齢）",
+      "タイム",
+      "騎手",
+      "2着馬",
+      "3着馬"
+     ],
+     [
+      "2026",
+      "京都・良",
+      "ショウナンハヤナミ（牡3）",
+      "2:01.2",
+      "吉村誠之助",
+      "アクロフェイズ",
+      "イベントホライゾン"
+     ],
+     [
+      "2025",
+      "中京・良",
+      "ジュタ（牡3）",
+      "2:02.3",
+      "坂井瑠星",
+      "ミッキーゴールド",
+      "ミラージュナイト"
+     ],
+     [
+      "2024",
+      "京都・重",
+      "サンライズジパング（牡3）",
+      "2:02.8",
+      "武豊",
+      "ミカエルパシャ",
+      "ブエナオンダ"
+     ],
+     [
+      "2023",
+      "中京・良",
+      "マイネルラウレア（牡3）",
+      "2:02.9",
+      "川田将雅",
+      "ワンダイレクト",
+      "セッション"
+     ],
+     [
+      "2022",
+      "中京・良",
+      "リューベック（牡3）",
+      "2:02.2",
+      "池添謙一",
+      "リアド",
+      "メイショウラナキラ"
+     ],
+     [
+      "2021",
+      "中京・重",
+      "ウインアグライア（牝3）",
+      "2:03.8",
+      "和田竜二",
+      "ヴァリアメンテ",
+      "グロリアムンディ"
+     ],
+     [
+      "2020",
+      "京都・良",
+      "ケヴィン（牡3）",
+      "2:02.5",
+      "和田竜二",
+      "アリストテレス",
+      "ラインベック"
+     ],
+     [
+      "2019",
+      "京都・良",
+      "ヴェロックス（牡3）",
+      "2:00.7",
+      "川田将雅",
+      "サトノウィザード",
+      "フェアリーポルカ"
+     ],
+     [
+      "2018",
+      "京都・稍",
+      "ケイティクレバー（牡3）",
+      "2:02.7",
+      "小林徹弥",
+      "マイハートビート",
+      "テイエムディラン"
+     ],
+     [
+      "2017",
+      "京都・稍",
+      "アダムバローズ（牡3）",
+      "2:01.7",
+      "池添謙一",
+      "ダノンディスタンス",
+      "シャイニーゲール"
+     ]
+    ],
+    "detailed": [
+     [
+      {
+       "snippet": "年"
+      },
+      {
+       "snippet": "開催場・馬場"
+      },
+      {
+       "snippet": "勝ち馬（性齢）"
+      },
+      {
+       "snippet": "タイム"
+      },
+      {
+       "snippet": "騎手"
+      },
+      {
+       "snippet": "2着馬"
+      },
+      {
+       "snippet": "3着馬"
+      }
+     ],
+     [
+      {
+       "snippet": "2026"
+      },
+      {
+       "snippet": "京都・良"
+      },
+      {
+       "snippet": "ショウナンハヤナミ（牡3）"
+      },
+      {
+       "snippet": "2:01.2"
+      },
+      {
+       "snippet": "吉村誠之助"
+      },
+      {
+       "snippet": "アクロフェイズ"
+      },
+      {
+       "snippet": "イベントホライゾン"
+      }
+     ],
+     [
+      {
+       "snippet": "2025"
+      },
+      {
+       "snippet": "中京・良"
+      },
+      {
+       "snippet": "ジュタ（牡3）"
+      },
+      {
+       "snippet": "2:02.3"
+      },
+      {
+       "snippet": "坂井瑠星"
+      },
+      {
+       "snippet": "ミッキーゴールド"
+      },
+      {
+       "snippet": "ミラージュナイト"
+      }
+     ],
+     [
+      {
+       "snippet": "2024"
+      },
+      {
+       "snippet": "京都・重"
+      },
+      {
+       "snippet": "サンライズジパング（牡3）"
+      },
+      {
+       "snippet": "2:02.8"
+      },
+      {
+       "snippet": "武豊"
+      },
+      {
+       "snippet": "ミカエルパシャ"
+      },
+      {
+       "snippet": "ブエナオンダ"
+      }
+     ],
+     [
+      {
+       "snippet": "2023"
+      },
+      {
+       "snippet": "中京・良"
+      },
+      {
+       "snippet": "マイネルラウレア（牡3）"
+      },
+      {
+       "snippet": "2:02.9"
+      },
+      {
+       "snippet": "川田将雅"
+      },
+      {
+       "snippet": "ワンダイレクト"
+      },
+      {
+       "snippet": "セッション"
+      }
+     ],
+     [
+      {
+       "snippet": "2022"
+      },
+      {
+       "snippet": "中京・良"
+      },
+      {
+       "snippet": "リューベック（牡3）"
+      },
+      {
+       "snippet": "2:02.2"
+      },
+      {
+       "snippet": "池添謙一"
+      },
+      {
+       "snippet": "リアド"
+      },
+      {
+       "snippet": "メイショウラナキラ"
+      }
+     ],
+     [
+      {
+       "snippet": "2021"
+      },
+      {
+       "snippet": "中京・重"
+      },
+      {
+       "snippet": "ウインアグライア（牝3）"
+      },
+      {
+       "snippet": "2:03.8"
+      },
+      {
+       "snippet": "和田竜二"
+      },
+      {
+       "snippet": "ヴァリアメンテ"
+      },
+      {
+       "snippet": "グロリアムンディ"
+      }
+     ],
+     [
+      {
+       "snippet": "2020"
+      },
+      {
+       "snippet": "京都・良"
+      },
+      {
+       "snippet": "ケヴィン（牡3）"
+      },
+      {
+       "snippet": "2:02.5"
+      },
+      {
+       "snippet": "和田竜二"
+      },
+      {
+       "snippet": "アリストテレス"
+      },
+      {
+       "snippet": "ラインベック"
+      }
+     ],
+     [
+      {
+       "snippet": "2019"
+      },
+      {
+       "snippet": "京都・良"
+      },
+      {
+       "snippet": "ヴェロックス（牡3）"
+      },
+      {
+       "snippet": "2:00.7"
+      },
+      {
+       "snippet": "川田将雅"
+      },
+      {
+       "snippet": "サトノウィザード"
+      },
+      {
+       "snippet": "フェアリーポルカ"
+      }
+     ],
+     [
+      {
+       "snippet": "2018"
+      },
+      {
+       "snippet": "京都・稍"
+      },
+      {
+       "snippet": "ケイティクレバー（牡3）"
+      },
+      {
+       "snippet": "2:02.7"
+      },
+      {
+       "snippet": "小林徹弥"
+      },
+      {
+       "snippet": "マイハートビート"
+      },
+      {
+       "snippet": "テイエムディラン"
+      }
+     ],
+     [
+      {
+       "snippet": "2017"
+      },
+      {
+       "snippet": "京都・稍"
+      },
+      {
+       "snippet": "アダムバローズ（牡3）"
+      },
+      {
+       "snippet": "2:01.7"
+      },
+      {
+       "snippet": "池添謙一"
+      },
+      {
+       "snippet": "ダノンディスタンス"
+      },
+      {
+       "snippet": "シャイニーゲール"
+      }
+     ]
+    ],
+    "formatted": [
+     {
+      "年": "2026",
+      "開催場_馬場": "京都・良",
+      "勝ち馬_性齢": "ショウナンハヤナミ（牡3）",
+      "タイム": "2:01.2",
+      "騎手": "吉村誠之助",
+      "2着馬": "アクロフェイズ",
+      "3着馬": "イベントホライゾン"
+     },
+     {
+      "年": "2025",
+      "開催場_馬場": "中京・良",
+      "勝ち馬_性齢": "ジュタ（牡3）",
+      "タイム": "2:02.3",
+      "騎手": "坂井瑠星",
+      "2着馬": "ミッキーゴールド",
+      "3着馬": "ミラージュナイト"
+     },
+     {
+      "年": "2024",
+      "開催場_馬場": "京都・重",
+      "勝ち馬_性齢": "サンライズジパング（牡3）",
+      "タイム": "2:02.8",
+      "騎手": "武豊",
+      "2着馬": "ミカエルパシャ",
+      "3着馬": "ブエナオンダ"
+     },
+     {
+      "年": "2023",
+      "開催場_馬場": "中京・良",
+      "勝ち馬_性齢": "マイネルラウレア（牡3）",
+      "タイム": "2:02.9",
+      "騎手": "川田将雅",
+      "2着馬": "ワンダイレクト",
+      "3着馬": "セッション"
+     },
+     {
+      "年": "2022",
+      "開催場_馬場": "中京・良",
+      "勝ち馬_性齢": "リューベック（牡3）",
+      "タイム": "2:02.2",
+      "騎手": "池添謙一",
+      "2着馬": "リアド",
+      "3着馬": "メイショウラナキラ"
+     },
+     {
+      "年": "2021",
+      "開催場_馬場": "中京・重",
+      "勝ち馬_性齢": "ウインアグライア（牝3）",
+      "タイム": "2:03.8",
+      "騎手": "和田竜二",
+      "2着馬": "ヴァリアメンテ",
+      "3着馬": "グロリアムンディ"
+     },
+     {
+      "年": "2020",
+      "開催場_馬場": "京都・良",
+      "勝ち馬_性齢": "ケヴィン（牡3）",
+      "タイム": "2:02.5",
+      "騎手": "和田竜二",
+      "2着馬": "アリストテレス",
+      "3着馬": "ラインベック"
+     },
+     {
+      "年": "2019",
+      "開催場_馬場": "京都・良",
+      "勝ち馬_性齢": "ヴェロックス（牡3）",
+      "タイム": "2:00.7",
+      "騎手": "川田将雅",
+      "2着馬": "サトノウィザード",
+      "3着馬": "フェアリーポルカ"
+     },
+     {
+      "年": "2018",
+      "開催場_馬場": "京都・稍",
+      "勝ち馬_性齢": "ケイティクレバー（牡3）",
+      "タイム": "2:02.7",
+      "騎手": "小林徹弥",
+      "2着馬": "マイハートビート",
+      "3着馬": "テイエムディラン"
+     },
+     {
+      "年": "2017",
+      "開催場_馬場": "京都・稍",
+      "勝ち馬_性齢": "アダムバローズ（牡3）",
+      "タイム": "2:01.7",
+      "騎手": "池添謙一",
+      "2着馬": "ダノンディスタンス",
+      "3着馬": "シャイニーゲール"
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "※2021〜2023年は京都競馬場改修のため中京代替、2025年は阪神改修絡みの振替で中京開催。",
+    "reference_indexes": [
+     2,
+     3
+    ]
+   },
+   {
+    "type": "heading",
+    "snippet": "押さえておきたい傾向"
+   },
+   {
+    "type": "list",
+    "list": [
+     {
+      "snippet": "人気・配当：上位人気が中心になりやすく、大荒れは少なめ。3番人気以内の信頼度が比較的高く、馬連は数百円〜2,000円台が中心。"
+     },
+     {
+      "snippet": "枠順：5枠などの中枠や、1枠・外枠の好走が目立つ集計もあり、少頭数になりやすい年ほどコース取りや立ち回りが効きやすい。"
+     },
+     {
+      "snippet": "所属：栗東所属馬が中心。"
+     },
+     {
+      "snippet": "次走以降へのつながり：クラシック戦線や重賞級へ進む馬も出やすく、2019年勝ち馬ヴェロックスや2024年勝ち馬サンライズジパングのようにその後も存在感を示すケースがある。",
+      "reference_indexes": [
+       0,
+       1,
+       3,
+       4,
+       5
+      ]
+     }
+    ]
+   },
+   {
+    "type": "paragraph",
+    "snippet": "詳細な払い戻しや枠順別集計は 競馬ラボの若駒ステークス過去10年データ、直近の開催概要は スポーティングニュースの若駒ステークスまとめ でも確認できます。",
+    "snippet_links": [
+     {
+      "text": "競馬ラボの若駒ステークス過去10年データ",
+      "link": "https://www.keibalab.jp/db/race/202601240809/past.html"
+     },
+     {
+      "text": "スポーティングニュースの若駒ステークスまとめ",
+      "link": "https://www.sportingnews.com/jp/horse-racing/news/2027-horse-racing-wakagoma-stakes/cde38a9760aca8d7c44822d9"
+     }
+    ],
+    "reference_indexes": [
+     1,
+     3
+    ]
+   }
+  ],
+  "references": [
+   {
+    "index": 0,
+    "title": "若駒ステークス",
+    "link": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E9%A7%92%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AF%E3%82%B9",
+    "snippet": "### 若駒ステークス | 施行日 | 競馬場 | 距離 | 条件 | 優勝馬 | 性齢 | 所属 | タイム | 優勝騎手 | 管理調教師 | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 2017年1月21日 | 京都 | 2000m | ...",
+    "source": "Wikipedia",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://ja.wikipedia.org&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6UNPaGKSotnhgLpLEHaIdKtXMoj-G0JmbMkF4FeLaPf6PPSLw8pNQj5IAtgPVZuykv1NqjPkq123oE75ifLWH6SrxYweeYAs9GvSSPt4"
+   },
+   {
+    "index": 1,
+    "title": "【若駒ステークス 2027】 出走予定馬・騎手｜過去10年結果｜概要まとめ",
+    "link": "https://www.sportingnews.com/jp/horse-racing/news/2027-horse-racing-wakagoma-stakes/cde38a9760aca8d7c44822d9",
+    "snippet": "## 若駒ステークス 過去10年 レース結果・優勝馬・騎手一覧 | 年度 | 優勝馬（騎手） | 2着（騎手） | 3着（騎手） | | --- | --- | --- | --- | | 2026年 | ショウナンハヤナミ（吉村誠之助） | アクロフェイズ（西村淳也） | イベントホライゾン（岩田望来） | | 2025年...",
+    "source": "www.sportingnews.com",
+    "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.sportingnews.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKUWtmTszD0o6F1meGOti1gIl9RKa-9q1scCYjU0Om1Tzenz7u_73aKqPRw6lQyNoQfYQEsrxxZnlg5Ssq7x4AcD89JBQyUAn4S7Lk1VY"
+   },
+   {
+    "index": 2,
+    "title": "若駒S 歴代勝ち馬【おうまのアイコン wire-to-wire】",
+    "link": "https://horseicon.web.fc2.com/wakagoma-s.htm",
+    "snippet": "# 若駒S 歴代勝ち馬【おうまのアイコン wire-to-wire】 # 若駒S 歴代勝ち馬【おうまのアイコン wire-to-wire】 | （オープン） 2020/01/26 | 京都芝2000m | | ケヴィン Kevin (JPN) | 牡3/56.0kg 2:02.5 (良) | 和田 竜二長谷川 浩大 (栗東)",
+    "source": "おうまのアイコン",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://horseicon.web.fc2.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtLOxttPC4gaSbs7nxfnX3F2rG-X3_d-1zztfI5NoNwzBUbKS8SHhf7tMBtTRNcCxnSaQXcUEyOT_7KVUSIeshxQfzTljUt8JJequkF58"
+   },
+   {
+    "index": 3,
+    "title": "若駒ステークスの過去10年データ、好走馬一覧（2026年1月24日京都9R） | 競馬ラボ",
+    "link": "https://www.keibalab.jp/db/race/202601240809/past.html",
+    "snippet": "# 若駒ステークスの過去10年データ、好走馬一覧（2026年1月24日京都9R） | 競馬ラボ 若駒ステークスの過去10年データ、好走馬一覧（2026年1月24日京都9R） | 競馬ラボ ## 競馬ラボ 新規登録 ## 過去10年 データベース検索 * 1/17(土) 1/18(日) 1/24(土) 1/25(日) 1/31...",
+    "source": "競馬ラボ",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.keibalab.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNRQVn3pqiUeAf0SFrUVbtLJSkSuH7feXxLicLblamZQXxt3Hw99ty0zKf_WpQPFjDLEza4C_Z4DTux-Lvvk0nrqeSAG0y7ZyzFhkBf5c"
+   },
+   {
+    "index": 4,
+    "title": "若駒ステークスの過去10年データ、好走馬一覧（2025年1月25日中京9R） | 競馬ラボ",
+    "link": "https://www.keibalab.jp/db/race/202501250709/past.html",
+    "snippet": "# 若駒ステークスの過去10年データ、好走馬一覧（2025年1月25日中京9R） | 競馬ラボ 若駒ステークスの過去10年データ、好走馬一覧（2025年1月25日中京9R） | 競馬ラボ ## 競馬ラボ 新規登録 ## 過去10年 データベース検索 * 1/18(土) 1/19(日) 1/25(土) 1/26(日) 2/1(",
+    "source": "競馬ラボ",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.keibalab.jp&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNRQVn3pqiUeAf0SFrUVbtLJSkSuH7feXxLicLblamZQXxt3Hw99ty0zKf_WpQPFjDLEza4C_Z4DTux-Lvvk0nrqeSAG0y7ZyzFhkBf5c"
+   },
+   {
+    "index": 5,
+    "title": "若駒ステークス 過去10年データ傾向・予想",
+    "link": "https://www.umameshi.com/blog/archives/2426.html",
+    "snippet": "## 過去配当一覧 # 画面が小さい場合、配当一覧表がはみ出てしまいますが、スクロールして表示できます。 | 開催 | 単勝 | 複勝 | 馬連 | ワイド | 馬単 | 三連複 | 三連単 | | --- | --- | --- | --- | --- | --- | --- | --- | | 2025 | 230 | ...",
+    "source": "うまめし.com 競馬必勝法",
+    "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.umameshi.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9cpEElrxBW9RPP_FW3UjoKFyIO9mSGKtowDYG6iOFB6NcKyNvceMowZef3ix3EjSBdgohMe9lZU40hqDBiUG8jHiQSRSy3Hx9Y3X0awY"
+   }
+  ]
+ },
+ "organic_results": [
+  {
+   "position": 1,
+   "title": "若駒ステークスの過去10年データ、好走馬一覧（2025年1月25日中京9R）",
+   "link": "https://www.keibalab.jp/db/race/202501250709/past.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/race/202501250709/past.html&sa=U&ved=2ahUKEwjc2LPDmfmYAxU_GFkFHYlRB4QQFnoECCkQAQ&usg=AOvVaw0UShz-4jxWNK0naCyPC6uU",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b33f5bc1c3882fb041b2ff0/images/_o3e8jhhh4BnxaFIp4K4QH2V_HqhbuMS9Y0jbk5eWnA.png",
+   "date": "2025/01/25",
+   "snippet": "若駒ステークス 過去10年 払い戻し · 枠順ベスト5（過去10年） · 人気ベスト5（過去10年） · 年齢ベスト5（過去10年） · 所属ベスト3（過去10年） ...",
+   "about_this_result": {
+    "source": {
+     "description": "若駒ステークス 過去10年 払い戻し · 枠順ベスト5（過去10年） · 人気ベスト5（過去10年） · 年齢ベスト5（過去10年） · 所属ベスト3（過去10年） ...",
+     "source_info_link": "https://www.keibalab.jp/db/race/202501250709/past.html",
+     "icon": "https://serpapi.com/searches/6b33f5bc1c3882fb041b2ff0/images/_o3e8jhhh4BnxaFIp4K4QP2m_GaGGNn3XC0ZdClTAcvDFhSink22L19zwXup61J4.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUwMTI1MDcwOS9wYXN0Lmh0bWwSBBoCCAAaswQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAjwQICBAAGAAgACoKCgPoi6UV3NfIQCoaCgPpp5IV3NfIQBoG44GT44G-GgbjgrPjg54qFgoP44K544OG44O844Kv44K5FdzXyEAqFQoG6YGO5Y67FStBzUAaBuattOS7oyoJCgIxMBUCZftAKgoKA-W5tBWWb95AMjZodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUwMTI1MDcwOS9wYXN0Lmh0bWw6eTxiPuiLpemnkuOCueODhuODvOOCr-OCuTwvYj7jga48Yj7pgY7ljrsxMOW5tDwvYj7jg4fjg7zjgr_jgIHlpb3otbDppqzkuIDopqfvvIgyMDI15bm0MeaciDI15pel5Lit5LqsOVLvvIkgfCDnq7bppqzjg6njg5xC4wHoi6Xpp5Ljgrnjg4bjg7zjgq_jgrkg6YGO5Y67MTDlubQg5omV44GE5oi744GXICZtaWRkb3Q7IOaeoOmghuODmeOCueODiDXvvIjpgY7ljrsxMOW5tO-8iSAmbWlkZG90OyDkurrmsJfjg5njgrnjg4g177yI6YGO5Y67MTDlubTvvIkgJm1pZGRvdDsg5bm06b2i44OZ44K544OINe-8iOmBjuWOuzEw5bm077yJICZtaWRkb3Q7IOaJgOWxnuODmeOCueODiDPvvIjpgY7ljrsxMOW5tO-8iSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjZodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUwMTI1MDcwOS9wYXN0Lmh0bWwSBBoCCAAaswQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAjwQICBAAGAAgACoKCgPoi6UV3NfIQCoaCgPpp5IV3NfIQBoG44GT44G-GgbjgrPjg54qFgoP44K544OG44O844Kv44K5FdzXyEAqFQoG6YGO5Y67FStBzUAaBuattOS7oyoJCgIxMBUCZftAKgoKA-W5tBWWb95AMjZodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjUwMTI1MDcwOS9wYXN0Lmh0bWw6eTxiPuiLpemnkuOCueODhuODvOOCr-OCuTwvYj7jga48Yj7pgY7ljrsxMOW5tDwvYj7jg4fjg7zjgr_jgIHlpb3otbDppqzkuIDopqfvvIgyMDI15bm0MeaciDI15pel5Lit5LqsOVLvvIkgfCDnq7bppqzjg6njg5xC4wHoi6Xpp5Ljgrnjg4bjg7zjgq_jgrkg6YGO5Y67MTDlubQg5omV44GE5oi744GXICZtaWRkb3Q7IOaeoOmghuODmeOCueODiDXvvIjpgY7ljrsxMOW5tO-8iSAmbWlkZG90OyDkurrmsJfjg5njgrnjg4g177yI6YGO5Y67MTDlubTvvIkgJm1pZGRvdDsg5bm06b2i44OZ44K544OINe-8iOmBjuWOuzEw5bm077yJICZtaWRkb3Q7IOaJgOWxnuODmeOCueODiDPvvIjpgY7ljrsxMOW5tO-8iSZuYnNwOy4uLiICEAFIAFgAaAA",
+   "source": "競馬ラボ"
+  },
+  {
+   "position": 2,
+   "title": "若駒ステークスの過去10年データ、好走馬一覧（2026年1月24日京都9R）",
+   "link": "https://www.keibalab.jp/db/race/202601240809/past.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.keibalab.jp/db/race/202601240809/past.html&sa=U&ved=2ahUKEwjc2LPDmfmYAxU_GFkFHYlRB4QQFnoECCgQAQ&usg=AOvVaw1FdMQNcddingDTUHxRFETF",
+   "displayed_link": "https://www.keibalab.jp",
+   "favicon": "https://serpapi.com/searches/6b33f5bc1c3882fb041b2ff0/images/_o3e8jhhh4BnxaFIp4K4QHXa4Br0nSHYICUP_d-rt7c.png",
+   "date": "2026/01/24",
+   "snippet": "若駒ステークス[2026年1月24日京都9R]過去10年データです。",
+   "about_this_result": {
+    "source": {
+     "description": "若駒ステークス[2026年1月24日京都9R]過去10年データです。",
+     "source_info_link": "https://www.keibalab.jp/db/race/202601240809/past.html",
+     "icon": "https://serpapi.com/searches/6b33f5bc1c3882fb041b2ff0/images/_o3e8jhhh4BnxaFIp4K4QPCcl3cvrfx7cuacXjy-EZ04eD3T9v0gN23FU6KNiP68.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjZodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjYwMTI0MDgwOS9wYXN0Lmh0bWwSBBoCCAAamwMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA9wIICBAAGAAgACoKCgPoi6UVN_jHQCoaCgPpp5IVN_jHQBoG44GT44G-GgbjgrPjg54qFgoP44K544OG44O844Kv44K5FTf4x0AqFQoG6YGO5Y67FaJOzEAaBuattOS7oyoJCgIxMBVk9vtAKgoKA-W5tBW0sN1AMjZodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjYwMTI0MDgwOS9wYXN0Lmh0bWw6eTxiPuiLpemnkuOCueODhuODvOOCr-OCuTwvYj7jga48Yj7pgY7ljrsxMOW5tDwvYj7jg4fjg7zjgr_jgIHlpb3otbDppqzkuIDopqfvvIgyMDI25bm0MeaciDI05pel5Lqs6YO9OVLvvIkgfCDnq7bppqzjg6njg5xCTOiLpemnkuOCueODhuODvOOCr-OCuVsyMDI25bm0MeaciDI05pel5Lqs6YO9OVJd6YGO5Y67MTDlubTjg4fjg7zjgr_jgafjgZnjgIIiAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjZodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjYwMTI0MDgwOS9wYXN0Lmh0bWwSBBoCCAAamwMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJA9wIICBAAGAAgACoKCgPoi6UVN_jHQCoaCgPpp5IVN_jHQBoG44GT44G-GgbjgrPjg54qFgoP44K544OG44O844Kv44K5FTf4x0AqFQoG6YGO5Y67FaJOzEAaBuattOS7oyoJCgIxMBVk9vtAKgoKA-W5tBW0sN1AMjZodHRwczovL3d3dy5rZWliYWxhYi5qcC9kYi9yYWNlLzIwMjYwMTI0MDgwOS9wYXN0Lmh0bWw6eTxiPuiLpemnkuOCueODhuODvOOCr-OCuTwvYj7jga48Yj7pgY7ljrsxMOW5tDwvYj7jg4fjg7zjgr_jgIHlpb3otbDppqzkuIDopqfvvIgyMDI25bm0MeaciDI05pel5Lqs6YO9OVLvvIkgfCDnq7bppqzjg6njg5xCTOiLpemnkuOCueODhuODvOOCr-OCuVsyMDI25bm0MeaciDI05pel5Lqs6YO9OVJd6YGO5Y67MTDlubTjg4fjg7zjgr_jgafjgZnjgIIiAhABSABYAGgA",
+   "source": "競馬ラボ"
+  },
+  {
+   "position": 3,
+   "title": "【2026年最新】若駒ステークス（L） 過去10年データ 好走馬、枠番成績、所属別成績などをチェック 予想に役立つデータ満載",
+   "link": "https://www.winkeiba.jp/page/?slug=l_00319",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.winkeiba.jp/page/%3Fslug%3Dl_00319&sa=U&ved=2ahUKEwjc2LPDmfmYAxU_GFkFHYlRB4QQFnoECCcQAQ&usg=AOvVaw0vWhTVups4SHklk2opBajU",
+   "displayed_link": "https://www.winkeiba.jp",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAbFBMVEVHcEz________8_fz________________________2-finv6-_0MUAVAbu8_BnlHYAXR4Rajfm7egEZzIabDstdkmJq5R5oIaZtqLT4NgAYijc5uBSiGUYazm0yLvF1cvE1coYazoTYi1-o4sUM0V1AAAAJHRSTlMAa8ni8f3_sEwk_____________________P_-_-r9_8fLUWrmR6c5AAABQElEQVR4AX3TBQLCMAxA0cwyr3fSDb__HWmQrujDyYc5kCTN8gJJ4d3f5FmZwF3lP-IXPqrvcxr_QAX-k_vl418VpPihabbVKCHHWIuIXc8wSCFeQ5o1XEjcZIARJSTX2tiBjN7UzXHAjPQ3T2vtLJ-6Rakc4v-naSD1OnTLsgXtymRcUOLcLgTdiqiceReCvUVvFr-CkT868TVgco8Po_4SKMEwsFI653QcNFLzeGNNh7PfnVvAtXEjeks7rpYfkMxGh4DeuQEnM-6XBoPVPYOR1lyYPb4ZaTEUYKuFGPDTwToKyMLwq1Y6wL-KPRT4VwZSv_G7SRBn13Foj3Ci4yrDwKx8mPaHhTVIsISzHxjLx6ntZtV8Oe2B6hsWUQ8ZAP2FeOjvnH0up6iBCkPHT9I60WIYBjnNyeX49fKvwLsC5XQuri16TXgAAAAASUVORK5CYII.png",
+   "snippet": "2026年若駒ステークス（L）の過去10年データを徹底分析！好走馬リスト、枠番成績、所属別成績、人気傾向から騎手成績まで、予想に役立つ統計情報を豊富に掲載。",
+   "about_this_result": {
+    "source": {
+     "description": "2026年若駒ステークス（L）の過去10年データを徹底分析！好走馬リスト、枠番成績、所属別成績、人気傾向から騎手成績まで、予想に役立つ統計情報を豊富に掲載。",
+     "source_info_link": "https://www.winkeiba.jp/page/?slug=l_00319",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAbFBMVEVHcEz________8_fz________________________2-finv6-_0MUAVAbu8_BnlHYAXR4Rajfm7egEZzIabDstdkmJq5R5oIaZtqLT4NgAYijc5uBSiGUYazm0yLvF1cvE1coYazoTYi1-o4sUM0V1AAAAJHRSTlMAa8ni8f3_sEwk_____________________P_-_-r9_8fLUWrmR6c5AAABQElEQVR4AX3TBQLCMAxA0cwyr3fSDb__HWmQrujDyYc5kCTN8gJJ4d3f5FmZwF3lP-IXPqrvcxr_QAX-k_vl418VpPihabbVKCHHWIuIXc8wSCFeQ5o1XEjcZIARJSTX2tiBjN7UzXHAjPQ3T2vtLJ-6Rakc4v-naSD1OnTLsgXtymRcUOLcLgTdiqiceReCvUVvFr-CkT868TVgco8Po_4SKMEwsFI653QcNFLzeGNNh7PfnVvAtXEjeks7rpYfkMxGh4DeuQEnM-6XBoPVPYOR1lyYPb4ZaTEUYKuFGPDTwToKyMLwq1Y6wL-KPRT4VwZSv_G7SRBn13Foj3Ci4yrDwKx8mPaHhTVIsISzHxjLx6ntZtV8Oe2B6hsWUQ8ZAP2FeOjvnH0up6iBCkPHT9I60WIYBjnNyeX49fKvwLsC5XQuri16TXgAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CipodHRwczovL3d3dy53aW5rZWliYS5qcC9wYWdlLz9zbHVnPWxfMDAzMTkSBBoCCAAa6QQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAxQQICBAAGAAgACoKCgPoi6UV_q-tQCoaCgPpp5IV_q-tQBoG44GT44G-GgbjgrPjg54qFgoP44K544OG44O844Kv44K5Ff6vrUAqFQoG6YGO5Y67FTcY4EAaBuattOS7oyoJCgIxMBUjWLJAKgoKA-W5tBWFM9VAMipodHRwczovL3d3dy53aW5rZWliYS5qcC9wYWdlLz9zbHVnPWxfMDAzMTk6wQHjgJAyMDI25bm05pyA5paw44CRPGI-6Iul6aeS44K544OG44O844Kv44K5PC9iPu-8iEzvvIkgPGI-6YGO5Y67MTDlubQ8L2I-44OH44O844K_IOWlvei1sOmmrOOAgeaeoOeVquaIkOe4vuOAgeaJgOWxnuWIpeaIkOe4vuOBquOBqeOCkuODgeOCp-ODg-OCryDkuojmg7Pjgavlvbnnq4vjgaTjg4fjg7zjgr_muoDovIkgLSBXSU4h56u26aasQtwBMjAyNuW5tOiLpemnkuOCueODhuODvOOCr-OCue-8iEzvvInjga7pgY7ljrsxMOW5tOODh-ODvOOCv-OCkuW-ueW6leWIhuaekO-8geWlvei1sOmmrOODquOCueODiOOAgeaeoOeVquaIkOe4vuOAgeaJgOWxnuWIpeaIkOe4vuOAgeS6uuawl-WCvuWQkeOBi-OCiemojuaJi-aIkOe4vuOBvuOBp-OAgeS6iOaDs-OBq-W9ueeri-OBpOe1seioiOaDheWgseOCkuixiuWvjOOBq-aOsui8ieOAgiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CipodHRwczovL3d3dy53aW5rZWliYS5qcC9wYWdlLz9zbHVnPWxfMDAzMTkSBBoCCAAa6QQSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAxQQICBAAGAAgACoKCgPoi6UV_q-tQCoaCgPpp5IV_q-tQBoG44GT44G-GgbjgrPjg54qFgoP44K544OG44O844Kv44K5Ff6vrUAqFQoG6YGO5Y67FTcY4EAaBuattOS7oyoJCgIxMBUjWLJAKgoKA-W5tBWFM9VAMipodHRwczovL3d3dy53aW5rZWliYS5qcC9wYWdlLz9zbHVnPWxfMDAzMTk6wQHjgJAyMDI25bm05pyA5paw44CRPGI-6Iul6aeS44K544OG44O844Kv44K5PC9iPu-8iEzvvIkgPGI-6YGO5Y67MTDlubQ8L2I-44OH44O844K_IOWlvei1sOmmrOOAgeaeoOeVquaIkOe4vuOAgeaJgOWxnuWIpeaIkOe4vuOBquOBqeOCkuODgeOCp-ODg-OCryDkuojmg7Pjgavlvbnnq4vjgaTjg4fjg7zjgr_muoDovIkgLSBXSU4h56u26aasQtwBMjAyNuW5tOiLpemnkuOCueODhuODvOOCr-OCue-8iEzvvInjga7pgY7ljrsxMOW5tOODh-ODvOOCv-OCkuW-ueW6leWIhuaekO-8geWlvei1sOmmrOODquOCueODiOOAgeaeoOeVquaIkOe4vuOAgeaJgOWxnuWIpeaIkOe4vuOAgeS6uuawl-WCvuWQkeOBi-OCiemojuaJi-aIkOe4vuOBvuOBp-OAgeS6iOaDs-OBq-W9ueeri-OBpOe1seioiOaDheWgseOCkuixiuWvjOOBq-aOsui8ieOAgiICEAFIAFgAaAA",
+   "source": "WIN!競馬"
+  },
+  {
+   "position": 4,
+   "title": "若駒ステークス",
+   "link": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E9%A7%92%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AF%E3%82%B9",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://ja.wikipedia.org/wiki/%25E8%258B%25A5%25E9%25A7%2592%25E3%2582%25B9%25E3%2583%2586%25E3%2583%25BC%25E3%2582%25AF%25E3%2582%25B9&sa=U&ved=2ahUKEwjc2LPDmfmYAxU_GFkFHYlRB4QQFnoECCYQAQ&usg=AOvVaw2FFG07McVCMTq0BfOK0QxI",
+   "displayed_link": "https://ja.wikipedia.org",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAnklEQVR4AeTNIQiDQABG4b-u17X1aF6PK3YEO9iMJqPVau82y4FgMezS0oVLhqsHtrcqeqzDXv3CEz_6L4yTtZM3dnHmPTtjzXZAXKYVo4agkU2GI2Lloc6JDez1-flswMu1EQZ3xlE7lK8eKDkjtwE-crBMV-wesKmCiisGGepZIfQJpMj9SNb2MYWrChjVkULuCyCfRvsdmBieyQQAsoDk_9ryhFMAAAAASUVORK5CYII.png",
+   "snippet": "若駒ステークス ; 1993年1月23日, 京都, 2000m, オープン, サンエイキッド ; 1994年1月22日, 阪神, 2000m, オープン, エイシンセンネン ...",
+   "about_this_result": {
+    "source": {
+     "description": "若駒ステークス ; 1993年1月23日, 京都, 2000m, オープン, サンエイキッド ; 1994年1月22日, 阪神, 2000m, オープン, エイシンセンネン ...",
+     "source_info_link": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E9%A7%92%E3%82%B9%E3%83%86%E3%83%BC%E3%82%AF%E3%82%B9",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAnklEQVR4AeTNIQiDQABG4b-u17X1aF6PK3YEO9iMJqPVau82y4FgMezS0oVLhqsHtrcqeqzDXv3CEz_6L4yTtZM3dnHmPTtjzXZAXKYVo4agkU2GI2Lloc6JDez1-flswMu1EQZ3xlE7lK8eKDkjtwE-crBMV-wesKmCiisGGepZIfQJpMj9SNb2MYWrChjVkULuCyCfRvsdmBieyQQAsoDk_9ryhFMAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=Cl1odHRwczovL2phLndpa2lwZWRpYS5vcmcvd2lraS8lRTglOEIlQTUlRTklQTclOTIlRTMlODIlQjklRTMlODMlODYlRTMlODMlQkMlRTMlODIlQUYlRTMlODIlQjkSBBoCCAAa1wMSAggBGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCxAwgIEAAYACAAKgoKA-iLpRUoZbFAKhoKA-mnkhUoZbFAGgbjgZPjgb4aBuOCs-ODnioWCg_jgrnjg4bjg7zjgq_jgrkV_ujIQCoVCgbpgY7ljrsVAAAAABoG5q205LujKgkKAjEwFTo5vT4qCgoD5bm0FZwlc0AyXWh0dHBzOi8vamEud2lraXBlZGlhLm9yZy93aWtpLyVFOCU4QiVBNSVFOSVBNyU5MiVFMyU4MiVCOSVFMyU4MyU4NiVFMyU4MyVCQyVFMyU4MiVBRiVFMyU4MiVCOTooPGI-6Iul6aeS44K544OG44O844Kv44K5PC9iPiAtIFdpa2lwZWRpYUKvAeiLpemnkuOCueODhuODvOOCr-OCuSA7IDE5OTPlubQx5pyIMjPml6UsIOS6rOmDvSwgMjAwMG0sIOOCquODvOODl-ODsywg44K144Oz44Ko44Kk44Kt44OD44OJIDsgMTk5NOW5tDHmnIgyMuaXpSwg6Ziq56WeLCAyMDAwbSwg44Kq44O844OX44OzLCDjgqjjgqTjgrfjg7Pjgrvjg7Pjg43jg7MmbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=Cl1odHRwczovL2phLndpa2lwZWRpYS5vcmcvd2lraS8lRTglOEIlQTUlRTklQTclOTIlRTMlODIlQjklRTMlODMlODYlRTMlODMlQkMlRTMlODIlQUYlRTMlODIlQjkSBBoCCAAa1wMSAggBGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkCxAwgIEAAYACAAKgoKA-iLpRUoZbFAKhoKA-mnkhUoZbFAGgbjgZPjgb4aBuOCs-ODnioWCg_jgrnjg4bjg7zjgq_jgrkV_ujIQCoVCgbpgY7ljrsVAAAAABoG5q205LujKgkKAjEwFTo5vT4qCgoD5bm0FZwlc0AyXWh0dHBzOi8vamEud2lraXBlZGlhLm9yZy93aWtpLyVFOCU4QiVBNSVFOSVBNyU5MiVFMyU4MiVCOSVFMyU4MyU4NiVFMyU4MyVCQyVFMyU4MiVBRiVFMyU4MiVCOTooPGI-6Iul6aeS44K544OG44O844Kv44K5PC9iPiAtIFdpa2lwZWRpYUKvAeiLpemnkuOCueODhuODvOOCr-OCuSA7IDE5OTPlubQx5pyIMjPml6UsIOS6rOmDvSwgMjAwMG0sIOOCquODvOODl-ODsywg44K144Oz44Ko44Kk44Kt44OD44OJIDsgMTk5NOW5tDHmnIgyMuaXpSwg6Ziq56WeLCAyMDAwbSwg44Kq44O844OX44OzLCDjgqjjgqTjgrfjg7Pjgrvjg7Pjg43jg7MmbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "Wikipedia"
+  },
+  {
+   "position": 5,
+   "title": "若駒ステークス 過去10年データ傾向・予想",
+   "link": "https://www.umameshi.com/blog/archives/2426.html",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.umameshi.com/blog/archives/2426.html&sa=U&ved=2ahUKEwjc2LPDmfmYAxU_GFkFHYlRB4QQFnoECFkQAQ&usg=AOvVaw3tcmrPNo1qylTzhlf0nkYO",
+   "displayed_link": "https://www.umameshi.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEUAAACUWgFzRgIXDgBPMAFcNwGZ2paFAAAAAXRSTlMAQObYZgAAAF1JREFUeAE1yNENgCAMhOESHcDiAuaEd6UMAMD-M1lKvNzDl590h13nyV0GEf6RxHBmyDND9bg1bffbNWlhTrLgEdGJnGJM1IZYMWjPGYUVrrVAjEAOYYHQisGm-AA78A0HL9YmxgAAAABJRU5ErkJggg.png",
+   "date": "2026/01/18",
+   "snippet": "過去10年間の馬券に絡んだ30頭の内、1番人気~5番人気の馬が28頭となっています。馬券に絡んだ馬全体の93パーセントが上位人気から輩出されている事になり ...",
+   "about_this_result": {
+    "source": {
+     "description": "過去10年間の馬券に絡んだ30頭の内、1番人気~5番人気の馬が28頭\nとなっています。馬券に絡んだ馬全体の93パーセントが上位人気から輩出されている事になり ...",
+     "source_info_link": "https://www.umameshi.com/blog/archives/2426.html",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEUAAACUWgFzRgIXDgBPMAFcNwGZ2paFAAAAAXRSTlMAQObYZgAAAF1JREFUeAE1yNENgCAMhOESHcDiAuaEd6UMAMD-M1lKvNzDl590h13nyV0GEf6RxHBmyDND9bg1bffbNWlhTrLgEdGJnGJM1IZYMWjPGYUVrrVAjEAOYYHQisGm-AA78A0HL9YmxgAAAABJRU5ErkJggg.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjBodHRwczovL3d3dy51bWFtZXNoaS5jb20vYmxvZy9hcmNoaXZlcy8yNDI2Lmh0bWwSBBoCCAAa8gMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAzgMICBAAGAAgACoKCgPoi6UVzZqkQCoaCgPpp5IVzZqkQBoG44GT44G-GgbjgrPjg54qFgoP44K544OG44O844Kv44K5FT5vsUAqFQoG6YGO5Y67FTTg2UAaBuattOS7oyoJCgIxMBWZo9FAKgoKA-W5tBWXwa1AMjBodHRwczovL3d3dy51bWFtZXNoaS5jb20vYmxvZy9hcmNoaXZlcy8yNDI2Lmh0bWw6QDxiPuiLpemnkuOCueODhuODvOOCr-OCuSDpgY7ljrsxMOW5tDwvYj7jg4fjg7zjgr_lgr7lkJHjg7vkuojmg7NC4QE8Yj7pgY7ljrsxMOW5tOmWk-OBrummrOWIuOOBq-e1oeOCk-OBoDMw6aCt44Gu5YaF44CBMeeVquS6uuawl34155Wq5Lq65rCX44Gu6aas44GMMjjpoK08L2I-44Go44Gq44Gj44Gm44GE44G-44GZ44CC6aas5Yi444Gr57Wh44KT44Gg6aas5YWo5L2T44GuOTPjg5Hjg7zjgrvjg7Pjg4jjgYzkuIrkvY3kurrmsJfjgYvjgonovKnlh7rjgZXjgozjgabjgYTjgovkuovjgavjgarjgoombmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjBodHRwczovL3d3dy51bWFtZXNoaS5jb20vYmxvZy9hcmNoaXZlcy8yNDI2Lmh0bWwSBBoCCAAa8gMSABoAIgAqADIGCAESAmpwOgBCBAgBEAhKAFoAcgB6AIJAzgMICBAAGAAgACoKCgPoi6UVzZqkQCoaCgPpp5IVzZqkQBoG44GT44G-GgbjgrPjg54qFgoP44K544OG44O844Kv44K5FT5vsUAqFQoG6YGO5Y67FTTg2UAaBuattOS7oyoJCgIxMBWZo9FAKgoKA-W5tBWXwa1AMjBodHRwczovL3d3dy51bWFtZXNoaS5jb20vYmxvZy9hcmNoaXZlcy8yNDI2Lmh0bWw6QDxiPuiLpemnkuOCueODhuODvOOCr-OCuSDpgY7ljrsxMOW5tDwvYj7jg4fjg7zjgr_lgr7lkJHjg7vkuojmg7NC4QE8Yj7pgY7ljrsxMOW5tOmWk-OBrummrOWIuOOBq-e1oeOCk-OBoDMw6aCt44Gu5YaF44CBMeeVquS6uuawl34155Wq5Lq65rCX44Gu6aas44GMMjjpoK08L2I-44Go44Gq44Gj44Gm44GE44G-44GZ44CC6aas5Yi444Gr57Wh44KT44Gg6aas5YWo5L2T44GuOTPjg5Hjg7zjgrvjg7Pjg4jjgYzkuIrkvY3kurrmsJfjgYvjgonovKnlh7rjgZXjgozjgabjgYTjgovkuovjgavjgarjgoombmJzcDsuLi4iAhABSABYAGgA",
+   "source": "うまめし.com 競馬必勝法"
+  },
+  {
+   "position": 6,
+   "title": "【競馬予想】若駒ステークス過去結果分析 - 馬ランド",
+   "link": "https://www.umarand.com/gone/sonota/wakagoma-data/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.umarand.com/gone/sonota/wakagoma-data/&sa=U&ved=2ahUKEwjc2LPDmfmYAxU_GFkFHYlRB4QQFnoECFIQAQ&usg=AOvVaw3BefkYt8g-LSBMLqBHA9z2",
+   "displayed_link": "https://www.umarand.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAA6lBMVEVHcEzHl3fGmHnas5e2kXeqfFzZrY_v59rs4dLbr5DctJi6i2vfu6B8alfn28zUqIvEl3ngwKfYspbLlnVDPTHk0L3Oo4fgt5rGv7Tb1crXp4bSqYzXxrTLnn6knJHt28rkz7u0pZbv7ur99OX79vGnf2PewUaZe2beuZ7iwal0Wkbz7eTm0b7y6Nzkxq7WrI_CnYPfvKK9lnp2YVLfv6VbS0H38u7JoITQponPw7ewinCohm-zp512c23MrZXT0c3Fua2-raFmZ2igo6VoU0SfkIOen6GmkYT____nupkjHRiVlI-Ealc4Jhoxa_PcAAAAJnRSTlMAMDv-TwZt_v3-oSy-Eea4bvTMDALrjIlNO-pZIIaC0O8yhuuSGc-gxPsAAADhSURBVBiVPY_XcoMwEEUXY5AwuNtxes9IAoHoHXcnTvv_34nwJLlPe3buzJ4FkNGUK13vTOEvynAcBwGbjH5ZV2NhGMJgrKe13FmSjJCK5JXKziS_TJZR_pbsSfiRUWoCdL0sKTfbxI6i_bsnKwsqyiJ1eOnnlQisGfSob7vHXWp_hfahxs-nhbPa1uT70ODm6RYWzLfXr7uIkM9mXVvy6liE_irdhBQVBZNu2jD2kItcTh3HM2ZSpM8dhDBGnAeX3db0Ag2QrCDsqSeGc4Aba34_H9xd_78LU1MxHx777fgDOMUdOJNkWoYAAAAASUVORK5CYII.png",
+   "date": "2026/01/24",
+   "snippet": "若駒ステークス過去10年間結果 ; 220122, 1着, リューベック ; 220122 · 2着, リアド ; 220122 · 3着, メイショウラナキラ ; 210123, 1着, ウインアグライア ...",
+   "about_this_result": {
+    "source": {
+     "description": "若駒ステークス過去10年間結果 ; 220122, 1着, リューベック ; 220122 · 2着, リアド ; 220122 · 3着, メイショウラナキラ ; 210123, 1着, ウインアグライア ...",
+     "source_info_link": "https://www.umarand.com/gone/sonota/wakagoma-data/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAA6lBMVEVHcEzHl3fGmHnas5e2kXeqfFzZrY_v59rs4dLbr5DctJi6i2vfu6B8alfn28zUqIvEl3ngwKfYspbLlnVDPTHk0L3Oo4fgt5rGv7Tb1crXp4bSqYzXxrTLnn6knJHt28rkz7u0pZbv7ur99OX79vGnf2PewUaZe2beuZ7iwal0Wkbz7eTm0b7y6Nzkxq7WrI_CnYPfvKK9lnp2YVLfv6VbS0H38u7JoITQponPw7ewinCohm-zp512c23MrZXT0c3Fua2-raFmZ2igo6VoU0SfkIOen6GmkYT____nupkjHRiVlI-Ealc4Jhoxa_PcAAAAJnRSTlMAMDv-TwZt_v3-oSy-Eea4bvTMDALrjIlNO-pZIIaC0O8yhuuSGc-gxPsAAADhSURBVBiVPY_XcoMwEEUXY5AwuNtxes9IAoHoHXcnTvv_34nwJLlPe3buzJ4FkNGUK13vTOEvynAcBwGbjH5ZV2NhGMJgrKe13FmSjJCK5JXKziS_TJZR_pbsSfiRUWoCdL0sKTfbxI6i_bsnKwsqyiJ1eOnnlQisGfSob7vHXWp_hfahxs-nhbPa1uT70ODm6RYWzLfXr7uIkM9mXVvy6liE_irdhBQVBZNu2jD2kItcTh3HM2ZSpM8dhDBGnAeX3db0Ag2QrCDsqSeGc4Aba34_H9xd_78LU1MxHx777fgDOMUdOJNkWoYAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjJodHRwczovL3d3dy51bWFyYW5kLmNvbS9nb25lL3Nvbm90YS93YWthZ29tYS1kYXRhLxIEGgIIABr2AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDSAwgIEAAYACAAKgoKA-iLpRX1CbJAKhoKA-mnkhX1CbJAGgbjgZPjgb4aBuOCs-ODnioWCg_jgrnjg4bjg7zjgq_jgrkVSDy3QCoVCgbpgY7ljrsVIqm-QBoG5q205LujKgkKAjEwFWRRCEAqCgoD5bm0FVUy-D8yMmh0dHBzOi8vd3d3LnVtYXJhbmQuY29tL2dvbmUvc29ub3RhL3dha2Fnb21hLWRhdGEvOk_jgJDnq7bppqzkuojmg7PjgJE8Yj7oi6Xpp5Ljgrnjg4bjg7zjgq_jgrnpgY7ljrs8L2I-57WQ5p6c5YiG5p6QIC0g6aas44Op44Oz44OJQtQB6Iul6aeS44K544OG44O844Kv44K56YGO5Y67MTDlubTplpPntZDmnpwgOyAyMjAxMjIsIDHnnYAsIOODquODpeODvOODmeODg-OCryA7IDIyMDEyMiAmbWlkZG90OyAy552ALCDjg6rjgqLjg4kgOyAyMjAxMjIgJm1pZGRvdDsgM-edgCwg44Oh44Kk44K344On44Km44Op44OK44Kt44OpIDsgMjEwMTIzLCAx552ALCDjgqbjgqTjg7PjgqLjgrDjg6njgqTjgqImbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjJodHRwczovL3d3dy51bWFyYW5kLmNvbS9nb25lL3Nvbm90YS93YWthZ29tYS1kYXRhLxIEGgIIABr2AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDSAwgIEAAYACAAKgoKA-iLpRX1CbJAKhoKA-mnkhX1CbJAGgbjgZPjgb4aBuOCs-ODnioWCg_jgrnjg4bjg7zjgq_jgrkVSDy3QCoVCgbpgY7ljrsVIqm-QBoG5q205LujKgkKAjEwFWRRCEAqCgoD5bm0FVUy-D8yMmh0dHBzOi8vd3d3LnVtYXJhbmQuY29tL2dvbmUvc29ub3RhL3dha2Fnb21hLWRhdGEvOk_jgJDnq7bppqzkuojmg7PjgJE8Yj7oi6Xpp5Ljgrnjg4bjg7zjgq_jgrnpgY7ljrs8L2I-57WQ5p6c5YiG5p6QIC0g6aas44Op44Oz44OJQtQB6Iul6aeS44K544OG44O844Kv44K56YGO5Y67MTDlubTplpPntZDmnpwgOyAyMjAxMjIsIDHnnYAsIOODquODpeODvOODmeODg-OCryA7IDIyMDEyMiAmbWlkZG90OyAy552ALCDjg6rjgqLjg4kgOyAyMjAxMjIgJm1pZGRvdDsgM-edgCwg44Oh44Kk44K344On44Km44Op44OK44Kt44OpIDsgMjEwMTIzLCAx552ALCDjgqbjgqTjg7PjgqLjgrDjg6njgqTjgqImbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "umarand.com"
+  },
+  {
+   "position": 7,
+   "title": "【若駒ステークス 2027】 出走予定馬・騎手｜過去10年結果｜概要まとめ - The Sporting News",
+   "link": "https://www.sportingnews.com/jp/horse-racing/news/2027-horse-racing-wakagoma-stakes/cde38a9760aca8d7c44822d9",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://www.sportingnews.com/jp/horse-racing/news/2027-horse-racing-wakagoma-stakes/cde38a9760aca8d7c44822d9&sa=U&ved=2ahUKEwjc2LPDmfmYAxU_GFkFHYlRB4QQFnoECHcQAQ&usg=AOvVaw0w7eS86vph9SIfgwCFDK8U",
+   "displayed_link": "https://www.sportingnews.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEUUERITEBENCAoQDQ4AAAA4NzdGREUkIiMfHB4cGRozMjO3trf19fX7-_vGxsbd3d16eXqlpKXj4-OamZqRkJBmZWUEAAC9vLz___-DgoNJR0gpJyiUk5Pq6uqLiopaWVrLy8tycXJPTk6rq6s9Ozw12DTcAAAAzklEQVR4AeWQhQECMQwAK3mrQy3vuv-MuMwAV2885L-gjDHKKb9CCb3vbxgUZQFV3dR1xXlT1RWhb5mQSitj3elsrYdw3WN6-8x4IqXBtpCIuhMeXc-fQi4sDj3A6GBSFiXMWqR3NtQgjovvmqvHFXWcdcHIi9RnvKIjhJEbXLYvIa99LNdd4XIVkllrqb6ElV0AwKOFaeSQEb-FvUUbgkLnzmj6UqE-vt2u02LlDM4PXkD0U8XJJ90ElDCgLKXErzuj3629wunjvD_Jr3EBEmsNKgkLolwAAAAASUVORK5CYII.png",
+   "date": "3 日前",
+   "snippet": "若駒ステークス 過去10年 レース結果・優勝馬・騎手一覧 ; 2024年, サンライズジパング（武豊）, ミカエルパシャ（松山弘平）, ブエナオンダ（川田将雅）.",
+   "about_this_result": {
+    "source": {
+     "description": "若駒ステークス 過去10年 レース結果・優勝馬・騎手一覧 ; 2024年, サンライズジパング（武豊）, ミカエルパシャ（松山弘平）, ブエナオンダ（川田将雅）.",
+     "source_info_link": "https://www.sportingnews.com/jp/horse-racing/news/2027-horse-racing-wakagoma-stakes/cde38a9760aca8d7c44822d9",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEUUERITEBENCAoQDQ4AAAA4NzdGREUkIiMfHB4cGRozMjO3trf19fX7-_vGxsbd3d16eXqlpKXj4-OamZqRkJBmZWUEAAC9vLz___-DgoNJR0gpJyiUk5Pq6uqLiopaWVrLy8tycXJPTk6rq6s9Ozw12DTcAAAAzklEQVR4AeWQhQECMQwAK3mrQy3vuv-MuMwAV2885L-gjDHKKb9CCb3vbxgUZQFV3dR1xXlT1RWhb5mQSitj3elsrYdw3WN6-8x4IqXBtpCIuhMeXc-fQi4sDj3A6GBSFiXMWqR3NtQgjovvmqvHFXWcdcHIi9RnvKIjhJEbXLYvIa99LNdd4XIVkllrqb6ElV0AwKOFaeSQEb-FvUUbgkLnzmj6UqE-vt2u02LlDM4PXkD0U8XJJ90ElDCgLKXErzuj3629wunjvD_Jr3EBEmsNKgkLolwAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CmxodHRwczovL3d3dy5zcG9ydGluZ25ld3MuY29tL2pwL2hvcnNlLXJhY2luZy9uZXdzLzIwMjctaG9yc2UtcmFjaW5nLXdha2Fnb21hLXN0YWtlcy9jZGUzOGE5NzYwYWNhOGQ3YzQ0ODIyZDkSBBoCCAAa4AQSABoAIgIIASoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC6BAgIEAAYACAAKgoKA-iLpRXtrNdAKhoKA-mnkhXtrNdAGgbjgZPjgb4aBuOCs-ODnioWCg_jgrnjg4bjg7zjgq_jgrkV7azXQCoVCgbpgY7ljrsV5GezQBoG5q205LujKgkKAjEwFeRns0AqCgoD5bm0FSyg3UAybGh0dHBzOi8vd3d3LnNwb3J0aW5nbmV3cy5jb20vanAvaG9yc2UtcmFjaW5nL25ld3MvMjAyNy1ob3JzZS1yYWNpbmctd2FrYWdvbWEtc3Rha2VzL2NkZTM4YTk3NjBhY2E4ZDdjNDQ4MjJkOTqBAeOAkDxiPuiLpemnkuOCueODhuODvOOCr-OCuTwvYj4gMjAyN-OAkSDlh7rotbDkuojlrprppqzjg7vpqI7miYvvvZw8Yj7pgY7ljrsxMOW5tDwvYj7ntZDmnpzvvZzmpoLopoHjgb7jgajjgoEgLSBUaGUgU3BvcnRpbmcgTmV3c0LPAeiLpemnkuOCueODhuODvOOCr-OCuSDpgY7ljrsxMOW5tCDjg6zjg7zjgrnntZDmnpzjg7vlhKrli53ppqzjg7vpqI7miYvkuIDopqcgOyAyMDI05bm0LCDjgrXjg7Pjg6njgqTjgrrjgrjjg5Hjg7PjgrDvvIjmrabosYrvvIksIOODn-OCq-OCqOODq-ODkeOCt-ODo--8iOadvuWxseW8mOW5s--8iSwg44OW44Ko44OK44Kq44Oz44OA77yI5bed55Sw5bCG6ZuF77yJLiICEAFIAFgAaAA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CmxodHRwczovL3d3dy5zcG9ydGluZ25ld3MuY29tL2pwL2hvcnNlLXJhY2luZy9uZXdzLzIwMjctaG9yc2UtcmFjaW5nLXdha2Fnb21hLXN0YWtlcy9jZGUzOGE5NzYwYWNhOGQ3YzQ0ODIyZDkSBBoCCAAa4AQSABoAIgIIASoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkC6BAgIEAAYACAAKgoKA-iLpRXtrNdAKhoKA-mnkhXtrNdAGgbjgZPjgb4aBuOCs-ODnioWCg_jgrnjg4bjg7zjgq_jgrkV7azXQCoVCgbpgY7ljrsV5GezQBoG5q205LujKgkKAjEwFeRns0AqCgoD5bm0FSyg3UAybGh0dHBzOi8vd3d3LnNwb3J0aW5nbmV3cy5jb20vanAvaG9yc2UtcmFjaW5nL25ld3MvMjAyNy1ob3JzZS1yYWNpbmctd2FrYWdvbWEtc3Rha2VzL2NkZTM4YTk3NjBhY2E4ZDdjNDQ4MjJkOTqBAeOAkDxiPuiLpemnkuOCueODhuODvOOCr-OCuTwvYj4gMjAyN-OAkSDlh7rotbDkuojlrprppqzjg7vpqI7miYvvvZw8Yj7pgY7ljrsxMOW5tDwvYj7ntZDmnpzvvZzmpoLopoHjgb7jgajjgoEgLSBUaGUgU3BvcnRpbmcgTmV3c0LPAeiLpemnkuOCueODhuODvOOCr-OCuSDpgY7ljrsxMOW5tCDjg6zjg7zjgrnntZDmnpzjg7vlhKrli53ppqzjg7vpqI7miYvkuIDopqcgOyAyMDI05bm0LCDjgrXjg7Pjg6njgqTjgrrjgrjjg5Hjg7PjgrDvvIjmrabosYrvvIksIOODn-OCq-OCqOODq-ODkeOCt-ODo--8iOadvuWxseW8mOW5s--8iSwg44OW44Ko44OK44Kq44Oz44OA77yI5bed55Sw5bCG6ZuF77yJLiICEAFIAFgAaAA",
+   "source": "sportingnews.com"
+  },
+  {
+   "position": 8,
+   "title": "若駒ステークス2026攻略の鍵！過去10年の傾向分析から見るクラシック好走馬の条件",
+   "link": "https://jcn.io/lifestyle/wakagomasuteekusu-91696/",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://jcn.io/lifestyle/wakagomasuteekusu-91696/&sa=U&ved=2ahUKEwjc2LPDmfmYAxU_GFkFHYlRB4QQFnoECFMQAQ&usg=AOvVaw2sO92OSvLpKV2HocUjPJ9D",
+   "displayed_link": "https://jcn.io",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAclBMVEVHcExyQv89Xf8uYv8faf86Xv8-XP82X_8mZ_8-XP85Wf9KVv9GWf9MVf-dL_9jS_-Hv_-Uvv-kuv_Hxv9rSP-bvP-hMf92RP9vR_-TN_-QOf-GPf-cM_-SOP-ZNv-bM_-rLf-tLP-4J_-6J_--Jf-7KP9QfVfDAAAAJnRSTlMAAx84S2Usc4mnC4vRnQtCO4BQA6HWH1mEQaKNMnLBmaRkiXVLLbuNczoAAAEMSURBVHgBrMrFAQMxDARAo_CY-680MQW_t0ZpZG6IdT7EGLyz_wZINQi_hozBiTHiAjJ-kSX20grxTPYDiQs1ZjUtNiaTqDlRksaGwD5NdJzTRWuMZyhmESVN9DWpPyDajE7H5z3207ysqe5zqS5jecdt3gtuCQ8dM56XZFyKFZTrrGgyrsUepcxBEsMgCEBRuADdkYFIomruf8VidWimWfYvcPQNToQfnPRA8imBOpAWys5jaqD44N1nnC_HZJYmzg0PzWhs4qZmuuFAMkP4lDQ5HqcKouh5yHqaWSagYgweW_FLLhBV129u9XbDmhMFpVwR7lpy60wu3Fv8GV2trtoFj5Cll9KFEf7vDVunFC4I0nnMAAAAAElFTkSuQmCC.png",
+   "date": "2026/12/21",
+   "snippet": "2026年の若駒ステークスを攻略するうえで、過去10年（京都代替開催となった中京施行年を含むJRA公式集計データ）の傾向を把握しておくことは不可欠です。",
+   "about_this_result": {
+    "source": {
+     "description": "2026年の若駒ステークスを攻略するうえで、過去10年（京都代替開催となった中京施行年を含むJRA公式集計データ）の傾向を把握しておくことは不可欠です。",
+     "source_info_link": "https://jcn.io/lifestyle/wakagomasuteekusu-91696/",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAclBMVEVHcExyQv89Xf8uYv8faf86Xv8-XP82X_8mZ_8-XP85Wf9KVv9GWf9MVf-dL_9jS_-Hv_-Uvv-kuv_Hxv9rSP-bvP-hMf92RP9vR_-TN_-QOf-GPf-cM_-SOP-ZNv-bM_-rLf-tLP-4J_-6J_--Jf-7KP9QfVfDAAAAJnRSTlMAAx84S2Usc4mnC4vRnQtCO4BQA6HWH1mEQaKNMnLBmaRkiXVLLbuNczoAAAEMSURBVHgBrMrFAQMxDARAo_CY-680MQW_t0ZpZG6IdT7EGLyz_wZINQi_hozBiTHiAjJ-kSX20grxTPYDiQs1ZjUtNiaTqDlRksaGwD5NdJzTRWuMZyhmESVN9DWpPyDajE7H5z3207ysqe5zqS5jecdt3gtuCQ8dM56XZFyKFZTrrGgyrsUepcxBEsMgCEBRuADdkYFIomruf8VidWimWfYvcPQNToQfnPRA8imBOpAWys5jaqD44N1nnC_HZJYmzg0PzWhs4qZmuuFAMkP4lDQ5HqcKouh5yHqaWSagYgweW_FLLhBV129u9XbDmhMFpVwR7lpy60wu3Fv8GV2trtoFj5Cll9KFEf7vDVunFC4I0nnMAAAAAElFTkSuQmCC.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CjFodHRwczovL2pjbi5pby9saWZlc3R5bGUvd2FrYWdvbWFzdXRlZWt1c3UtOTE2OTYvEgQaAggAGqEEEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQP0DCAgQABgAIAAqCgoD6IulFbJq0kAqGgoD6aeSFRBK0kAaBuOBk-OBvhoG44Kz44OeKhYKD-OCueODhuODvOOCr-OCuRWw9d5AKhUKBumBjuWOuxUggsBAGgbmrbTku6MqCQoCMTAVyMO0QCoKCgPlubQVALLaQDIxaHR0cHM6Ly9qY24uaW8vbGlmZXN0eWxlL3dha2Fnb21hc3V0ZWVrdXN1LTkxNjk2Lzp9PGI-6Iul6aeS44K544OG44O844Kv44K5PC9iPjIwMjbmlLvnlaXjga7pjbXvvIE8Yj7pgY7ljrsxMOW5tDwvYj7jga7lgr7lkJHliIbmnpDjgYvjgonopovjgovjgq_jg6njgrfjg4Pjgq_lpb3otbDppqzjga7mnaHku7ZC0gEyMDI25bm044Gu6Iul6aeS44K544OG44O844Kv44K544KS5pS755Wl44GZ44KL44GG44GI44Gn44CB6YGO5Y67MTDlubTvvIjkuqzpg73ku6Pmm7_plovlgqzjgajjgarjgaPjgZ_kuK3kuqzmlr3ooYzlubTjgpLlkKvjgoBKUkHlhazlvI_pm4boqIjjg4fjg7zjgr_vvInjga7lgr7lkJHjgpLmiormj6HjgZfjgabjgYrjgY_jgZPjgajjga_kuI3lj6_mrKDjgafjgZnjgIIiAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CjFodHRwczovL2pjbi5pby9saWZlc3R5bGUvd2FrYWdvbWFzdXRlZWt1c3UtOTE2OTYvEgQaAggAGqEEEgAaACIAKgAyBggBEgJqcDoAQgQIARAISgBaAHIAegCCQP0DCAgQABgAIAAqCgoD6IulFbJq0kAqGgoD6aeSFRBK0kAaBuOBk-OBvhoG44Kz44OeKhYKD-OCueODhuODvOOCr-OCuRWw9d5AKhUKBumBjuWOuxUggsBAGgbmrbTku6MqCQoCMTAVyMO0QCoKCgPlubQVALLaQDIxaHR0cHM6Ly9qY24uaW8vbGlmZXN0eWxlL3dha2Fnb21hc3V0ZWVrdXN1LTkxNjk2Lzp9PGI-6Iul6aeS44K544OG44O844Kv44K5PC9iPjIwMjbmlLvnlaXjga7pjbXvvIE8Yj7pgY7ljrsxMOW5tDwvYj7jga7lgr7lkJHliIbmnpDjgYvjgonopovjgovjgq_jg6njgrfjg4Pjgq_lpb3otbDppqzjga7mnaHku7ZC0gEyMDI25bm044Gu6Iul6aeS44K544OG44O844Kv44K544KS5pS755Wl44GZ44KL44GG44GI44Gn44CB6YGO5Y67MTDlubTvvIjkuqzpg73ku6Pmm7_plovlgqzjgajjgarjgaPjgZ_kuK3kuqzmlr3ooYzlubTjgpLlkKvjgoBKUkHlhazlvI_pm4boqIjjg4fjg7zjgr_vvInjga7lgr7lkJHjgpLmiormj6HjgZfjgabjgYrjgY_jgZPjgajjga_kuI3lj6_mrKDjgafjgZnjgIIiAhABSABYAGgA",
+   "source": "jcn.io"
+  },
+  {
+   "position": 9,
+   "title": "若駒S 歴代勝ち馬【おうまのアイコン wire-to-wire】 - FC2",
+   "link": "https://horseicon.web.fc2.com/wakagoma-s.htm",
+   "redirect_link": "https://www.google.co.jp/url?opi=89978449&q=https://horseicon.web.fc2.com/wakagoma-s.htm&sa=U&ved=2ahUKEwjc2LPDmfmYAxU_GFkFHYlRB4QQFnoECG4QAQ&usg=AOvVaw3m10243p9Uf0jLvVSMRQmm",
+   "displayed_link": "https://horseicon.web.fc2.com",
+   "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAD1BMVEUAAAC0mETmyID_6JzNsGCf7M_xAAAAAXRSTlMAQObYZgAAAExJREFUeAFli8ENwCAMAy8bJLQLIFig0AVK998J-ZUH_vh0lgEDRyluFYnmNlzigUvqFnxoAW0Jv-BNc0LeKTNiVsD6aMsBYvUAROoN8IwHkzPyITkAAAAASUVORK5CYII.png",
+   "snippet": "翌1989年から、\"若駒ステークス\" に移行. （オープン） 1989/01/21, 京都芝2000m, 画像, タニノジュニアス. Tanino Junius (JPN), 牡3/55.0kg 2:05.5 (重), 武 豊古川 平 ...",
+   "about_this_result": {
+    "source": {
+     "description": "翌1989年から、\"若駒ステークス\" に移行. （オープン） 1989/01/21, 京都芝2000m, 画像, タニノジュニアス. Tanino Junius (JPN), 牡3/55.0kg 2:05.5 (重), 武 豊古川 平 ...",
+     "source_info_link": "https://horseicon.web.fc2.com/wakagoma-s.htm",
+     "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAD1BMVEUAAAC0mETmyID_6JzNsGCf7M_xAAAAAXRSTlMAQObYZgAAAExJREFUeAFli8ENwCAMAy8bJLQLIFig0AVK998J-ZUH_vh0lgEDRyluFYnmNlzigUvqFnxoAW0Jv-BNc0LeKTNiVsD6aMsBYvUAROoN8IwHkzPyITkAAAAASUVORK5CYII.png"
+    },
+    "languages": [
+     "ja"
+    ],
+    "regions": [
+     "JP"
+    ]
+   },
+   "about_page_link": "https://www.google.co.jp/search/about-this-result?origin=www.google.com&req=CixodHRwczovL2hvcnNlaWNvbi53ZWIuZmMyLmNvbS93YWthZ29tYS1zLmh0bRIEGgIIABr2AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDSAwgIEAAYACAAKgoKA-iLpRVw-2hAKhoKA-mnkhVw-2hAGgbjgZPjgb4aBuOCs-ODnioWCg_jgrnjg4bjg7zjgq_jgrkVwPrvPyoVCgbpgY7ljrsVAAAAABoG5q205LujKgkKAjEwFQAAAAAqCgoD5bm0Fb_ixT8yLGh0dHBzOi8vaG9yc2VpY29uLndlYi5mYzIuY29tL3dha2Fnb21hLXMuaHRtOk88Yj7oi6Xpp5I8L2I-UyDmrbTku6Pli53jgaHppqzjgJDjgYrjgYbjgb7jga7jgqLjgqTjgrPjg7Mgd2lyZS10by13aXJl44CRIC0gRkMyQtoB57-MMTk4OeW5tOOBi-OCieOAgSZxdW90O-iLpemnkuOCueODhuODvOOCr-OCuSZxdW90OyDjgavnp7vooYwuIO-8iOOCquODvOODl-ODs--8iSAxOTg5LzAxLzIxLCDkuqzpg73oip0yMDAwbSwg55S75YOPLCDjgr_jg4vjg47jgrjjg6Xjg4vjgqLjgrkuIFRhbmlubyBKdW5pdXMgKEpQTiksIOeJoTMvNTUuMGtnIDI6MDUuNSAo6YeNKSwg5q2mIOixiuWPpOW3nSDlubMmbmJzcDsuLi4iAhABSABYAGgA",
+   "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.co.jp&req_token=CixodHRwczovL2hvcnNlaWNvbi53ZWIuZmMyLmNvbS93YWthZ29tYS1zLmh0bRIEGgIIABr2AxIAGgAiACoAMgYIARICanA6AEIECAEQCEoAWgByAHoAgkDSAwgIEAAYACAAKgoKA-iLpRVw-2hAKhoKA-mnkhVw-2hAGgbjgZPjgb4aBuOCs-ODnioWCg_jgrnjg4bjg7zjgq_jgrkVwPrvPyoVCgbpgY7ljrsVAAAAABoG5q205LujKgkKAjEwFQAAAAAqCgoD5bm0Fb_ixT8yLGh0dHBzOi8vaG9yc2VpY29uLndlYi5mYzIuY29tL3dha2Fnb21hLXMuaHRtOk88Yj7oi6Xpp5I8L2I-UyDmrbTku6Pli53jgaHppqzjgJDjgYrjgYbjgb7jga7jgqLjgqTjgrPjg7Mgd2lyZS10by13aXJl44CRIC0gRkMyQtoB57-MMTk4OeW5tOOBi-OCieOAgSZxdW90O-iLpemnkuOCueODhuODvOOCr-OCuSZxdW90OyDjgavnp7vooYwuIO-8iOOCquODvOODl-ODs--8iSAxOTg5LzAxLzIxLCDkuqzpg73oip0yMDAwbSwg55S75YOPLCDjgr_jg4vjg47jgrjjg6Xjg4vjgqLjgrkuIFRhbmlubyBKdW5pdXMgKEpQTiksIOeJoTMvNTUuMGtnIDI6MDUuNSAo6YeNKSwg5q2mIOixiuWPpOW3nSDlubMmbmJzcDsuLi4iAhABSABYAGgA",
+   "source": "おうまのアイコン"
+  }
+ ],
+ "related_questions": [
+  {
+   "question": "若駒ステークスの過去の優勝者は?",
+   "type": "ai_overview",
+   "page_token": "meUFsnicVVPLjqs6FpVa_RE9rEnO6FQd3oGUopYBQyABwvsxQYAhJDxCEgKEYX9L637U_ZM7a6rubalbsr2Wvbe3t5e9__Xv-txWv__9H2Xfd4_Nr1_jOH6crtdTnX9k149L9yt5vNrsV3Gtz8U_8_qebYVuFDUZkn6gE3bbJWmrC9GFHxwf-R6ZTYYvPS1HPQZEf7NnSYpwtUxrDnc92C-2gyZLTTaXFxfik1N7mOniWL7YUxJ5dotM1NZ336mTzJMCF-9UzUVEfsbPNh7prmTdI7I2szkqQ9-6-E0volYNfVl6eh63S1pVRERFJ4HFJK61s6Fq6XJIZFgnRZUlJRW9W_xUjZjcqKqw0OEna6dO9s7bhxcJy30Pz3yztzFO8XzP0EgJLned3AukdIiTOslPXhVSpuPhya5L9Ip72TU7a4TZe5clPxe_uzjvuWSk2dKJ8jBa95pa1Empsy7qKxEjctFFNZsey7DI1DDccBv9ZbXIQtikuhiuITLa6zLnalKteq4-2V4kZm4PM4_TNByQWaPryK2Fxfdly3ibyIjWidK2MOuOmtLLMO-SV92ot10RQXYKaz50PH1IIBxRpeEIs_hMsgbdnzQH62HqWE_P5yoP1oS95OZU0SHxaiILot3BRbNJ1EW0C6moVl_Iqa-63He6i1Paon3icpFV9YUholInUKi7tR1hpZEGCGqlEqAm8vIG4rmLBP216OfSgyvXpUNYg-lniYDznTtHdipguEXQ0o_bdgXZFcuvAL2C3AqsVxyxguSKJVY8902WxvxFeOEvE5D-3wdfAfi1fSHsQuivkef_x7SsUCsAvgm_4sTvQ7EVS__XR1qR0o_m67cDhToBywQyAAngR6AAHkQnHuwX3C94WPBw5cFJgSOA_Gvp2Ak-GeVZM0luU9SepihDXjq78OHPufxkQtmgQ2b9xenQvtHhEzGKIC3z4cgtcY0lbr5gsWCxoPnjuxK3cdH0myZB9c94Ga-bHP2Mz2jzXaDxULhzQr9kfv0-0vr1eE4MdAWnGP8ZT497sQG74_pZUOB4H-7X6sFRDwzjE8wAzPExTlORjysS4GuOpZk1Sa9Jlvgtu16rc_773_6wDcH-kuPzzYbAEnaxDTRoKw7cCidTwfYK__kGoLAFScJB9XrkfWkoJsVJDGCNpsjOp8g5Iw4vjNzUT_Spk9qOf1UJFwG-jeOwAp9vsmHIBxgD3rVhDAOoHR3F0LeKuE3ZHKfWGUEwBJszdLJxtO2fidIUwW6E7X2jHLc4hn3gHwSBfVDU-8beFmLB13DIpSDR6HWL1Q8eQv3x-RbHdp497_m77VjHLeD1EjCnaZ9M7CN479xx1h561txDLOjPSPSJPGxuiXa2tXaIQmFG6SNk15FS6qTX93btPPmIJBU6g1RyI0fHonm9ruibEtuM2ra1k4Sfb6K3dV9PfIZzGgpjRvHBfOX2gze2nMFU_YG_fr7py1WFWyUIANrECPmqT1mHfraHMHEck0pvhnKjU2MkDPIspk6O7DXHpLJYotNePAyhvdf0gnJFk8b6bH5Mc3A9Oqw-T8SeFG9sQRSF-OyeWgP6ddX2KDEv0wkLHu376zQ_6nbnD8CsAzyOMo9HZWbTw9lhnOD-8h7QgxZDgeXJ7CathKIpH7Oy83Anu0XRJQVdk5HMKZXnS5lNcSfqQec_5lta4FJH6DiqCVKeuCA1yHKgBnIo40O6ft916jqOwa5Jm6wOUXrnuFhxz5ezkhCHWdPuqFzCB9VJVbtafgrVmTVRfbW5QQuOFdqFV-CoEnBT_1KyT-M9QRxXcu8Cg2fh-uZi5sj4O8IXGGqIx_VNSp6UIRkRk-ht7C7alvSBe8DHxZUHw7LSm9apF7FTpMw8l69M80b9P8MKRjM",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=meUFsnicVVPLjqs6FpVa_RE9rEnO6FQd3oGUopYBQyABwvsxQYAhJDxCEgKEYX9L637U_ZM7a6rubalbsr2Wvbe3t5e9__Xv-txWv__9H2Xfd4_Nr1_jOH6crtdTnX9k149L9yt5vNrsV3Gtz8U_8_qebYVuFDUZkn6gE3bbJWmrC9GFHxwf-R6ZTYYvPS1HPQZEf7NnSYpwtUxrDnc92C-2gyZLTTaXFxfik1N7mOniWL7YUxJ5dotM1NZ336mTzJMCF-9UzUVEfsbPNh7prmTdI7I2szkqQ9-6-E0volYNfVl6eh63S1pVRERFJ4HFJK61s6Fq6XJIZFgnRZUlJRW9W_xUjZjcqKqw0OEna6dO9s7bhxcJy30Pz3yztzFO8XzP0EgJLned3AukdIiTOslPXhVSpuPhya5L9Ip72TU7a4TZe5clPxe_uzjvuWSk2dKJ8jBa95pa1Empsy7qKxEjctFFNZsey7DI1DDccBv9ZbXIQtikuhiuITLa6zLnalKteq4-2V4kZm4PM4_TNByQWaPryK2Fxfdly3ibyIjWidK2MOuOmtLLMO-SV92ot10RQXYKaz50PH1IIBxRpeEIs_hMsgbdnzQH62HqWE_P5yoP1oS95OZU0SHxaiILot3BRbNJ1EW0C6moVl_Iqa-63He6i1Paon3icpFV9YUholInUKi7tR1hpZEGCGqlEqAm8vIG4rmLBP216OfSgyvXpUNYg-lniYDznTtHdipguEXQ0o_bdgXZFcuvAL2C3AqsVxyxguSKJVY8902WxvxFeOEvE5D-3wdfAfi1fSHsQuivkef_x7SsUCsAvgm_4sTvQ7EVS__XR1qR0o_m67cDhToBywQyAAngR6AAHkQnHuwX3C94WPBw5cFJgSOA_Gvp2Ak-GeVZM0luU9SepihDXjq78OHPufxkQtmgQ2b9xenQvtHhEzGKIC3z4cgtcY0lbr5gsWCxoPnjuxK3cdH0myZB9c94Ga-bHP2Mz2jzXaDxULhzQr9kfv0-0vr1eE4MdAWnGP8ZT497sQG74_pZUOB4H-7X6sFRDwzjE8wAzPExTlORjysS4GuOpZk1Sa9Jlvgtu16rc_773_6wDcH-kuPzzYbAEnaxDTRoKw7cCidTwfYK__kGoLAFScJB9XrkfWkoJsVJDGCNpsjOp8g5Iw4vjNzUT_Spk9qOf1UJFwG-jeOwAp9vsmHIBxgD3rVhDAOoHR3F0LeKuE3ZHKfWGUEwBJszdLJxtO2fidIUwW6E7X2jHLc4hn3gHwSBfVDU-8beFmLB13DIpSDR6HWL1Q8eQv3x-RbHdp497_m77VjHLeD1EjCnaZ9M7CN479xx1h561txDLOjPSPSJPGxuiXa2tXaIQmFG6SNk15FS6qTX93btPPmIJBU6g1RyI0fHonm9ruibEtuM2ra1k4Sfb6K3dV9PfIZzGgpjRvHBfOX2gze2nMFU_YG_fr7py1WFWyUIANrECPmqT1mHfraHMHEck0pvhnKjU2MkDPIspk6O7DXHpLJYotNePAyhvdf0gnJFk8b6bH5Mc3A9Oqw-T8SeFG9sQRSF-OyeWgP6ddX2KDEv0wkLHu376zQ_6nbnD8CsAzyOMo9HZWbTw9lhnOD-8h7QgxZDgeXJ7CathKIpH7Oy83Anu0XRJQVdk5HMKZXnS5lNcSfqQec_5lta4FJH6DiqCVKeuCA1yHKgBnIo40O6ft916jqOwa5Jm6wOUXrnuFhxz5ezkhCHWdPuqFzCB9VJVbtafgrVmTVRfbW5QQuOFdqFV-CoEnBT_1KyT-M9QRxXcu8Cg2fh-uZi5sj4O8IXGGqIx_VNSp6UIRkRk-ht7C7alvSBe8DHxZUHw7LSm9apF7FTpMw8l69M80b9P8MKRjM",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdWTTFiMWxGUlRWR1luUTFNMVpXUzJkR2MxWnZjM2RLTVc1WGN6aFFPWEl5ZDA0MldEQmhkbkJYUzBseU1VNDRkRFpFYlZkdU1UTlRXams1UkdOc2JVOHhUbFozVjJaSlNtWkRjVkJXV25Oa2FUaGplRVp5TFUxM1FSSVhkbVpWZW1FMWVVZENOeTEzTlU1dlVHbGhUMlJ2UVdjYUlrRklUakJGTjBaMFRqaHRSVlowTWpocFkxQkVMVVJoUVRKR05IVTJiVkZDVDNjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpWG9pNlVnNmFlU0lPT0N1ZU9EaHVPRHZPT0NyLU9DdVNEcGdZN2xqcnNnTVRBZzVibTBFQWg5UG5iMVBnIiwicXVlc3Rpb24iOiLoi6Xpp5Ljgrnjg4bjg7zjgq/jgrnjga7pgY7ljrvjga7lhKrli53ogIXjga8/IiwibGsiOiJHaDdvaTZVZzZhZVNJT09DdWVPRGh1T0R2T09Dci1PQ3VTRHBnWTdsanJzIiwiYnMiOiJjLU1LNHRKNzBiMzA1ZkpKajV0MlBtNXVlOXk4NTNIVGVoQzdjZDNMeHI2bmZidUJqS2N0cTU1MnozM1IwUHE0Y2IyOWtZS1VIRkNIQWxDTEFwb2VCWWdPcm5RdXMtZkwtcDl1M3ZhOGMtN0xaV3R3bVd4bzhIVG5GaUR2LWRZSnotYk5BWnV0SzZYOWZQVTJvQjRGaUFFS0VCTndXUlFMdEdqbTNxZnJlNTR1WGszSWxzZk43V0RKX1dDTGxLVVVnVG9WSUZweEdaX0FaZlpreDlxbkd6Y1M1NDluSFJPZTc5Z0hObDVOU2dXaUU3OEhCQmdCIiwiaWQiOiJmY192ZlV6YTV5R0I3LXc1Tm9QaWFPZG9BZ18xIn0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdWTTFiMWxGUlRWR1luUTFNMVpXUzJkR2MxWnZjM2RLTVc1WGN6aFFPWEl5ZDA0MldEQmhkbkJYUzBseU1VNDRkRFpFYlZkdU1UTlRXams1UkdOc2JVOHhUbFozVjJaSlNtWkRjVkJXV25Oa2FUaGplRVp5TFUxM1FSSVhkbVpWZW1FMWVVZENOeTEzTlU1dlVHbGhUMlJ2UVdjYUlrRklUakJGTjBaMFRqaHRSVlowTWpocFkxQkVMVVJoUVRKR05IVTJiVkZDVDNjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpWG9pNlVnNmFlU0lPT0N1ZU9EaHVPRHZPT0NyLU9DdVNEcGdZN2xqcnNnTVRBZzVibTBFQWg5UG5iMVBnIiwicXVlc3Rpb24iOiLoi6Xpp5Ljgrnjg4bjg7zjgq%2Fjgrnjga7pgY7ljrvjga7lhKrli53ogIXjga8%2FIiwibGsiOiJHaDdvaTZVZzZhZVNJT09DdWVPRGh1T0R2T09Dci1PQ3VTRHBnWTdsanJzIiwiYnMiOiJjLU1LNHRKNzBiMzA1ZkpKajV0MlBtNXVlOXk4NTNIVGVoQzdjZDNMeHI2bmZidUJqS2N0cTU1MnozM1IwUHE0Y2IyOWtZS1VIRkNIQWxDTEFwb2VCWWdPcm5RdXMtZkwtcDl1M3ZhOGMtN0xaV3R3bVd4bzhIVG5GaUR2LWRZSnotYk5BWnV0SzZYOWZQVTJvQjRGaUFFS0VCTndXUlFMdEdqbTNxZnJlNTR1WGszSWxzZk43V0RKX1dDTGxLVVVnVG9WSUZweEdaX0FaZlpreDlxbkd6Y1M1NDluSFJPZTc5Z0hObDVOU2dXaUU3OEhCQmdCIiwiaWQiOiJmY192ZlV6YTV5R0I3LXc1Tm9QaWFPZG9BZ18xIn0%3D"
+  },
+  {
+   "question": "福島牝馬ステークスの過去10年の結果は?",
+   "type": "ai_overview",
+   "page_token": "RfpP8XicVVTbjqs4FpVG8yH1kvPUVYd7oErRyFwDFSCAMZcXBJiEhGsCCRSP_S2j-aj-k3kb6vS0NCN5eS97bW9ft3__Z31pqz_-Dspx7If3nz-naXo7d925Lt7y7u3a_0yHrzb_eerqy-kfRX3Pd9LNkU1Nod3QorzWTeOllOKrGMMAB4jOZztQHy40jiE13rxFVWPSKLNaIH2kjKt2MDW1yZfy6ivkDGtEOD5JFKue0Rh5LXZwW98DWKc5UkOf7A3Tx1RxIS8eGVu-6t5junbyJS6jAF2DZpRxa0SBZkQICXuLNmRMVWwaulzqs6NFWyXyxzYjLSdA_RAHbuQSBmlScxT5FbG2Z3cfUyZZD2bo0zgUDUR3bFHhANP4ghY3KAJkI0JnLRIxB7-bkGYdvcYfzaU-xQE-wECnLMqARUVS-d49mV_kECFRx_u6ifzY9pt-8lXx4jUDZYaY8bVRd9p8wrUxexS792E5OC1eY1ejq83IJWbZCuPebyICtRGVy6qWLxi6Dc9YZEVGrTtBWrU92mTQXtwXdV-lBFJjQpnzVoUhZfmY7KcsVFNLq4l4X7fIR6lDqXD1GlxKvRdV3HkewRSteHVak4WqIJmEMecVkqCiMpkvyPnekrFfMmZY72MN3Q9ItQ4w7i2ihiYpELBhB38xkIPKKfdI06JLPwgs1QkMM_PxHi9Wgyo2tELrrpSYimvERRCxLqHThzAnYSM4aaAeY00Q47k7eBDdc-VMma1omw3_47bbKNsN4Da8ulHYjUhvRO67hxc2grxRhG8JSBuF3vDURhR-kbVw_yXiXxJQ_9-H3ADle_hKeOU78lqLIkn8mkTYiMz_eG03IrsRVonbCMpGkP6S1A2t_mi-kwHozBm4DtAASIE4AR2IID6L4HO1n6s9rPbQieCsKxNQxK8VxFmhWC49splNsUyDuTQdGOaTZRhbW8Gv_PlnW3twkWazEbc1oVw_Mng9p9t2jOWm7ZeV8wkFFMCsMbkV_IrXFT9-pewuOTXje5Pi-rdkrbv3Av-WXPD7r0xOnid_SdkvTdy-TqzVHS-pjTtwTqjfknm4n97B_rh9nBhwvD_vXTUIzEAQYkrYgDsO0zyfimlDA3Ir8Cy3pdktzVP_yruuuhR__O3fni153wfz8eIpwJX2iQdMxdOhspPOjk586uLHC1CkHUhTQTG6oxioz9Osw9QG7uTI_HKO4QUL5MkuHOvMnnu17cWvKhViILZJElXg40Wzbe2gJED0PSVRQsU8Qt22drq8y_iCZLY5RXEUX3Bs-g7N3Z8LZRmKf5d293f9uCMJ4o18oyjijWFe373dST6JtfIs1DA12W1L1IOoKNbw8ZIkXpE_7sWrB93jDohWCbjz_JnO_BC-9v60mIOVN_eICMcLlgOqiJpbal48s33GkbTgbIj4bayXFo3G0avhQ4xpWmdzhUlv9ARdVrTqir3piccZbVvDNPp4kdHO_3qQi7JkkTTljBgunfD5RFMr2Fw1HsTu48VatyrdKkkCikdNiliNGQ_ZR3uIUggdJrvZ-m19YBNl0xc5gwX2tgKXaXKJz5_y4Rl5n6Z1YnzZYYkxX4Z5Cbsj5K1lpj5p-cafqNNJfvQPswHjtmpHnDrX-UyEQ_v6dV6Gut0HT-DUIZnEORJxmXvs8wI5GN6_0KAgxeUYsF6Z12SVdGrKYdH3iIT5LY6vGeibnObOmbZcy3xO-vW364NhuWUnUu0pi8Q1RWuzEGY2XT6ZJ_0sk0O2fd33xjZJwL7JmryOcHYXhET3L9eLnlKHxTTvuFzDh9XZMPpae0jVhXdw3XnC0wyPFd5HHYCGCvwsuJb8w35NsSCUwqvEkXm0vfmEM3HBngokjnkm0_ampg_GVu2YS6028dezLdmDMCjD1deetutmN7M3rnKvq7lzKb9yE03WfwAAnFG0",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=RfpP8XicVVTbjqs4FpVG8yH1kvPUVYd7oErRyFwDFSCAMZcXBJiEhGsCCRSP_S2j-aj-k3kb6vS0NCN5eS97bW9ft3__Z31pqz_-Dspx7If3nz-naXo7d925Lt7y7u3a_0yHrzb_eerqy-kfRX3Pd9LNkU1Nod3QorzWTeOllOKrGMMAB4jOZztQHy40jiE13rxFVWPSKLNaIH2kjKt2MDW1yZfy6ivkDGtEOD5JFKue0Rh5LXZwW98DWKc5UkOf7A3Tx1RxIS8eGVu-6t5junbyJS6jAF2DZpRxa0SBZkQICXuLNmRMVWwaulzqs6NFWyXyxzYjLSdA_RAHbuQSBmlScxT5FbG2Z3cfUyZZD2bo0zgUDUR3bFHhANP4ghY3KAJkI0JnLRIxB7-bkGYdvcYfzaU-xQE-wECnLMqARUVS-d49mV_kECFRx_u6ifzY9pt-8lXx4jUDZYaY8bVRd9p8wrUxexS792E5OC1eY1ejq83IJWbZCuPebyICtRGVy6qWLxi6Dc9YZEVGrTtBWrU92mTQXtwXdV-lBFJjQpnzVoUhZfmY7KcsVFNLq4l4X7fIR6lDqXD1GlxKvRdV3HkewRSteHVak4WqIJmEMecVkqCiMpkvyPnekrFfMmZY72MN3Q9ItQ4w7i2ihiYpELBhB38xkIPKKfdI06JLPwgs1QkMM_PxHi9Wgyo2tELrrpSYimvERRCxLqHThzAnYSM4aaAeY00Q47k7eBDdc-VMma1omw3_47bbKNsN4Da8ulHYjUhvRO67hxc2grxRhG8JSBuF3vDURhR-kbVw_yXiXxJQ_9-H3ADle_hKeOU78lqLIkn8mkTYiMz_eG03IrsRVonbCMpGkP6S1A2t_mi-kwHozBm4DtAASIE4AR2IID6L4HO1n6s9rPbQieCsKxNQxK8VxFmhWC49splNsUyDuTQdGOaTZRhbW8Gv_PlnW3twkWazEbc1oVw_Mng9p9t2jOWm7ZeV8wkFFMCsMbkV_IrXFT9-pewuOTXje5Pi-rdkrbv3Av-WXPD7r0xOnid_SdkvTdy-TqzVHS-pjTtwTqjfknm4n97B_rh9nBhwvD_vXTUIzEAQYkrYgDsO0zyfimlDA3Ir8Cy3pdktzVP_yruuuhR__O3fni153wfz8eIpwJX2iQdMxdOhspPOjk586uLHC1CkHUhTQTG6oxioz9Osw9QG7uTI_HKO4QUL5MkuHOvMnnu17cWvKhViILZJElXg40Wzbe2gJED0PSVRQsU8Qt22drq8y_iCZLY5RXEUX3Bs-g7N3Z8LZRmKf5d293f9uCMJ4o18oyjijWFe373dST6JtfIs1DA12W1L1IOoKNbw8ZIkXpE_7sWrB93jDohWCbjz_JnO_BC-9v60mIOVN_eICMcLlgOqiJpbal48s33GkbTgbIj4bayXFo3G0avhQ4xpWmdzhUlv9ARdVrTqir3piccZbVvDNPp4kdHO_3qQi7JkkTTljBgunfD5RFMr2Fw1HsTu48VatyrdKkkCikdNiliNGQ_ZR3uIUggdJrvZ-m19YBNl0xc5gwX2tgKXaXKJz5_y4Rl5n6Z1YnzZYYkxX4Z5Cbsj5K1lpj5p-cafqNNJfvQPswHjtmpHnDrX-UyEQ_v6dV6Gut0HT-DUIZnEORJxmXvs8wI5GN6_0KAgxeUYsF6Z12SVdGrKYdH3iIT5LY6vGeibnObOmbZcy3xO-vW364NhuWUnUu0pi8Q1RWuzEGY2XT6ZJ_0sk0O2fd33xjZJwL7JmryOcHYXhET3L9eLnlKHxTTvuFzDh9XZMPpae0jVhXdw3XnC0wyPFd5HHYCGCvwsuJb8w35NsSCUwqvEkXm0vfmEM3HBngokjnkm0_ampg_GVu2YS6028dezLdmDMCjD1deetutmN7M3rnKvq7lzKb9yE03WfwAAnFG0",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdWTTFiMWxGUlRWR1luUTFNMVpXUzJkR2MxWnZjM2RLTVc1WGN6aFFPWEl5ZDA0MldEQmhkbkJYUzBseU1VNDRkRFpFYlZkdU1UTlRXams1UkdOc2JVOHhUbFozVjJaSlNtWkRjVkJXV25Oa2FUaGplRVp5TFUxM1FSSVhkbVpWZW1FMWVVZENOeTEzTlU1dlVHbGhUMlJ2UVdjYUlrRklUakJGTjBaMFRqaHRSVlowTWpocFkxQkVMVVJoUVRKR05IVTJiVkZDVDNjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpWG9pNlVnNmFlU0lPT0N1ZU9EaHVPRHZPT0NyLU9DdVNEcGdZN2xqcnNnTVRBZzVibTBFQWg5UG5iMVBnIiwicXVlc3Rpb24iOiLnpo/ls7bniZ3ppqzjgrnjg4bjg7zjgq/jgrnjga7pgY7ljrsxMOW5tOOBrue1kOaenOOBrz8iLCJsayI6Ikdpdm5xN2JwcHF3ZzU2YVA1Yk8ySU9lSm5lbW1yQ0RqZ3Juamc0YmpnN3pqZ3Ffamdya2c2WUdPNVk2NyIsImJzIjoiYy1NSzR0SjcwYjMwNWZKSmo1dDJQbTV1ZTl5ODUzSFRlaEM3Y2QzTHhyNm5mYnVCaktjdHE1NTJ6MzNSMFBxNGNiMjlrWUtVSEZDSEFsQ0xBcG9lQllnT3JuUXVzLWZMLXA5dTN2YThjLTdMWld0d21XeG84SFRuRmlEdi1kWUp6LWJOQVp1dEs2WDlmUFUyb0I0RmlBRUtFQk53V1JRTHRHam0zcWZyZTU0dVhrM0lsc2ZON1dESl9XQ0xsS1VVZ1RvVklGcHhHWl9BWmZaa3g5cW5HemNTNTQ5bkhST2U3OWdITmw1TlNnV2lFNzhIQkJnQiIsImlkIjoiZmNfdmZVemE1eUdCNy13NU5vUGlhT2RvQWdfMSJ9",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdWTTFiMWxGUlRWR1luUTFNMVpXUzJkR2MxWnZjM2RLTVc1WGN6aFFPWEl5ZDA0MldEQmhkbkJYUzBseU1VNDRkRFpFYlZkdU1UTlRXams1UkdOc2JVOHhUbFozVjJaSlNtWkRjVkJXV25Oa2FUaGplRVp5TFUxM1FSSVhkbVpWZW1FMWVVZENOeTEzTlU1dlVHbGhUMlJ2UVdjYUlrRklUakJGTjBaMFRqaHRSVlowTWpocFkxQkVMVVJoUVRKR05IVTJiVkZDVDNjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpWG9pNlVnNmFlU0lPT0N1ZU9EaHVPRHZPT0NyLU9DdVNEcGdZN2xqcnNnTVRBZzVibTBFQWg5UG5iMVBnIiwicXVlc3Rpb24iOiLnpo%2Fls7bniZ3ppqzjgrnjg4bjg7zjgq%2Fjgrnjga7pgY7ljrsxMOW5tOOBrue1kOaenOOBrz8iLCJsayI6Ikdpdm5xN2JwcHF3ZzU2YVA1Yk8ySU9lSm5lbW1yQ0RqZ3Juamc0YmpnN3pqZ3Ffamdya2c2WUdPNVk2NyIsImJzIjoiYy1NSzR0SjcwYjMwNWZKSmo1dDJQbTV1ZTl5ODUzSFRlaEM3Y2QzTHhyNm5mYnVCaktjdHE1NTJ6MzNSMFBxNGNiMjlrWUtVSEZDSEFsQ0xBcG9lQllnT3JuUXVzLWZMLXA5dTN2YThjLTdMWld0d21XeG84SFRuRmlEdi1kWUp6LWJOQVp1dEs2WDlmUFUyb0I0RmlBRUtFQk53V1JRTHRHam0zcWZyZTU0dVhrM0lsc2ZON1dESl9XQ0xsS1VVZ1RvVklGcHhHWl9BWmZaa3g5cW5HemNTNTQ5bkhST2U3OWdITmw1TlNnV2lFNzhIQkJnQiIsImlkIjoiZmNfdmZVemE1eUdCNy13NU5vUGlhT2RvQWdfMSJ9"
+  },
+  {
+   "question": "白富士ステークスの過去10年のデータは?",
+   "type": "ai_overview",
+   "page_token": "7EnqT3icXVTJjqNaEpVa_SG5ca3KWcyGTLlbF7gMtgEzDxvEjM1sbIxZvm9p9Ue9P3m7R1a9lrpb4tw4V3F0FDdCwW__qi9t9fvf_1He7_348ePH8_l8L7quqLP3pHu_9j-i8dUmP_KuvuT_zOpbsucGmVdEiOu4ipltEMWVwwVXlrXc1HXwZNZc4WFYh7OH3QdzEYQAPZRxzaC2A-9r7qSIQpMs5dWG6GzVDqLbKJKt-RhPHbNN9bStb65VR4kjeDbaHxQ7xbILejHRQLUF4xbgtZ4sQem7PuE2dz5tD74rHnTHYaSV8ylWkZFnUJGNvFTU8FTRf6V2nfuOIRm1IzlWsijYbMewQgKXnA1JJhS0HqPG0XT0MCiVQZ5cQdGgo_uOoKd4t_h24KhuwDlI_Yi8EjM89hQtDqY2M6vZ90aFjux7EIsliGRt4Nh4oLhSvWR2KqsCe0ocBtUXYbYalAps1NWdg5DVMh5fS9921dHmD5WDwrsh9lqAB6wKmfP6psBwhSFwnLsi0HejqXAHowm_LWYHm_EIqZ3U6xCXr6uoUo9-pT9tQbA1KW0yy0AiyUZVsXwlXmDZiE3qaO8q13KIXXRKa322rbW-ppdciL4sKRCTSiHWOn0L6U1F9NfZGm7cdospOodAYKYIFVADN8YECpMiHbjE7YW0MqBe3XPNDQbFUinVrt0A77UII2sFr_MEV0XdkL20CZysgejaD059obhqk5Mt1qWFGZPuJhG3-ISNMbdEqr11ts63Yb-Buw3DbFh-A8kNEDY095PgG8BuIL6hsQ3L_CTrR_1FWO6v1Kr_Hw26AXADmS9Cwy-f9WRZFPmiq4Ql_kv1y3L3_5as8B-NsMGFb83XJgCZKIChAxGACLBPIAMWBAULjms8rvG0xlPHgkKGTwDZ1wqkgBhJNgwZbRUy0m4EcSQJQhNX0Cufft3FB-WLGulTO8Xi60dsXYtody2I_FrslmtxC9c7HWIAAmL1pFbQK7Yrvv3c132YN_ePJkrr7-F6dh9Z-j28pB8_1ziccnuJyJfI7rZPUu3Ol0hLO1CE-PdwHm_5B5DOu0dOgPNtunXVyBAjgrARogHqPD7nOc-eGxygO4YmqR1O7nAa-3fSddUl-_1vf5gaZ3415vPNhMDgpNAECjRlC-65QpeRo8x-vgHI7UEUMfDQnVlXmPJZtiINGE-dp5cisC4pg-ZapqsFWfRC27OvKmICwLZh6Ffg803UNPEEQ8DaJgyhB5WzJWvqXub3MZ2hxC7BMAqjM4qMPixl_6tQksDoD25_-5DPexRB3tF3DEPeCWL7Ye5zPmdrOGWCFynkrkXqkYVQHT_fwtDMksct25qWcd4DVi0BVczHaKZHb9vbz0UZ1aS5-Yh3v6S8i2V-M0TKxVTaKfC5JY1Hn94Fcqnizv1u1taDDXBcJhNIRAP-tAySVeuKHOTQpA5tW1uR__nGO3v79UAXuMQ-90wI1ls65jg5z5bRqOp-YrvPN3V9KjdUHAegiT0hW91j2iIf7cmPLEsn4kGTBzLWnpiGX_jYylJzx1CxyJdpceRPk28eFTUnbF4nkXuyjPPidWeLVpcZO-L8QOdYnvOP_qE04L6r2nsa6de5QLyx3b6KZaxbyZ2AXntoGCQOm5aJSU4Xi7K828sZoQMNigDryMwmrri8KcdFlhzUSoYguMagbxKcKmJxuZbJHPa86vXuuAxxjgo9pqJpjeHizHixhpcTMeFTGZ7i3VbqD7swBFITN0ntp_GNYULZvlwvcoSdFkW5peVq71XF4dDX4oOrLrSe1p3JTIp3rlLJ74B1EIAdu9eSfmjbKGWYktlyFJr4u8FG9CflSpjLUcQUPneDED0ITdACKlLb0F57W5InZoTj1RYnzTDiQekPV76XhUS_rH9YxXmqfwLXnFG3",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=7EnqT3icXVTJjqNaEpVa_SG5ca3KWcyGTLlbF7gMtgEzDxvEjM1sbIxZvm9p9Ue9P3m7R1a9lrpb4tw4V3F0FDdCwW__qi9t9fvf_1He7_348ePH8_l8L7quqLP3pHu_9j-i8dUmP_KuvuT_zOpbsucGmVdEiOu4ipltEMWVwwVXlrXc1HXwZNZc4WFYh7OH3QdzEYQAPZRxzaC2A-9r7qSIQpMs5dWG6GzVDqLbKJKt-RhPHbNN9bStb65VR4kjeDbaHxQ7xbILejHRQLUF4xbgtZ4sQem7PuE2dz5tD74rHnTHYaSV8ylWkZFnUJGNvFTU8FTRf6V2nfuOIRm1IzlWsijYbMewQgKXnA1JJhS0HqPG0XT0MCiVQZ5cQdGgo_uOoKd4t_h24KhuwDlI_Yi8EjM89hQtDqY2M6vZ90aFjux7EIsliGRt4Nh4oLhSvWR2KqsCe0ocBtUXYbYalAps1NWdg5DVMh5fS9921dHmD5WDwrsh9lqAB6wKmfP6psBwhSFwnLsi0HejqXAHowm_LWYHm_EIqZ3U6xCXr6uoUo9-pT9tQbA1KW0yy0AiyUZVsXwlXmDZiE3qaO8q13KIXXRKa322rbW-ppdciL4sKRCTSiHWOn0L6U1F9NfZGm7cdospOodAYKYIFVADN8YECpMiHbjE7YW0MqBe3XPNDQbFUinVrt0A77UII2sFr_MEV0XdkL20CZysgejaD059obhqk5Mt1qWFGZPuJhG3-ISNMbdEqr11ts63Yb-Buw3DbFh-A8kNEDY095PgG8BuIL6hsQ3L_CTrR_1FWO6v1Kr_Hw26AXADmS9Cwy-f9WRZFPmiq4Ql_kv1y3L3_5as8B-NsMGFb83XJgCZKIChAxGACLBPIAMWBAULjms8rvG0xlPHgkKGTwDZ1wqkgBhJNgwZbRUy0m4EcSQJQhNX0Cufft3FB-WLGulTO8Xi60dsXYtody2I_FrslmtxC9c7HWIAAmL1pFbQK7Yrvv3c132YN_ePJkrr7-F6dh9Z-j28pB8_1ziccnuJyJfI7rZPUu3Ol0hLO1CE-PdwHm_5B5DOu0dOgPNtunXVyBAjgrARogHqPD7nOc-eGxygO4YmqR1O7nAa-3fSddUl-_1vf5gaZ3415vPNhMDgpNAECjRlC-65QpeRo8x-vgHI7UEUMfDQnVlXmPJZtiINGE-dp5cisC4pg-ZapqsFWfRC27OvKmICwLZh6Ffg803UNPEEQ8DaJgyhB5WzJWvqXub3MZ2hxC7BMAqjM4qMPixl_6tQksDoD25_-5DPexRB3tF3DEPeCWL7Ye5zPmdrOGWCFynkrkXqkYVQHT_fwtDMksct25qWcd4DVi0BVczHaKZHb9vbz0UZ1aS5-Yh3v6S8i2V-M0TKxVTaKfC5JY1Hn94Fcqnizv1u1taDDXBcJhNIRAP-tAySVeuKHOTQpA5tW1uR__nGO3v79UAXuMQ-90wI1ls65jg5z5bRqOp-YrvPN3V9KjdUHAegiT0hW91j2iIf7cmPLEsn4kGTBzLWnpiGX_jYylJzx1CxyJdpceRPk28eFTUnbF4nkXuyjPPidWeLVpcZO-L8QOdYnvOP_qE04L6r2nsa6de5QLyx3b6KZaxbyZ2AXntoGCQOm5aJSU4Xi7K828sZoQMNigDryMwmrri8KcdFlhzUSoYguMagbxKcKmJxuZbJHPa86vXuuAxxjgo9pqJpjeHizHixhpcTMeFTGZ7i3VbqD7swBFITN0ntp_GNYULZvlwvcoSdFkW5peVq71XF4dDX4oOrLrSe1p3JTIp3rlLJ74B1EIAdu9eSfmjbKGWYktlyFJr4u8FG9CflSpjLUcQUPneDED0ITdACKlLb0F57W5InZoTj1RYnzTDiQekPV76XhUS_rH9YxXmqfwLXnFG3",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdWTTFiMWxGUlRWR1luUTFNMVpXUzJkR2MxWnZjM2RLTVc1WGN6aFFPWEl5ZDA0MldEQmhkbkJYUzBseU1VNDRkRFpFYlZkdU1UTlRXams1UkdOc2JVOHhUbFozVjJaSlNtWkRjVkJXV25Oa2FUaGplRVp5TFUxM1FSSVhkbVpWZW1FMWVVZENOeTEzTlU1dlVHbGhUMlJ2UVdjYUlrRklUakJGTjBaMFRqaHRSVlowTWpocFkxQkVMVVJoUVRKR05IVTJiVkZDVDNjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpWG9pNlVnNmFlU0lPT0N1ZU9EaHVPRHZPT0NyLU9DdVNEcGdZN2xqcnNnTVRBZzVibTBFQWg5UG5iMVBnIiwicXVlc3Rpb24iOiLnmb3lr4zlo6vjgrnjg4bjg7zjgq/jgrnjga7pgY7ljrsxMOW5tOOBruODh+ODvOOCv+OBrz8iLCJsayI6IkdpSG5tYjBnNWEtTTVhT3JJT09DdWVPRGh1T0R2T09Dci1PQ3VTRHBnWTdsanJzIiwiYnMiOiJjLU1LNHRKNzBiMzA1ZkpKajV0MlBtNXVlOXk4NTNIVGVoQzdjZDNMeHI2bmZidUJqS2N0cTU1MnozM1IwUHE0Y2IyOWtZS1VIRkNIQWxDTEFwb2VCWWdPcm5RdXMtZkwtcDl1M3ZhOGMtN0xaV3R3bVd4bzhIVG5GaUR2LWRZSnotYk5BWnV0SzZYOWZQVTJvQjRGaUFFS0VCTndXUlFMdEdqbTNxZnJlNTR1WGszSWxzZk43V0RKX1dDTGxLVVVnVG9WSUZweEdaX0FaZlpreDlxbkd6Y1M1NDluSFJPZTc5Z0hObDVOU2dXaUU3OEhCQmdCIiwiaWQiOiJmY192ZlV6YTV5R0I3LXc1Tm9QaWFPZG9BZ18xIn0=",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdWTTFiMWxGUlRWR1luUTFNMVpXUzJkR2MxWnZjM2RLTVc1WGN6aFFPWEl5ZDA0MldEQmhkbkJYUzBseU1VNDRkRFpFYlZkdU1UTlRXams1UkdOc2JVOHhUbFozVjJaSlNtWkRjVkJXV25Oa2FUaGplRVp5TFUxM1FSSVhkbVpWZW1FMWVVZENOeTEzTlU1dlVHbGhUMlJ2UVdjYUlrRklUakJGTjBaMFRqaHRSVlowTWpocFkxQkVMVVJoUVRKR05IVTJiVkZDVDNjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpWG9pNlVnNmFlU0lPT0N1ZU9EaHVPRHZPT0NyLU9DdVNEcGdZN2xqcnNnTVRBZzVibTBFQWg5UG5iMVBnIiwicXVlc3Rpb24iOiLnmb3lr4zlo6vjgrnjg4bjg7zjgq%2Fjgrnjga7pgY7ljrsxMOW5tOOBruODh%2BODvOOCv%2BOBrz8iLCJsayI6IkdpSG5tYjBnNWEtTTVhT3JJT09DdWVPRGh1T0R2T09Dci1PQ3VTRHBnWTdsanJzIiwiYnMiOiJjLU1LNHRKNzBiMzA1ZkpKajV0MlBtNXVlOXk4NTNIVGVoQzdjZDNMeHI2bmZidUJqS2N0cTU1MnozM1IwUHE0Y2IyOWtZS1VIRkNIQWxDTEFwb2VCWWdPcm5RdXMtZkwtcDl1M3ZhOGMtN0xaV3R3bVd4bzhIVG5GaUR2LWRZSnotYk5BWnV0SzZYOWZQVTJvQjRGaUFFS0VCTndXUlFMdEdqbTNxZnJlNTR1WGszSWxzZk43V0RKX1dDTGxLVVVnVG9WSUZweEdaX0FaZlpreDlxbkd6Y1M1NDluSFJPZTc5Z0hObDVOU2dXaUU3OEhCQmdCIiwiaWQiOiJmY192ZlV6YTV5R0I3LXc1Tm9QaWFPZG9BZ18xIn0%3D"
+  },
+  {
+   "question": "中山牝馬ステークスの過去10年の成績は?",
+   "type": "ai_overview",
+   "page_token": "ND8-yHicVVTbjqu4EpVG8yH9kv20uzf3QLeiIxPuCRBu5vKCAJNAuCaQQPM433J0Pmr-ZN6G3jMjzZG8qla5ymW7rPJv_63Ltvr9V1CMYz-8__gxTdPbpesudf6WdW_X_kcyfLbZj3NXl-f_5PU92-1vlqDLImkHBuG0dhItxT668pHrIx-S2Wz60sN2tVNAjDdnkaQI14q05nAPiuPqO-qy1GRLcfVEfHZriFkejuWrPyURdFpkoba--26dZFAKPLzXdA8ReYmXDh4ZnmTfI7K2siUqQh9e_WYUUKuFvqyFEHKKQWoCIio6CWwm8ehRJ2tXF8c-k2vLh_0Q-XZoYxquE3MYehW22rOtRISO14MeeCQKeA2SHZ1XyEckKuFi-7kPTYiptIFD6uh1E5SNk9N4o77U58hHR9dXCYPQ3LzCiUyxz_onPoSQV5FSN6EXmV7TT57El04zEHqAKE8eVavNJlRrs0PQiucWg9WiNXc12vIMbWwWjCDqvSbEYBsSmSDJ2YJcu2EpA6_wsLUnl5RMh9QpqPBKXvdVgkEpwsQ5ayU3IAwP4f2UBlJiyDUWKXULPZhYhOSuUYNNSPe8ijrHwai85a9Wq9OuxO11TJuzCu5dUaJSjxMyAdKpF1F6UCuRHE1IRAZcq2uI8KCTdmcrthw13DGF_CltoG6Qhef7hmT5mp56SEGL0cCKDozAuIsFIqIaMqELaRtTyWOQ4W7DWYkvnSKZ46O5OybQqCOMVpwrlF0M-3bbbURqw7MbIGxEesPjX0Pcblhuw60z3AYwG7DfiOSGJTY895Osg_mb8P-4gPT_MfgGiF_LV8KKX5lXyfM49nMTbsNT_4piNiy74bCvbdeD8OI_LmlDSt-ar2YAKnUBtgVkABLAT0AFPIguPDis-rDq46qPHQ8uqjgBkf9cgV1Egj6WI53KM001iEmSgaIONEWZ8gp25c-_bPnBhLJJh8xWd4X6kbrXS7JtSk1oH8ftytmYACKg1pzMCnbF64pvP1t2F5-b8b1JUP09XmX3nqPvcYnef3Zy_Dx7S0J_yvz2daKN7lQmJurAJaa-x_NwP78D5bR9nClwuj_vXTVw1IBhfIKZgDkN0zyf82lDAnzLsTSzJektyRL_y7quKvPff_nDMffOV2E-XhwR2HsldoAuOqor7vYXS8UOKv_xAsT9DiQJJ2rdifel53lW3cQE9mQJ7HKJ3BJx-NnMLeNCX3qp7fnPKuEiwLdxHFbg40U2TfkoxoD3HDEWA1E_uapp7FRhl7I5Tm0zgmAINmfo5N3Vd38dlKYI9n2_u7-rpx2OYW_4G0FgbxT1-u7szsKZr8VnLgWJTm9brB54UTSGj5c4dvLscc9fHdc-7QBvFIC5zIdkZofgtfemRR-MrLmHWDCWSPCJPGxuiV46evuMwv2C0iFkt5FaGCQcR6d2H3xEkiqdiVRyIyfXpnmjruibGjuM1ra1m4QfLwLceZ8PfBGXNNxPGcUHS8cdnnBqOZOpxiPffbwY61X3t2q_B6JDTCJfjSnr0o_2GCaua1HpzVRvdGpOhEmWQurmyNlyTCoLBbochOMzdA66caY8waKxMVuGeQm6k8say0wcSOHGnonzWXj0D70B47ZqR5RY1_mCBUP7-nlZhrpV_Cew6gCPowzyqMgc-lm6jBvcP-EgQtFmKLA-mdOk1f7cFMOiKhB3s1sUXVPQNxnJXFJ5uRbZHPfrb9f7w3JLz7jUEwaOaoKUZy5ITbJ4Uk_yWcTHdPuq9No2joHSpE1Whyi9c1yseuW1VBPiuOj6HRVr-qC6aFpfy499VbIWqjuHe-rBqUJK2AFXk4CX-teCfZivCeK4gnvdM3gWbm8eZk2MrxD-nqGe8bS9ScmDMiUzYhKjjb21tgV95AZxuHry07Tt9Kb32lXoVSmzyuIz0-Fk_AlapVFM",
+   "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ND8-yHicVVTbjqu4EpVG8yH9kv20uzf3QLeiIxPuCRBu5vKCAJNAuCaQQPM433J0Pmr-ZN6G3jMjzZG8qla5ymW7rPJv_63Ltvr9V1CMYz-8__gxTdPbpesudf6WdW_X_kcyfLbZj3NXl-f_5PU92-1vlqDLImkHBuG0dhItxT668pHrIx-S2Wz60sN2tVNAjDdnkaQI14q05nAPiuPqO-qy1GRLcfVEfHZriFkejuWrPyURdFpkoba--26dZFAKPLzXdA8ReYmXDh4ZnmTfI7K2siUqQh9e_WYUUKuFvqyFEHKKQWoCIio6CWwm8ehRJ2tXF8c-k2vLh_0Q-XZoYxquE3MYehW22rOtRISO14MeeCQKeA2SHZ1XyEckKuFi-7kPTYiptIFD6uh1E5SNk9N4o77U58hHR9dXCYPQ3LzCiUyxz_onPoSQV5FSN6EXmV7TT57El04zEHqAKE8eVavNJlRrs0PQiucWg9WiNXc12vIMbWwWjCDqvSbEYBsSmSDJ2YJcu2EpA6_wsLUnl5RMh9QpqPBKXvdVgkEpwsQ5ayU3IAwP4f2UBlJiyDUWKXULPZhYhOSuUYNNSPe8ijrHwai85a9Wq9OuxO11TJuzCu5dUaJSjxMyAdKpF1F6UCuRHE1IRAZcq2uI8KCTdmcrthw13DGF_CltoG6Qhef7hmT5mp56SEGL0cCKDozAuIsFIqIaMqELaRtTyWOQ4W7DWYkvnSKZ46O5OybQqCOMVpwrlF0M-3bbbURqw7MbIGxEesPjX0Pcblhuw60z3AYwG7DfiOSGJTY895Osg_mb8P-4gPT_MfgGiF_LV8KKX5lXyfM49nMTbsNT_4piNiy74bCvbdeD8OI_LmlDSt-ar2YAKnUBtgVkABLAT0AFPIguPDis-rDq46qPHQ8uqjgBkf9cgV1Egj6WI53KM001iEmSgaIONEWZ8gp25c-_bPnBhLJJh8xWd4X6kbrXS7JtSk1oH8ftytmYACKg1pzMCnbF64pvP1t2F5-b8b1JUP09XmX3nqPvcYnef3Zy_Dx7S0J_yvz2daKN7lQmJurAJaa-x_NwP78D5bR9nClwuj_vXTVw1IBhfIKZgDkN0zyf82lDAnzLsTSzJektyRL_y7quKvPff_nDMffOV2E-XhwR2HsldoAuOqor7vYXS8UOKv_xAsT9DiQJJ2rdifel53lW3cQE9mQJ7HKJ3BJx-NnMLeNCX3qp7fnPKuEiwLdxHFbg40U2TfkoxoD3HDEWA1E_uapp7FRhl7I5Tm0zgmAINmfo5N3Vd38dlKYI9n2_u7-rpx2OYW_4G0FgbxT1-u7szsKZr8VnLgWJTm9brB54UTSGj5c4dvLscc9fHdc-7QBvFIC5zIdkZofgtfemRR-MrLmHWDCWSPCJPGxuiV46evuMwv2C0iFkt5FaGCQcR6d2H3xEkiqdiVRyIyfXpnmjruibGjuM1ra1m4QfLwLceZ8PfBGXNNxPGcUHS8cdnnBqOZOpxiPffbwY61X3t2q_B6JDTCJfjSnr0o_2GCaua1HpzVRvdGpOhEmWQurmyNlyTCoLBbochOMzdA66caY8waKxMVuGeQm6k8say0wcSOHGnonzWXj0D70B47ZqR5RY1_mCBUP7-nlZhrpV_Cew6gCPowzyqMgc-lm6jBvcP-EgQtFmKLA-mdOk1f7cFMOiKhB3s1sUXVPQNxnJXFJ5uRbZHPfrb9f7w3JLz7jUEwaOaoKUZy5ITbJ4Uk_yWcTHdPuq9No2joHSpE1Whyi9c1yseuW1VBPiuOj6HRVr-qC6aFpfy499VbIWqjuHe-rBqUJK2AFXk4CX-teCfZivCeK4gnvdM3gWbm8eZk2MrxD-nqGe8bS9ScmDMiUzYhKjjb21tgV95AZxuHry07Tt9Kb32lXoVSmzyuIz0-Fk_AlapVFM",
+   "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdWTTFiMWxGUlRWR1luUTFNMVpXUzJkR2MxWnZjM2RLTVc1WGN6aFFPWEl5ZDA0MldEQmhkbkJYUzBseU1VNDRkRFpFYlZkdU1UTlRXams1UkdOc2JVOHhUbFozVjJaSlNtWkRjVkJXV25Oa2FUaGplRVp5TFUxM1FSSVhkbVpWZW1FMWVVZENOeTEzTlU1dlVHbGhUMlJ2UVdjYUlrRklUakJGTjBaMFRqaHRSVlowTWpocFkxQkVMVVJoUVRKR05IVTJiVkZDVDNjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpWG9pNlVnNmFlU0lPT0N1ZU9EaHVPRHZPT0NyLU9DdVNEcGdZN2xqcnNnTVRBZzVibTBFQWg5UG5iMVBnIiwicXVlc3Rpb24iOiLkuK3lsbHniZ3ppqzjgrnjg4bjg7zjgq/jgrnjga7pgY7ljrsxMOW5tOOBruaIkOe4vuOBrz8iLCJsayI6IkdpVGt1SzNsc2JFZzU0bWQ2YWFzSU9PQ3VlT0RodU9Edk9PQ3ItT0N1U0RwZ1k3bGpycyIsImJzIjoiYy1NSzR0SjcwYjMwNWZKSmo1dDJQbTV1ZTl5ODUzSFRlaEM3Y2QzTHhyNm5mYnVCaktjdHE1NTJ6MzNSMFBxNGNiMjlrWUtVSEZDSEFsQ0xBcG9lQllnT3JuUXVzLWZMLXA5dTN2YThjLTdMWld0d21XeG84SFRuRmlEdi1kWUp6LWJOQVp1dEs2WDlmUFUyb0I0RmlBRUtFQk53V1JRTHRHam0zcWZyZTU0dVhrM0lsc2ZON1dESl9XQ0xsS1VVZ1RvVklGcHhHWl9BWmZaa3g5cW5HemNTNTQ5bkhST2U3OWdITmw1TlNnV2lFNzhIQkJnQiIsImlkIjoiZmNfdmZVemE1eUdCNy13NU5vUGlhT2RvQWdfMSJ9",
+   "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdWTTFiMWxGUlRWR1luUTFNMVpXUzJkR2MxWnZjM2RLTVc1WGN6aFFPWEl5ZDA0MldEQmhkbkJYUzBseU1VNDRkRFpFYlZkdU1UTlRXams1UkdOc2JVOHhUbFozVjJaSlNtWkRjVkJXV25Oa2FUaGplRVp5TFUxM1FSSVhkbVpWZW1FMWVVZENOeTEzTlU1dlVHbGhUMlJ2UVdjYUlrRklUakJGTjBaMFRqaHRSVlowTWpocFkxQkVMVVJoUVRKR05IVTJiVkZDVDNjIiwiZmN2IjoiMyIsImVpIjpudWxsLCJxYyI6IkNpWG9pNlVnNmFlU0lPT0N1ZU9EaHVPRHZPT0NyLU9DdVNEcGdZN2xqcnNnTVRBZzVibTBFQWg5UG5iMVBnIiwicXVlc3Rpb24iOiLkuK3lsbHniZ3ppqzjgrnjg4bjg7zjgq%2Fjgrnjga7pgY7ljrsxMOW5tOOBruaIkOe4vuOBrz8iLCJsayI6IkdpVGt1SzNsc2JFZzU0bWQ2YWFzSU9PQ3VlT0RodU9Edk9PQ3ItT0N1U0RwZ1k3bGpycyIsImJzIjoiYy1NSzR0SjcwYjMwNWZKSmo1dDJQbTV1ZTl5ODUzSFRlaEM3Y2QzTHhyNm5mYnVCaktjdHE1NTJ6MzNSMFBxNGNiMjlrWUtVSEZDSEFsQ0xBcG9lQllnT3JuUXVzLWZMLXA5dTN2YThjLTdMWld0d21XeG84SFRuRmlEdi1kWUp6LWJOQVp1dEs2WDlmUFUyb0I0RmlBRUtFQk53V1JRTHRHam0zcWZyZTU0dVhrM0lsc2ZON1dESl9XQ0xsS1VVZ1RvVklGcHhHWl9BWmZaa3g5cW5HemNTNTQ5bkhST2U3OWdITmw1TlNnV2lFNzhIQkJnQiIsImlkIjoiZmNfdmZVemE1eUdCNy13NU5vUGlhT2RvQWdfMSJ9"
+  }
+ ]
+}
