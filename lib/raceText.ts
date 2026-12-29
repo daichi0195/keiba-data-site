@@ -158,18 +158,29 @@ const kgBand = (kg: number) => {
   return k <= 52 ? KG_BANDS[0] : k >= 58 ? KG_BANDS[KG_BANDS.length - 1] : `${k}kg`;
 };
 
+/** 斤量別の区分を「母数がある」とみなす出走数（条件別の表で棒を灰色にする下限・消去法の下限と同じ） */
+const KG_ROW_MIN = 10;
+
 /**
  * 斤量別の成績（軽い順）。斤量に差がつくハンデ戦・別定戦だけ。馬齢・定量は性別・年齢で斤量が決まり、性別・年齢別と同じ話になるので出さない。
- * 斤量の無い馬が1頭でもいる（古いデータ）、または区分が2つ以下のレースは出さない（空の配列）。2区分だけのレースは2歳・3歳の別定戦で、牡馬と牝馬の差がそのまま出るだけなので。
+ * 次のレースも出さない（rows は空）：
+ * - 世代限定（出走馬の年齢が1種類）の別定戦。斤量がほぼ性別と、2023年の基準斤量の引き上げ（+1kg）の前後で決まり、性別データの並べ直しになる
+ * - 集計が5回未満（1〜3着馬の要約・検索に出す下限と同じ）
+ * - 出走10頭以上の区分が3つ未満（数頭の区分ばかりでは傾向が読めない）
+ * - 斤量の無い馬が1頭でもいる（古いデータ）
+ * half＝0.5kg 単位の馬がいる、before2023＝2022年以前の回を含む（注記の出し分けに使う）
  */
-export function kgStats(d: RaceData): RaceStat[] {
-  if (d.weight_type !== 'ハンデ' && d.weight_type !== '別定') return [];
-  // 集計が5回未満のレースは、1区分が数頭にしかならないので出さない（1〜3着馬の要約・検索に出す下限と同じ）
-  if (d.period.count < TOP3_SUMMARY_MIN) return [];
-  const all = d.editions.filter((e) => e.included).flatMap((e) => e.results);
-  if (!all.length || all.some((x) => x.kg == null)) return [];
+export function kgStats(d: RaceData): { rows: RaceStat[]; half: boolean; before2023: boolean } {
+  const none = { rows: [], half: false, before2023: false };
+  if (d.weight_type !== 'ハンデ' && d.weight_type !== '別定') return none;
+  if (d.weight_type === '別定' && d.stats.age.filter((r) => r.races > 0).length <= 1) return none;
+  if (d.period.count < TOP3_SUMMARY_MIN) return none;
+  const eds = d.editions.filter((e) => e.included);
+  const all = eds.flatMap((e) => e.results);
+  if (!all.length || all.some((x) => x.kg == null)) return none;
   const rows = KG_BANDS.map((label) => ({ ...statFromResults(d, (x) => kgBand(x.kg as number) === label), label })).filter((r) => r.races > 0);
-  return rows.length >= 3 ? rows : [];
+  if (rows.filter((r) => r.races >= KG_ROW_MIN).length < 3) return none;
+  return { rows, half: all.some((x) => !Number.isInteger(x.kg as number)), before2023: eds.some((e) => e.year <= 2022) };
 }
 
 /**

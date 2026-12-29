@@ -178,7 +178,13 @@ export default async function RacePage({ params }: Props) {
   const damsires = withLink(S.damsire, ALL_SIRES, '/sires');
 
   // 斤量別（ハンデ戦・別定戦だけ。それ以外は空）
-  const kgRows = kgStats(d);
+  const kg = kgStats(d);
+  // 補足：ハンデ戦であること、0.5kg 単位の扱い（該当馬がいるときだけ）、2023年の基準斤量の引き上げ（2022年以前の回を含むときだけ）
+  const kgSub = [
+    d.weight_type === 'ハンデ' ? 'ハンデ戦' : '',
+    kg.half ? '0.5kg単位の斤量は切り捨て（57.5kgは57kg）' : '',
+    kg.before2023 ? '2023年から基準の斤量が1kg引き上げられています' : '',
+  ].filter(Boolean).join('。');
   const condSections = ([
     { id: 'popularity', chip: '人気', title: '人気別データ', key: 'popularity', label: '人気' },
     { id: 'frame', chip: '枠順', title: '枠順別データ', key: 'frame', label: '枠番', gate: true },
@@ -188,7 +194,7 @@ export default async function RacePage({ params }: Props) {
     { id: 'age', chip: '年齢', title: '年齢別データ', key: 'age', label: '年齢' },
     { id: 'sex', chip: '性別', title: '性別データ', key: 'sex', label: '性別' },
     // 斤量別はハンデ戦・別定戦だけ。JSON に集計が無いので年度別の結果から数える（rows）
-    { id: 'kg', chip: '斤量', title: d.weight_type === 'ハンデ' ? '斤量（ハンデ）別データ' : '斤量別データ', sub: '0.5kg単位の斤量は切り捨て（57.5kgは57kg）', rows: kgRows, label: '斤量' },
+    { id: 'kg', chip: '斤量', title: '斤量別データ', sub: kgSub, rows: kg.rows, label: '斤量' },
     { id: 'affil', chip: '所属', title: '所属別データ', sub: '美浦（関東）・栗東（関西）・地方・外国', key: 'affil', label: '所属' },
     { id: 'prev-class', chip: '前走の格', title: '前走クラス別データ', sub: '前走は中央・地方・海外のうち直近の1走', key: 'prev_class', label: '前走' },
     { id: 'prev-finish', chip: '前走着順', title: '前走着順別データ', key: 'prev_finish', label: '前走着順' },
@@ -479,7 +485,7 @@ export default async function RacePage({ params }: Props) {
           <h2>このデータについて</h2>
           <p>
             中央競馬（JRA）の公式データをもとに当サイトのデータベースで集計しています（{d.period.from}〜{d.period.to}年の{NAME}のうち、{courseLabel(d)}で行われた{d.period.count}回・出走{d.total_runners}頭）。
-            回収率は100円ずつ買った場合の払戻の割合です。前走は中央・地方・海外のうち直近の1走です。
+            回収率は100円ずつ買った場合の払戻の割合です。前走は中央・地方・海外のうち直近の1走です。{kg.rows.length > 0 && '斤量別は年度別の結果から集計しています（平均着順は競走中止の馬を除く）。'}
             指標の定義は<Link prefetch={false} href="/about/data">データの出典と集計方法</Link>をご覧ください。
           </p>
         </aside>
