@@ -33,13 +33,15 @@ function pooledPlaceRate(rows: StatRow[]): { races: number; rate: number } {
 }
 
 // 種牡馬の説明文で条件ごとの数値を出す最低出走数（個別の条件に言及する下限 MIN_RACES_FOR_MENTION と同じ20戦）
+// 説明文で重馬場の判定を書く最低出走数（良・道悪の少ない側）
+const COND_DESC_MIN = 50;
 const enough = (r: StatRow | undefined): r is StatRow => !!r && (r.races ?? 0) >= MIN_RACES_FOR_MENTION && typeof r.place_rate === 'number';
 
 /**
  * 種牡馬ページの説明文。検索の多い「重馬場」「距離」「早熟」に、ページの「特徴」と同じ判定・同じ数値で答える。
  * - 芝・ダート：characteristics.surface_trend_position（ページの「特徴 - コース」と同じ。芝・ダートとも20戦以上のときだけ）
- * - 重馬場：sireConditionTrend（芝・ダート別。良 対 稍重〜不良、差5ポイント以上＝高い／低い、2ポイント以上＝やや、良・道悪のどちらかが20戦未満は出さない）
- * - 距離：距離別の表（200m刻み、平地）で、30走以上の区分のうち複勝率が最も高いもの
+ * - 重馬場：sireConditionTrend（芝・ダート別。良 対 稍重〜不良、差5ポイント以上＝高い／低い、2ポイント以上＝やや。良・道悪の少ない側が50戦未満の馬場は書かない）
+ * - 距離：距離別の表（200m刻み、平地）で、30走以上の区分のうち複勝率が最も高いもの（区分が3つ以上で、平地全体を上回るときだけ）
  * - 成長：growth_trend（ページの「特徴 - 成長曲線」と同じ表示名）
  */
 export function sireDescription(name: string, d: any): string {
@@ -61,28 +63,43 @@ export function sireDescription(name: string, d: any): string {
   }
 
   // 重馬場（稍重〜不良）：芝・ダート別に、良馬場の複勝率を括弧で添える
-  const CW = ['良馬場より低い', '良馬場よりやや低い', '良馬場と同程度', '良馬場よりやや高い', '良馬場より高い'];
+  const CW = ['良より低い', '良よりやや低い', '良と同程度', '良よりやや高い', '良より高い'];
+  // 説明文には出走数を添えられないので、本文の判定（20戦）より厳しく、良・道悪の少ない側が50戦以上の馬場だけ書く（満たない馬場は書かない）
   const conds = (['芝', 'ダート'] as const)
     .map((sf) => ({ sf, t: sireConditionTrend(d.track_condition_stats, sf) }))
-    .filter((c): c is { sf: '芝' | 'ダート'; t: NonNullable<ReturnType<typeof sireConditionTrend>> } => !!c.t && !c.t.unjudged);
+    .filter((c): c is { sf: '芝' | 'ダート'; t: NonNullable<ReturnType<typeof sireConditionTrend>> } => !!c.t && !c.t.unjudged && Math.min(c.t.good.races, c.t.bad.races) >= COND_DESC_MIN);
   if (conds.length > 0) {
     const num = (c: (typeof conds)[number]) => `${c.sf}${pct(c.t.bad.rate)}（良${pct(c.t.good.rate)}）`;
     const same = conds.length === 2 && conds[0].t.pos === conds[1].t.pos;
     const body = same
-      ? `${conds.map(num).join('、')}でともに${CW[conds[0].t.pos - 1]}`
+      ? (conds[0].t.pos === 3
+        // どちらも良と同程度なら、良の数字を省いて短くする（検索結果では120字前後で切れる）
+        ? `${conds.map((c) => `${c.sf}${pct(c.t.bad.rate)}`).join('・')}でともに良馬場と同程度`
+        : `${conds.map(num).join('、')}でともに${CW[conds[0].t.pos - 1]}`)
       : conds.map((c) => `${num(c)}で${CW[c.t.pos - 1]}`).join('、');
     parts.push(`重馬場（稍重〜不良）は${body}。`);
   }
 
-  // 距離：200m刻みの区分で複勝率が最も高いもの
-  const band = bestByPlaceRate<StatRow & { key?: string }>(d.split_stats?.all?.distance_band);
-  if (band?.key) parts.push(`距離は${band.key}が${pct(band.place_rate!)}で最高。`);
+  // 距離：200m刻みの区分（平地）で複勝率が最も高いもの。
+  // 30走以上の区分が3つ以上あり、最高の区分が平地全体（芝＋ダート）の複勝率を上回るときだけ書く（比べる相手の無い「最高」を出さない）。
+  // 2番目との差が1ポイント未満のときは、1区分に絞らず2つ並べる
+  const bands = ((d.split_stats?.all?.distance_band ?? []) as (StatRow & { key?: string })[])
+    .filter((r) => r.key && (r.races ?? 0) >= MIN_RACES_FOR_TRENDS && typeof r.place_rate === 'number')
+    .sort((x, y) => (y.place_rate ?? 0) - (x.place_rate ?? 0));
+  const flat = pooledPlaceRate([turf, dirt].filter(Boolean));
+  if (bands.length >= 3 && flat.races > 0 && bands[0].place_rate! > flat.rate) {
+    const [b1, b2] = bands;
+    parts.push(b1.place_rate! - b2.place_rate! < 1
+      ? `距離は${b1.key}（複勝率${pct(b1.place_rate!)}）と${b2.key}（${pct(b2.place_rate!)}）が高い。`
+      : `距離は${b1.key}が複勝率${pct(b1.place_rate!)}で最高。`);
+  }
 
   // 成長（早熟・晩成）
   const growth: string | undefined = d.growth_trend?.label;
-  if (growth) parts.push(`成長曲線は${growth}。`);
+  // 「標準」は字数の割に情報が少ないので書かない（検索結果では120字前後で切れる）
+  if (growth && growth !== '標準') parts.push(`成長曲線は${growth}。`);
 
-  parts.push('コース・母父別まで毎週更新。');
+  parts.push('毎週更新。');
   return parts.join('');
 }
 
